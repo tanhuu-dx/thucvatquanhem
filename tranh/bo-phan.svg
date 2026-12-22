@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<symbol id="la" viewBox="0 0 100 100"><path d="M10 90C8 40 40 8 92 10 92 62 62 94 10 90z" fill="#4f9a45"/><path d="M10 90Q48 56 82 20M32 70l-3-24M50 52l-1-22M38 64l26 3M56 46l22 3" stroke="#bfe39a" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="than" viewBox="0 0 100 100"><path d="M42 100C46 70 45 30 46 0h9c0 30 1 70 5 100z" fill="#7a9a46"/></symbol>
+<symbol id="re" viewBox="0 0 100 100"><path d="M50 0v88M50 16Q30 28 16 56M50 30q22 10 32 40M50 50Q38 62 34 82M50 58q12 10 14 24M27 40l-17 4M73 52l18 0" stroke="#c9a06c" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="hoa" viewBox="-50 -50 100 100"><g fill="#e8607a"><ellipse cy="-26" rx="17" ry="24"/><ellipse cy="-26" rx="17" ry="24" transform="rotate(72)"/><ellipse cy="-26" rx="17" ry="24" transform="rotate(144)"/><ellipse cy="-26" rx="17" ry="24" transform="rotate(216)"/><ellipse cy="-26" rx="17" ry="24" transform="rotate(288)"/></g><circle r="13" fill="#f6c445"/></symbol>
+<symbol id="qua" viewBox="0 0 100 100"><path d="M50 30C78 14 94 40 86 64 80 84 66 96 50 92 34 96 20 84 14 64 6 40 22 14 50 30z" fill="#ef8a2f"/><path d="M50 30q-2-14 6-22" stroke="#6d4a2e" stroke-width="5" fill="none"/><path d="M54 16q14-12 28-4-10 16-28 4z" fill="#4f9a45"/></symbol>
+<symbol id="may" viewBox="0 0 100 60"><path d="M20 52a18 18 0 0 1 2-36 24 22 0 0 1 44-4 17 17 0 0 1 16 20 12 12 0 0 1-4 20z" fill="#fff"/></symbol>
+<symbol id="dat" viewBox="0 0 100 40"><path d="M0 12Q25 0 50 9t50 0v31H0z" fill="#8a5a3b"/><circle cx="22" cy="24" r="3" fill="#c9a37c"/><circle cx="70" cy="30" r="4" fill="#c9a37c"/></symbol>
+</svg>

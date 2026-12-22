@@ -1,0 +1,230 @@
+{
+ "vung": [
+  {
+   "id": 1,
+   "ten": "Vườn Nhà Ông",
+   "lop": 1,
+   "loi": "Ông nhớ vườn lắm. Cháu giúp ông nhìn lại từng bạn cây nhé.",
+   "tram": [
+    {
+     "id": "1-1",
+     "ten": "Trong vườn có bao nhiêu bạn cây?",
+     "sanSang": false
+    },
+    {
+     "id": "1-2",
+     "ten": "Cây có \"tay chân\" không?",
+     "sanSang": false
+    },
+    {
+     "id": "1-3",
+     "ten": "Cây tặng ta món quà gì?",
+     "sanSang": false
+    },
+    {
+     "id": "1-4",
+     "ten": "Cây có biết khát không?",
+     "sanSang": false
+    },
+    {
+     "id": "1-5",
+     "ten": "Cây nào không nên chạm?",
+     "sanSang": false
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "ten": "Phá Nước và Đồi Cát",
+   "lop": 2,
+   "loi": "Ngoài phá, nhiều bạn cây đang chờ ông cháu mình.",
+   "tram": [
+    {
+     "id": "2-1",
+     "ten": "Cây có nhà không?",
+     "sanSang": false
+    },
+    {
+     "id": "2-2",
+     "ten": "Vì sao sen không chết đuối?",
+     "sanSang": false
+    },
+    {
+     "id": "2-3",
+     "ten": "Cây sống trên cát uống nước ở đâu?",
+     "sanSang": false
+    },
+    {
+     "id": "2-4",
+     "ten": "Ai làm mất nhà của cây?",
+     "sanSang": false
+    },
+    {
+     "id": "2-5",
+     "ten": "Quanh em có cây gì?",
+     "sanSang": false
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "ten": "Xưởng Của Cây",
+   "lop": 3,
+   "loi": "Cháu cùng ông xem cây làm việc thế nào.",
+   "tram": [
+    {
+     "id": "3-1",
+     "ten": "Dưới đất cây đang làm gì?",
+     "sanSang": false
+    },
+    {
+     "id": "3-2",
+     "ten": "Nước leo lên cây bằng đường nào?",
+     "sanSang": false
+    },
+    {
+     "id": "3-3",
+     "ten": "Vì sao lá có đủ hình dạng?",
+     "sanSang": false
+    },
+    {
+     "id": "3-4",
+     "ten": "Trong quả giấu gì?",
+     "sanSang": false
+    },
+    {
+     "id": "3-5",
+     "ten": "Trong nhà em có bao nhiêu thứ từ cây?",
+     "sanSang": false
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "ten": "Nhà Máy Ánh Sáng",
+   "lop": 4,
+   "loi": "Trong lá có một nhà bếp. Ông cháu mình vào xem.",
+   "tram": [
+    {
+     "id": "4-1",
+     "ten": "Cây cần gì để lớn?",
+     "sanSang": false
+    },
+    {
+     "id": "4-2",
+     "ten": "Cây ăn gì?",
+     "sanSang": false
+    },
+    {
+     "id": "4-3",
+     "ten": "Cây có thở không?",
+     "sanSang": false
+    },
+    {
+     "id": "4-4",
+     "ten": "Vì sao phải bón phân?",
+     "sanSang": false
+    },
+    {
+     "id": "4-5",
+     "ten": "Nếu cỏ biến mất thì sao?",
+     "sanSang": false
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "ten": "Hang Nấm",
+   "lop": 4,
+   "loi": "Nấm không phải là cây đâu. Vào hang cùng ông nhé.",
+   "tram": [
+    {
+     "id": "5-1",
+     "ten": "Nấm có phải là cây không?",
+     "sanSang": false
+    },
+    {
+     "id": "5-2",
+     "ten": "Vì sao không được ăn nấm lạ?",
+     "sanSang": false
+    },
+    {
+     "id": "5-3",
+     "ten": "Ai thổi phồng ổ bánh mì?",
+     "sanSang": false
+    },
+    {
+     "id": "5-4",
+     "ten": "Ai làm hỏng bánh mì?",
+     "sanSang": false
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "ten": "Thung Lũng Hoa",
+   "lop": 5,
+   "loi": "Hoa nở rồi. Ông đố cháu hoa nở để làm gì.",
+   "tram": [
+    {
+     "id": "6-1",
+     "ten": "Hoa nở để làm gì?",
+     "sanSang": false
+    },
+    {
+     "id": "6-2",
+     "ten": "Vì sao có hoa mướp không ra quả?",
+     "sanSang": false
+    },
+    {
+     "id": "6-3",
+     "ten": "Ong đang giúp ai?",
+     "sanSang": false
+    },
+    {
+     "id": "6-4",
+     "ten": "Hoa biến thành quả thế nào?",
+     "sanSang": false
+    },
+    {
+     "id": "6-5",
+     "ten": "Trong hạt có gì?",
+     "sanSang": false
+    },
+    {
+     "id": "6-6",
+     "ten": "Không có hạt, cây có con được không?",
+     "sanSang": false
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "ten": "Đất Mẹ",
+   "lop": 5,
+   "loi": "Đất nuôi cả khu vườn. Mình chăm đất nhé.",
+   "tram": [
+    {
+     "id": "7-1",
+     "ten": "Trong một nắm đất có gì?",
+     "sanSang": false
+    },
+    {
+     "id": "7-2",
+     "ten": "Mưa cuốn đất đi đâu?",
+     "sanSang": false
+    },
+    {
+     "id": "7-3",
+     "ten": "Làm sao cứu đất ốm?",
+     "sanSang": false
+    },
+    {
+     "id": "7-4",
+     "ten": "Em sẽ giữ vườn thế nào?",
+     "sanSang": false
+    }
+   ]
+  }
+ ]
+}

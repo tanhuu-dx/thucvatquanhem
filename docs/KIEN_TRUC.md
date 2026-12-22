@@ -1,0 +1,28 @@
+# Kiến trúc
+
+- `index.html` là khung duy nhất. `js/loi/dinh-tuyen.js` đổi màn theo `#/ten/tham-so`.
+- `js/man-hinh/tram.js` chạy bảy nhịp từ `noi-dung/tram/<id>.json`. Trạm chỉ mở khi `"sanSang": true` trong `noi-dung/ban-do.json`.
+- Nội dung có thể chia theo tuổi bằng `{ "be": …, "lon": … }` (hàm `theoMuc`). Mức `nguoi-lon` dùng phần `lon` và mở sẵn "Đào sâu".
+
+## Hoạt động khám phá: `js/kham-pha/<module>.js`
+`export default async function (khung, { thamSo, xong })`: dựng trong `khung`, gọi `xong()` khi bé đã thử đủ. Mọi câu chữ nằm trong `thamSo`.
+
+## Trò chơi: `js/tro-choi/<loai>.js`
+`export default function (khung, { ...choi, ...deTheoTuoi, xong })`.
+
+| Loại | Dữ liệu |
+|---|---|
+| `phan-loai` | `loiMo`, `gio[{id,ten}]`, `mon[{id,ten,gio[],dung,goiY}]`; tranh món ở `tranh/mon/<id>.svg` |
+
+## Đồ dùng chung
+- `js/loi/keo-tha.js`: vật có `data-vat`, đích có `data-dich`. Tự có cách chạm chọn rồi chạm đích, và phím Enter.
+- `js/man-hinh/chung.js`: `tao`, `loiThoai`, `bongThoai` (đổi được câu, đọc cho trình đọc màn hình), `nutLoa`, `taiTranh` (nhúng SVG để cử động).
+- `js/loi/am-thanh.js`: `keng`, `vui`, `ngo`, `doc`. Nút loa tự ẩn khi máy không có giọng Việt.
+
+## Tranh
+- `tranh/cay/<id>.svg`: cây cho thẻ và vườn. Phải có `<view id="vuon" …>` cắt phần rễ, vì vườn hiện `#vuon`.
+- `tranh/canh/<id>.svg` (640×360): cảnh mở đầu, cử động bằng CSS trong SVG, có `prefers-reduced-motion`.
+
+## Kiểm tra
+- `node kiem-tra/du-lieu.js`: đủ trường, đủ tệp. `node kiem-tra/chup.js`: mọi màn, 3 cỡ.
+- `node kiem-tra/choi-1-2.js`: chơi trọn trạm 1.2 ở 3 cỡ, ảnh ở `kiem-tra/anh-tam/`.

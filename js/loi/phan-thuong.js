@@ -15,7 +15,7 @@ export function trao(id, qua) {
     for (const t of qua.theCay ?? []) if (!d.the.includes(t)) d.the.push(t);
     if (qua.cayVuon && !d.vuon.some(c => c.tram === id)) {
       const n = d.vuon.length;
-      d.vuon.push({ tram: id, cay: qua.cayVuon, x: 12 + (n * 37) % 78, y: 58 + (n * 17) % 34 });
+      d.vuon.push({ tram: id, cay: qua.cayVuon, x: 12 + (38 + n * 31) % 80, y: 64 + (12 + n * 13) % 32 });
     }
   });
 }

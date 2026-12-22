@@ -25,7 +25,7 @@ for (const v of doc('noi-dung/ban-do.json').vung) for (const t of v.tram) {
     can(co(`tranh/mon/${m.id}.svg`), o(`thiếu tranh ${m.id}`));
     if (m.gio) m.gio.forEach(g => can(d.choi.gio.some(x => x.id === g), o(`giỏ lạ ${g}`)));
   }
-  for (const c of [...d.qua.theCay, d.qua.cayVuon]) { can(co(`noi-dung/cay/${c}.json`), o(`thiếu thẻ ${c}`)); can(co(`tranh/cay/${c}.svg`), o(`thiếu tranh cây ${c}`)); }
+  for (const c of [...d.qua.theCay, d.qua.cayVuon]) { can(co(`noi-dung/cay/${c}.json`), o(`thiếu thẻ ${c}`)); can(co(`tranh/cay/${c}.svg`) && fs.readFileSync(path.join(goc, `tranh/cay/${c}.svg`), 'utf8').includes('<view id="vuon"'), o(`tranh cây ${c} thiếu, hoặc thiếu khung nhìn #vuon`)); }
   const be = [...(d.voLe.be ?? []), ...d.toMo.loi.map(l => l.cau.be ?? l.cau)].join(' ');
   for (const c of be.split(/[.!?:]\s*/)) if (c.trim().split(/\s+/).length > 12) nhac.push(o(`câu dài cho bé: ${c.trim()}`));
 }

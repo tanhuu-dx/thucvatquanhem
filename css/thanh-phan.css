@@ -107,7 +107,7 @@ textarea{width:100%;min-height:90px;font:inherit;border-radius:12px;border:2px s
 .dung-gio{animation:gio 1.8s ease-in-out}
 @keyframes gio{20%{transform:rotate(11deg)}45%{transform:rotate(-4deg)}65%{transform:rotate(7deg)}85%{transform:rotate(-2deg)}}
 .do{animation:do 1.5s cubic-bezier(.5,0,.8,.6) both}
-@keyframes do{15%{transform:rotate(8deg)}28%{transform:rotate(3deg)}100%{transform:rotate(84deg)}}
+@keyframes do{15%{transform:rotate(8deg)}28%{transform:rotate(3deg)}100%{transform:translate(-120px,-22px) rotate(82deg) scale(.78)}}
 .co-gio::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 46px,rgb(255 255 255 / .75) 46px 50px);animation:thoi 1.8s linear;pointer-events:none}
 @keyframes thoi{from{transform:translateX(-110%)}to{transform:translateX(110%)}}
 .da-hoi{border-color:var(--la-dam);background:var(--la-nhat)}
@@ -130,7 +130,7 @@ textarea{width:100%;min-height:90px;font:inherit;border-radius:12px;border:2px s
  .thanh-nhip .ten{display:none}
  .loi-thoai.gon>img{width:52px}
  .ban-lap{flex-direction:column;gap:8px}
- .san-cay{height:min(50vh,420px)}
+ .san-cay{height:min(44vh,420px);min-height:270px}
  .duoi-cay{flex:none;width:100%}
  .khay{gap:5px;margin-bottom:4px}
  .khay-cay{flex-wrap:nowrap}
@@ -139,4 +139,4 @@ textarea{width:100%;min-height:90px;font:inherit;border-radius:12px;border:2px s
  .cac-gio{grid-template-columns:repeat(2,1fr)}
  .gio{min-height:88px}
 }
-@media (prefers-reduced-motion:reduce){.do{transform:rotate(84deg)}}
+@media (prefers-reduced-motion:reduce){.do{transform:translate(-120px,-22px) rotate(82deg) scale(.78)}}

@@ -135,7 +135,7 @@ export async function manTram(id) {
   }
 
   const dau = tao('div', { class: 'dau-tram' },
-    tao('a', { class: 'nut', href: `#/vung/${v.id}`, 'aria-label': `Về ${v.ten}` }, 'Về vườn'),
+    tao('a', { class: 'nut', href: `#/vung/${v.id}`, 'aria-label': `Quay lại ${v.ten}` }, 'Quay lại'),
     tao('h1', {}, t.ten));
   await toi(0, false);
   return tao('div', { class: 'man-tram' }, dau, thanh, san);

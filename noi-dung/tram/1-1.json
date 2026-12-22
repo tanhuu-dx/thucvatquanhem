@@ -67,7 +67,7 @@
      "x": 12,
      "y": 76,
      "rong": 20,
-     "taHinh": "Khóm tre cao hơn Ông rất nhiều",
+     "taHinh": "Khóm tre cao hơn ông rất nhiều",
      "nho": "Thân tre chia thành từng đốt.",
      "hoi": {
       "cau": "Bạn nhìn thân cây này xem. Nó thế nào?",
@@ -79,7 +79,7 @@
        },
        {
         "chu": "Đầy gai nhọn",
-        "sai": "Mình soi mãi chẳng thấy gai. Có mấy vạch ngang kìa!"
+        "sai": "Khóm tre này không có gai, nhưng có loài tre có gai đó. Nhìn mấy vạch ngang xem!"
        },
        {
         "chu": "Xù xì, màu nâu",
@@ -96,7 +96,7 @@
      "x": 80,
      "y": 70,
      "rong": 25,
-     "taHinh": "Cây phượng cao hơn Ông rất nhiều",
+     "taHinh": "Cây phượng cao hơn ông rất nhiều",
      "nho": "Tán phượng xòe rộng như chiếc ô.",
      "hoi": {
       "cau": "Tán lá của bạn này giống gì?",
@@ -125,7 +125,7 @@
      "x": 34,
      "y": 78,
      "rong": 17,
-     "taHinh": "Cây chuối cao hơn Ông nhiều",
+     "taHinh": "Cây chuối cao hơn ông nhiều",
      "nho": "Lá chuối to và dài, che được cả bạn!",
      "hoi": {
       "cau": "Lá của bạn này trông thế nào?",
@@ -154,7 +154,7 @@
      "x": 58,
      "y": 84,
      "rong": 15,
-     "taHinh": "Cây dâm bụt cao hơn Ông một chút",
+     "taHinh": "Cây dâm bụt cao hơn ông một chút",
      "nho": "Hoa dâm bụt có năm cánh đỏ.",
      "hoi": {
       "cau": "Bạn đếm xem một bông hoa có mấy cánh?",
@@ -183,7 +183,7 @@
      "x": 46,
      "y": 96,
      "rong": 12,
-     "taHinh": "Cây hoa hồng thấp hơn Ông",
+     "taHinh": "Cây hoa hồng thấp hơn ông",
      "nho": "Thân hoa hồng có gai. Mình chỉ ngắm thôi!",
      "hoi": {
       "cau": "Trên thân bạn này có gì?",
@@ -212,7 +212,7 @@
      "x": 24,
      "y": 97,
      "rong": 13,
-     "taHinh": "Rau muống thấp hơn đầu gối Ông",
+     "taHinh": "Rau muống thấp hơn đầu gối ông",
      "nho": "Lá rau muống giống mũi tên.",
      "hoi": {
       "cau": "Lá của bạn này giống hình gì?",
@@ -311,8 +311,8 @@
     },
     {
      "goiY": [
-      "Bạn này rất thấp, ông phải cúi xuống.",
-      "Lá của bạn giống mũi tên."
+      "Cây này rất thấp, ông phải cúi xuống.",
+      "Lá cây này giống mũi tên."
      ],
      "dap": "rau-muong",
      "dung": "Rau muống đây rồi! Cháu tinh mắt quá."
@@ -373,7 +373,7 @@
  },
  "camOn": {
   "be": "Cháu nhận ra cả sáu bạn cây cho ông. Sương tan hết rồi! Ông cảm ơn cháu.",
-  "lon": "Cháu đã tả đúng cả sáu cây, nên ông nhớ ra từng cây một. Ông cảm ơn cháu."
+  "lon": "Cháu đã tả đúng cả sáu cây, nên ông nhìn ra từng cây một. Ông cảm ơn cháu."
  },
  "qua": {
   "theCay": [
@@ -428,6 +428,14 @@
   {
    "ten": "NC State Extension: Dâm bụt (tiếng Anh)",
    "url": "https://plants.ces.ncsu.edu/plants/hibiscus-rosa-sinensis/"
+  },
+  {
+   "ten": "NC State Extension: Hoa hồng (tiếng Anh)",
+   "url": "https://plants.ces.ncsu.edu/plants/rosa/"
+  },
+  {
+   "ten": "Bài báo khoa học: Có bao nhiêu loài thực vật có hoa? (tiếng Anh)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3025670/"
   }
  ],
  "duyet": "chua-duyet"

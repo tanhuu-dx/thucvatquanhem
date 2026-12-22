@@ -13,7 +13,7 @@
    {
     "ai": "ong",
     "cau": {
-     "be": "Sương làm ông quên mất khu nào trồng gì. Cháu xếp lại giúp ông nhé!",
+     "be": "Sương làm các khu vườn lẫn hết cả. Cháu xếp lại giúp ông nhé!",
      "lon": "Vườn ông có bốn khu, nhưng Sương Quên làm lẫn hết cả. Cháu xếp cây về đúng khu giúp ông nhé!"
     }
    },
@@ -80,7 +80,7 @@
        "rau"
       ],
       "dung": "Ông nấu canh rau muống ngon lắm!",
-      "goiY": "Bạn này mọc thấp, lá và thân non dùng nấu canh."
+      "goiY": "Bạn này mọc thấp, không có quả ngọt. Ông hay hái phần lá non."
      },
      {
       "id": "xoai",
@@ -120,7 +120,7 @@
        "qua"
       ],
       "dung": "Thanh trà là một giống bưởi, thơm và ngọt thanh!",
-      "goiY": "Ông trồng cây này để chờ quả tròn vàng xanh kia đó."
+      "goiY": "Nhìn quả vàng xanh, thon như quả lê kìa."
      }
     ]
    },
@@ -364,6 +364,18 @@
   {
    "ten": "OpenStax, Biology 2e, mục 32.2: Thụ phấn và thụ tinh (tiếng Anh)",
    "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  },
+  {
+   "ten": "EPA: Cây xanh làm mát không khí (tiếng Anh)",
+   "url": "https://www.epa.gov/heatislands/using-trees-and-vegetation-reduce-heat-islands"
+  },
+  {
+   "ten": "Wikipedia: Nelumbo nucifera (sen) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Nelumbo_nucifera"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 30.5: Vận chuyển nước trong cây (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
   }
  ],
  "duyet": "chua-duyet"

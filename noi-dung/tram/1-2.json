@@ -97,8 +97,8 @@
  },
  "choi": {
   "loai": "phan-loai",
-  "ten": "Ông hái được bộ phận nào?",
-  "loiMo": "Ông vừa đi hái về. Mỗi món là phần nào của cây?",
+  "ten": "Ông mang về bộ phận nào?",
+  "loiMo": "Ông vừa đi vườn về. Mỗi món là phần nào của cây?",
   "gio": [
    { "id": "re", "ten": "Rễ" }, { "id": "than", "ten": "Thân" }, { "id": "la", "ten": "Lá" }, { "id": "hoa", "ten": "Hoa" }, { "id": "qua", "ten": "Quả" }
   ],
@@ -115,8 +115,8 @@
    "mon": [
     { "id": "ca-rot", "ten": "Cà rốt", "gio": ["re"], "dung": "Cà rốt là rễ cái phình to để dự trữ.", "goiY": "Cà rốt mọc đâm xuống đất và hút nước." },
     { "id": "khoai-tay", "ten": "Khoai tây", "gio": ["than"], "dung": "Bất ngờ chưa! Khoai tây là thân nằm dưới đất. Các mắt của nó mọc ra chồi.", "goiY": "Nhìn kỹ các mắt: chúng mọc ra chồi. Rễ không có mắt như vậy." },
-    { "id": "dua-chuot", "ten": "Dưa chuột", "gio": ["qua"], "dung": "Dưa chuột là quả, vì nó lớn lên từ hoa và chứa hạt.", "goiY": "Cắt ngang dưa chuột, em thấy gì ở giữa?" },
-    { "id": "khoai-lang", "ten": "Khoai lang", "gio": ["re"], "dung": "Khoai lang là rễ phình to. Khác với khoai tây nhé!", "goiY": "Củ này không có mắt xếp như khoai tây. Nó là phần hút nước phình ra." },
+    { "id": "dua-chuot", "ten": "Dưa chuột", "gio": ["qua"], "dung": "Dưa chuột là quả, vì nó lớn lên từ hoa và chứa hạt.", "goiY": "Bạn nhớ lát dưa chuột trên đĩa không? Ở giữa có gì nhỉ?" },
+    { "id": "khoai-lang", "ten": "Khoai lang", "gio": ["re"], "dung": "Khoai lang là rễ phình to. Khác với khoai tây nhé!", "goiY": "Củ này không có mắt xếp như khoai tây. Vậy nó có phải là thân không nhỉ?" },
     { "id": "mia", "ten": "Mía", "gio": ["than"], "dung": "Mía là thân, có từng đốt rõ ràng.", "goiY": "Mía đứng cao, có đốt, và nâng lá." },
     { "id": "la-chuoi", "ten": "Lá chuối", "gio": ["la"], "dung": "Lá chuối rất to, đón được nhiều nắng.", "goiY": "Món này có gân lá và có màu xanh." },
     { "id": "hoa-sen", "ten": "Hoa sen", "gio": ["hoa"], "dung": "Đúng, đây là hoa. Hoa tàn thì gương sen lớn lên.", "goiY": "Món này có cánh hoa màu hồng." },
@@ -147,6 +147,7 @@
   { "ten": "OpenStax, Biology 2e, mục 30.2: Thân (tiếng Anh)", "url": "https://openstax.org/books/biology-2e/pages/30-2-stems" },
   { "ten": "OpenStax, Biology 2e, mục 30.3: Rễ (tiếng Anh)", "url": "https://openstax.org/books/biology-2e/pages/30-3-roots" },
   { "ten": "OpenStax, Biology 2e, mục 32.2: Thụ phấn và thụ tinh (tiếng Anh)", "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization" },
+  { "ten": "Genetic Literacy Project: Cây có biết đau không? (tiếng Anh)", "url": "https://geneticliteracyproject.org/2021/05/19/plants-respond-to-injuries-in-fascinating-ways-can-they-feel-pain/" },
   { "ten": "NC State Extension: Khoai lang (tiếng Anh)", "url": "https://plants.ces.ncsu.edu/plants/ipomoea-batatas/" }
  ],
  "duyet": "chua-duyet"

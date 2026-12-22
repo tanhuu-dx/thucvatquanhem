@@ -33,7 +33,7 @@
   "nhinLai": [
    "Cây đẹp vẫn có thể có gai hoặc nhựa độc. Dừng lại hỏi trước nhé!",
    "Đúng rồi! Dừng lại và hỏi là cách khám phá giỏi nhất.",
-   "Hái rồi thì nhựa cây dính vào tay. Dừng lại hỏi trước nhé!"
+   "Hái cây lạ, tay có thể dính nhựa độc. Dừng lại hỏi trước nhé!"
   ]
  },
  "khamPha": {
@@ -71,7 +71,7 @@
     {
      "id": "xuong-rong",
      "ta": "Một cây xương rồng nở hoa vàng",
-     "thay": "Bạn này tròn tròn, có hoa vàng. Sờ được không?",
+     "thay": "Bạn này như có hai cái tai, có hoa vàng. Sờ được không?",
      "dauHieu": "Trên mình bạn ấy đầy chấm trắng nhọn hoắt!",
      "cham": "Á! Gai bé xíu dính vào tay. Phải nhờ ông gỡ.",
      "ongNoi": "Gai xương rồng nhỏ mà khó gỡ lắm. Đứng xa ngắm thôi."
@@ -82,7 +82,7 @@
      "thay": "Quả đỏ mọng! Trông như kẹo ấy nhỉ?",
      "dauHieu": "Mình không biết quả này tên gì cả…",
      "cham": "Khoan! Quả lạ thì không cầm, không nếm.",
-     "ongNoi": "Ông cũng không biết quả này. Không biết thì không ăn."
+     "ongNoi": "Ông cũng không biết quả này. Mình không chạm, không hái, không ăn."
     },
     {
      "id": "la-ngua",
@@ -114,15 +114,15 @@
    "canh": [
     {
      "anh": "qua-la",
-     "ke": "Bạn Na rủ em ăn thử quả đỏ ven đường.",
+     "ke": "Na rủ bạn ăn thử quả đỏ ven đường.",
      "chon": [
       {
        "chu": "Ăn một quả nhỏ thôi",
-       "kq": "Một quả nhỏ vẫn có thể làm em ốm. Chọn cách khác nhé!"
+       "kq": "Một quả nhỏ vẫn có thể làm bạn ốm. Chọn cách khác nhé!"
       },
       {
        "chu": "Nói \"Không ăn!\", rồi đi hỏi người lớn",
-       "kq": "Tuyệt! Em bảo vệ cả mình và bạn Na.",
+       "kq": "Tuyệt! Bạn bảo vệ cả mình và Na.",
        "tot": true
       },
       {
@@ -133,7 +133,7 @@
     },
     {
      "anh": "xuong-rong",
-     "ke": "Quả bóng của em lăn vào bụi xương rồng.",
+     "ke": "Quả bóng của bạn lăn vào bụi xương rồng.",
      "chon": [
       {
        "chu": "Thò tay lấy thật nhanh",
@@ -141,14 +141,14 @@
       },
       {
        "chu": "Nhờ người lớn lấy giúp",
-       "kq": "Đúng rồi! Bóng về mà tay em không sao cả.",
+       "kq": "Đúng rồi! Bóng về mà tay bạn không sao cả.",
        "tot": true
       }
      ]
     },
     {
      "anh": "la-ngua",
-     "ke": "Em chạm phải lá lạ, tay ngứa quá!",
+     "ke": "Bạn chạm phải lá lạ, tay ngứa quá!",
      "chon": [
       {
        "chu": "Gãi thật mạnh",
@@ -171,26 +171,26 @@
    "canh": [
     {
      "anh": "truc-dao",
-     "ke": "Các bạn chơi đồ hàng, định lấy cành trúc đào làm đũa.",
+     "ke": "Các bạn chơi đồ hàng, định bẻ cành trúc đào.",
      "chon": [
       {
-       "chu": "Chỉ dùng làm đũa giả thôi, không sao",
-       "kq": "Mọi phần của trúc đào đều độc. Cầm rồi đưa tay lên miệng cũng nguy hiểm."
+       "chu": "Bẻ một cành nhỏ thôi, không sao",
+       "kq": "Mọi phần của trúc đào đều độc. Đừng chạm, đừng cho vào miệng."
       },
       {
        "chu": "Ngăn các bạn lại và báo cô giáo",
-       "kq": "Rất giỏi! Em vừa bảo vệ cả nhóm.",
+       "kq": "Rất giỏi! Bạn vừa bảo vệ cả nhóm.",
        "tot": true
       },
       {
-       "chu": "Rửa cành thật sạch rồi dùng",
+       "chu": "Rửa cành thật sạch rồi chơi",
        "kq": "Chất độc nằm trong cây, rửa bên ngoài không hết được."
       }
      ]
     },
     {
      "anh": "qua-la",
-     "ke": "Bạn nói: \"Chim ăn quả này được thì mình cũng ăn được!\"",
+     "ke": "Một bạn nói: \"Chim ăn quả này được thì mình cũng ăn được!\"",
      "chon": [
       {
        "chu": "Có lý, ăn thử",
@@ -205,11 +205,11 @@
     },
     {
      "anh": "la-ngua",
-     "ke": "Em chạm phải lá lạ, tay đỏ và ngứa.",
+     "ke": "Bạn chạm phải lá lạ, tay đỏ và ngứa.",
      "chon": [
       {
        "chu": "Giấu đi vì sợ bị mắng",
-       "kq": "Giấu thì không ai giúp được em. Người lớn cần biết ngay."
+       "kq": "Giấu thì không ai giúp được bạn. Người lớn cần biết ngay."
       },
       {
        "chu": "Báo người lớn, rửa tay, chỉ cho họ xem cây",
@@ -231,7 +231,7 @@
        "kq": "Em bé chưa biết gai là gì đâu!"
       },
       {
-       "chu": "Dắt em ra và nhờ người lớn dời chậu",
+       "chu": "Dắt em bé ra và nhờ người lớn dời chậu",
        "kq": "Chu đáo lắm! Từ nay góc này an toàn hơn.",
        "tot": true
       }
@@ -306,6 +306,14 @@
   {
    "ten": "OpenStax, Biology 2e, mục 30.4: Lá (tiếng Anh)",
    "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+  },
+  {
+   "ten": "Oregon State University: Cẩn thận với quả mọng lạ (tiếng Anh)",
+   "url": "https://news.oregonstate.edu/news/caution-recommended-unfamiliar-berry-plants"
+  },
+  {
+   "ten": "NC State Extension: Cây tầm ma, có lông gây ngứa (tiếng Anh)",
+   "url": "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
   }
  ],
  "duyet": "chua-duyet"

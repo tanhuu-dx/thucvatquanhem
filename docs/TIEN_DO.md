@@ -6,7 +6,7 @@
 |---|---|
 | 0. Dựng móng | xong |
 | 1. Trạm mẫu 1.2 | xong |
-| 2. Vùng 1 | đang: còn 1.1, 1.3, 1.4, 1.5 |
+| 2. Vùng 1 | xong 5 trạm, 12 thẻ; đang thẩm định |
 | 3. Vùng 2, 3 | chưa |
 | 4. Vùng 4, 5 | chưa |
 | 5. Vùng 6, 7 | chưa |
@@ -19,8 +19,12 @@
 - Thêm mức "Người lớn" ở Cài đặt. Nút loa dựng sẵn, ẩn bằng CSS, để không vẽ lại màn khi bé đang chơi.
 - Wikimedia trả lỗi 429 từ môi trường này: dùng tranh SVG, ảnh thật bổ sung sau.
 
+- Tranh sinh từ `cong-cu/ve-*.py` (chạy bằng Python khi cần vẽ lại; trang web không cần tới).
+- Tên bé trên giấy khen chỉ hiện trên màn hình, không lưu.
+
 ## Lỗi và việc còn tồn
 - Chương trình chưa đối chiếu với văn bản chính thức.
-- Chưa có `sw.js`, `manifest.json`, `docs/LOI_DOC.csv`, huy hiệu, lễ mừng cuối vùng.
+- Chưa có `sw.js`, `manifest.json`, `docs/LOI_DOC.csv`, 10 huy hiệu hành vi. Đã có huy hiệu vùng và giấy khen.
+- Trò chơi còn thiếu theo kế hoạch: nối cặp, tìm trong tranh.
 - Máy kiểm không có giọng Việt nên nút "Nghe" chưa được thử.
 - `tham-dinh` chưa soi trạm 1.2.

@@ -1,0 +1,260 @@
+{
+ "vung": 1,
+ "lop": 1,
+ "id": "1-4",
+ "ten": "Cây có biết khát không?",
+ "yeuCauCanDat": [
+  "TNXH1-TV-05"
+ ],
+ "toMo": {
+  "canh": "1-4",
+  "moTa": "Mầm lo lắng nhìn một chậu cây lá vàng rũ xuống",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Ôi, chậu húng quế của ông rũ hết lá rồi!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Ông có chậu mới đây. Cháu chăm nó bảy ngày giúp ông nhé!",
+     "lon": "Ông quên mất nên tưới lúc nhiều lúc ít. Ông có chậu mới đây, cháu chăm nó bảy ngày giúp ông nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Muốn cây khỏe, em tưới thế nào?",
+  "luaChon": [
+   "Tưới thật nhiều, càng nhiều càng tốt",
+   "Sờ đất, thấy khô thì tưới",
+   "Một tuần tưới một lần là đủ"
+  ],
+  "nhinLai": [
+   "Tưới nhiều quá, rễ ngập nước và thiếu không khí. Cây cũng ốm đó!",
+   "Đúng rồi! Đất mách cho em biết cây có khát hay không.",
+   "Còn tùy trời nắng hay râm. Sờ đất thì biết ngay cây có khát không."
+  ]
+ },
+ "khamPha": {
+  "module": "1-4-cham-chau",
+  "thamSo": {
+   "moDau": "Mỗi sáng, bạn sờ đất rồi chọn tưới bao nhiêu nhé.",
+   "troi": [
+    {
+     "nang": true,
+     "ke": "Trời nắng."
+    },
+    {
+     "nang": true,
+     "ke": "Trời nắng to."
+    },
+    {
+     "nang": false,
+     "ke": "Trời râm mát."
+    },
+    {
+     "nang": false,
+     "ke": "Trời nhiều mây."
+    },
+    {
+     "nang": true,
+     "ke": "Nắng trở lại."
+    },
+    {
+     "nang": true,
+     "ke": "Nắng to, có gió."
+    },
+    {
+     "nang": false,
+     "ke": "Trời râm mát."
+    }
+   ],
+   "soDat": {
+    "kho": "Đất khô rang, bột dính tay. Cây khát đó!",
+    "am": "Đất mát và ẩm. Cây đang dễ chịu.",
+    "sung": "Đất nhão nhoẹt, nước còn đọng. Đủ lắm rồi!"
+   },
+   "nutTuoi": [
+    "Không tưới",
+    "Tưới một gáo",
+    "Tưới ba gáo"
+   ],
+   "nhan": {
+    "khoe": "Khỏe",
+    "heo": "Khát",
+    "ung": "Úng"
+   },
+   "ta": {
+    "khoe": "cây khỏe, lá xanh",
+    "heo": "cây khát, lá rũ xuống",
+    "ung": "cây bị úng, lá vàng"
+   },
+   "phanUng": {
+    "kho": "Khát quá! Đất khô nên lá mình rũ xuống.",
+    "ung": "Ngập rồi! Rễ mình không thở được.",
+    "hoi": "Dễ chịu hơn rồi. Mình cần thêm ít ngày để khỏe.",
+    "khoe": "Vừa đủ nước! Mình cao thêm một chút.",
+    "khoeSo": "Bạn sờ đất trước nên tưới vừa đủ. Mình cao thêm rồi!"
+   },
+   "ket": {
+    "tot": "Bảy ngày rồi, mình khỏe suốt! Bạn hiểu mình ghê.",
+    "heo": "Bảy ngày rồi! Có hôm mình khát, lá rũ xuống.",
+    "ung": "Bảy ngày rồi! Có hôm mình ngập nước, lá vàng đi.",
+    "caHai": "Bảy ngày rồi! Có hôm mình khát, có hôm mình ngập."
+   },
+   "moiThuLai": "Thử tưới thật nhiều, hoặc không tưới, xem cây ra sao?"
+  }
+ },
+ "voLe": {
+  "be": [
+   "Cây cũng biết khát như cháu.",
+   "Thiếu nước thì lá rũ xuống.",
+   "Nhiều nước quá, rễ không thở được."
+  ],
+  "lon": [
+   "Thiếu nước, lá mất độ căng nên rũ xuống.",
+   "Thừa nước, đất hết chỗ chứa không khí, rễ bị hỏng và lá vàng đi.",
+   "Vì vậy nên xem đất trước khi tưới, đừng tưới theo thói quen."
+  ]
+ },
+ "choi": {
+  "loai": "sap-thu-tu",
+  "ten": "Gieo một chậu cây mới",
+  "loiMo": "Việc nào làm trước? Đưa tranh vào từng ô nhé.",
+  "deBe": {
+   "buoc": [
+    {
+     "id": "b-dat",
+     "ten": "Cho đất vào chậu",
+     "dung": "Có đất rồi, hạt sẽ có chỗ nằm.",
+     "quaMuon": "Chưa có đất thì hạt nằm ở đâu?",
+     "quaSom": ""
+    },
+    {
+     "id": "b-hat",
+     "ten": "Đặt hạt",
+     "dung": "Hạt nằm gọn trong đất rồi.",
+     "quaMuon": "Việc này cần làm sớm hơn chút.",
+     "quaSom": "Chậu còn rỗng, hạt rơi cộp xuống đáy mất!"
+    },
+    {
+     "id": "b-tuoi",
+     "ten": "Tưới nước",
+     "dung": "Hạt uống nước rồi, sắp tỉnh dậy!",
+     "quaMuon": "Hạt phải có nước thì mới nảy mầm chứ.",
+     "quaSom": "Chưa có hạt, mình tưới cho ai nhỉ?"
+    },
+    {
+     "id": "b-mam",
+     "ten": "Mầm nhú lên",
+     "dung": "Chào em mầm nhỏ!",
+     "quaMuon": "",
+     "quaSom": "Mầm phải đợi mình làm xong đã!"
+    }
+   ]
+  },
+  "deLon": {
+   "buoc": [
+    {
+     "id": "b-dat",
+     "ten": "Cho đất vào chậu",
+     "dung": "Đất tơi xốp giúp rễ dễ thở.",
+     "quaMuon": "Chưa có đất thì hạt nằm ở đâu?",
+     "quaSom": ""
+    },
+    {
+     "id": "b-hat",
+     "ten": "Đặt hạt",
+     "dung": "Đặt hạt nông thôi, hạt nhỏ thì đừng vùi sâu.",
+     "quaMuon": "Phải có hạt rồi mới làm được việc này.",
+     "quaSom": "Chậu còn rỗng, hạt rơi xuống đáy mất!"
+    },
+    {
+     "id": "b-lap",
+     "ten": "Lấp đất mỏng",
+     "dung": "Lớp đất mỏng giữ ẩm cho hạt.",
+     "quaMuon": "Để hạt hở ra, tưới nước là hạt trôi mất.",
+     "quaSom": "Lấp đất khi chưa đặt hạt thì lấp cái gì?"
+    },
+    {
+     "id": "b-tuoi",
+     "ten": "Tưới nhẹ",
+     "dung": "Hạt hút nước rồi mới nảy mầm.",
+     "quaMuon": "Hạt khô thì chưa thức dậy được.",
+     "quaSom": "Tưới lúc này thì chưa có hạt nào để uống."
+    },
+    {
+     "id": "b-mam",
+     "ten": "Mầm nhú lên",
+     "dung": "Mầm đã lên! Giờ mầm cần nắng.",
+     "quaMuon": "Có mầm rồi mới cần nhiều nắng.",
+     "quaSom": "Mầm phải đợi hạt hút nước đã."
+    },
+    {
+     "id": "b-nang",
+     "ten": "Để nơi đủ nắng",
+     "dung": "Có nắng, cây con lớn khỏe.",
+     "quaMuon": "",
+     "quaSom": "Đợi mầm nhú lên rồi hãy đem ra chỗ nhiều nắng."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu chọn một chậu cây ở nhà. Chạm nhẹ vào đất xem khô hay ẩm.",
+   "lon": "Cháu chăm một chậu cây bảy ngày. Mỗi ngày ghi lại: đất khô hay ẩm, cháu tưới bao nhiêu, lá trông thế nào."
+  },
+  "anToan": "Hỏi người lớn xem chậu nào chạm được. Chạm đất xong thì rửa tay. Không tự lấy nước ở ao hồ."
+ },
+ "camOn": {
+  "be": "Cháu chăm chậu húng quế đủ bảy ngày cho ông. Ông cảm ơn cháu.",
+  "lon": "Cháu chăm chậu húng quế bảy ngày, còn dạy ông sờ đất trước khi tưới. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "hung-que"
+  ],
+  "cayVuon": "hung-que"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Cây uống nước bằng gì?",
+   "dap": "Cây uống bằng rễ. Rễ hút nước trong đất, rồi thân đưa nước lên lá."
+  },
+  {
+   "hoi": "Rễ mà cũng cần thở à?",
+   "dap": "Có chứ! Rễ cần không khí nằm trong các khe đất. Ngập nước thì các khe ấy đầy nước, rễ bị ngạt."
+  },
+  {
+   "hoi": "Cây héo có sống lại được không?",
+   "dap": "Nếu mới héo, tưới nước vừa đủ thì cây thường tươi lại. Để khô quá lâu thì cây chết."
+  },
+  {
+   "hoi": "Cây nào cũng cần tưới như nhau à?",
+   "dap": "Không. Xương rồng giữ nước giỏi nên cần ít. Rau muống thì thích chỗ rất ẩm."
+  }
+ ],
+ "daoSau": [
+  "Tế bào lá chứa đầy nước nên căng lên, giống quả bóng bơm no. Khi rễ không hút kịp lượng nước mà lá thoát ra, tế bào bớt căng và lá rũ xuống. Đó là dấu hiệu héo.",
+  "Điều dễ nhầm là cây bị úng cũng có thể héo. Đất ngập nước bị thiếu ô-xy, rễ non hư hại và không hút được nước nữa, dù xung quanh toàn là nước. Dấu hiệu thường gặp là lá phía dưới và bên trong vàng đi, cây rũ xuống. Thấy cây rũ mà vội tưới thêm thì có khi cây càng nặng bệnh.",
+  "Vì thế người trồng cây kiểm tra đất trước: chọc ngón tay xuống đất, hoặc nhấc thử chậu xem nặng hay nhẹ. Chậu nên có lỗ thoát nước. Lượng nước cần còn tùy loài cây, cỡ chậu, nắng, gió và mùa.",
+  "Trò chăm chậu trong bài là mô hình rút gọn: cây ngoài đời thay đổi chậm hơn, và mỗi loài chịu khô, chịu ẩm khác nhau."
+ ],
+ "nguon": [
+  {
+   "ten": "University of Maryland Extension: Cây trong nhà bị tưới quá nhiều (tiếng Anh)",
+   "url": "https://extension.umd.edu/resource/overwatered-indoor-plants"
+  },
+  {
+   "ten": "University of Maryland Extension: Tưới cây trong nhà (tiếng Anh)",
+   "url": "https://extension.umd.edu/resource/watering-indoor-plants"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 30.3: Rễ (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

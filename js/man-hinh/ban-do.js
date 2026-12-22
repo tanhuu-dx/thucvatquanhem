@@ -1,5 +1,5 @@
 import { tao, taiJson, loiThoai } from './chung.js';
-import { tiLeMau, saoCuaTram } from '../loi/phan-thuong.js';
+import { tiLeMau, saoCuaTram, xongVung } from '../loi/phan-thuong.js';
 
 const taiBanDo = () => taiJson('noi-dung/ban-do.json');
 // Vùng chưa khám phá bị Sương Quên làm nhạt màu
@@ -32,7 +32,7 @@ export async function manVung(so) {
         tao('span', { class: 'so' }, t.id.replace('-', '.')),
         tao('span', { class: 'noi' }, tao('strong', {}, t.ten), tao('br'),
           tao('span', { class: 'phu' }, t.sanSang ? `Sao: ${saoCuaTram(t.id)}/3` : 'Ông đang dọn góc này')))))),
-    tao('p', {}, tao('a', { class: 'nut', href: '#/' }, 'Về bản đồ')));
+    tao('p', { class: 'hang' }, xongVung(v) && tao('a', { class: 'nut chinh', href: `#/mung/${v.id}` }, 'Nhận giấy khen'), tao('a', { class: 'nut', href: '#/' }, 'Về bản đồ')));
 }
 
 export { taiBanDo };

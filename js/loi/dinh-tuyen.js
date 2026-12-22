@@ -1,5 +1,6 @@
 // Chuyển màn theo #/duong-dan
 import { banDo, manVung } from '../man-hinh/ban-do.js';
+import { manMung } from '../man-hinh/mung.js';
 import { manTram } from '../man-hinh/tram.js';
 import { manVuon } from '../man-hinh/vuon.js';
 import { manSoTay } from '../man-hinh/so-tay.js';
@@ -8,7 +9,7 @@ import { batTieng, doiTieng, keng, dung } from './am-thanh.js';
 import { hienDan } from './hoat-canh.js';
 import { lay } from './luu-tru.js';
 
-const MAN = { '': banDo, vung: manVung, tram: manTram, vuon: manVuon, 'so-tay': manSoTay, 'goc-thay-co': manGocThayCo, 'tac-gia': manTacGia, 'cai-dat': manCaiDat };
+const MAN = { '': banDo, vung: manVung, tram: manTram, mung: manMung, vuon: manVuon, 'so-tay': manSoTay, 'goc-thay-co': manGocThayCo, 'tac-gia': manTacGia, 'cai-dat': manCaiDat };
 const khung = document.getElementById('man-hinh');
 const nutTieng = document.getElementById('nut-tieng');
 let lanVe = 0;

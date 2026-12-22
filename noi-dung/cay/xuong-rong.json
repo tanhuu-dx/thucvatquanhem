@@ -1,0 +1,17 @@
+{
+ "id": "xuong-rong",
+ "ten": "Xương rồng",
+ "moTa": "Cây xương rồng bản dẹt, gai trắng, hoa vàng",
+ "noiSong": "Nơi khô, nhiều nắng, đất cát.",
+ "batNgo": "Gai xương rồng chính là lá biến thành.",
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 30.4: Lá (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+  },
+  {
+   "ten": "NC State Extension: Opuntia (tiếng Anh)",
+   "url": "https://plants.ces.ncsu.edu/plants/opuntia/"
+  }
+ ]
+}

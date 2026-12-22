@@ -1,7 +1,7 @@
 // Một trạm đi qua bảy nhịp: tò mò, đoán, khám phá, vỡ lẽ, chơi, ra ngoài đời, quà.
 import { tao, taiJson, loiThoai, nutLoa, theoMuc, laBe } from './chung.js';
 import { taiBanDo, banDo } from './ban-do.js';
-import { ghiSao, ghiDoan, trao, saoCuaTram } from '../loi/phan-thuong.js';
+import { ghiSao, ghiDoan, trao, saoCuaTram, xongVung } from '../loi/phan-thuong.js';
 import { lay } from '../loi/luu-tru.js';
 import { keng, vui, dung } from '../loi/am-thanh.js';
 import { hienDan } from '../loi/hoat-canh.js';
@@ -119,7 +119,8 @@ export async function manTram(id) {
         tao('p', { class: 'giua hang' },
           tao('a', { class: 'nut chinh to', href: '#/vuon' }, 'Xem vườn của em'),
           tao('a', { class: 'nut', href: '#/so-tay' }, 'Mở sổ tay'),
-          tao('a', { class: 'nut', href: `#/vung/${v.id}` }, 'Trạm khác'))];
+          tao('a', { class: 'nut', href: `#/vung/${v.id}` }, 'Trạm khác'),
+          xongVung(v) && tao('a', { class: 'nut chinh', href: `#/mung/${v.id}` }, 'Nhận giấy khen'))];
     },
   ];
 

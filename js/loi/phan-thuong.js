@@ -19,4 +19,6 @@ export function trao(id, qua) {
     }
   });
 }
+// Vùng xong khi mọi trạm đã khám phá và chơi
+export const xongVung = v => v.tram.every(t => t.sanSang && lay().tram[t.id]?.khamPha && lay().tram[t.id]?.choi);
 export const ghiDoan = (id, chon) => sua(d => { d.tram[id] = { ...d.tram[id], doan: chon }; });

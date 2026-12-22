@@ -1,0 +1,17 @@
+// Lễ mừng cuối vùng: giấy khen in được. Tên bé chỉ hiện trên màn hình, không lưu.
+import { tao, loiThoai } from './chung.js';
+import { taiBanDo, banDo } from './ban-do.js';
+import { xongVung } from '../loi/phan-thuong.js';
+
+export async function manMung(so) {
+  const v = (await taiBanDo()).vung.find(x => String(x.id) === so);
+  if (!v) return banDo();
+  if (!xongVung(v)) return tao('div', {}, tao('h1', {}, v.ten), loiThoai('ong', 'Ông', 'Vùng này còn vài góc trong sương. Ông cháu mình đi tiếp nhé.'), tao('a', { class: 'nut chinh to', href: `#/vung/${v.id}` }, `Về ${v.ten}`));
+  const ten = tao('p', { class: 'ten-be' });
+  return tao('div', {},
+    tao('div', { class: 'khong-in' }, tao('h1', {}, `${v.ten} đã tan sương!`), loiThoai('ong', 'Ông', v.loiMung),
+      tao('p', {}, tao('label', { for: 'ten-be' }, 'Tên của em: '), tao('input', { id: 'ten-be', class: 'o-ten', maxlength: '40', autocomplete: 'off', oninput: e => { ten.textContent = e.target.value; } })),
+      tao('p', { class: 'phu' }, 'Tên chỉ hiện ở đây, không được lưu hay gửi đi đâu.')),
+    tao('div', { class: 'giay-khen' }, tao('img', { src: 'tranh/ong.svg', alt: '' }), tao('h2', {}, 'Giấy khen của Ông'), tao('p', {}, 'Ông cảm ơn cháu'), ten, tao('p', {}, `đã giúp ${v.ten} có màu trở lại.`), tao('p', {}, tao('strong', {}, `Huy hiệu: ${v.huyHieu}`))),
+    tao('p', { class: 'giua hang khong-in' }, tao('button', { class: 'nut chinh to', type: 'button', onclick: () => print() }, 'In giấy khen'), tao('a', { class: 'nut', href: '#/' }, 'Về bản đồ')));
+}

@@ -1,13 +1,15 @@
-// Trò phân loại: đưa từng món vào đúng giỏ. Một món có thể hợp nhiều giỏ (gio là mảng).
+// Trò phân loại: đưa từng món vào đúng giỏ. gio là mảng; khi nhieuGio, món phải vào đủ mọi giỏ của nó.
 import { tao, bongThoai } from '../man-hinh/chung.js';
 import { keoTha } from '../loi/keo-tha.js';
 import { keng, ngo } from '../loi/am-thanh.js';
 
-export default function phanLoai(khung, { loiMo, gio, mon, xong }) {
+export default function phanLoai(khung, { loiMo, gio, mon, xong, thuMuc = 'mon', nhieuGio = false }) {
   const mam = bongThoai('mam', 'Mầm', loiMo);
   let con = mon.length;
+  const anh = (m, alt = '') => tao('img', { src: `tranh/${thuMuc}/${m.id}.svg${thuMuc === 'cay' ? '#vuon' : ''}`, alt, draggable: 'false' });
+  const da = {};
   const khay = tao('div', { class: 'khay', role: 'group', 'aria-label': 'Các món' }, mon.map((m, i) =>
-    tao('button', { class: 'mon', type: 'button', 'data-vat': i, 'aria-pressed': 'false' }, tao('img', { src: `tranh/mon/${m.id}.svg`, alt: '', draggable: 'false' }), m.ten)));
+    tao('button', { class: 'mon', type: 'button', 'data-vat': i, 'aria-pressed': 'false' }, anh(m), m.ten)));
   const cacGio = tao('div', { class: 'cac-gio' }, gio.map(g =>
     tao('button', { class: 'gio', type: 'button', 'data-dich': g.id }, tao('span', { class: 'ten-gio' }, g.ten), tao('span', { class: 'trong-gio' }))));
   khung.append(mam.el, khay, cacGio);
@@ -21,8 +23,12 @@ export default function phanLoai(khung, { loiMo, gio, mon, xong }) {
         vat.classList.remove('lac'); void vat.offsetWidth; vat.classList.add('lac');
         return;
       }
-      keng(720, 0.2); mam.noi(m.dung);
-      dich.querySelector('.trong-gio').append(tao('img', { src: `tranh/mon/${m.id}.svg`, alt: m.ten }));
+      const g = dich.dataset.dich, daVao = da[m.id] ??= new Set();
+      if (daVao.has(g)) { mam.noi('Bạn ấy ở giỏ này rồi. Còn chỗ khác nữa!'); return; }
+      daVao.add(g); keng(720, 0.2);
+      mam.noi(typeof m.dung === 'object' ? m.dung[g] : m.dung);
+      dich.querySelector('.trong-gio').append(anh(m, m.ten));
+      if (nhieuGio && daVao.size < m.gio.length) { vat.append(tao('span', { class: 'con-nua' }, 'Còn 1 chỗ')); return; }
       const ke = vat.nextElementSibling ?? vat.previousElementSibling;
       vat.remove(); ke?.focus({ preventScroll: true });
       if (!--con) { khay.remove(); xong(); }

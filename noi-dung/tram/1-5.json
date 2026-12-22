@@ -1,0 +1,312 @@
+{
+ "vung": 1,
+ "lop": 1,
+ "id": "1-5",
+ "ten": "Cây nào không nên chạm?",
+ "yeuCauCanDat": [
+  "TNXH1-TV-06"
+ ],
+ "toMo": {
+  "canh": "1-5",
+  "moTa": "Đốm bay trên lối vườn có xương rồng, hoa hồng và trúc đào",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Lối này nhiều bạn cây lạ lắm. Mình đi chậm thôi nhé!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Đi với Đốm nhé. Không chắc thì dừng lại, hỏi ông!",
+     "lon": "Phần lớn cây rất hiền, nhưng có cây tự vệ bằng gai hoặc nhựa độc. Không chắc thì cháu dừng lại, hỏi ông!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Thấy một cây lạ rất đẹp, em làm gì trước?",
+  "luaChon": [
+   "Sờ thử xem sao",
+   "Dừng lại, hỏi người lớn",
+   "Hái một bông mang về"
+  ],
+  "nhinLai": [
+   "Cây đẹp vẫn có thể có gai hoặc nhựa độc. Dừng lại hỏi trước nhé!",
+   "Đúng rồi! Dừng lại và hỏi là cách khám phá giỏi nhất.",
+   "Hái rồi thì nhựa cây dính vào tay. Dừng lại hỏi trước nhé!"
+  ]
+ },
+ "khamPha": {
+  "module": "1-5-dung-lai",
+  "thamSo": {
+   "moDau": "Đi chậm thôi nhé!",
+   "khenDung": "Giỏi! Bạn hỏi trước khi chạm. Ông bảo:",
+   "khenNhin": "Bạn nhìn kỹ rồi dừng lại. Ông bảo:",
+   "ket": "Hết lối rồi! Cây nào không chắc, mình đều dừng lại hỏi.",
+   "gap": [
+    {
+     "id": "canh-hong",
+     "ta": "Một cành hoa hồng",
+     "thay": "Bông hồng đẹp quá! Bạn muốn làm gì?",
+     "dauHieu": "Khoan, trên cành có gì nhọn nhọn kìa…",
+     "cham": "Ui da! Gai đâm vào tay rồi. Rụt tay lại nào!",
+     "ongNoi": "Hoa hồng có gai. Cháu ngắm bằng mắt nhé."
+    },
+    {
+     "id": "la-rung",
+     "ta": "Mấy chiếc lá bàng khô rụng trên đất",
+     "thay": "Lá rụng nhiều màu ghê! Bạn muốn làm gì?",
+     "dauHieu": "Lá khô, nằm trên đất. Mà lá của cây nào nhỉ?",
+     "cham": "Lá kêu sột soạt! Nhưng bạn chưa hỏi ông mà.",
+     "ongNoi": "Lá bàng rụng đó, cháu nhặt chơi được. Chơi xong rửa tay."
+    },
+    {
+     "id": "truc-dao",
+     "ta": "Một cành trúc đào hoa hồng",
+     "thay": "Chùm hoa này đẹp quá! Cây gì đây nhỉ?",
+     "dauHieu": "Lá dài, hoa đẹp. Nhìn thì không biết có độc hay không!",
+     "cham": "Khoan! Ông gọi to, bạn rụt tay lại kịp rồi.",
+     "ongNoi": "Trúc đào đó, cây này rất độc. Đừng chạm, đừng cho vào miệng."
+    },
+    {
+     "id": "xuong-rong",
+     "ta": "Một cây xương rồng nở hoa vàng",
+     "thay": "Bạn này tròn tròn, có hoa vàng. Sờ được không?",
+     "dauHieu": "Trên mình bạn ấy đầy chấm trắng nhọn hoắt!",
+     "cham": "Á! Gai bé xíu dính vào tay. Phải nhờ ông gỡ.",
+     "ongNoi": "Gai xương rồng nhỏ mà khó gỡ lắm. Đứng xa ngắm thôi."
+    },
+    {
+     "id": "qua-la",
+     "ta": "Chùm quả đỏ lạ",
+     "thay": "Quả đỏ mọng! Trông như kẹo ấy nhỉ?",
+     "dauHieu": "Mình không biết quả này tên gì cả…",
+     "cham": "Khoan! Quả lạ thì không cầm, không nếm.",
+     "ongNoi": "Ông cũng không biết quả này. Không biết thì không ăn."
+    },
+    {
+     "id": "la-ngua",
+     "ta": "Một chiếc lá có nhiều lông nhỏ",
+     "thay": "Lá này trông mềm như khăn bông!",
+     "dauHieu": "Lại gần mới thấy nhiều lông nhỏ li ti…",
+     "cham": "Ngứa quá! Lông lá dính vào tay rồi. Đi rửa thôi!",
+     "ongNoi": "Có loại lá có lông gây ngứa. Cháu đừng chạm vào nhé."
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Nhiều cây rất hiền với cháu.",
+   "Có cây có gai, có cây có nhựa độc.",
+   "Không chắc thì dừng lại, hỏi người lớn."
+  ],
+  "lon": [
+   "Cây không chạy được nên tự vệ bằng gai, lông ngứa hoặc chất độc.",
+   "Nhìn bề ngoài không biết được cây có độc hay không.",
+   "Vì thế, với cây lạ, ta luôn dừng lại và hỏi người lớn."
+  ]
+ },
+ "choi": {
+  "loai": "tinh-huong",
+  "ten": "Nếu là em, em làm gì?",
+  "deBe": {
+   "canh": [
+    {
+     "anh": "qua-la",
+     "ke": "Bạn Na rủ em ăn thử quả đỏ ven đường.",
+     "chon": [
+      {
+       "chu": "Ăn một quả nhỏ thôi",
+       "kq": "Một quả nhỏ vẫn có thể làm em ốm. Chọn cách khác nhé!"
+      },
+      {
+       "chu": "Nói \"Không ăn!\", rồi đi hỏi người lớn",
+       "kq": "Tuyệt! Em bảo vệ cả mình và bạn Na.",
+       "tot": true
+      },
+      {
+       "chu": "Hái cất vào túi",
+       "kq": "Để trong túi, em bé ở nhà có thể ăn nhầm đó!"
+      }
+     ]
+    },
+    {
+     "anh": "xuong-rong",
+     "ke": "Quả bóng của em lăn vào bụi xương rồng.",
+     "chon": [
+      {
+       "chu": "Thò tay lấy thật nhanh",
+       "kq": "Nhanh mấy cũng dính gai! Nghĩ cách khác nào."
+      },
+      {
+       "chu": "Nhờ người lớn lấy giúp",
+       "kq": "Đúng rồi! Bóng về mà tay em không sao cả.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "la-ngua",
+     "ke": "Em chạm phải lá lạ, tay ngứa quá!",
+     "chon": [
+      {
+       "chu": "Gãi thật mạnh",
+       "kq": "Càng gãi càng rát. Thử cách khác nhé."
+      },
+      {
+       "chu": "Dụi tay lên mắt",
+       "kq": "Ôi, đừng! Mắt sẽ bị ngứa theo."
+      },
+      {
+       "chu": "Báo người lớn và rửa tay",
+       "kq": "Đúng rồi! Báo ngay thì được giúp ngay.",
+       "tot": true
+      }
+     ]
+    }
+   ]
+  },
+  "deLon": {
+   "canh": [
+    {
+     "anh": "truc-dao",
+     "ke": "Các bạn chơi đồ hàng, định lấy cành trúc đào làm đũa.",
+     "chon": [
+      {
+       "chu": "Chỉ dùng làm đũa giả thôi, không sao",
+       "kq": "Mọi phần của trúc đào đều độc. Cầm rồi đưa tay lên miệng cũng nguy hiểm."
+      },
+      {
+       "chu": "Ngăn các bạn lại và báo cô giáo",
+       "kq": "Rất giỏi! Em vừa bảo vệ cả nhóm.",
+       "tot": true
+      },
+      {
+       "chu": "Rửa cành thật sạch rồi dùng",
+       "kq": "Chất độc nằm trong cây, rửa bên ngoài không hết được."
+      }
+     ]
+    },
+    {
+     "anh": "qua-la",
+     "ke": "Bạn nói: \"Chim ăn quả này được thì mình cũng ăn được!\"",
+     "chon": [
+      {
+       "chu": "Có lý, ăn thử",
+       "kq": "Bụng chim khác bụng người. Có quả chim ăn được mà người thì ngộ độc."
+      },
+      {
+       "chu": "Không ăn, đi hỏi người lớn",
+       "kq": "Đúng! Chim ăn được chưa chắc người ăn được.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "la-ngua",
+     "ke": "Em chạm phải lá lạ, tay đỏ và ngứa.",
+     "chon": [
+      {
+       "chu": "Giấu đi vì sợ bị mắng",
+       "kq": "Giấu thì không ai giúp được em. Người lớn cần biết ngay."
+      },
+      {
+       "chu": "Báo người lớn, rửa tay, chỉ cho họ xem cây",
+       "kq": "Rất đúng! Biết là cây gì thì xử lý nhanh hơn.",
+       "tot": true
+      },
+      {
+       "chu": "Hái lá khác đắp lên",
+       "kq": "Lá khác cũng là lá lạ. Đừng tự chữa nhé."
+      }
+     ]
+    },
+    {
+     "anh": "xuong-rong",
+     "ke": "Em bé đang đi tới chậu xương rồng.",
+     "chon": [
+      {
+       "chu": "Đứng xem em bé làm gì",
+       "kq": "Em bé chưa biết gai là gì đâu!"
+      },
+      {
+       "chu": "Dắt em ra và nhờ người lớn dời chậu",
+       "kq": "Chu đáo lắm! Từ nay góc này an toàn hơn.",
+       "tot": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu cùng người lớn đi quanh nhà. Hỏi xem cây nào không nên chạm.",
+   "lon": "Cháu cùng người lớn đi quanh nhà hoặc sân trường, vẽ một bản đồ nhỏ và đánh dấu cây có gai, cây không nên chạm."
+  },
+  "anToan": "Luôn đi cùng người lớn. Chỉ nhìn và chỉ tay từ xa. Lỡ chạm hoặc nuốt phải cây lạ thì báo người lớn ngay."
+ },
+ "camOn": {
+  "be": "Cháu đi hết lối vườn mà vẫn an toàn. Ông yên tâm lắm! Ông cảm ơn cháu.",
+  "lon": "Cháu biết dừng lại và hỏi, còn biết giữ an toàn cho bạn và em bé. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "xuong-rong",
+   "hoa-hong",
+   "truc-dao"
+  ],
+  "cayVuon": "hoa-hong"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao cây lại có gai?",
+   "dap": "Cây không chạy được khi bị con vật ăn. Gai giúp cây tự vệ."
+  },
+  {
+   "hoi": "Cây có độc là cây xấu à?",
+   "dap": "Không. Chất độc giúp cây khỏi bị ăn hết. Mình chỉ cần giữ khoảng cách."
+  },
+  {
+   "hoi": "Cây độc thì có dấu hiệu gì không?",
+   "dap": "Không có dấu hiệu nào chắc chắn cả. Vì vậy, cây lạ thì mình không chạm, không nếm."
+  },
+  {
+   "hoi": "Lỡ nuốt phải lá hay quả lạ thì sao?",
+   "dap": "Báo người lớn ngay, đừng giấu. Người lớn sẽ gọi cấp cứu 115 hoặc đưa em tới cơ sở y tế."
+  }
+ ],
+ "daoSau": [
+  "Gai có nhiều nguồn gốc. Gai xương rồng là lá biến đổi, giúp cây bớt mất nước và tự vệ. \"Gai\" hoa hồng chỉ là phần nhô ra từ lớp vỏ thân, nên bẻ ngang thì rời ra khá dễ. Xương rồng tai thỏ, tai voi còn có những gai rất nhỏ gọi là gai móc, có ngạnh, dễ gãy lại trong da và gây khó chịu.",
+  "Nhiều cây tạo chất hóa học để không bị ăn. Trúc đào được trồng làm cảnh ven đường, trong công viên và có khi cả ở trường học; mọi bộ phận của cây đều chứa chất độc mạnh tác động đến tim. Không có mẹo nào nhìn bằng mắt mà biết chắc một cây có độc hay không.",
+  "Dành cho người lớn: khi trẻ nuốt phải cây lạ, hãy gọi cấp cứu 115 hoặc đưa trẻ tới cơ sở y tế gần nhất, mang theo một phần cây hoặc ảnh chụp để nhận diện. Không tự ý gây nôn khi chưa hỏi nhân viên y tế. Trường học nên rà soát cây trong khuôn viên và đặt biển nhắc ở cây có gai, có độc."
+ ],
+ "nguon": [
+  {
+   "ten": "NC State Extension: Trúc đào (tiếng Anh)",
+   "url": "https://plants.ces.ncsu.edu/plants/nerium-oleander/"
+  },
+  {
+   "ten": "VOV: Bốn loại cây cảnh có độc",
+   "url": "https://vov.vn/suc-khoe/4-loai-cay-canh-cuc-doc-cho-dai-trong-trong-nha-keo-gay-hai-cho-suc-khoe-post1139607.vov"
+  },
+  {
+   "ten": "Bệnh viện Nhi Philadelphia: Cây có độc (tiếng Anh)",
+   "url": "https://www.chop.edu/centers-programs/poison-control-center/poisonous-plants"
+  },
+  {
+   "ten": "NC State Extension: Xương rồng tai thỏ, tai voi (Opuntia) (tiếng Anh)",
+   "url": "https://plants.ces.ncsu.edu/plants/opuntia/"
+  },
+  {
+   "ten": "NC State Extension: Hoa hồng (tiếng Anh)",
+   "url": "https://plants.ces.ncsu.edu/plants/rosa/"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 30.4: Lá (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

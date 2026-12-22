@@ -1,0 +1,17 @@
+{
+ "id": "truc-dao",
+ "ten": "Trúc đào",
+ "moTa": "Cây trúc đào lá dài hẹp, chùm hoa hồng",
+ "noiSong": "Trên cạn, ven đường, công viên.",
+ "batNgo": "Hoa đẹp nhưng cả cây đều độc. Chỉ ngắm từ xa!",
+ "nguon": [
+  {
+   "ten": "NC State Extension: Nerium oleander (tiếng Anh)",
+   "url": "https://plants.ces.ncsu.edu/plants/nerium-oleander/"
+  },
+  {
+   "ten": "VOV: Bốn loại cây cảnh có độc",
+   "url": "https://vov.vn/suc-khoe/4-loai-cay-canh-cuc-doc-cho-dai-trong-trong-nha-keo-gay-hai-cho-suc-khoe-post1139607.vov"
+  }
+ ]
+}

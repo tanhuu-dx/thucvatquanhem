@@ -1,0 +1,434 @@
+{
+ "vung": 1,
+ "lop": 1,
+ "id": "1-1",
+ "ten": "Trong vườn có bao nhiêu bạn cây?",
+ "yeuCauCanDat": [
+  "TNXH1-TV-01",
+  "TNXH1-TV-02"
+ ],
+ "toMo": {
+  "canh": "1-1",
+  "moTa": "Đốm bay trong khu vườn phủ sương, các cây mờ màu",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Sương dày quá, ông không nhìn rõ cây. Cháu soi giúp ông nhé!",
+     "lon": "Sương Quên dày quá, ông không nhìn rõ cây nào vào cây nào. Cháu soi và tả từng cây giúp ông nhé!"
+    }
+   },
+   {
+    "ai": "dom",
+    "cau": "Mình có đèn đây. Mình soi, bạn nhìn thật kỹ nhé!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Trong vườn ông, bạn cây nào cao nhất?",
+  "luaChon": [
+   "Cây dâm bụt hoa đỏ",
+   "Khóm tre",
+   "Rau muống"
+  ],
+  "nhinLai": [
+   "Dâm bụt chỉ cao hơn ông một chút. Khóm tre mới cao nhất vườn.",
+   "Đúng vậy, khóm tre cao hơn ông rất nhiều!",
+   "Rau muống thấp lắm, chưa tới đầu gối ông. Khóm tre mới cao nhất vườn."
+  ]
+ },
+ "khamPha": {
+  "module": "1-1-di-dao",
+  "thamSo": {
+   "moDau": "Bấm vào một bóng cây trong sương. Mình soi cho!",
+   "dem": "Đã nhận ra {n} trên 6 bạn cây",
+   "ket": "Có 6 bạn cây. Sương tan hết rồi!",
+   "hoiLon": "Nhìn ông đứng cạnh kìa. Bạn cây này lớn cỡ nào?",
+   "doLon": [
+    {
+     "chu": "Thấp hơn ông",
+     "sai": "Nhìn đỉnh cây xem. Nó có dưới đầu ông không?"
+    },
+    {
+     "chu": "Cao hơn ông một chút",
+     "sai": "So đỉnh cây với mũ của ông thử xem."
+    },
+    {
+     "chu": "Cao hơn ông rất nhiều",
+     "sai": "Ông có phải ngước cổ lên thật cao không nhỉ?"
+    }
+   ],
+   "cay": [
+    {
+     "id": "tre",
+     "ten": "Tre",
+     "cao": 9,
+     "lon": 2,
+     "x": 12,
+     "y": 76,
+     "rong": 20,
+     "taHinh": "Khóm tre cao hơn Ông rất nhiều",
+     "nho": "Thân tre chia thành từng đốt.",
+     "hoi": {
+      "cau": "Bạn nhìn thân cây này xem. Nó thế nào?",
+      "dung": 0,
+      "chon": [
+       {
+        "chu": "Có nhiều đốt",
+        "sai": ""
+       },
+       {
+        "chu": "Đầy gai nhọn",
+        "sai": "Mình soi mãi chẳng thấy gai. Có mấy vạch ngang kìa!"
+       },
+       {
+        "chu": "Xù xì, màu nâu",
+        "sai": "Thân này màu xanh mà. Nhìn mấy vạch ngang xem."
+       }
+      ]
+     }
+    },
+    {
+     "id": "phuong",
+     "ten": "Phượng",
+     "cao": 7,
+     "lon": 2,
+     "x": 80,
+     "y": 70,
+     "rong": 25,
+     "taHinh": "Cây phượng cao hơn Ông rất nhiều",
+     "nho": "Tán phượng xòe rộng như chiếc ô.",
+     "hoi": {
+      "cau": "Tán lá của bạn này giống gì?",
+      "dung": 1,
+      "chon": [
+       {
+        "chu": "Quả bóng tròn",
+        "sai": "Tán này dẹt và rộng cơ. Nhìn lại nhé!"
+       },
+       {
+        "chu": "Chiếc ô xòe rộng",
+        "sai": ""
+       },
+       {
+        "chu": "Cây bút chì",
+        "sai": "Bút chì gầy lắm. Tán này rộng ơi là rộng!"
+       }
+      ]
+     }
+    },
+    {
+     "id": "chuoi",
+     "ten": "Chuối",
+     "cao": 4,
+     "lon": 2,
+     "x": 34,
+     "y": 78,
+     "rong": 17,
+     "taHinh": "Cây chuối cao hơn Ông nhiều",
+     "nho": "Lá chuối to và dài, che được cả bạn!",
+     "hoi": {
+      "cau": "Lá của bạn này trông thế nào?",
+      "dung": 2,
+      "chon": [
+       {
+        "chu": "Bé xíu, tròn",
+        "sai": "Bé xíu á? Lá này che mưa được đó!"
+       },
+       {
+        "chu": "Nhỏ như cây kim",
+        "sai": "Kim thì nhọn và gầy. Lá này rộng lắm!"
+       },
+       {
+        "chu": "Rất to và dài",
+        "sai": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "dam-but",
+     "ten": "Dâm bụt",
+     "cao": 2,
+     "lon": 1,
+     "x": 58,
+     "y": 84,
+     "rong": 15,
+     "taHinh": "Cây dâm bụt cao hơn Ông một chút",
+     "nho": "Hoa dâm bụt có năm cánh đỏ.",
+     "hoi": {
+      "cau": "Bạn đếm xem một bông hoa có mấy cánh?",
+      "dung": 1,
+      "chon": [
+       {
+        "chu": "Ba cánh",
+        "sai": "Mình đếm lại nhé: một, hai, ba… vẫn còn nữa!"
+       },
+       {
+        "chu": "Năm cánh",
+        "sai": ""
+       },
+       {
+        "chu": "Mười cánh",
+        "sai": "Mười thì nhiều quá. Đếm từng cánh to thôi nhé!"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hoa-hong",
+     "ten": "Hoa hồng",
+     "cao": 1.1,
+     "lon": 0,
+     "x": 46,
+     "y": 96,
+     "rong": 12,
+     "taHinh": "Cây hoa hồng thấp hơn Ông",
+     "nho": "Thân hoa hồng có gai. Mình chỉ ngắm thôi!",
+     "hoi": {
+      "cau": "Trên thân bạn này có gì?",
+      "dung": 2,
+      "chon": [
+       {
+        "chu": "Nhiều quả tròn",
+        "sai": "Chưa thấy quả nào cả. Có gì nhọn nhọn kìa!"
+       },
+       {
+        "chu": "Trơn nhẵn",
+        "sai": "Không trơn đâu, có gì nhọn nhọn kìa!"
+       },
+       {
+        "chu": "Gai nhọn",
+        "sai": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "rau-muong",
+     "ten": "Rau muống",
+     "cao": 0.35,
+     "lon": 0,
+     "x": 24,
+     "y": 97,
+     "rong": 13,
+     "taHinh": "Rau muống thấp hơn đầu gối Ông",
+     "nho": "Lá rau muống giống mũi tên.",
+     "hoi": {
+      "cau": "Lá của bạn này giống hình gì?",
+      "dung": 0,
+      "chon": [
+       {
+        "chu": "Mũi tên",
+        "sai": ""
+       },
+       {
+        "chu": "Mặt trăng tròn",
+        "sai": "Đầu lá nhọn mà. Mặt trăng đâu có nhọn!"
+       },
+       {
+        "chu": "Ngôi sao",
+        "sai": "Sao có nhiều cánh. Lá này chỉ có một đầu nhọn thôi."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Vườn ông có sáu bạn cây.",
+   "Mỗi bạn cao thấp khác nhau.",
+   "Lá, hoa và thân cũng khác nhau nữa."
+  ],
+  "lon": [
+   "Muốn nhận ra một cây, ta nhìn độ lớn, hình dạng và màu sắc.",
+   "Lá, hoa và thân của mỗi loài có nét riêng.",
+   "Nhìn kỹ rồi đặt câu hỏi: đó là cách nhà khoa học bắt đầu."
+  ]
+ },
+ "choi": {
+  "loai": "doan-cay",
+  "ten": "Đố cháu là cây nào?",
+  "cay": [
+   {
+    "id": "tre",
+    "ten": "Tre",
+    "net": "có thân chia đốt."
+   },
+   {
+    "id": "chuoi",
+    "ten": "Chuối",
+    "net": "có lá rất to và buồng quả."
+   },
+   {
+    "id": "phuong",
+    "ten": "Phượng",
+    "net": "có tán xòe rộng và hoa đỏ."
+   },
+   {
+    "id": "dam-but",
+    "ten": "Dâm bụt",
+    "net": "có hoa đỏ năm cánh to."
+   },
+   {
+    "id": "hoa-hong",
+    "ten": "Hoa hồng",
+    "net": "có gai trên thân."
+   },
+   {
+    "id": "rau-muong",
+    "ten": "Rau muống",
+    "net": "mọc thấp, lá như mũi tên."
+   }
+  ],
+  "deBe": {
+   "do": [
+    {
+     "goiY": [
+      "Trời mưa, ông che đầu bằng một chiếc lá.",
+      "Lá ấy dài hơn cả người cháu!"
+     ],
+     "dap": "chuoi",
+     "dung": "Đúng rồi, lá chuối to như chiếc ô!"
+    },
+    {
+     "goiY": [
+      "Ông muốn làm ống đựng bút.",
+      "Thân cây này rỗng và có đốt."
+     ],
+     "dap": "tre",
+     "dung": "Chuẩn! Ông cưa một đốt tre là xong."
+    },
+    {
+     "goiY": [
+      "Mùa hè, sân trường đỏ rực.",
+      "Tán cây che mát cả lớp cháu."
+     ],
+     "dap": "phuong",
+     "dung": "Hoa phượng nở là sắp nghỉ hè đó!"
+    },
+    {
+     "goiY": [
+      "Bạn này rất thấp, ông phải cúi xuống.",
+      "Lá của bạn giống mũi tên."
+     ],
+     "dap": "rau-muong",
+     "dung": "Rau muống đây rồi! Cháu tinh mắt quá."
+    }
+   ]
+  },
+  "deLon": {
+   "do": [
+    {
+     "goiY": [
+      "Cây này cao, nhưng không có thân gỗ.",
+      "Thứ trông như thân là các bẹ lá ôm chặt nhau."
+     ],
+     "dap": "chuoi",
+     "dung": "Cây chuối! Phần đứng ấy gọi là thân giả."
+    },
+    {
+     "goiY": [
+      "Cây này là họ hàng của cỏ và lúa.",
+      "Thân nó rỗng và chia đốt."
+     ],
+     "dap": "tre",
+     "dung": "Đúng, tre thuộc họ Cỏ, dù cao hơn cả mái nhà."
+    },
+    {
+     "goiY": [
+      "Cây này rụng lá vào mùa khô.",
+      "Quả của nó dẹt, dài và cứng như gỗ."
+     ],
+     "dap": "phuong",
+     "dung": "Phượng đó! Quả già có thể dài hơn hai gang tay."
+    },
+    {
+     "goiY": [
+      "Hoa của cây này có một cột dài thò ra giữa.",
+      "Cánh hoa to, màu đỏ, có năm cánh."
+     ],
+     "dap": "dam-but",
+     "dung": "Dâm bụt! Cột dài ấy mang cả nhị và nhụy."
+    },
+    {
+     "goiY": [
+      "Thân cây này rỗng nên nổi được trên nước.",
+      "Nó mọc thấp, hay có trong bữa cơm."
+     ],
+     "dap": "rau-muong",
+     "dung": "Rau muống! Thân rỗng giúp nó nổi như chiếc phao."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu tìm ba cây gần nhà. Cây nào cao nhất? Cây nào thấp nhất?",
+   "lon": "Cháu tìm ba cây gần nhà, tả mỗi cây bằng ba từ: độ lớn, hình lá, màu sắc. Đố người lớn đoán ra cây nào nhé."
+  },
+  "anToan": "Đi cùng người lớn. Chỉ nhìn, chưa biết cây gì thì không chạm. Không ra gần ao hồ một mình."
+ },
+ "camOn": {
+  "be": "Cháu nhận ra cả sáu bạn cây cho ông. Sương tan hết rồi! Ông cảm ơn cháu.",
+  "lon": "Cháu đã tả đúng cả sáu cây, nên ông nhớ ra từng cây một. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "tre",
+   "phuong",
+   "chuoi",
+   "dam-but"
+  ],
+  "cayVuon": "tre"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Cây chuối có phải cây gỗ không?",
+   "dap": "Không. Phần trông như thân là các bẹ lá cuộn chặt vào nhau. Bên trong không có gỗ."
+  },
+  {
+   "hoi": "Cây tre lớn nhanh không?",
+   "dap": "Rất nhanh! Có loài tre mỗi ngày cao thêm gần một mét khi còn là măng."
+  },
+  {
+   "hoi": "Làm sao biết tên một cây lạ?",
+   "dap": "Em nhìn lá, hoa, thân thật kỹ, rồi vẽ lại hoặc nhờ người lớn chụp ảnh. Sau đó cùng tra sách hoặc hỏi người biết cây."
+  },
+  {
+   "hoi": "Trên đời có bao nhiêu loài cây?",
+   "dap": "Nhiều lắm, tới vài trăm nghìn loài. Các nhà khoa học vẫn đang tìm thêm loài mới."
+  }
+ ],
+ "daoSau": [
+  "Để nhận biết một loài cây, người ta quan sát dạng sống (thân gỗ, cây bụi, thân thảo, dây leo), kích thước, kiểu lá, cách lá mọc trên thân, hoa và quả. Chỉ một nét thì dễ nhầm; ghép nhiều nét lại mới chắc.",
+  "Vài cây quen thuộc có điều bất ngờ. Cây chuối cao vài mét nhưng là cây thân thảo khổng lồ: phần đứng thẳng là thân giả, do các bẹ lá lớn xếp chồng rất chặt. Thân thật nằm dưới đất. Tre lại thuộc họ Cỏ (Poaceae), cùng họ với lúa; lóng tre thường rỗng, và một số loài tre nằm trong nhóm cây lớn nhanh nhất thế giới.",
+  "Phượng vĩ có quê ở Madagascar, được trồng khắp vùng nhiệt đới để lấy bóng mát và ngắm hoa. Quả phượng non màu xanh, khi già hóa gỗ, có thể dài tới 60 cm. Rau muống có thân rỗng nên nổi được trên mặt nước.",
+  "Chiều cao của cây trong bài là số minh họa cho một khu vườn. Ngoài đời, cùng một loài có thể cao thấp khác nhau tùy tuổi và nơi trồng."
+ ],
+ "nguon": [
+  {
+   "ten": "Purdue University: Banana (tiếng Anh)",
+   "url": "https://hort.purdue.edu/plant-id-pal/FruitNuts/banana.html"
+  },
+  {
+   "ten": "Wikipedia: Bamboo (tre) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Bamboo"
+  },
+  {
+   "ten": "Wikipedia: Delonix regia (phượng vĩ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Delonix_regia"
+  },
+  {
+   "ten": "Wikipedia: Ipomoea aquatica (rau muống) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Ipomoea_aquatica"
+  },
+  {
+   "ten": "NC State Extension: Dâm bụt (tiếng Anh)",
+   "url": "https://plants.ces.ncsu.edu/plants/hibiscus-rosa-sinensis/"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

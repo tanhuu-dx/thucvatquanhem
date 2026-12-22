@@ -1,0 +1,370 @@
+{
+ "vung": 1,
+ "lop": 1,
+ "id": "1-3",
+ "ten": "Cây tặng ta món quà gì?",
+ "yeuCauCanDat": [
+  "TNXH1-TV-04"
+ ],
+ "toMo": {
+  "canh": "1-3",
+  "moTa": "Ông đứng trong vườn cạnh rau muống, hoa hồng và cây xoài sai quả",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Sương làm ông quên mất khu nào trồng gì. Cháu xếp lại giúp ông nhé!",
+     "lon": "Vườn ông có bốn khu, nhưng Sương Quên làm lẫn hết cả. Cháu xếp cây về đúng khu giúp ông nhé!"
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Mỗi bạn cây có một món quà. Có bạn tặng tới hai món!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Cây xoài tặng ta món quà gì?",
+  "luaChon": [
+   "Chỉ có quả để ăn",
+   "Chỉ có bóng mát",
+   "Cả quả và bóng mát"
+  ],
+  "nhinLai": [
+   "Xoài có quả ngon, và tán xoài rộng còn che nắng nữa.",
+   "Tán xoài che nắng, và xoài còn cho quả ngon nữa.",
+   "Đúng vậy! Một cây có thể tặng nhiều món quà."
+  ]
+ },
+ "khamPha": {
+  "module": "1-3-mon-qua",
+  "thamSo": {
+   "xep": {
+    "loiMo": "Đưa mỗi cây về khu của nó. Có cây ở được hai khu!",
+    "gio": [
+     {
+      "id": "bong",
+      "ten": "Bóng mát"
+     },
+     {
+      "id": "qua",
+      "ten": "Ăn quả"
+     },
+     {
+      "id": "rau",
+      "ten": "Rau"
+     },
+     {
+      "id": "hoa",
+      "ten": "Ngắm hoa"
+     }
+    ],
+    "mon": [
+     {
+      "id": "phuong",
+      "ten": "Phượng",
+      "gio": [
+       "bong",
+       "hoa"
+      ],
+      "dung": {
+       "bong": "Tán phượng xòe rộng, mát cả góc vườn!",
+       "hoa": "Hoa phượng đỏ rực cả mùa hè!"
+      },
+      "goiY": "Phượng cao, tán rộng, hoa đỏ rực. Quả của nó cứng như gỗ, không ăn đâu."
+     },
+     {
+      "id": "rau-muong",
+      "ten": "Rau muống",
+      "gio": [
+       "rau"
+      ],
+      "dung": "Ông nấu canh rau muống ngon lắm!",
+      "goiY": "Bạn này mọc thấp, lá và thân non dùng nấu canh."
+     },
+     {
+      "id": "xoai",
+      "ten": "Xoài",
+      "gio": [
+       "qua",
+       "bong"
+      ],
+      "dung": {
+       "qua": "Xoài chín thơm lừng, ông thích lắm!",
+       "bong": "Tán xoài dày, đứng dưới mát rượi!"
+      },
+      "goiY": "Nhìn quả vàng và tán lá dày của xoài kìa."
+     },
+     {
+      "id": "dam-but",
+      "ten": "Dâm bụt",
+      "gio": [
+       "hoa"
+      ],
+      "dung": "Hoa dâm bụt đỏ tươi, đẹp cả hàng rào.",
+      "goiY": "Bạn này chỉ cao hơn ông một chút, hoa đỏ rất đẹp."
+     },
+     {
+      "id": "chuoi",
+      "ten": "Chuối",
+      "gio": [
+       "qua"
+      ],
+      "dung": "Một buồng chuối có rất nhiều quả!",
+      "goiY": "Nhìn buồng quả vàng treo lủng lẳng kìa."
+     },
+     {
+      "id": "thanh-tra",
+      "ten": "Thanh trà",
+      "gio": [
+       "qua"
+      ],
+      "dung": "Thanh trà là một giống bưởi, thơm và ngọt thanh!",
+      "goiY": "Ông trồng cây này để chờ quả tròn vàng xanh kia đó."
+     }
+    ]
+   },
+   "nhoGiup": {
+    "mo": "Khu nào ra khu nấy rồi! Giờ ông nhờ cháu vài việc nhé.",
+    "nut": "Dạ, ông cứ nhờ!",
+    "viec": [
+     {
+      "ta": "Ông đứng ngoài nắng, cần chỗ nghỉ",
+      "ke": "Nắng quá! Ông ngồi nghỉ dưới cây nào thì mát?",
+      "duoc": {
+       "phuong": "Mát quá! Tán phượng rộng che được cả ông lẫn cháu.",
+       "xoai": "Mát quá! Tán xoài dày, nắng không lọt xuống."
+      },
+      "chua": {
+       "rau-muong": "Rau muống thấp thế, chắc ông phải nằm bẹp xuống mất!",
+       "dam-but": "Bụi dâm bụt nhỏ, ông vẫn nắng một nửa người."
+      },
+      "chuaChung": "Cây này che được chút thôi. Tìm cây có tán rộng hơn nhé."
+     },
+     {
+      "ta": "Ông đang nấu cơm trưa",
+      "ke": "Đến giờ nấu canh rồi. Cháu hái cho ông rau gì?",
+      "duoc": {
+       "rau-muong": "Có canh rau muống rồi! Lá non mềm lắm."
+      },
+      "chua": {
+       "phuong": "Lá phượng không nấu canh được đâu cháu!",
+       "chuoi": "Lá chuối dai lắm. Ông dùng để gói bánh thôi."
+      },
+      "chuaChung": "Cây này không ở khu rau. Cháu nhìn chỗ thấp thấp xem."
+     },
+     {
+      "ta": "Ông muốn mời khách ăn quả",
+      "ke": "Khách sắp tới. Ông mời khách quả gì đây?",
+      "duoc": {
+       "xoai": "Xoài chín thơm thế này, khách thích lắm!",
+       "chuoi": "Nải chuối vàng ươm, mời khách là đẹp nhất!",
+       "thanh-tra": "Bóc quả thanh trà ra, thơm khắp cả nhà!"
+      },
+      "chua": {
+       "phuong": "Quả phượng cứng như gỗ, khách gãy răng mất!",
+       "rau-muong": "Rau muống thì để nấu canh. Ông cần quả cơ."
+      },
+      "chuaChung": "Cây này không cho quả để ăn. Cháu tìm lại nhé."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Có cây cho bóng mát, có cây cho quả.",
+   "Có cây làm rau, có cây để ngắm hoa.",
+   "Một cây có thể tặng nhiều món quà."
+  ],
+  "lon": [
+   "Người ta gọi tên nhóm cây theo ích lợi: cây bóng mát, cây ăn quả, cây rau, cây hoa.",
+   "Một cây có thể ở nhiều nhóm, như xoài vừa cho quả vừa che nắng.",
+   "Vì thế cách chia nhóm tùy vào việc ta cần cây để làm gì."
+  ]
+ },
+ "choi": {
+  "loai": "lat-the",
+  "ten": "Tìm quà cho cây",
+  "loiMo": "Lật hai thẻ: một bạn cây và món quà của bạn ấy.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/ca-chua.svg#vuon",
+      "ten": "Cây cà chua"
+     },
+     "b": {
+      "anh": "mon/qua-ca-chua.svg",
+      "ten": "Quả cà chua"
+     },
+     "dung": "Cà chua đỏ mọng tới từ cây này!"
+    },
+    {
+     "a": {
+      "anh": "cay/lua.svg#vuon",
+      "ten": "Cây lúa"
+     },
+     "b": {
+      "anh": "mon/bat-com.svg",
+      "ten": "Bát cơm"
+     },
+     "dung": "Hạt lúa bỏ vỏ thành gạo, nấu thành cơm!"
+    },
+    {
+     "a": {
+      "anh": "cay/hoa-hong.svg#vuon",
+      "ten": "Cây hoa hồng"
+     },
+     "b": {
+      "anh": "mon/bo-hoa.svg",
+      "ten": "Bó hoa"
+     },
+     "dung": "Bó hoa hồng tặng bà nhân ngày vui!"
+    },
+    {
+     "a": {
+      "anh": "cay/chuoi.svg#vuon",
+      "ten": "Cây chuối"
+     },
+     "b": {
+      "anh": "mon/qua-chuoi.svg",
+      "ten": "Nải chuối"
+     },
+     "dung": "Cây chuối tặng ta nải chuối vàng!"
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/ca-chua.svg#vuon",
+      "ten": "Cây cà chua"
+     },
+     "b": {
+      "anh": "mon/qua-ca-chua.svg",
+      "ten": "Quả cà chua"
+     },
+     "dung": "Cà chua là quả, dù bà hay xếp cùng rau."
+    },
+    {
+     "a": {
+      "anh": "cay/lua.svg#vuon",
+      "ten": "Cây lúa"
+     },
+     "b": {
+      "anh": "mon/bat-com.svg",
+      "ten": "Bát cơm"
+     },
+     "dung": "Lúa là cây lương thực: hạt nấu thành cơm."
+    },
+    {
+     "a": {
+      "anh": "cay/chuoi.svg#vuon",
+      "ten": "Cây chuối"
+     },
+     "b": {
+      "anh": "mon/la-chuoi.svg",
+      "ten": "Lá gói bánh"
+     },
+     "dung": "Ngoài quả, chuối còn cho lá gói bánh."
+    },
+    {
+     "a": {
+      "anh": "cay/sen.svg#vuon",
+      "ten": "Cây sen"
+     },
+     "b": {
+      "anh": "mon/hoa-sen.svg",
+      "ten": "Hoa sen"
+     },
+     "dung": "Sen cho hoa đẹp, hạt và củ còn làm món ăn."
+    },
+    {
+     "a": {
+      "anh": "cay/phuong.svg#vuon",
+      "ten": "Cây phượng"
+     },
+     "b": {
+      "anh": "mon/bong-mat.svg",
+      "ten": "Chỗ nghỉ mát"
+     },
+     "dung": "Tán phượng rộng cho chỗ ngồi mát."
+    },
+    {
+     "a": {
+      "anh": "cay/rau-muong.svg#vuon",
+      "ten": "Rau muống"
+     },
+     "b": {
+      "anh": "mon/dia-rau.svg",
+      "ten": "Đĩa rau xanh"
+     },
+     "dung": "Thân và lá non của rau muống nấu ăn rất ngon."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Trong bữa cơm hôm nay, cháu tìm xem món nào tới từ cây nhé.",
+   "lon": "Cháu chọn một cây gần nhà và hỏi người lớn: cây này được trồng để làm gì? Nó có món quà thứ hai không?"
+  },
+  "anToan": "Không tự hái quả hay lá để ăn. Món nào ăn được, hãy hỏi người lớn trước."
+ },
+ "camOn": {
+  "be": "Cháu xếp cây về đúng khu, còn tìm bóng mát cho ông. Ông cảm ơn cháu.",
+  "lon": "Cháu xếp lại bốn khu vườn, còn giúp ông nấu canh và mời khách. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "xoai",
+   "thanh-tra",
+   "rau-muong"
+  ],
+  "cayVuon": "xoai"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Cà chua là rau hay là quả?",
+   "dap": "Cả hai cách gọi đều có lý. Cà chua lớn lên từ hoa và chứa hạt, nên là quả. Trong bếp, mình nấu nó như rau."
+  },
+  {
+   "hoi": "Sao đứng dưới cây lại mát?",
+   "dap": "Tán lá chắn bớt nắng. Lá còn thả hơi nước ra không khí, nên quanh cây dịu hơn."
+  },
+  {
+   "hoi": "Cây có cố ý tặng quà cho mình không?",
+   "dap": "Cây làm ra quả để gieo hạt đi xa. Con vật và con người thấy ngon nên cùng hưởng."
+  },
+  {
+   "hoi": "Quả đẹp thì ăn được phải không?",
+   "dap": "Không phải đâu! Có quả rất đẹp mà có độc. Em luôn hỏi người lớn trước."
+  }
+ ],
+ "daoSau": [
+  "Chia cây thành cây bóng mát, cây ăn quả, cây rau, cây hoa là cách phân loại theo công dụng với con người. Nhà thực vật học lại phân loại theo quan hệ họ hàng, dựa trên hoa, quả, hạt và gen. Hai cách phục vụ hai mục đích khác nhau, nên một cây có thể thuộc nhiều nhóm công dụng nhưng chỉ có một vị trí trong hệ thống phân loại khoa học.",
+  "Xoài là cây gỗ xanh quanh năm, có thể rất cao, tán tròn rộng; mỗi quả có một hạt dẹt nằm trong lớp vỏ cứng. Phượng vĩ được trồng nhiều ở vùng nhiệt đới vì tán lá dày che bóng tốt và hoa đỏ rực rỡ. Bưởi, nhóm mà thanh trà thuộc về, có quả lớn nhất trong các loài cam chanh.",
+  "Trong đời sống, \"rau\" là từ của nhà bếp, có thể là lá (rau cải), thân và lá non (rau muống), rễ (cà rốt), hoa (súp lơ) hoặc quả (cà chua, dưa chuột). Còn \"quả\" trong thực vật học là bộ phận phát triển từ bầu nhụy của hoa, thường có hạt bên trong."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Mango (xoài) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mango"
+  },
+  {
+   "ten": "Wikipedia: Pomelo (bưởi) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Pomelo"
+  },
+  {
+   "ten": "Wikipedia: Delonix regia (phượng vĩ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Delonix_regia"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 32.2: Thụ phấn và thụ tinh (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

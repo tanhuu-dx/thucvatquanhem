@@ -1,0 +1,362 @@
+{
+ "vung": 3,
+ "lop": 3,
+ "id": "3-4",
+ "ten": "Trong quả giấu gì?",
+ "yeuCauCanDat": [
+  "TNXH3-TV-01"
+ ],
+ "toMo": {
+  "canh": "3-4",
+  "moTa": "Mầm nhìn quả dừa và hạt bồ công anh bay trong gió",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Tớ là hạt mầm đấy! Ngày trước tớ nằm trong một quả."
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Hạt không có chân, mà đi xa lắm. Cháu xem chúng đi kiểu gì!",
+     "lon": "Hạt không có chân mà vẫn đi được rất xa. Cháu bổ quả ra, rồi đoán cách đi của từng hạt nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Hạt cây đi xa bằng cách nào?",
+  "luaChon": [
+   "Chỉ nhờ gió thổi",
+   "Mỗi loài một cách",
+   "Hạt không đi đâu cả"
+  ],
+  "nhinLai": [
+   "Gió giúp nhiều hạt, nhưng còn nước, con vật và tự bung nữa.",
+   "Đúng rồi! Có hạt bay, hạt trôi, hạt đi nhờ, hạt tự bắn.",
+   "Bạn vừa thấy hạt bay, trôi, đi nhờ chim và tự bắn đấy!"
+  ]
+ },
+ "khamPha": {
+  "module": "3-4-bo-qua",
+  "thamSo": {
+   "cach": [
+    {
+     "id": "gio",
+     "chu": "Bay theo gió",
+     "ngan": "gió"
+    },
+    {
+     "id": "nuoc",
+     "chu": "Trôi theo nước",
+     "ngan": "nước"
+    },
+    {
+     "id": "vat",
+     "chu": "Đi nhờ con vật",
+     "ngan": "con vật"
+    },
+    {
+     "id": "bung",
+     "chu": "Tự bung ra",
+     "ngan": "tự bung"
+    }
+   ],
+   "qua": [
+    {
+     "id": "bo-cong-anh",
+     "ten": "Bồ công anh",
+     "so": 5,
+     "cach": "gio",
+     "moi": "Quả cầu tua trắng này là gì nhỉ?",
+     "nut": "Tách ra xem",
+     "hat": "Mỗi sợi là một quả tí hon, có dù trên đầu!",
+     "hoi": "Nhẹ tênh, lại có dù. Nó đi bằng gì?",
+     "dung": "Vù! Những chiếc dù bay đi khắp nơi!",
+     "sai": {
+      "nuoc": "Dù ướt, dính bết vào nhau. Chẳng đi được xa!",
+      "vat": "Chim nhìn rồi bay đi. Chẳng có gì ngon cả.",
+      "bung": "Hạt rơi ngay dưới gốc thôi. Nó không tự bắn được."
+     }
+    },
+    {
+     "id": "dua",
+     "ten": "Dừa",
+     "so": 1,
+     "cach": "nuoc",
+     "moi": "Quả dừa nặng trịch! Bổ ra xem nhé.",
+     "nut": "Bổ quả dừa",
+     "hat": "Vỏ dày toàn xơ. Bên trong là hạt, có nước và cùi.",
+     "hoi": "Vỏ xơ nhẹ như phao. Dừa đi đâu bây giờ?",
+     "dung": "Dừa nổi bồng bềnh, trôi tới bờ cát mới!",
+     "sai": {
+      "gio": "Bịch! Nặng quá, gió nào thổi nổi!",
+      "vat": "Chim tha không nổi quả dừa đâu!",
+      "bung": "Vỏ cứng thế này, chẳng tự bung được."
+     }
+    },
+    {
+     "id": "sim",
+     "ten": "Sim",
+     "so": 1,
+     "cach": "vat",
+     "moi": "Quả sim tím, mềm và ngọt.",
+     "nut": "Bổ quả sim",
+     "hat": "Ôi, cả mấy chục hạt nhỏ xíu!",
+     "hoi": "Quả ngọt mời ai tới ăn nhỉ?",
+     "dung": "Chim ăn quả, rồi thả hạt ở nơi khác!",
+     "sai": {
+      "gio": "Quả rơi ngay dưới gốc. Nó không có cánh.",
+      "nuoc": "Quả chìm mất. Mà sim ở trên đồi cơ mà!",
+      "bung": "Quả mềm nhũn, chẳng bung được đâu."
+     }
+    },
+    {
+     "id": "bong-nuoc",
+     "ten": "Bóng nước",
+     "so": 5,
+     "cach": "bung",
+     "moi": "Quả này căng phồng như quả bóng!",
+     "nut": "Chạm nhẹ vào",
+     "hat": "Bụp! Vỏ xoắn lại, hạt văng ra ngoài!",
+     "hoi": "Vậy hạt bóng nước đi bằng cách nào?",
+     "dung": "Tách! Hạt bắn ra bốn phía!",
+     "sai": {
+      "gio": "Hạt tròn, nặng, không cánh. Rơi luôn rồi!",
+      "nuoc": "Hạt chìm xuống đáy mất rồi.",
+      "vat": "Chim không để ý. Quả có ngọt đâu!"
+     }
+    },
+    {
+     "id": "dau-rai",
+     "ten": "Dầu rái",
+     "so": 4,
+     "cach": "gio",
+     "moi": "Quả này có hai chiếc cánh dài!",
+     "nut": "Bổ phần dưới",
+     "hat": "Hạt nằm trong phần tròn, cánh ở ngoài.",
+     "hoi": "Hai cánh ấy dùng làm gì nhỉ?",
+     "dung": "Xoay tít như chong chóng, bay khỏi gốc cây mẹ!",
+     "sai": {
+      "nuoc": "Cây này mọc trong rừng, chờ nước thì lâu lắm.",
+      "vat": "Cánh khô khốc, chim chê không ăn.",
+      "bung": "Vỏ không tách ra. Nhưng cánh to để làm gì nhỉ?"
+     }
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Trong quả có hạt.",
+   "Hạt có thể mọc thành cây mới.",
+   "Hạt đi bằng gió, nước, con vật hoặc tự bung."
+  ],
+  "lon": [
+   "Quả bao bọc và che chở cho hạt.",
+   "Hạt đi xa nhờ gió, nước, con vật, hoặc nhờ vỏ tự bung ra.",
+   "Đi xa cây mẹ, cây con có thêm chỗ, ánh sáng và nước."
+  ]
+ },
+ "choi": {
+  "loai": "lat-the",
+  "ten": "Hạt này của quả nào?",
+  "loiMo": "Lật hai thẻ: quả nguyên và quả đã mở ra.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/q-dua.svg",
+      "ten": "Quả dừa"
+     },
+     "b": {
+      "anh": "mon/c-dua.svg",
+      "ten": "Bên trong"
+     },
+     "dung": "Trong hạt dừa có cùi trắng và nước!"
+    },
+    {
+     "a": {
+      "anh": "mon/q-sim.svg",
+      "ten": "Quả sim"
+     },
+     "b": {
+      "anh": "mon/c-sim.svg",
+      "ten": "Bên trong"
+     },
+     "dung": "Quả sim bé tí mà nhiều hạt ghê!"
+    },
+    {
+     "a": {
+      "anh": "mon/q-bong-nuoc.svg",
+      "ten": "Quả bóng nước"
+     },
+     "b": {
+      "anh": "mon/c-bong-nuoc.svg",
+      "ten": "Bên trong"
+     },
+     "dung": "Vỏ xoắn lại là hạt văng ra!"
+    },
+    {
+     "a": {
+      "anh": "mon/q-dau-rai.svg",
+      "ten": "Quả dầu rái"
+     },
+     "b": {
+      "anh": "mon/c-dau-rai.svg",
+      "ten": "Bên trong"
+     },
+     "dung": "Hạt nằm gọn dưới hai chiếc cánh!"
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/q-dua.svg",
+      "ten": "Quả dừa"
+     },
+     "b": {
+      "anh": "mon/c-dua.svg",
+      "ten": "Vỏ xơ như phao"
+     },
+     "dung": "Vỏ xơ giúp dừa nổi trên biển."
+    },
+    {
+     "a": {
+      "anh": "mon/q-sim.svg",
+      "ten": "Quả sim"
+     },
+     "b": {
+      "anh": "mon/c-sim.svg",
+      "ten": "Nhiều hạt nhỏ"
+     },
+     "dung": "Chim ăn cả quả, hạt nhỏ theo ra ngoài."
+    },
+    {
+     "a": {
+      "anh": "mon/q-bong-nuoc.svg",
+      "ten": "Quả bóng nước"
+     },
+     "b": {
+      "anh": "mon/c-bong-nuoc.svg",
+      "ten": "Vỏ tự xoắn"
+     },
+     "dung": "Vỏ căng như lò xo, chạm là bung."
+    },
+    {
+     "a": {
+      "anh": "mon/q-dau-rai.svg",
+      "ten": "Quả dầu rái"
+     },
+     "b": {
+      "anh": "mon/c-dau-rai.svg",
+      "ten": "Hạt dưới cánh"
+     },
+     "dung": "Cánh làm quả xoay và rơi chậm lại."
+    },
+    {
+     "a": {
+      "anh": "mon/q-bo-cong-anh.svg",
+      "ten": "Bồ công anh"
+     },
+     "b": {
+      "anh": "mon/c-bo-cong-anh.svg",
+      "ten": "Quả có dù"
+     },
+     "dung": "Có hạt bay xa hàng trăm mét."
+    },
+    {
+     "a": {
+      "anh": "mon/xoai.svg",
+      "ten": "Quả xoài"
+     },
+     "b": {
+      "anh": "mon/c-xoai.svg",
+      "ten": "Một hạt to dẹt"
+     },
+     "dung": "Xoài chỉ có một hạt to, dẹt."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Khi ăn quả, cháu đếm xem có mấy hạt nhé.",
+   "lon": "Trong một tuần, cháu gom hạt của các quả nhà ăn, rửa sạch, dán vào giấy và ghi tên."
+  },
+  "anToan": "Để người lớn bổ quả. Không cho hạt vào miệng, mũi, tai. Quả lạ ngoài vườn thì không hái, không ăn."
+ },
+ "camOn": {
+  "be": "Cháu giúp năm loại hạt đi xa. Ông cảm ơn cháu.",
+  "lon": "Cháu bổ năm quả và tìm ra bốn cách hạt đi xa. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "dua",
+   "bo-cong-anh",
+   "bong-nuoc",
+   "dau-rai"
+  ],
+  "cayVuon": "dua"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao hạt phải đi xa cây mẹ?",
+   "dap": "Ở sát gốc mẹ, cây con phải giành nắng và nước. Đi xa thì dễ có chỗ riêng hơn."
+  },
+  {
+   "hoi": "Quả chuối sao không thấy hạt?",
+   "dap": "Chuối mình ăn là giống không có hạt cứng. Người ta trồng nó bằng cây con mọc từ gốc."
+  },
+  {
+   "hoi": "Ăn nhầm hạt, cây có mọc trong bụng không?",
+   "dap": "Không đâu! Trong bụng không có đất, ánh sáng và không khí cho cây mọc."
+  },
+  {
+   "hoi": "Người có giúp hạt đi xa không?",
+   "dap": "Có. Hạt bám vào quần áo, đế giày. Người ta còn chở hạt đi trồng khắp thế giới."
+  }
+ ],
+ "daoSau": [
+  "Quả phát triển từ bầu nhụy của hoa sau khi thụ tinh, còn hạt phát triển từ noãn ở trong. Thứ ta hay gọi là \"hạt\" bồ công anh thật ra là một quả khô nhỏ mang chùm lông làm dù; gió có thể đưa nó đi tới vài trăm mét.",
+  "Hạt phát tán bằng nhiều con đường. Theo gió: hạt nhẹ, có lông hoặc cánh; tên họ Dầu trong tiếng Hy Lạp nghĩa là \"quả hai cánh\". Theo nước: vỏ xốp nổi, như dừa hoang có vỏ xơ rất dày. Nhờ con vật: quả ngọt cho chim, thú ăn rồi thải hạt ra; quả có móc bám vào lông. Tự bung: vỏ khô căng rồi nứt ra, như bóng nước, đậu.",
+  "Một loài có thể đi bằng nhiều cách. Quả bàng vừa nổi trên nước vừa được dơi mang đi. Quả sim trong tự nhiên được chim và thú ăn; hạt đi theo phân tới nơi mới. Trò chơi chỉ chọn cách dễ thấy nhất của mỗi loài.",
+  "Dừa về mặt thực vật học là quả hạch: lớp xơ là vỏ giữa, gáo cứng là vỏ trong, phần cùi và nước nằm trong hạt."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 32.2: Thụ phấn và thụ tinh, quả và hạt (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  },
+  {
+   "ten": "Wikipedia: Seed dispersal (hạt đi xa) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Seed_dispersal"
+  },
+  {
+   "ten": "Wikipedia: Taraxacum officinale (bồ công anh) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Taraxacum_officinale"
+  },
+  {
+   "ten": "Wikipedia: Impatiens balsamina (bóng nước) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Impatiens_balsamina"
+  },
+  {
+   "ten": "Wikipedia: Coconut (dừa) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Coconut"
+  },
+  {
+   "ten": "Wikipedia: Dipterocarpaceae (họ Dầu) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Dipterocarpaceae"
+  },
+  {
+   "ten": "Wikipedia: Dipterocarpus alatus (dầu rái) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Dipterocarpus_alatus"
+  },
+  {
+   "ten": "Wikipedia: Rhodomyrtus tomentosa (sim) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Rhodomyrtus_tomentosa"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

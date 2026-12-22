@@ -1,0 +1,325 @@
+{
+ "vung": 3,
+ "lop": 3,
+ "id": "3-1",
+ "ten": "Dưới đất cây đang làm gì?",
+ "yeuCauCanDat": [
+  "TNXH3-TV-01",
+  "TNXH3-TV-02"
+ ],
+ "toMo": {
+  "canh": "3-1",
+  "moTa": "Mầm cạnh ba cây ngô, cà chua và cà rốt, thấy rõ rễ dưới đất",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Tớ từng ở dưới đất đấy. Ở đó bận rộn lắm!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Cháu gạt đất ra xem rễ nhé. Nhẹ tay thôi!",
+     "lon": "Phần cây dưới đất lặng lẽ làm nhiều việc. Cháu gạt đất ra xem rễ nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Gió to, cây nào dễ đổ nhất?",
+  "luaChon": [
+   "Cây cao nhất",
+   "Cây bị cụt rễ",
+   "Cây có rễ nhỏ như râu"
+  ],
+  "nhinLai": [
+   "Cao cũng dễ lay, nhưng còn rễ tốt thì vẫn đứng được.",
+   "Đúng rồi! Mất rễ là mất chỗ bám, gió vừa đã đổ.",
+   "Rễ nhỏ nhưng rất nhiều sợi, cùng bám nên giữ cây khá chắc."
+  ]
+ },
+ "khamPha": {
+  "module": "3-1-dao-re",
+  "thamSo": {
+   "moDau": "Chạm hoặc vuốt để gạt đất ra nhé!",
+   "kieu": [
+    {
+     "id": "coc",
+     "chu": "Một rễ to, nhiều nhánh nhỏ"
+    },
+    {
+     "id": "chum",
+     "chu": "Nhiều rễ nhỏ, dài gần bằng nhau"
+    }
+   ],
+   "cay": [
+    {
+     "id": "ca-chua",
+     "ten": "Cây cà chua",
+     "vb": "0 0 400 560",
+     "kieu": "coc",
+     "moi": "Đây là cây cà chua. Gạt đất ra xem nào!",
+     "ta": "Cây cà chua có một rễ to và nhiều rễ nhỏ mọc ra từ nó",
+     "hoi": "Rễ cà chua trông thế nào?",
+     "sai": "Nhìn kỹ xem, có một rễ to nhất ở giữa kìa.",
+     "dung": "Đúng! Kiểu này gọi là rễ cọc."
+    },
+    {
+     "id": "ngo",
+     "ten": "Cây ngô",
+     "vb": "0 20 400 490",
+     "kieu": "chum",
+     "moi": "Tới cây ngô. Bạn đoán rễ có giống không?",
+     "ta": "Cây ngô có nhiều rễ nhỏ tỏa ra từ gốc",
+     "hoi": "Còn rễ ngô thì sao?",
+     "sai": "Thử tìm rễ to nhất xem. Không có, phải không?",
+     "dung": "Chuẩn! Giống chòm râu, gọi là rễ chùm."
+    },
+    {
+     "id": "ca-rot",
+     "ten": "Cây cà rốt",
+     "vb": "20 150 360 370",
+     "kieu": "coc",
+     "moi": "Lá này lạ quá! Dưới đất có gì nhỉ?",
+     "ta": "Cây cà rốt có một rễ cọc phình to màu cam",
+     "hoi": "Ô, củ cà rốt! Đó là kiểu rễ nào?",
+     "sai": "Củ to ở giữa, rễ con mọc hai bên kìa.",
+     "dung": "Củ cà rốt là rễ cọc phình to để cất đồ ăn!"
+    }
+   ],
+   "nutGio": "Gọi gió tới thử",
+   "gio": {
+    "moDau": "Ba cây, một cơn gió. Kéo cho gió mạnh dần nhé!",
+    "cay": [
+     {
+      "id": "ca-chua",
+      "ten": "Rễ cọc",
+      "vb": "0 0 400 560",
+      "cut": false
+     },
+     {
+      "id": "ngo",
+      "ten": "Rễ chùm",
+      "vb": "0 20 400 490",
+      "cut": false
+     },
+     {
+      "id": "ca-chua",
+      "ten": "Bị cụt rễ",
+      "vb": "0 0 400 560",
+      "cut": true
+     }
+    ],
+    "muc": [
+     "Trời lặng gió. Cả ba cây đều đứng yên.",
+     "Gió nhẹ. Cây cụt rễ đã lảo đảo rồi!",
+     "Ôi, cây cụt rễ đổ rồi! Hai cây kia vẫn đứng.",
+     "Gió mạnh. Rễ cọc cắm sâu, rễ chùm ôm chặt đất.",
+     "Gió to thế mà cả hai kiểu rễ vẫn giữ được cây!"
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Rễ giữ cây đứng vững.",
+   "Rễ hút nước cho cây.",
+   "Có rễ cọc và rễ chùm."
+  ],
+  "lon": [
+   "Rễ giữ cây đứng vững, hút nước và chất khoáng từ đất.",
+   "Rễ cọc có một rễ chính to, đâm sâu. Rễ chùm có nhiều rễ nhỏ tỏa ra từ gốc.",
+   "Có rễ còn làm thêm việc, như rễ cà rốt cất chất dinh dưỡng."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Rễ của ai đây?",
+  "loiMo": "Nhìn phần rễ dưới gốc rồi chọn giỏ.",
+  "thuMuc": "cay",
+  "caRe": true,
+  "deBe": {
+   "gio": [
+    {
+     "id": "coc",
+     "ten": "Rễ cọc"
+    },
+    {
+     "id": "chum",
+     "ten": "Rễ chùm"
+    }
+   ],
+   "mon": [
+    {
+     "id": "lua",
+     "ten": "Lúa",
+     "gio": [
+      "chum"
+     ],
+     "dung": "Rễ lúa như chòm râu. Rễ chùm!",
+     "goiY": "Đếm thử rễ lúa xem, có rễ nào to hẳn không?"
+    },
+    {
+     "id": "dam-but",
+     "ten": "Dâm bụt",
+     "gio": [
+      "coc"
+     ],
+     "dung": "Có rễ chính to ở giữa. Rễ cọc!",
+     "goiY": "Có một rễ to đi thẳng xuống kìa."
+    },
+    {
+     "id": "ca-rot",
+     "ten": "Cà rốt",
+     "gio": [
+      "coc"
+     ],
+     "dung": "Rễ cọc phình to, ngon ơi là ngon!",
+     "goiY": "Củ chính là cái rễ to nhất đấy."
+    },
+    {
+     "id": "tre",
+     "ten": "Tre",
+     "gio": [
+      "chum"
+     ],
+     "dung": "Tre cùng họ với lúa, cũng rễ chùm.",
+     "goiY": "Rễ tre tỏa ra nhiều sợi bằng nhau."
+    }
+   ]
+  },
+  "deLon": {
+   "nhieuGio": true,
+   "loiMo": "Có cây vào được hai giỏ. Nhìn kỹ rễ nhé!",
+   "gio": [
+    {
+     "id": "coc",
+     "ten": "Rễ cọc"
+    },
+    {
+     "id": "chum",
+     "ten": "Rễ chùm"
+    },
+    {
+     "id": "them",
+     "ten": "Rễ làm thêm việc"
+    }
+   ],
+   "mon": [
+    {
+     "id": "lua",
+     "ten": "Lúa",
+     "gio": [
+      "chum"
+     ],
+     "dung": "Lúa, ngô, tre cùng họ, đều rễ chùm.",
+     "goiY": "Rễ lúa có rễ nào to hẳn lên không?"
+    },
+    {
+     "id": "ca-rot",
+     "ten": "Cà rốt",
+     "gio": [
+      "coc",
+      "them"
+     ],
+     "dung": {
+      "coc": "Đúng, củ là rễ cọc. Nó còn làm gì nữa nhỉ?",
+      "them": "Chuẩn! Rễ này cất chất dinh dưỡng để dành."
+     },
+     "goiY": "Một rễ to ở giữa, lại phình ra để cất đồ ăn."
+    },
+    {
+     "id": "duoc",
+     "ten": "Đước",
+     "gio": [
+      "them"
+     ],
+     "dung": "Rễ chống giữ đước đứng trên bùn mềm!",
+     "goiY": "Rễ này mọc từ thân, cong như cái nơm."
+    },
+    {
+     "id": "dua",
+     "ten": "Dừa",
+     "gio": [
+      "chum"
+     ],
+     "dung": "Dừa cao thế mà không có rễ cọc đâu!",
+     "goiY": "Cây to chưa chắc đã có rễ cọc. Nhìn gốc xem."
+    },
+    {
+     "id": "xoai",
+     "ten": "Xoài",
+     "gio": [
+      "coc"
+     ],
+     "dung": "Rễ cọc của xoài đâm sâu xuống đất.",
+     "goiY": "Có một rễ chính to đi thẳng xuống kìa."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu xem một cọng hành còn rễ trong bếp nhé.",
+   "lon": "Khi nhà làm vườn, cháu xin một cây cỏ và một cây rau vừa nhổ, rồi so rễ của chúng."
+  },
+  "anToan": "Không tự nhổ cây. Chỉ xem cỏ hoặc rau người lớn đã nhổ. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu gạt đất thật khéo, còn thử cả gió to. Ông cảm ơn cháu.",
+  "lon": "Cháu đào ba kiểu rễ và thử sức gió. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "ca-rot",
+   "ngo"
+  ],
+  "cayVuon": "ngo"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Rễ uống nước bằng gì?",
+   "dap": "Gần đầu rễ có rất nhiều lông hút bé xíu. Chúng luồn vào đất và hút nước."
+  },
+  {
+   "hoi": "Khoai tây có phải là rễ không?",
+   "dap": "Không. Khoai tây là thân phình to dưới đất, vì trên củ có mắt mọc ra chồi. Khoai lang mới là rễ."
+  },
+  {
+   "hoi": "Rễ có giữ đất không?",
+   "dap": "Có. Rễ cỏ đan thành tấm lưới giữ đất, nên mưa khó cuốn đất đi."
+  },
+  {
+   "hoi": "Rễ nào cũng ở dưới đất à?",
+   "dap": "Không đâu. Cây đa thả rễ từ trên cành xuống. Rễ đước thì chống nghiêng phía trên mặt bùn."
+  }
+ ],
+ "daoSau": [
+  "Rễ neo cây, hút nước và chất khoáng, và cất chất dinh dưỡng. Phần hút chủ yếu là vùng lông hút gần đầu rễ: mỗi lông hút là một tế bào kéo dài, làm bề mặt tiếp xúc với đất tăng lên rất nhiều.",
+  "Rễ cọc thường gặp ở cây hai lá mầm như cà chua, xoài, cà rốt. Rễ chùm gặp ở cây một lá mầm như lúa, ngô, tre, dừa. Rễ chùm nằm nông nhưng dày, vì thế cỏ giữ đất rất tốt. Đây là quy luật chung, vẫn có ngoại lệ.",
+  "Rễ có thể biến đổi để làm thêm việc: cà rốt phình ra để dự trữ, đước mọc rễ chống trên bùn, đa thả rễ từ cành xuống đất. Trong chương trình lớp 3, trẻ chỉ cần phân biệt rễ cọc với rễ chùm.",
+  "Phép thử gió trong trò chơi là hình minh họa. Ngoài đời, cây đổ hay không còn tùy loại đất, độ ẩm và tán lá; ngô rễ nông vẫn có thể bật gốc khi gió rất mạnh."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 30.3: Rễ (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+  },
+  {
+   "ten": "Wikipedia: Fibrous root system (rễ chùm) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Fibrous_root_system"
+  },
+  {
+   "ten": "Wikipedia: Carrot (cà rốt) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Carrot"
+  },
+  {
+   "ten": "Wikipedia: Maize (ngô) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Maize"
+  },
+  {
+   "ten": "Wikipedia: Coconut (dừa) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Coconut"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

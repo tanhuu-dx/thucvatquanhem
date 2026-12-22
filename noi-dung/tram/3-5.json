@@ -1,0 +1,415 @@
+{
+ "vung": 3,
+ "lop": 3,
+ "id": "3-5",
+ "ten": "Trong nhà em có bao nhiêu thứ từ cây?",
+ "yeuCauCanDat": [
+  "TNXH3-TV-03"
+ ],
+ "toMo": {
+  "canh": "3-5",
+  "moTa": "Ông đứng trước ngôi nhà mái đỏ cạnh cây dừa",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Trong nhà ông có nhiều cây lắm, mà chúng trốn kỹ!",
+     "lon": "Trong nhà ông có rất nhiều cây, chỉ là chúng đã đổi hình dạng. Cháu tìm xem!"
+    }
+   },
+   {
+    "ai": "dom",
+    "cau": "Cây trốn trong nhà á? Tớ soi đèn cho bạn nhé!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Đôi dép cao su làm từ đâu?",
+  "luaChon": [
+   "Từ nhựa trắng của một loài cây",
+   "Từ da con vật",
+   "Từ đá mềm"
+  ],
+  "nhinLai": [
+   "Đúng rồi! Cao su tự nhiên làm từ mủ trắng của cây cao su.",
+   "Có đôi giày làm từ da. Còn dép cao su này từ mủ cây.",
+   "Không phải đá đâu. Cao su tự nhiên làm từ mủ cây."
+  ]
+ },
+ "khamPha": {
+  "module": "3-5-trong-nha",
+  "thamSo": {
+   "tim": {
+    "loiMo": "Sáu món đồ vốn là cây.",
+    "tranh": "canh/3-5-nha",
+    "moTa": "Căn phòng có bàn gỗ, bát cơm, quyển vở, áo, nón lá, đôi dép, thùng kim loại và con mèo",
+    "mon": [
+     {
+      "ten": "Bàn gỗ",
+      "x": 62,
+      "y": 71,
+      "de": "Tìm chỗ em ngồi học và ăn cơm.",
+      "hoi": "Bàn gỗ! Gỗ lấy từ phần nào của cây?",
+      "cay": "xoai",
+      "tenCay": "gỗ",
+      "dung": "Đúng! Thân cây to xẻ ra thành gỗ.",
+      "chon": [
+       {
+        "chu": "Lá",
+        "sai": "Lá mỏng và mềm, đóng bàn sao được!"
+       },
+       {
+        "chu": "Thân"
+       },
+       {
+        "chu": "Quả",
+        "sai": "Quả thì để ăn, kê bát lên lăn mất!"
+       }
+      ]
+     },
+     {
+      "ten": "Bát cơm",
+      "x": 48,
+      "y": 50,
+      "de": "Tìm món thơm, nóng, ăn mỗi ngày.",
+      "hoi": "Cơm nấu từ phần nào của cây lúa?",
+      "cay": "lua",
+      "tenCay": "lúa",
+      "dung": "Chuẩn! Hạt lúa bỏ vỏ là gạo.",
+      "chon": [
+       {
+        "chu": "Rễ",
+        "sai": "Rễ lúa ở dưới bùn, nhà mình không ăn."
+       },
+       {
+        "chu": "Lá",
+        "sai": "Lá lúa để trâu bò ăn cơ!"
+       },
+       {
+        "chu": "Hạt"
+       }
+      ]
+     },
+     {
+      "ten": "Quyển vở",
+      "x": 68.5,
+      "y": 48,
+      "de": "Tìm thứ em viết chữ lên.",
+      "hoi": "Phần lớn giấy làm từ phần nào của cây?",
+      "cay": "thong",
+      "tenCay": "thông",
+      "dung": "Thân gỗ nghiền thành bột, ép mỏng là giấy!",
+      "chon": [
+       {
+        "chu": "Thân gỗ"
+       },
+       {
+        "chu": "Hoa",
+        "sai": "Hoa mỏng nhưng mau nát lắm!"
+       },
+       {
+        "chu": "Hạt",
+        "sai": "Hạt bé quá, làm giấy sao đủ!"
+       }
+      ]
+     },
+     {
+      "ten": "Áo vải bông",
+      "x": 18,
+      "y": 23,
+      "de": "Tìm thứ em mặc trên người.",
+      "hoi": "Vải áo dệt từ sợi bông. Sợi ấy mọc ở đâu?",
+      "cay": "bong-vai",
+      "tenCay": "bông vải",
+      "dung": "Đúng! Sợi bông bọc quanh hạt trong quả.",
+      "chon": [
+       {
+        "chu": "Trên lá",
+        "sai": "Lá cây này xanh và mỏng, có sợi trắng đâu!"
+       },
+       {
+        "chu": "Quanh hạt, trong quả"
+       },
+       {
+        "chu": "Trong rễ",
+        "sai": "Rễ ở dưới đất, bẩn hết áo mất!"
+       }
+      ]
+     },
+     {
+      "ten": "Nón lá",
+      "x": 82,
+      "y": 24,
+      "de": "Tìm thứ che nắng khi ra đồng.",
+      "hoi": "Tên nó đã mách rồi! Nón làm từ gì?",
+      "anh": "mon/v-non.svg",
+      "tenCay": "nón, lá non",
+      "dung": "Lá non phơi vàng, là phẳng, lợp trên khung tre!",
+      "chon": [
+       {
+        "chu": "Lá"
+       },
+       {
+        "chu": "Hoa",
+        "sai": "Nón hoa thì đẹp, mà nắng xuyên qua mất!"
+       },
+       {
+        "chu": "Quả",
+        "sai": "Đội quả lên đầu thì nặng lắm!"
+       }
+      ]
+     },
+     {
+      "ten": "Dép cao su",
+      "x": 16,
+      "y": 83,
+      "de": "Tìm thứ em đi dưới chân.",
+      "hoi": "Cao su lấy từ đâu trên cây?",
+      "cay": "cao-su",
+      "tenCay": "cao su",
+      "dung": "Mủ trắng chảy ra từ vỏ cây, làm thành cao su!",
+      "chon": [
+       {
+        "chu": "Nước trong quả",
+        "sai": "Quả cao su nổ lách tách, chẳng có mủ."
+       },
+       {
+        "chu": "Mủ trắng ở vỏ thân"
+       },
+       {
+        "chu": "Nhị hoa",
+        "sai": "Nhị hoa chỉ có phấn thôi."
+       }
+      ]
+     }
+    ],
+    "nhieu": [
+     {
+      "ten": "Con mèo",
+      "x": 31,
+      "y": 79,
+      "noi": "Meo! Tớ là con vật, không phải cây đâu."
+     },
+     {
+      "ten": "Thùng kim loại",
+      "x": 90,
+      "y": 62,
+      "noi": "Thùng này bằng kim loại, lấy từ quặng trong đất."
+     },
+     {
+      "ten": "Cửa sổ",
+      "x": 48.5,
+      "y": 22,
+      "noi": "Kính cửa sổ làm từ cát nấu chảy."
+     },
+     {
+      "ten": "Đồng hồ",
+      "x": 34.7,
+      "y": 16.5,
+      "noi": "Đồng hồ này bằng nhựa và kim loại."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Nhiều đồ trong nhà làm từ cây.",
+   "Gỗ từ thân, cơm từ hạt, nón từ lá.",
+   "Mình dùng tiết kiệm để giữ cây."
+  ],
+  "lon": [
+   "Người ta dùng gần như mọi bộ phận của cây: thân, lá, hạt, sợi, mủ.",
+   "Nhiều vật đã đổi hình nên khó nhận ra, như giấy và cao su.",
+   "Dùng giấy hai mặt, giữ đồ bền lâu cũng là cách giữ cây."
+  ]
+ },
+ "choi": {
+  "loai": "lat-the",
+  "ten": "Đồ vật tìm về cây",
+  "loiMo": "Lật hai thẻ: đồ vật và cây làm ra nó.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/v-ao.svg",
+      "ten": "Áo vải bông"
+     },
+     "b": {
+      "anh": "cay/bong-vai.svg#vuon",
+      "ten": "Bông vải"
+     },
+     "dung": "Bông trắng kéo thành sợi, dệt thành áo!"
+    },
+    {
+     "a": {
+      "anh": "mon/v-dep.svg",
+      "ten": "Dép cao su"
+     },
+     "b": {
+      "anh": "cay/cao-su.svg#vuon",
+      "ten": "Cao su"
+     },
+     "dung": "Mủ cây thành đôi dép êm chân!"
+    },
+    {
+     "a": {
+      "anh": "mon/v-ro.svg",
+      "ten": "Rổ đan"
+     },
+     "b": {
+      "anh": "cay/tre.svg#vuon",
+      "ten": "Tre"
+     },
+     "dung": "Tre chẻ mỏng, đan thành rổ!"
+    },
+    {
+     "a": {
+      "anh": "mon/bat-com.svg",
+      "ten": "Bát cơm"
+     },
+     "b": {
+      "anh": "cay/lua.svg#vuon",
+      "ten": "Lúa"
+     },
+     "dung": "Hạt lúa thành cơm dẻo!"
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/v-ao.svg",
+      "ten": "Áo vải bông"
+     },
+     "b": {
+      "anh": "cay/bong-vai.svg#vuon",
+      "ten": "Bông vải"
+     },
+     "dung": "Sợi bông gần như là xen-lu-lô nguyên chất."
+    },
+    {
+     "a": {
+      "anh": "mon/v-dep.svg",
+      "ten": "Dép cao su"
+     },
+     "b": {
+      "anh": "cay/cao-su.svg#vuon",
+      "ten": "Cao su"
+     },
+     "dung": "Cây cao su gốc ở rừng A-ma-dôn."
+    },
+    {
+     "a": {
+      "anh": "mon/v-ro.svg",
+      "ten": "Rổ đan"
+     },
+     "b": {
+      "anh": "cay/tre.svg#vuon",
+      "ten": "Tre"
+     },
+     "dung": "Thân tre vừa cứng vừa dẻo, dễ đan."
+    },
+    {
+     "a": {
+      "anh": "mon/v-tham.svg",
+      "ten": "Thảm xơ dừa"
+     },
+     "b": {
+      "anh": "cay/dua.svg#vuon",
+      "ten": "Dừa"
+     },
+     "dung": "Xơ từ vỏ quả dừa bện thành thảm."
+    },
+    {
+     "a": {
+      "anh": "mon/v-vo.svg",
+      "ten": "Quyển vở"
+     },
+     "b": {
+      "anh": "cay/thong.svg#vuon",
+      "ten": "Thông"
+     },
+     "dung": "Gỗ thông nghiền ra làm bột giấy."
+    },
+    {
+     "a": {
+      "anh": "mon/dia-rau.svg",
+      "ten": "Đĩa rau xanh"
+     },
+     "b": {
+      "anh": "cay/rau-muong.svg#vuon",
+      "ten": "Rau muống"
+     },
+     "dung": "Thân và lá non thành món rau."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu tìm ba đồ vật từ cây trong nhà mình nhé.",
+   "lon": "Cháu lập bảng: tên đồ vật, làm từ cây gì, từ bộ phận nào. Món nào không chắc thì hỏi người lớn."
+  },
+  "anToan": "Chỉ nhìn đồ vật ở nơi em với tới được. Không trèo cao, không nghịch dao kéo, bếp và ổ điện."
+ },
+ "camOn": {
+  "be": "Cháu tìm ra sáu bạn cây trốn trong nhà. Ông cảm ơn cháu.",
+  "lon": "Cháu tìm đủ sáu món và biết mỗi món từ đâu mà ra. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "cao-su",
+   "bong-vai"
+  ],
+  "cayVuon": "bong-vai"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Đồ nhựa có làm từ cây không?",
+   "dap": "Phần lớn nhựa làm từ dầu mỏ. Dép nhựa và dép cao su trông giống nhau nhưng khác nguồn gốc."
+  },
+  {
+   "hoi": "Một tờ giấy dùng xong thì sao?",
+   "dap": "Giấy sạch có thể ngâm, nghiền ra rồi làm thành giấy mới. Vì thế mình gom giấy vụn lại."
+  },
+  {
+   "hoi": "Lấy mủ có làm cây cao su chết không?",
+   "dap": "Không. Người thợ chỉ cạo một đường mỏng ở vỏ. Cây lành lại và cho mủ tiếp nhiều năm."
+  },
+  {
+   "hoi": "Mọi cái áo đều từ cây bông à?",
+   "dap": "Không. Có áo từ sợi nhân tạo, từ len của cừu hay tơ của con tằm."
+  }
+ ],
+ "daoSau": [
+  "Bông là lớp sợi mọc quanh hạt trong quả của cây bông vải, thành phần gần như hoàn toàn là xen-lu-lô. Cao su tự nhiên lấy từ mủ của cây cao su, có gốc ở lưu vực sông A-ma-dôn; ngày nay nhiều sản phẩm cao su pha thêm hoặc dùng hẳn cao su tổng hợp từ dầu mỏ.",
+  "Đa số giấy làm từ bột gỗ. Gỗ được nghiền hoặc nấu với hóa chất để tách sợi, rồi trải mỏng, ép và sấy khô. Giấy có thể tái chế, nhưng sợi yếu dần nên thường trộn thêm bột mới.",
+  "Nón lá được làm từ nhiều loại lá khô, tùy vùng. Ở làng nón Huế, người thợ dùng lá non của cây bồ quy diệp hái trong rừng, phơi sương cho vàng, là phẳng rồi lợp lên khung mười sáu vành tre.",
+  "Gợi ý cho lớp học: chia nhóm, mỗi nhóm nhận một góc nhà hoặc góc lớp, liệt kê đồ vật rồi truy ngược về cây và bộ phận. Đồ khó xác định là cơ hội tốt để trẻ biết nói \"em chưa chắc\"."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Paper (giấy) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Paper"
+  },
+  {
+   "ten": "Wikipedia: Cotton (bông vải) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Cotton"
+  },
+  {
+   "ten": "Wikipedia: Hevea brasiliensis (cao su) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Hevea_brasiliensis"
+  },
+  {
+   "ten": "Wikipedia: Coconut (dừa) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Coconut"
+  },
+  {
+   "ten": "VnExpress: Làng nghề làm nón Huế",
+   "url": "https://vnexpress.net/lang-nghe-lam-non-hue-2878895.html"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

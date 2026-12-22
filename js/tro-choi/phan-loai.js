@@ -1,12 +1,12 @@
-// Trò phân loại: đưa từng món vào đúng giỏ. gio là mảng; khi nhieuGio, món phải vào đủ mọi giỏ của nó.
+// Trò phân loại: đưa từng món vào đúng giỏ. caRe: hiện cả phần rễ của cây. gio là mảng; khi nhieuGio, món phải vào đủ mọi giỏ của nó.
 import { tao, bongThoai } from '../man-hinh/chung.js';
 import { keoTha } from '../loi/keo-tha.js';
 import { keng, ngo } from '../loi/am-thanh.js';
 
-export default function phanLoai(khung, { loiMo, gio, mon, xong, thuMuc = 'mon', nhieuGio = false }) {
+export default function phanLoai(khung, { loiMo, gio, mon, xong, thuMuc = 'mon', nhieuGio = false, caRe = false }) {
   const mam = bongThoai('mam', 'Mầm', loiMo);
   let con = mon.length;
-  const anh = (m, alt = '') => tao('img', { src: `tranh/${thuMuc}/${m.id}.svg${thuMuc === 'cay' ? '#vuon' : ''}`, alt, draggable: 'false' });
+  const anh = (m, alt = '') => tao('img', { src: `tranh/${thuMuc}/${m.id}.svg${thuMuc === 'cay' && !caRe ? '#vuon' : ''}`, alt, draggable: 'false' });
   const da = {};
   const khay = tao('div', { class: 'khay', role: 'group', 'aria-label': 'Các món' }, mon.map((m, i) =>
     tao('button', { class: 'mon', type: 'button', 'data-vat': i, 'aria-pressed': 'false' }, anh(m), m.ten)));

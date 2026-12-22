@@ -67,6 +67,34 @@ const KHAM = {
     await timHet(t, c.tim, chup); await t.click(`text=${c.nutGhi}`); await chup('3c-phieu');
     for (const d of c.ghi.dong) { const s = d.chon.find(x => x.sai), o = x => t.locator('.nut-gio button', { hasText: x.chu }).click(); await o(s); await o(d.chon.find(x => !x.sai)); }
   },
+  async '3-1-dao-re'(t, c, chup) {
+    for (const [i, k] of c.cay.entries()) {
+      if (!i) await chup('3a2-dat'); for (let n = 0; n < 4; n++) await t.locator('.mang-dat').nth(n).click(); await t.waitForTimeout(500); if (i !== 1) await chup(`3b-${k.id}`);
+      const o = x => t.locator('.nut-gio button', { hasText: c.kieu.find(x).chu }).click(); await o(x => x.id !== k.kieu); await o(x => x.id === k.kieu); await t.click('.nut-gio .chinh');
+    }
+    for (const v of ['1', '2', '3', '4']) { await t.fill('.thanh-keo input', v); if (v === '2') { await t.waitForTimeout(700); await chup('3c-gio'); } }
+  },
+  async '3-2-hoa-mau'(t, c, chup) {
+    await t.locator('.nut-gio button').nth(1).click(); await t.fill('.thanh-keo input', '6'); await chup('3b-leo'); await t.fill('.thanh-keo input', '24'); await chup('3c-doi-mau'); await t.click(`text=${c.nutCheDoi}`);
+    await t.locator('.nut-gio button').nth(0).click(); await chup('3d-doan'); await t.locator('.nut-gio button').nth(1).click(); await t.fill('.thanh-keo input', '24'); await chup('3e-hai-mau');
+  },
+  async '3-3-xep-la'(t, c, chup) {
+    for (const [i, k] of c.cach.entries()) {
+      await t.locator('.nut-gio button', { hasText: k.ten }).click();
+      for (const l of c.la) { await t.locator('.kham-pha button.mon', { hasText: l.ten }).click(); await t.click(`.gio[data-dich=${l[k.id]}]`); }
+      if (i < 2) { await chup(`3b-${k.id}`); await t.click('.kham-pha .nut.chinh'); }
+    }
+  },
+  async '3-4-bo-qua'(t, c, chup) {
+    for (const [i, q] of c.qua.entries()) {
+      await t.click('.nut-gio .chinh'); if (i === 1) await chup('3b-bo'); await t.click('.nut-gio .chinh'); const o = f => t.locator('.nut-gio button', { hasText: c.cach.find(f).chu }).click();
+      await o(k => k.id !== q.cach); if (!i) { await t.waitForTimeout(700); await chup('3c-sai'); } await o(k => k.id === q.cach); await t.waitForTimeout(1100); await chup(`3d-${q.id}`); if (i < c.qua.length - 1) await t.click('.nut-gio .chinh');
+    }
+  },
+  async '3-5-trong-nha'(t, c, chup) {
+    await t.locator(`[data-tim="${c.tim.mon.length}"]`).click();
+    for (const [i, m] of c.tim.mon.entries()) { await t.locator(`[data-tim="${i}"]`).click(); if (!i) await chup('3b-hoi'); for (const x of [m.chon.find(x => x.sai), m.chon.find(x => !x.sai)]) await t.locator('.truy-nguoc button').nth(m.chon.indexOf(x)).click(); }
+  },
 };
 async function timHet(t, d, chup) {
   await t.locator(`[data-tim="${d.mon.length}"]`).click(); await chup('3b-nham');
@@ -74,7 +102,7 @@ async function timHet(t, d, chup) {
 }
 const CHOI = {
   async 'phan-loai'(t, d, chup) {
-    for (const [i, m] of d.mon.entries()) for (const g of m.gio) { const v = t.locator('.tro-choi .mon', { hasText: m.ten }); if (!i) { await v.click(); await t.click(`.gio[data-dich=${d.gio.find(x => !m.gio.includes(x.id)).id}]`); await chup('5b-sai'); } await v.click(); await t.click(`.gio[data-dich=${g}]`); }
+    for (const [i, m] of d.mon.entries()) for (const g of d.nhieuGio ? m.gio : m.gio.slice(0, 1)) { const v = t.locator('.tro-choi .mon', { hasText: m.ten }); if (!i) { await v.click(); await t.click(`.gio[data-dich=${d.gio.find(x => !m.gio.includes(x.id)).id}]`); await chup('5b-sai'); } await v.click(); await t.click(`.gio[data-dich=${g}]`); }
   },
   async 'noi-cap'(t, d, chup) {
     for (const i of d.cap.keys()) { const v = t.locator(`.tro-choi [data-vat="${i}"]`); if (!i) { await v.click(); await t.click('.o-noi[data-dich="1"]'); await chup('5b-sai'); } await v.click(); await t.click(`.o-noi[data-dich="${i}"]`); }

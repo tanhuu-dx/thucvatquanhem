@@ -1,0 +1,321 @@
+{
+ "vung": 3,
+ "lop": 3,
+ "id": "3-3",
+ "ten": "Vì sao lá có đủ hình dạng?",
+ "yeuCauCanDat": [
+  "TNXH3-TV-02"
+ ],
+ "toMo": {
+  "canh": "3-3",
+  "moTa": "Đốm bay cạnh năm chiếc lá có hình dạng khác nhau",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Tớ nhặt được sáu chiếc lá rụng. Chẳng chiếc nào giống chiếc nào!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Cháu xếp lá thành nhóm giúp ông. Chia kiểu gì cũng được!",
+     "lon": "Nhà khoa học hay xếp các vật thành nhóm. Cháu chọn cách chia, rồi thử đổi cách khác xem."
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Sáu chiếc lá, có mấy cách chia nhóm?",
+  "luaChon": [
+   "Chỉ một cách đúng",
+   "Nhiều cách, tùy mình nhìn gì",
+   "Không chia được"
+  ],
+  "nhinLai": [
+   "Bạn vừa thử hơn một cách rồi đấy. Cách nào cũng có lý!",
+   "Đúng rồi! Nhìn mép, nhìn dáng hay nhìn gân đều chia được.",
+   "Chia được chứ! Chỉ cần chọn một điểm để so."
+  ]
+ },
+ "khamPha": {
+  "module": "3-3-xep-la",
+  "thamSo": {
+   "moDau": "Bạn muốn chia lá theo điều gì?",
+   "nua": "Thử cách khác xem nhóm có đổi không nhé!",
+   "la": [
+    {
+     "id": "l-tre",
+     "ten": "Lá tre",
+     "mep": "tron",
+     "dang": "don",
+     "gan": "song"
+    },
+    {
+     "id": "l-dam-but",
+     "ten": "Lá dâm bụt",
+     "mep": "rang",
+     "dang": "don",
+     "gan": "luoi"
+    },
+    {
+     "id": "l-hoa-hong",
+     "ten": "Lá hoa hồng",
+     "mep": "rang",
+     "dang": "kep",
+     "gan": "luoi"
+    },
+    {
+     "id": "l-ngo",
+     "ten": "Lá ngô",
+     "mep": "tron",
+     "dang": "don",
+     "gan": "song"
+    },
+    {
+     "id": "l-phuong",
+     "ten": "Lá phượng",
+     "mep": "tron",
+     "dang": "kep",
+     "gan": "luoi"
+    },
+    {
+     "id": "l-xoai",
+     "ten": "Lá xoài",
+     "mep": "tron",
+     "dang": "don",
+     "gan": "luoi"
+    }
+   ],
+   "cach": [
+    {
+     "id": "mep",
+     "ten": "Mép lá",
+     "hoi": "Nhìn mép lá: trơn hay có răng cưa?",
+     "goiY": "Đưa mắt đi vòng quanh mép lá xem.",
+     "gio": [
+      {
+       "id": "tron",
+       "ten": "Mép trơn"
+      },
+      {
+       "id": "rang",
+       "ten": "Mép răng cưa"
+      }
+     ],
+     "dung": {
+      "tron": "Mép trơn nhẵn. Đúng rồi!",
+      "rang": "Mép lởm chởm như lưỡi cưa!"
+     }
+    },
+    {
+     "id": "dang",
+     "ten": "Một lá hay nhiều lá con",
+     "hoi": "Một phiến liền, hay chia nhiều lá con?",
+     "goiY": "Đếm xem trên một cuống có mấy phiến lá.",
+     "gio": [
+      {
+       "id": "don",
+       "ten": "Lá đơn"
+      },
+      {
+       "id": "kep",
+       "ten": "Lá kép"
+      }
+     ],
+     "dung": {
+      "don": "Chỉ một phiến. Đó là lá đơn!",
+      "kep": "Nhiều lá con chung một cuống: lá kép!"
+     }
+    },
+    {
+     "id": "gan",
+     "ten": "Đường gân",
+     "hoi": "Gân lá chạy song song hay tỏa như lưới?",
+     "goiY": "Nhìn các đường nhạt màu trên lá xem.",
+     "gio": [
+      {
+       "id": "song",
+       "ten": "Gân song song"
+      },
+      {
+       "id": "luoi",
+       "ten": "Gân tỏa nhánh"
+      }
+     ],
+     "dung": {
+      "song": "Gân chạy dọc bên nhau như đường ray!",
+      "luoi": "Gân chia nhánh như lưới đánh cá!"
+     }
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Lá có nhiều hình, nhiều cỡ.",
+   "Đổi cách nhìn thì nhóm cũng đổi.",
+   "Hình lá giúp cây sống hợp chỗ."
+  ],
+  "lon": [
+   "Có nhiều cách phân loại lá: theo mép, theo dáng, theo gân.",
+   "Cùng một chiếc lá có thể đổi nhóm khi ta đổi cách chia.",
+   "Hình dạng lá thường hợp với nơi sống: hứng nắng, chịu gió hay giữ nước."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Lá này giỏi việc gì?",
+  "loiMo": "Nối mỗi cây với tài riêng của lá.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/chuoi.svg#vuon",
+      "ten": "Chuối"
+     },
+     "b": "Lá thật to, hứng được nhiều nắng",
+     "dung": "Lá chuối to như tấm chăn!",
+     "goiY": "Lá bạn này to nhất vườn đấy."
+    },
+    {
+     "a": {
+      "anh": "cay/xuong-rong.svg#vuon",
+      "ten": "Xương rồng"
+     },
+     "b": "Lá thành gai, đỡ mất nước",
+     "dung": "Gai xương rồng vốn là lá!",
+     "goiY": "Tìm xem lá của bạn này đâu rồi?"
+    },
+    {
+     "a": {
+      "anh": "cay/sen.svg#vuon",
+      "ten": "Sen"
+     },
+     "b": "Nước rơi vào là lăn đi",
+     "dung": "Lá sen có lớp sáp chống nước.",
+     "goiY": "Mưa rơi lên lá bạn này thành viên ngọc tròn."
+    },
+    {
+     "a": {
+      "anh": "cay/trinh-nu.svg#vuon",
+      "ten": "Trinh nữ"
+     },
+     "b": "Khép lại khi có ai chạm vào",
+     "dung": "Vì thế bạn ấy còn tên là cây xấu hổ!",
+     "goiY": "Bạn này hay mắc cỡ lắm."
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/chuoi.svg#vuon",
+      "ten": "Chuối"
+     },
+     "b": "Phiến rộng hứng nắng, gió xé vẫn không gãy",
+     "dung": "Lá rách thành dải, gió lọt qua dễ hơn.",
+     "goiY": "Bạn này có phiến lá to nhất ở đây."
+    },
+    {
+     "a": {
+      "anh": "cay/xuong-rong.svg#vuon",
+      "ten": "Xương rồng"
+     },
+     "b": "Lá thu nhỏ thành gai để giữ nước",
+     "dung": "Thân xanh làm việc thay cho lá.",
+     "goiY": "Bạn này sống ở nơi rất khô."
+    },
+    {
+     "a": {
+      "anh": "cay/thong.svg#vuon",
+      "ten": "Thông"
+     },
+     "b": "Lá nhỏ, dài và cứng như kim",
+     "dung": "Lá kim ít mất nước, chịu được gió.",
+     "goiY": "Lá bạn này rụng xuống trông như que tăm."
+    },
+    {
+     "a": {
+      "anh": "cay/trinh-nu.svg#vuon",
+      "ten": "Trinh nữ"
+     },
+     "b": "Lá con khép lại khi bị chạm",
+     "dung": "Vài phút sau lá lại mở ra.",
+     "goiY": "Lá kép với nhiều lá con bé xíu kìa."
+    },
+    {
+     "a": {
+      "anh": "cay/sen.svg#vuon",
+      "ten": "Sen"
+     },
+     "b": "Mặt lá phủ sáp, giọt nước lăn tròn",
+     "dung": "Nước lăn đi, cuốn theo cả bụi.",
+     "goiY": "Bạn này vươn lá trên mặt ao."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu nhặt năm chiếc lá rụng rồi xếp thành hai nhóm.",
+   "lon": "Cháu nhặt năm chiếc lá rụng, chia theo hai cách khác nhau rồi đố người nhà đoán cách chia."
+  },
+  "anToan": "Chỉ nhặt lá đã rụng, có người lớn đi cùng. Tránh lá lạ có nhựa hoặc lông. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu xếp lá theo nhiều cách, hay quá! Ông cảm ơn cháu.",
+  "lon": "Cháu cho ông thấy cùng một chiếc lá có thể ở nhiều nhóm. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "trinh-nu"
+  ],
+  "cayVuon": "trinh-nu"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Lá kép khác một cành nhiều lá thế nào?",
+   "dap": "Nhìn nách cuống: chồi mọc ở gốc cả chiếc lá kép, không mọc ở gốc từng lá con."
+  },
+  {
+   "hoi": "Sao trinh nữ khép lá?",
+   "dap": "Khi bị chạm, nước ở gốc lá con chạy đi chỗ khác nên lá cụp xuống. Có lẽ để con vật bớt muốn ăn."
+  },
+  {
+   "hoi": "Gân lá để làm gì?",
+   "dap": "Gân là đường ống đưa nước tới, chở chất dinh dưỡng đi. Gân còn làm khung cho lá căng."
+  },
+  {
+   "hoi": "Lá có phải lúc nào cũng xanh?",
+   "dap": "Không. Có lá đỏ, tím hay vàng. Nhưng phần lớn vẫn có chất xanh để hứng nắng."
+  }
+ ],
+ "daoSau": [
+  "Phân loại là chọn một đặc điểm rồi chia các vật theo đặc điểm đó. Không có cách chia duy nhất đúng, chỉ có cách hợp với câu hỏi đang đặt ra. Điều quan trọng là mỗi lần chỉ dùng một tiêu chí và áp dụng như nhau cho mọi vật.",
+  "Lá đơn có một phiến liền; lá kép có phiến chia hẳn thành các lá con. Cây một lá mầm như tre, ngô thường có gân song song; cây hai lá mầm như xoài, dâm bụt thường có gân hình mạng. Lá phượng thật ra là lá kép hai lần: mỗi nhánh lại mang nhiều lá con.",
+  "Hình dạng lá liên quan tới môi trường, nhưng không phải lúc nào cũng giải thích được bằng một lý do. Lá rộng hứng được nhiều ánh sáng ở nơi râm. Lá nhỏ, lá kim hay gai giảm mất nước ở nơi khô, lạnh. Lá dài và mềm dễ uốn theo gió. Sách khoa học thường nói \"có thể giúp\" chứ ít khi khẳng định chắc chắn."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 30.4: Lá (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+  },
+  {
+   "ten": "Wikipedia: Leaf (lá) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Leaf"
+  },
+  {
+   "ten": "Wikipedia: Mimosa pudica (trinh nữ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mimosa_pudica"
+  },
+  {
+   "ten": "Wikipedia: Nelumbo nucifera (sen) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Nelumbo_nucifera"
+  },
+  {
+   "ten": "Wikipedia: Cactus (xương rồng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Cactus"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

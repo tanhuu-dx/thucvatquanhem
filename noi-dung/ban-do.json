@@ -79,31 +79,31 @@
     {
      "id": "3-1",
      "ten": "Dưới đất cây đang làm gì?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "3-2",
      "ten": "Nước leo lên cây bằng đường nào?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "3-3",
      "ten": "Vì sao lá có đủ hình dạng?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "3-4",
      "ten": "Trong quả giấu gì?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "3-5",
      "ten": "Trong nhà em có bao nhiêu thứ từ cây?",
-     "sanSang": false
+     "sanSang": true
     }
    ],
    "huyHieu": "Thợ xưởng cây",
-   "loiMung": "Cháu đã trả lại màu cho cả vùng này. Ông cảm ơn cháu!"
+   "loiMung": "Rễ, thân, lá, quả đều chạy lại rồi. Xưởng của cây đông vui quá!"
   },
   {
    "id": 4,

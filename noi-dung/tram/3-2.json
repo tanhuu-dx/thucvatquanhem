@@ -1,0 +1,263 @@
+{
+ "vung": 3,
+ "lop": 3,
+ "id": "3-2",
+ "ten": "Nước leo lên cây bằng đường nào?",
+ "yeuCauCanDat": [
+  "TNXH3-TV-01"
+ ],
+ "toMo": {
+  "canh": "3-2",
+  "moTa": "Ông đứng cạnh một bông cúc trắng cắm trong cốc nước xanh",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Rễ ở dưới thấp, hoa ở trên cao. Nước lên đó kiểu gì nhỉ?",
+     "lon": "Rễ ở dưới đất, hoa ở tít trên cao. Không có máy bơm, nước lên bằng cách nào?"
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Mình nhuộm màu cho nước, thế là thấy đường đi ngay!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Cắm cúc trắng vào nước màu một ngày, hoa sẽ sao?",
+  "luaChon": [
+   "Hoa vẫn trắng tinh",
+   "Cánh hoa ngả theo màu nước",
+   "Hoa héo ngay lập tức"
+  ],
+  "nhinLai": [
+   "Cánh hoa có đổi màu đấy, vì nước leo lên tận nơi.",
+   "Đúng rồi! Nước mang màu leo theo thân lên tận cánh hoa.",
+   "Hoa vẫn tươi, vì nó đang uống nước. Uống cả màu nữa!"
+  ]
+ },
+ "khamPha": {
+  "module": "3-2-hoa-mau",
+  "thamSo": {
+   "moDau": "Chọn một màu pha vào cốc nước nhé!",
+   "mau": [
+    {
+     "ma": "#d8425a",
+     "ten": "đỏ"
+    },
+    {
+     "ma": "#3f6fd0",
+     "ten": "xanh dương"
+    },
+    {
+     "ma": "#8a4fc0",
+     "ten": "tím"
+    }
+   ],
+   "mot": [
+    {
+     "tu": 0,
+     "noi": "Hoa đang trắng. Kéo thanh cho giờ trôi nào!"
+    },
+    {
+     "tu": 2,
+     "noi": "Nhìn cuống xem, màu đang leo lên kìa!"
+    },
+    {
+     "tu": 10,
+     "noi": "Màu tới hoa rồi! Mép cánh hoa hơi đổi màu."
+    },
+    {
+     "tu": 17,
+     "noi": "Cánh hoa đậm dần, đậm dần…"
+    },
+    {
+     "tu": 24,
+     "noi": "Một ngày trôi qua. Cả bông hoa đổi màu rồi!"
+    }
+   ],
+   "nutCheDoi": "Chẻ đôi cuống xem sao",
+   "doi": {
+    "chon": "Chẻ đôi cuống, cắm hai cốc. Chọn màu cốc thứ hai!",
+    "hoi": "Đoán xem, bông hoa sẽ ra màu gì?",
+    "doan": [
+     {
+      "chu": "Trộn thành một màu mới",
+      "nhin": "Không trộn đâu! Mỗi ống đưa màu tới phần hoa của nó."
+     },
+     {
+      "chu": "Mỗi nửa một màu",
+      "dung": true,
+      "nhin": "Bạn đoán trúng rồi! Mỗi nửa cuống nuôi một nửa hoa."
+     },
+     {
+      "chu": "Chỉ một nửa có màu",
+      "nhin": "Cả hai nửa đều có màu, vì nửa cuống nào cũng có ống."
+     }
+    ],
+    "loi": [
+     {
+      "tu": 0,
+      "noi": "Kéo thanh giờ để xem bạn đoán đúng không."
+     },
+     {
+      "tu": 2,
+      "noi": "Hai dòng màu cùng leo lên kìa!"
+     },
+     {
+      "tu": 10,
+      "noi": "Ồ, hai bên cánh hoa đổi màu khác nhau…"
+     },
+     {
+      "tu": 24,
+      "noi": "Bông hoa hai màu!"
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Trong thân có những ống rất nhỏ.",
+   "Nước theo ống đi lên lá và hoa.",
+   "Lá thả hơi nước, kéo nước lên tiếp."
+  ],
+  "lon": [
+   "Trong thân có nhiều ống dẫn nhỏ như sợi tóc, chạy từ rễ lên lá và hoa.",
+   "Lá thoát hơi nước ra ngoài, kéo nước phía dưới lên theo.",
+   "Mỗi nhóm ống nuôi một phần của cây, nên hoa có thể ra hai màu."
+  ]
+ },
+ "choi": {
+  "loai": "sap-thu-tu",
+  "ten": "Chuyến đi của giọt nước",
+  "loiMo": "Xếp chặng đường của giọt nước từ dưới lên.",
+  "deBe": {
+   "buoc": [
+    {
+     "id": "n-dat",
+     "ten": "Trong đất",
+     "dung": "Giọt nước mưa nằm chờ trong đất.",
+     "quaMuon": "",
+     "quaSom": "Giọt nước bắt đầu từ đâu nhỉ?"
+    },
+    {
+     "id": "n-re",
+     "ten": "Vào rễ",
+     "dung": "Rễ hút giọt nước vào rồi!",
+     "quaMuon": "Phải qua cửa rễ thì mới lên được chứ.",
+     "quaSom": "Trước khi vào rễ, nước nằm ở đâu?"
+    },
+    {
+     "id": "n-than",
+     "ten": "Lên thân",
+     "dung": "Giọt nước leo ống lên cao!",
+     "quaMuon": "Muốn tới lá phải đi qua thân đã.",
+     "quaSom": "Phải vào rễ trước rồi mới lên thân."
+    },
+    {
+     "id": "n-la",
+     "ten": "Tới lá",
+     "dung": "Tới lá rồi! Lá xanh tươi hẳn.",
+     "quaMuon": "",
+     "quaSom": "Từ rễ, giọt nước đi đường nào lên lá?"
+    }
+   ]
+  },
+  "deLon": {
+   "buoc": [
+    {
+     "id": "n-dat",
+     "ten": "Trong đất",
+     "dung": "Nước và chất khoáng ở trong đất.",
+     "quaMuon": "",
+     "quaSom": "Chuyến đi bắt đầu ở đâu nhỉ?"
+    },
+    {
+     "id": "n-re",
+     "ten": "Vào rễ",
+     "dung": "Lông hút ở rễ đưa nước vào.",
+     "quaMuon": "Nước vào cây bằng cửa nào trước?",
+     "quaSom": "Nước phải có trong đất đã."
+    },
+    {
+     "id": "n-than",
+     "ten": "Lên thân",
+     "dung": "Các ống dẫn trong thân đưa nước lên.",
+     "quaMuon": "Ở giữa rễ và lá là gì nào?",
+     "quaSom": "Phải vào rễ trước rồi mới lên thân."
+    },
+    {
+     "id": "n-la",
+     "ten": "Tới lá",
+     "dung": "Gân lá chia nước đi khắp phiến lá.",
+     "quaMuon": "Nước phải tới lá rồi mới bay ra được.",
+     "quaSom": "Từ rễ lên lá phải qua thân."
+    },
+    {
+     "id": "n-hoi",
+     "ten": "Bay thành hơi",
+     "dung": "Hơi nước bay ra, kéo nước dưới lên theo!",
+     "quaMuon": "",
+     "quaSom": "Đây là chặng cuối của giọt nước cơ."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu cùng người lớn cắm hoa trắng vào nước màu nhé.",
+   "lon": "Cháu cùng người lớn cắm một cành cúc trắng vào nước pha màu thực phẩm. Cứ vài giờ vẽ lại một lần."
+  },
+  "anToan": "Dùng màu thực phẩm. Để người lớn cắt, chẻ cuống hoa. Không uống nước trong cốc cắm hoa."
+ },
+ "camOn": {
+  "be": "Cháu làm bông hoa uống nước màu. Ông cảm ơn cháu.",
+  "lon": "Cháu tìm ra đường đi của nước, còn tạo được bông hoa hai màu. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "hoa-cuc"
+  ],
+  "cayVuon": "hoa-cuc"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Cây cao mấy chục mét, nước vẫn lên được à?",
+   "dap": "Được. Các phần tử nước nắm tay nhau thành một dải. Lá kéo ở trên thì cả dải đi lên."
+  },
+  {
+   "hoi": "Nước lên lá rồi đi đâu?",
+   "dap": "Phần lớn bay ra ngoài thành hơi nước. Cây chỉ giữ lại một phần nhỏ."
+  },
+  {
+   "hoi": "Sao buổi trưa nắng cây hay rũ lá?",
+   "dap": "Lá mất nước nhanh hơn rễ kịp hút. Chiều mát, cây uống đủ thì lá tươi lại."
+  },
+  {
+   "hoi": "Đường ăn cây làm ra đi đường nào?",
+   "dap": "Đi theo loại ống khác, từ lá tới rễ, hoa, quả."
+  }
+ ],
+ "daoSau": [
+  "Ống dẫn nước trong cây gọi là mạch gỗ. Động lực chính kéo nước lên là sự thoát hơi nước qua lỗ khí ở lá: khi nước bay hơi, nó kéo cột nước trong mạch gỗ theo. Các phân tử nước dính vào nhau và bám vào thành ống, nên cột nước không bị đứt.",
+  "Tới khoảng 90% lượng nước rễ hút vào có thể thoát ra ngoài qua lá. Buổi tối, lỗ khí thường đóng lại và dòng nước chậm đi.",
+  "Trong thí nghiệm nước màu, hạt màu thực phẩm tan trong nước đi theo mạch gỗ rồi đọng lại ở cánh hoa. Thời gian thấy màu thay đổi nhiều: có khi vài giờ, có khi phải để qua đêm, tùy loại hoa, độ đậm của màu và không khí khô hay ẩm. Nên cắt vát cuống ngay trước khi cắm để không khí ít lọt vào ống.",
+  "Trò chơi cho màu tới hoa sau khoảng mười giờ để dễ theo dõi; đó không phải con số cố định. Đường ranh hai màu ngoài đời cũng không thẳng tắp như hình vẽ."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 30.5: Vận chuyển nước trong cây (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+  },
+  {
+   "ten": "Science World: Nước di chuyển trong cây thế nào? (tiếng Anh)",
+   "url": "https://www.scienceworld.ca/resource/water-move/"
+  },
+  {
+   "ten": "Wikipedia: Chrysanthemum (cúc) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Chrysanthemum"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

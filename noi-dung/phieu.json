@@ -59,5 +59,118 @@
    }
   ],
   "anToan": "Đi cùng người lớn. Chỉ nhìn, không nếm, không bẻ cành. Xong thì rửa tay."
+ },
+ {
+  "id": "cham-cay",
+  "ten": "Nhật ký chăm cây",
+  "lop": "Lớp 1, trạm Cây có biết khát không?",
+  "tram": "1-4",
+  "muc": [
+   {
+    "loai": "dong",
+    "chu": "Cây của em tên là:"
+   },
+   {
+    "loai": "bang",
+    "cot": [
+     "Ngày",
+     "Đất khô hay ẩm?",
+     "Em tưới mấy gáo?",
+     "Lá trông thế nào?"
+    ],
+    "hang": 7,
+    "dau": [
+     "Ngày 1",
+     "Ngày 2",
+     "Ngày 3",
+     "Ngày 4",
+     "Ngày 5",
+     "Ngày 6",
+     "Ngày 7"
+    ]
+   },
+   {
+    "loai": "khung",
+    "chu": "Em vẽ cây ngày đầu:",
+    "cao": 150
+   },
+   {
+    "loai": "khung",
+    "chu": "Em vẽ cây sau bảy ngày:",
+    "cao": 150
+   }
+  ],
+  "anToan": "Sờ đất trước khi tưới. Tưới xong thì rửa tay."
+ },
+ {
+  "id": "suu-tam-la",
+  "ten": "Bộ sưu tập lá rụng",
+  "lop": "Lớp 3, trạm Vì sao lá có đủ hình dạng?",
+  "tram": "3-3",
+  "muc": [
+   {
+    "loai": "khung",
+    "chu": "Dán hoặc vẽ năm chiếc lá rụng:",
+    "cao": 300
+   },
+   {
+    "loai": "bang",
+    "cot": [
+     "Lá",
+     "Mép trơn / răng cưa",
+     "Lá đơn / lá kép",
+     "Gân song song / tỏa nhánh"
+    ],
+    "hang": 5,
+    "dau": [
+     "Lá 1",
+     "Lá 2",
+     "Lá 3",
+     "Lá 4",
+     "Lá 5"
+    ]
+   },
+   {
+    "loai": "dong",
+    "chu": "Em chia lá theo:"
+   },
+   {
+    "loai": "dong",
+    "chu": "Nhóm 1 gồm:"
+   },
+   {
+    "loai": "dong",
+    "chu": "Nhóm 2 gồm:"
+   }
+  ],
+  "anToan": "Chỉ nhặt lá đã rụng. Lá có nhựa hoặc lông thì không chạm. Xong thì rửa tay."
+ },
+ {
+  "id": "nha-em",
+  "ten": "Cây trốn trong nhà em",
+  "lop": "Lớp 3, trạm Trong nhà em có bao nhiêu thứ từ cây?",
+  "tram": "3-5",
+  "muc": [
+   {
+    "loai": "bang",
+    "cot": [
+     "Đồ vật",
+     "Làm từ cây gì?",
+     "Từ bộ phận nào?",
+     "Chắc hay chưa chắc?"
+    ],
+    "hang": 8
+   },
+   {
+    "loai": "khung",
+    "chu": "Em vẽ món đồ em thích nhất:",
+    "cao": 190
+   },
+   {
+    "loai": "dong",
+    "chu": "Một việc em làm để dùng tiết kiệm:"
+   }
+  ],
+  "anToan": "Không trèo cao, không nghịch dao kéo, bếp và ổ điện."
  }
 ]

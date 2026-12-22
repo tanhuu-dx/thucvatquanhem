@@ -32,7 +32,7 @@
    "Không làm gì được nữa"
   ],
   "nhinLai": [
-   "Trồng nhiều mà thiếu nước triều hay bẩn quá, cây con vẫn chết.",
+   "Thiếu nước triều hay nước bẩn, cây con vẫn chết.",
    "Đúng rồi! Cây cần chỗ sống tốt thì mới mọc lại được.",
    "Vẫn cứu được! Sửa lại chỗ sống rồi trồng, rừng sẽ về."
   ]
@@ -66,35 +66,35 @@
      "ten": "Đào ao",
      "noi": "Đắp bờ, đào ao nuôi tôm. Nước triều bị chặn lại.",
      "canh": {
-      "cay": 2,
+      "cay": 3,
       "con": 1,
       "ao": true,
       "lo": 1,
-      "ta": "Hai ao tôm chiếm chỗ, chỉ còn hai cây"
+      "ta": "Hai ao tôm chiếm chỗ, chỉ còn ba cây"
      }
     },
     {
      "ten": "Xả rác",
      "noi": "Rác và nước bẩn đổ ra. Cá cũng bỏ đi rồi!",
      "canh": {
-      "cay": 1,
+      "cay": 2,
       "con": 0,
       "ao": true,
       "rac": true,
       "lo": 1,
-      "ta": "Nước đục, có rác, còn một cây"
+      "ta": "Nước đục, có rác, còn hai cây"
      }
     },
     {
      "ten": "Bây giờ",
-     "noi": "Không còn cây chắn sóng. Bờ lở, nhà nghiêng rồi!",
+     "noi": "Còn một cây, không chắn nổi sóng. Bờ lở, nhà nghiêng rồi!",
      "canh": {
-      "cay": 0,
+      "cay": 1,
       "con": 0,
       "ao": true,
       "rac": true,
       "lo": 2,
-      "ta": "Không còn cây, bờ sạt lở, ngôi nhà bị nghiêng"
+      "ta": "Chỉ còn một cây, bờ sạt lở, ngôi nhà bị nghiêng"
      }
     }
    ],
@@ -166,7 +166,7 @@
        "kq": "Khoan! Bờ ao trơn, dễ ngã lắm. Chọn cách khác nhé."
       },
       {
-       "chu": "Gọi người lớn cùng vớt bằng vợt",
+       "chu": "Đứng xa, gọi người lớn vớt bằng vợt",
        "kq": "Hay quá! Ao sạch mà bạn vẫn an toàn.",
        "tot": true
       },
@@ -220,11 +220,11 @@
    "canh": [
     {
      "anh": "ong-xa",
-     "ke": "Em thấy một ống xả nước đen ra phá. Em làm gì?",
+     "ke": "Bạn thấy một ống xả nước đen ra phá. Bạn làm gì?",
      "chon": [
       {
        "chu": "Tự lấy đất bịt ống lại",
-       "kq": "Nước bẩn có thể gây hại cho em. Đừng tới gần!"
+       "kq": "Nước bẩn có thể gây hại cho bạn. Đừng tới gần!"
       },
       {
        "chu": "Nhớ chỗ đó, báo thầy cô hoặc bố mẹ",
@@ -258,7 +258,7 @@
     },
     {
      "anh": "to-chim",
-     "ke": "Có tổ chim trên cành sắp cưa. Em nói sao?",
+     "ke": "Có tổ chim trên cành sắp cưa. Bạn nói sao?",
      "chon": [
       {
        "chu": "Mang tổ về nhà nuôi",
@@ -289,7 +289,7 @@
       },
       {
        "chu": "Gom lại, mang về bỏ đúng thùng",
-       "kq": "Bờ phá sạch như lúc em tới!",
+       "kq": "Bờ phá sạch như lúc bạn tới!",
        "tot": true
       }
      ]

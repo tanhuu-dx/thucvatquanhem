@@ -97,13 +97,14 @@ export async function manTram(id) {
       return [tao('h2', {}, t.choi.ten), san2, cho];
     },
 
-    () => [
+    async () => { const phieu = (await taiJson('noi-dung/phieu.json')).find(p => p.tram === id); return [
       tao('h2', {}, 'Ra ngoài đời'),
       loiThoai('ong', 'Ông', theoMuc(t.ngoaiDoi.viec)),
       tao('p', { class: 'the an-toan' }, tao('strong', {}, 'Nhớ nhé: '), t.ngoaiDoi.anToan),
       tao('p', { class: 'giua hang' },
         nut('Em làm rồi', () => { ghiSao(id, 'ngoaiDoi'); vui(); toi(6); }),
-        nut('Để lúc khác', () => toi(6), false))],
+        nut('Để lúc khác', () => toi(6), false),
+        phieu && tao('a', { class: 'nut', href: `#/phieu/${phieu.id}` }, 'In phiếu này'))]; },
 
     async () => {
       trao(id, t.qua);

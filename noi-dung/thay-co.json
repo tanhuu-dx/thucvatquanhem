@@ -1,0 +1,79 @@
+{
+ "moDau": "Trang này giúp thầy cô và phụ huynh dùng các trạm trong giờ học hoặc ở nhà. Mỗi trạm chơi chừng 10–15 phút, không cần tài khoản, không thu thập dữ liệu của trẻ.",
+ "canhBao": "Nội dung đang chờ giáo viên duyệt. Phần yêu cầu cần đạt là lời tóm lược của nhóm làm trang, chưa đối chiếu với văn bản chính thức. Thầy cô nên so lại với sách và kế hoạch dạy học của trường.",
+ "nhip": [
+  [
+   "Khởi động",
+   "5 phút",
+   "Chiếu phần Tò mò, cho cả lớp giơ tay đoán. Ghi số bạn chọn mỗi câu lên bảng, chưa chữa."
+  ],
+  [
+   "Khám phá",
+   "12 phút",
+   "Nhóm 2–4 em một máy, hoặc một em lên bảng điều khiển còn lớp ra ý kiến. Khuyến khích thử cả cách sai."
+  ],
+  [
+   "Nói ra",
+   "6 phút",
+   "Hỏi: Em thấy gì? Vì sao lại thế? So với điều em đoán lúc đầu thì sao?"
+  ],
+  [
+   "Chơi",
+   "7 phút",
+   "Chơi trò củng cố. Mức Lớp 1–2 và Lớp 3–5 đổi ở mục Cài đặt."
+  ],
+  [
+   "Ra ngoài đời",
+   "5 phút",
+   "Giao việc quan sát, phát phiếu in. Nhắc kỹ lời dặn an toàn."
+  ]
+ ],
+ "cauHoi": [
+  "Em nhìn thấy gì? (tách điều thấy khỏi điều đoán)",
+  "Nếu đổi một thứ thì chuyện gì xảy ra?",
+  "Làm sao em biết điều đó?",
+  "Có bạn nào nghĩ khác không?"
+ ],
+ "anToan": [
+  "Không cho trẻ nếm, ngửi sát hoặc chạm vào cây lạ, nấm lạ. Trò chơi không dạy cách nhận nấm độc bằng mắt.",
+  "Đi quan sát ngoài trời luôn có người lớn, tránh bờ ao, sông, phá.",
+  "Dao, kéo, việc bổ quả và chẻ cuống hoa để người lớn làm.",
+  "Trước giờ thực hành, hỏi xem có em nào dị ứng phấn hoa, nhựa cây hay côn trùng đốt."
+ ],
+ "mayChieu": [
+  "Dùng được trên điện thoại, máy tính bảng, máy tính và bảng tương tác. Mọi hoạt động kéo thả đều làm được bằng cách chạm chọn rồi chạm đích, hoặc bằng bàn phím.",
+  "Tiến độ lưu ngay trên máy đang dùng. Muốn chuyển máy, vào Cài đặt lấy mã tiến độ.",
+  "Nhiều em dùng chung một máy: vào Cài đặt chọn Chơi lại từ đầu trước mỗi lượt."
+ ],
+ "yeuCau": {
+  "TNXH1-TV-01": "Đặt câu hỏi về cây xung quanh",
+  "TNXH1-TV-02": "Gọi tên, tả hình dạng, màu sắc, kích thước",
+  "TNXH1-TV-03": "Chỉ và nói tên bộ phận bên ngoài",
+  "TNXH1-TV-04": "Phân biệt cây bóng mát, ăn quả, rau, hoa",
+  "TNXH1-TV-05": "Chăm sóc cây",
+  "TNXH1-TV-06": "Giữ an toàn khi tiếp xúc với cây",
+  "TNXH2-TV-01": "Nêu nơi sống, phân loại cây theo nơi sống",
+  "TNXH2-TV-02": "Tìm hiểu cây quanh trường, quanh nhà",
+  "TNXH2-TV-03": "Việc con người làm thay đổi nơi sống",
+  "TNXH2-TV-04": "Cách bảo vệ nơi sống",
+  "TNXH3-TV-01": "Tên, chức năng của rễ, thân, lá, hoa, quả",
+  "TNXH3-TV-02": "So sánh, phân loại (rễ cọc, rễ chùm…)",
+  "TNXH3-TV-03": "Con người dùng bộ phận của cây vào việc gì",
+  "KH4-TV-01": "Cây cần ánh sáng, không khí, nước, chất khoáng, nhiệt độ",
+  "KH4-TV-02": "Cây tự tổng hợp chất dinh dưỡng",
+  "KH4-TV-03": "Trao đổi khí, nước, chất khoáng",
+  "KH4-TV-04": "Chăm cây và giải thích vì sao",
+  "KH4-NAM-01": "Nấm và các bộ phận; nấm có ích",
+  "KH4-NAM-02": "Không ăn nấm lạ",
+  "KH4-NAM-03": "Nấm mốc, bảo quản thức ăn",
+  "KH4-ST-01": "Chuỗi thức ăn",
+  "KH5-SS-01": "Hoa là cơ quan sinh sản; nhị, nhụy",
+  "KH5-SS-02": "Hoa đơn tính, lưỡng tính",
+  "KH5-SS-03": "Thụ phấn, thụ tinh, tạo hạt và quả",
+  "KH5-SS-04": "Cây con từ hạt, thân, rễ, lá",
+  "KH5-SS-05": "Vòng đời của cây",
+  "KH5-DAT-01": "Thành phần và vai trò của đất",
+  "KH5-DAT-02": "Ô nhiễm, xói mòn đất",
+  "KH5-DAT-03": "Bảo vệ môi trường"
+ }
+}

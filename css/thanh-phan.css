@@ -280,3 +280,5 @@ textarea{width:100%;min-height:90px;font:inherit;border-radius:12px;border:2px s
 .truy-nguoc{display:flex;justify-content:center;align-items:center;gap:16px}.truy-nguoc:not(:empty){margin:10px 0}.truy-nguoc>img{height:150px;max-width:36%;object-fit:contain}.truy-nguoc .nut-gio{gap:8px;flex:0 1 330px}.truy-nguoc .nut-gio>.nut{justify-self:stretch}
 @media (max-width:640px){.o-dao{height:46vh}.bo-la .mon{width:78px;min-height:76px;font-size:.78rem;padding:4px}.bo-la .mon img{width:42px;height:42px}.truy-nguoc>img{height:120px}.o-gio .ten-noi{font-size:.72rem;padding:2px 5px}.ds-tim{gap:5px}.ds-tim li{padding:3px 9px;font-size:.85rem;min-width:36px}}
 @media (prefers-reduced-motion:reduce){.hat-bay,.chim-toi{animation-duration:.01s!important}}
+/* Góc thầy cô */
+.cuon-ngang{overflow-x:auto}.bang-tc{border-collapse:collapse;width:100%}.bang-tc th,.bang-tc td{border:1px solid #cdbf9f;padding:8px 10px;text-align:left;vertical-align:top}.bang-tc a,.the li a{display:inline-block;padding:6px 0;color:var(--la-dam);font-weight:600}

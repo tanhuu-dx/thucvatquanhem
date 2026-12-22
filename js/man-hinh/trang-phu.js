@@ -1,12 +1,29 @@
-// Góc thầy cô, tác giả, cài đặt. Bản khung cho Chặng 0.
+// Góc thầy cô, tác giả, cài đặt. 
 import { tao, taiJson } from './chung.js';
+import { taiBanDo } from './ban-do.js';
 import { lay, sua, xoaHet, xuatMa, nhapMa } from '../loi/luu-tru.js';
 
 const trang = (ten, ...con) => tao('div', {}, tao('h1', {}, ten), ...con);
 const veLai = () => dispatchEvent(new Event('ve-lai'));
 
-export const manGocThayCo = () => trang('Góc thầy cô',
-  tao('p', { class: 'the' }, 'Góc này đang được soạn. Các trạm bám môn Tự nhiên và Xã hội lớp 1–3, Khoa học lớp 4–5.'));
+export async function manGocThayCo() {
+  const [c, { vung }, phieu] = await Promise.all([taiJson('noi-dung/thay-co.json'), taiBanDo(), taiJson('noi-dung/phieu.json')]);
+  const ds = cau => tao('ul', {}, cau.map(x => tao('li', {}, x)));
+  const muc = (ten, ...con) => tao('section', { class: 'the' }, tao('h2', {}, ten), ...con);
+  const bang = await Promise.all(vung.map(async v => tao('details', { class: 'the ngan' }, tao('summary', {}, `Lớp ${v.lop}: ${v.ten}`),
+    tao('div', { class: 'cuon-ngang' }, tao('table', { class: 'bang-tc' }, tao('thead', {}, tao('tr', {}, ['Trạm', 'Yêu cầu cần đạt (tóm lược)', 'Phiếu'].map(x => tao('th', { scope: 'col' }, x)))),
+      tao('tbody', {}, await Promise.all(v.tram.map(async t => {
+        if (!t.sanSang) return tao('tr', {}, tao('td', {}, t.ten), tao('td', { colspan: '2', class: 'phu' }, 'Đang soạn'));
+        const d = await taiJson(`noi-dung/tram/${t.id}.json`), p = phieu.find(x => x.tram === t.id);
+        return tao('tr', {}, tao('td', {}, tao('a', { href: `#/tram/${t.id}` }, t.ten)), tao('td', {}, d.yeuCauCanDat.map(m => c.yeuCau[m]).join('. ')), tao('td', {}, p ? tao('a', { href: `#/phieu/${p.id}` }, 'In phiếu') : ''));
+      }))))))));
+  return trang('Góc thầy cô', tao('p', {}, c.moDau), tao('p', { class: 'the an-toan' }, tao('strong', {}, 'Lưu ý: '), c.canhBao),
+    muc('Gợi ý một tiết 35 phút', tao('ol', {}, c.nhip.map(([ten, gio, ke]) => tao('li', {}, tao('strong', {}, `${ten} (${gio}). `), ke)))),
+    muc('Câu hỏi mở dùng cho mọi trạm', ds(c.cauHoi)),
+    tao('h2', {}, 'Trạm nào ứng với bài nào'), ...bang,
+    muc('Phiếu in', tao('ul', {}, phieu.map(p => tao('li', {}, tao('a', { href: `#/phieu/${p.id}` }, p.ten), ` (${p.lop})`)))),
+    muc('An toàn', ds(c.anToan)), muc('Dùng trên lớp', ds(c.mayChieu)));
+}
 
 export async function manTacGia() {
   const tg = await taiJson('noi-dung/tac-gia.json');

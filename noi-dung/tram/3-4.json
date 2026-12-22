@@ -31,9 +31,9 @@
    "Hạt không đi đâu cả"
   ],
   "nhinLai": [
-   "Gió giúp nhiều hạt, nhưng còn nước, con vật và tự bung nữa.",
+   "Còn nhờ nước, nhờ con vật và tự bung nữa.",
    "Đúng rồi! Có hạt bay, hạt trôi, hạt đi nhờ, hạt tự bắn.",
-   "Bạn vừa thấy hạt bay, trôi, đi nhờ chim và tự bắn đấy!"
+   "Em vừa thấy hạt bay, trôi, đi nhờ và tự bắn đấy!"
   ]
  },
  "khamPha": {
@@ -69,7 +69,7 @@
      "cach": "gio",
      "moi": "Quả cầu tua trắng này là gì nhỉ?",
      "nut": "Tách ra xem",
-     "hat": "Mỗi sợi là một quả tí hon, có dù trên đầu!",
+     "hat": "Mỗi chiếc dù mang một quả tí hon!",
      "hoi": "Nhẹ tênh, lại có dù. Nó đi bằng gì?",
      "dung": "Vù! Những chiếc dù bay đi khắp nơi!",
      "sai": {
@@ -106,7 +106,7 @@
      "dung": "Chim ăn quả, rồi thả hạt ở nơi khác!",
      "sai": {
       "gio": "Quả rơi ngay dưới gốc. Nó không có cánh.",
-      "nuoc": "Quả chìm mất. Mà sim ở trên đồi cơ mà!",
+      "nuoc": "Sim ở trên đồi, lấy đâu nước mà trôi!",
       "bung": "Quả mềm nhũn, chẳng bung được đâu."
      }
     },
@@ -122,7 +122,7 @@
      "dung": "Tách! Hạt bắn ra bốn phía!",
      "sai": {
       "gio": "Hạt tròn, nặng, không cánh. Rơi luôn rồi!",
-      "nuoc": "Hạt chìm xuống đáy mất rồi.",
+      "nuoc": "Cây mọc trong vườn, đâu có sông mà trôi!",
       "vat": "Chim không để ý. Quả có ngọt đâu!"
      }
     },
@@ -137,7 +137,7 @@
      "hoi": "Hai cánh ấy dùng làm gì nhỉ?",
      "dung": "Xoay tít như chong chóng, bay khỏi gốc cây mẹ!",
      "sai": {
-      "nuoc": "Cây này mọc trong rừng, chờ nước thì lâu lắm.",
+      "nuoc": "Có cánh to thế kia, đâu phải để bơi!",
       "vat": "Cánh khô khốc, chim chê không ăn.",
       "bung": "Vỏ không tách ra. Nhưng cánh to để làm gì nhỉ?"
      }
@@ -311,7 +311,7 @@
   },
   {
    "hoi": "Ăn nhầm hạt, cây có mọc trong bụng không?",
-   "dap": "Không đâu! Trong bụng không có đất, ánh sáng và không khí cho cây mọc."
+   "dap": "Không đâu! Bụng thiếu không khí, lại có dịch tiêu hóa. Nhưng đừng nuốt hạt, dễ hóc. Lỡ nuốt hạt lạ thì báo người lớn ngay."
   },
   {
    "hoi": "Người có giúp hạt đi xa không?",
@@ -320,7 +320,7 @@
  ],
  "daoSau": [
   "Quả phát triển từ bầu nhụy của hoa sau khi thụ tinh, còn hạt phát triển từ noãn ở trong. Thứ ta hay gọi là \"hạt\" bồ công anh thật ra là một quả khô nhỏ mang chùm lông làm dù; gió có thể đưa nó đi tới vài trăm mét.",
-  "Hạt phát tán bằng nhiều con đường. Theo gió: hạt nhẹ, có lông hoặc cánh; tên họ Dầu trong tiếng Hy Lạp nghĩa là \"quả hai cánh\". Theo nước: vỏ xốp nổi, như dừa hoang có vỏ xơ rất dày. Nhờ con vật: quả ngọt cho chim, thú ăn rồi thải hạt ra; quả có móc bám vào lông. Tự bung: vỏ khô căng rồi nứt ra, như bóng nước, đậu.",
+  "Hạt phát tán bằng nhiều con đường. Theo gió: hạt nhẹ, có lông hoặc cánh; tên họ Dầu trong tiếng Hy Lạp nghĩa là \"quả hai cánh\". Theo nước: vỏ xốp nổi, như dừa hoang có vỏ xơ rất dày. Nhờ con vật: quả ngọt cho chim, thú ăn rồi thải hạt ra; quả có móc bám vào lông. Tự bung: vỏ quả bóng nước căng mọng rồi bật ra; vỏ đậu khô đi, xoắn lại rồi nứt.",
   "Một loài có thể đi bằng nhiều cách. Quả bàng vừa nổi trên nước vừa được dơi mang đi. Quả sim trong tự nhiên được chim và thú ăn; hạt đi theo phân tới nơi mới. Trò chơi chỉ chọn cách dễ thấy nhất của mỗi loài.",
   "Dừa về mặt thực vật học là quả hạch: lớp xơ là vỏ giữa, gáo cứng là vỏ trong, phần cùi và nước nằm trong hạt."
  ],
@@ -356,6 +356,10 @@
   {
    "ten": "Wikipedia: Rhodomyrtus tomentosa (sim) (tiếng Anh)",
    "url": "https://en.wikipedia.org/wiki/Rhodomyrtus_tomentosa"
+  },
+  {
+   "ten": "Wikipedia: Terminalia catappa (bàng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Terminalia_catappa"
   }
  ],
  "duyet": "chua-duyet"

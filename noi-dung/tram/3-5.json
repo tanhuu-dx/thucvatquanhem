@@ -48,7 +48,7 @@
       "ten": "Bàn gỗ",
       "x": 62,
       "y": 71,
-      "de": "Tìm chỗ em ngồi học và ăn cơm.",
+      "de": "Tìm chỗ bạn ngồi học và ăn cơm.",
       "hoi": "Bàn gỗ! Gỗ lấy từ phần nào của cây?",
       "cay": "xoai",
       "tenCay": "gỗ",
@@ -94,7 +94,7 @@
       "ten": "Quyển vở",
       "x": 68.5,
       "y": 48,
-      "de": "Tìm thứ em viết chữ lên.",
+      "de": "Tìm thứ bạn viết chữ lên.",
       "hoi": "Phần lớn giấy làm từ phần nào của cây?",
       "cay": "thong",
       "tenCay": "thông",
@@ -117,7 +117,7 @@
       "ten": "Áo vải bông",
       "x": 18,
       "y": 23,
-      "de": "Tìm thứ em mặc trên người.",
+      "de": "Tìm thứ bạn mặc trên người.",
       "hoi": "Vải áo dệt từ sợi bông. Sợi ấy mọc ở đâu?",
       "cay": "bong-vai",
       "tenCay": "bông vải",
@@ -163,7 +163,7 @@
       "ten": "Dép cao su",
       "x": 16,
       "y": 83,
-      "de": "Tìm thứ em đi dưới chân.",
+      "de": "Tìm thứ bạn đi dưới chân.",
       "hoi": "Cao su lấy từ đâu trên cây?",
       "cay": "cao-su",
       "tenCay": "cao su",
@@ -171,7 +171,7 @@
       "chon": [
        {
         "chu": "Nước trong quả",
-        "sai": "Quả cao su nổ lách tách, chẳng có mủ."
+        "sai": "Quả chín thì nổ tách. Người ta không lấy mủ ở đó."
        },
        {
         "chu": "Mủ trắng ở vỏ thân"
@@ -386,7 +386,7 @@
  "daoSau": [
   "Bông là lớp sợi mọc quanh hạt trong quả của cây bông vải, thành phần gần như hoàn toàn là xen-lu-lô. Cao su tự nhiên lấy từ mủ của cây cao su, có gốc ở lưu vực sông A-ma-dôn; ngày nay nhiều sản phẩm cao su pha thêm hoặc dùng hẳn cao su tổng hợp từ dầu mỏ.",
   "Đa số giấy làm từ bột gỗ. Gỗ được nghiền hoặc nấu với hóa chất để tách sợi, rồi trải mỏng, ép và sấy khô. Giấy có thể tái chế, nhưng sợi yếu dần nên thường trộn thêm bột mới.",
-  "Nón lá được làm từ nhiều loại lá khô, tùy vùng. Ở làng nón Huế, người thợ dùng lá non của cây bồ quy diệp hái trong rừng, phơi sương cho vàng, là phẳng rồi lợp lên khung mười sáu vành tre.",
+  "Nón lá được làm từ nhiều loại lá khô, tùy vùng. Ở làng nón Huế, người thợ dùng lá non của cây bồ quy diệp hái trong rừng, phơi sương cho vàng, là phẳng rồi lợp lên khung mười sáu nan tre.",
   "Gợi ý cho lớp học: chia nhóm, mỗi nhóm nhận một góc nhà hoặc góc lớp, liệt kê đồ vật rồi truy ngược về cây và bộ phận. Đồ khó xác định là cơ hội tốt để trẻ biết nói \"em chưa chắc\"."
  ],
  "nguon": [

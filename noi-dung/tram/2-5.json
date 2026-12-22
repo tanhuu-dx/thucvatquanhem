@@ -31,7 +31,7 @@
    "Nhiều, càng nhìn càng thấy"
   ],
   "nhinLai": [
-   "Nhìn kỹ thì có nhiều hơn: lá đỏ, quả, chim, rễ, bóng mát.",
+   "Nhìn kỹ thấy nhiều hơn: lá đỏ, quả, chim, rễ.",
    "Mình vừa tìm được năm thứ. Nhìn tiếp còn thấy nữa đấy!",
    "Đúng thế! Mỗi lần nhìn lại thấy thêm một điều mới."
   ]
@@ -76,7 +76,7 @@
       "ten": "Tầng tán lá",
       "x": 52,
       "y": 54,
-      "de": "Tìm nơi cho em bóng mát.",
+      "de": "Tìm nơi cho bạn bóng mát.",
       "dung": "Cành bàng xòe từng tầng như chiếc ô!"
      }
     ],
@@ -143,7 +143,7 @@
       "chon": [
        {
         "chu": "Thấp hơn em",
-        "sai": "Cây che cả mái trường kìa. Nhìn lại nhé!"
+        "sai": "Cây cao gần tới mái trường kìa. Nhìn lại nhé!"
        },
        {
         "chu": "Cao hơn em rất nhiều"
@@ -191,8 +191,8 @@
   ],
   "lon": [
    "Muốn biết một cây, hãy hỏi: tên gì, sống ở đâu, trông thế nào, ai ghé thăm?",
-   "Ghi và vẽ lại giúp em so sánh các cây với nhau.",
-   "Quay lại xem cùng một cây vào mùa khác, em sẽ thấy nó đổi thay."
+   "Ghi và vẽ lại giúp cháu so sánh các cây với nhau.",
+   "Quay lại xem cùng một cây vào mùa khác, cháu sẽ thấy nó đổi thay."
   ]
  },
  "choi": {
@@ -205,8 +205,8 @@
      "id": "p-hoi",
      "ten": "Rủ người lớn",
      "dung": "Có người lớn đi cùng, vui và an toàn!",
-     "quaMuon": "",
-     "quaSom": "Bước này làm trước khi ra khỏi nhà cơ."
+     "quaMuon": "Bước này làm trước khi ra khỏi nhà cơ.",
+     "quaSom": ""
     },
     {
      "id": "p-nhin",
@@ -237,7 +237,7 @@
      "id": "p-hoi",
      "ten": "Rủ người lớn",
      "dung": "An toàn trước đã. Chuẩn!",
-     "quaMuon": "",
+     "quaMuon": "Việc này phải làm trước khi đi cơ.",
      "quaSom": ""
     },
     {

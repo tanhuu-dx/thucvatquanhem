@@ -138,7 +138,7 @@
       ],
       "ruong": [
        "ngap",
-       "Nước nông quá, cuống dài của tớ ngả nghiêng."
+       "Nước ở đây nông quá, tớ thích sâu hơn."
       ],
       "cat": [
        "kho",
@@ -162,8 +162,8 @@
      "dung": "Nắng, cát và gió biển. Nhà tớ đây rồi!",
      "sai": {
       "doi": [
-       "ngap",
-       "Cây cao che hết nắng, tớ thấy tối quá!"
+       "kho",
+       "Xa biển quá! Tớ quen bò trên bãi cát cơ."
       ],
       "ruong": [
        "ngap",
@@ -237,7 +237,7 @@
       ],
       "pha": [
        "kho",
-       "Triều rút là tớ phơi nắng, khô mất!"
+       "Mép bờ cạn quá! Tớ thích chỗ ngập nước cơ."
       ]
      },
      "caRe": true
@@ -364,7 +364,7 @@
       "ngot"
      ],
      "dung": "Bèo tây trôi trên sông, ao nước ngọt.",
-     "goiY": "Em hay thấy bạn này trôi trên sông, trên ao."
+     "goiY": "Bạn hay thấy cây này trôi trên sông, trên ao."
     },
     {
      "id": "duoc",
@@ -416,7 +416,7 @@
  },
  "ngoaiDoi": {
   "viec": {
-   "be": "Cháu cùng người lớn tìm một cây ở cạn, một cây ở nước.",
+   "be": "Cháu cùng người lớn tìm một cây cạn, một cây nước.",
    "lon": "Cháu chọn một cây gần nhà rồi ghi lại: chỗ ấy nắng hay râm, đất khô hay ướt?"
   },
   "anToan": "Ra gần ao, sông, phá phải có người lớn đi cùng. Đứng trên bờ mà nhìn."
@@ -444,7 +444,7 @@
   },
   {
    "hoi": "Sao cây đước không sợ mặn?",
-   "dap": "Rễ đước giữ lại phần lớn muối, chỉ cho nước đi vào. Muối còn sót dồn vào lá già rồi rụng đi."
+   "dap": "Rễ đước giữ lại phần lớn muối, chỉ cho nước đi vào."
   },
   {
    "hoi": "Trồng cây khác nơi sống được không?",
@@ -455,7 +455,7 @@
   "Nơi sống của một loài là nơi có đủ điều kiện để nó lớn và sinh con cháu: nước, ánh sáng, chất khoáng, nhiệt độ, độ mặn. Lúa nước được cấy trong ruộng có bờ giữ nước nông vài xăng-ti-mét, dù cũng có giống lúa trồng trên đất cạn. Vì thế \"nhà của lúa\" trong trò chơi là nhà của lúa nước.",
   "Đất ngập nước rất nghèo khí ô-xy, vì vi sinh vật dùng hết nhanh hơn lượng khí ngấm vào. Rễ cây cạn bị úng nên ngạt. Cây ở nước thường có mô xốp chứa khí để đưa không khí xuống dưới.",
   "Muối là thử thách khác. Cây rừng ngập mặn như đước chặn phần lớn muối ngay ở rễ. Rau muống biển chịu được gió cát và bụi nước mặn. Cỏ biển là nhóm thực vật có hoa sống chìm trong nước biển, cần nước nông và trong để nhận đủ ánh sáng.",
-  "Ở phá Tam Giang, nước ngọt từ sông gặp nước mặn từ biển nên độ mặn thay đổi theo mùa và theo nơi. Trò chơi vẽ gọn lại thành sáu nơi cho dễ nhìn."
+  "Ở phá Tam Giang, nước ngọt từ sông gặp nước mặn từ biển nên độ mặn thay đổi theo mùa và theo nơi. Trò chơi vẽ gọn lại thành sáu nơi cho dễ nhìn; ngoài đời, cỏ biển cũng mọc trong đầm phá, ở chỗ nước nông và trong."
  ],
  "nguon": [
   {

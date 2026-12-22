@@ -8,7 +8,7 @@
  ],
  "toMo": {
   "canh": "3-3",
-  "moTa": "Đốm bay cạnh năm chiếc lá có hình dạng khác nhau",
+  "moTa": "Đốm bay cạnh những chiếc lá có hình dạng khác nhau",
   "loi": [
    {
     "ai": "dom",
@@ -31,7 +31,7 @@
    "Không chia được"
   ],
   "nhinLai": [
-   "Bạn vừa thử hơn một cách rồi đấy. Cách nào cũng có lý!",
+   "Em vừa thử hơn một cách rồi đấy. Cách nào cũng có lý!",
    "Đúng rồi! Nhìn mép, nhìn dáng hay nhìn gân đều chia được.",
    "Chia được chứ! Chỉ cần chọn một điểm để so."
   ]
@@ -102,7 +102,7 @@
       }
      ],
      "dung": {
-      "tron": "Mép trơn nhẵn. Đúng rồi!",
+      "tron": "Mép liền, không thấy răng cưa. Đúng rồi!",
       "rang": "Mép lởm chởm như lưỡi cưa!"
      }
     },
@@ -260,7 +260,7 @@
    "be": "Cháu nhặt năm chiếc lá rụng rồi xếp thành hai nhóm.",
    "lon": "Cháu nhặt năm chiếc lá rụng, chia theo hai cách khác nhau rồi đố người nhà đoán cách chia."
   },
-  "anToan": "Chỉ nhặt lá đã rụng, có người lớn đi cùng. Tránh lá lạ có nhựa hoặc lông. Xong nhớ rửa tay."
+  "anToan": "Chỉ nhặt lá đã rụng, có người lớn đi cùng. Tránh lá lạ có nhựa hoặc lông. Đừng vuốt mép lá tre, lá ngô, dễ đứt tay. Xong nhớ rửa tay."
  },
  "camOn": {
   "be": "Cháu xếp lá theo nhiều cách, hay quá! Ông cảm ơn cháu.",

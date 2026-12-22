@@ -92,7 +92,7 @@
      },
      {
       "chu": "Chỉ một nửa có màu",
-      "nhin": "Cả hai nửa đều có màu, vì nửa cuống nào cũng có ống."
+      "nhin": "Hai nửa đều có màu, vì nửa nào cũng có ống."
      }
     ],
     "loi": [
@@ -138,8 +138,8 @@
      "id": "n-dat",
      "ten": "Trong đất",
      "dung": "Giọt nước mưa nằm chờ trong đất.",
-     "quaMuon": "",
-     "quaSom": "Giọt nước bắt đầu từ đâu nhỉ?"
+     "quaMuon": "Giọt nước bắt đầu từ đâu nhỉ?",
+     "quaSom": ""
     },
     {
      "id": "n-re",
@@ -170,8 +170,8 @@
      "id": "n-dat",
      "ten": "Trong đất",
      "dung": "Nước và chất khoáng ở trong đất.",
-     "quaMuon": "",
-     "quaSom": "Chuyến đi bắt đầu ở đâu nhỉ?"
+     "quaMuon": "Chuyến đi bắt đầu ở đâu nhỉ?",
+     "quaSom": ""
     },
     {
      "id": "n-re",
@@ -224,7 +224,7 @@
  "viSaoNua": [
   {
    "hoi": "Cây cao mấy chục mét, nước vẫn lên được à?",
-   "dap": "Được. Các phần tử nước nắm tay nhau thành một dải. Lá kéo ở trên thì cả dải đi lên."
+   "dap": "Được. Các hạt nước tí hon nắm tay nhau thành một dải. Lá kéo ở trên thì cả dải đi lên."
   },
   {
    "hoi": "Nước lên lá rồi đi đâu?",
@@ -235,8 +235,8 @@
    "dap": "Lá mất nước nhanh hơn rễ kịp hút. Chiều mát, cây uống đủ thì lá tươi lại."
   },
   {
-   "hoi": "Đường ăn cây làm ra đi đường nào?",
-   "dap": "Đi theo loại ống khác, từ lá tới rễ, hoa, quả."
+   "hoi": "Chất đường cây làm ra được chở đi đâu?",
+   "dap": "Từ lá tới rễ, hoa và quả, theo một loại ống khác."
   }
  ],
  "daoSau": [

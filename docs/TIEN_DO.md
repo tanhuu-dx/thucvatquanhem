@@ -56,3 +56,6 @@
 
 ## Chặng 6, vòng mài giũa 8
 - 0 nặng, 2 vừa, đã sửa: 1.5 không còn khen "hỏi trước khi chạm" sau khi bé vừa chạm; xoay ngang điện thoại thì 4.1, 2.3, 7.4 tự về đầu cảnh để thấy kết quả. Sửa thêm: 1.4 ghi đúng ngày khát, ngày úng; 2.4 còn rác thì chưa có cá cua.
+
+## Chặng 6, vòng mài giũa 9
+- Nội dung: 0 nặng, 0 vừa. Chơi thử: 1 vừa, đã sửa: xoay ngang điện thoại ở 2.4 (và 5.3, 6.3, 7.2, 7.3 cùng kiểu) nay tự đưa cảnh kết quả vào tầm mắt. Sửa thêm: lời sờ đất ở 1.4 tính theo trời nắng hay râm.

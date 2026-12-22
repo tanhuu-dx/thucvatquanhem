@@ -36,7 +36,7 @@ export default function chamChau(khung, { thamSo: c, xong }) {
     lich.replaceChildren(...Array.from({ length: 7 }, (_, i) => tao('li', { class: ky[i] ? `co ${ky[i].tt}` : i === ngay ? 'nay-ngay' : '', 'aria-label': ky[i] ? `Ngày ${i + 1}: ${ky[i].gao} gáo, ${c.ta[ky[i].tt]}` : `Ngày ${i + 1}` },
       tao('strong', {}, `${i + 1}`), tao('span', {}, ky[i] ? c.nhan[ky[i].tt] : ''))));
   }
-  const datThe = () => am < 25 ? 'kho' : am > 80 ? 'sung' : 'am';
+  const datThe = () => am - (c.troi[ngay].nang ? 30 : 18) < 12 ? 'kho' : am > 80 ? 'sung' : 'am';
   function moNgay() {
     daSo = false; ve();
     nut.replaceChildren(
@@ -55,15 +55,16 @@ export default function chamChau(khung, { thamSo: c, xong }) {
     if (!khoNay && !ungNay) cao++;
     ky[ngay] = { gao, tt: tt !== 'khoe' ? tt : khoNay ? 'heo' : ungNay ? 'ung' : 'khoe' };
     gao && tt === 'khoe' ? keng(640, 0.2) : tt === 'khoe' ? keng(560, 0.1) : ngo();
-    mam.noi(khoNay ? c.phanUng.kho : ungNay ? c.phanUng.ung : tt !== 'khoe' ? c.phanUng.hoi : daSo ? c.phanUng.khoeSo : c.phanUng.khoe);
+    mam.noi(khoNay ? c.phanUng.kho : ungNay ? (gao ? c.phanUng.ung : c.phanUng.conNuoc) : tt !== 'khoe' ? c.phanUng.hoi : daSo ? c.phanUng.khoeSo : c.phanUng.khoe);
     ngay++;
     if (ngay < 7) { moNgay(); nut.querySelector('button').focus({ preventScroll: true }); return; }
     ve();
     const xau = ky.filter(k => k.tt !== 'khoe'), co = tt => xau.some(k => k.tt === tt);
     mam.noi(xau.length === 0 ? c.ket.tot : co('heo') && co('ung') ? c.ket.caHai : co('ung') ? c.ket.ung : c.ket.heo);
-    nut.replaceChildren(tao('p', { class: 'giua' }, c.moiThuLai), tao('button', { class: 'nut to', type: 'button', onclick: batDau }, 'Chăm lại cách khác'));
+    const qua = tinhTrang() === 'khoe' || ++lan >= 3;
+    nut.replaceChildren(qua ? tao('p', { class: 'giua' }, c.moiThuLai) : '', tao('button', { class: 'nut to', type: 'button', onclick: () => { batDau(); mam.noi(c.moDau); } }, 'Chăm lại cách khác'));
     // Cây phải khỏe lại ở ngày cuối mới coi là chăm được; thử ba lần thì cho qua để bé khỏi nản
-    if (tinhTrang() === 'khoe' || ++lan >= 3) xong(); else mam.noi(c.ket.conMet);
+    if (qua) xong(); else mam.noi(c.ket.conMet);
   }
   function batDau() { ngay = 0; am = 45; heo = 0; ung = 0; cao = 0; ky = []; moNgay(); }
   batDau();

@@ -1,5 +1,5 @@
 // Trạm 7.3: bốn mùa chăm mảnh đất ốm. Mỗi việc làm đổi sức khỏe của đất; chưa khỏe thì làm lại từ đầu.
-import { tao, bongThoai } from '../man-hinh/chung.js';
+import { tao, bongThoai, veCanh } from '../man-hinh/chung.js';
 import { keng, ngo, vui } from '../loi/am-thanh.js';
 
 function dat(k) {
@@ -18,7 +18,7 @@ export default function cuuDat(khung, { thamSo: c, xong }) {
   function mua(i) {
     const m = c.mua[i]; if (i) mam.noi(m.ke);
     nut.replaceChildren(...m.chon.map(x => tao('button', { class: 'nut to', type: 'button', onclick: () => {
-      k = Math.max(5, Math.min(100, k + x.d)); ve(); mam.noi(x.kq); x.d > 0 ? keng(700, 0.2) : ngo();
+      k = Math.max(5, Math.min(100, k + x.d)); ve(); veCanh(khung); mam.noi(x.kq); x.d > 0 ? keng(700, 0.2) : ngo();
       chinh(i + 1 < c.mua.length ? 'Sang mùa sau' : 'Xem đất ra sao', () => i + 1 < c.mua.length ? mua(i + 1) : ket());
     } }, x.chu)));
   }

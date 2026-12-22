@@ -1,5 +1,5 @@
 // Trạm 7.2: cùng một cơn mưa trên đồi trọc và đồi có cây; rồi tìm cách giữ đất cho đồi trọc.
-import { tao, bongThoai } from '../man-hinh/chung.js';
+import { tao, bongThoai, veCanh } from '../man-hinh/chung.js';
 import { keng, ngo, vui } from '../loi/am-thanh.js';
 
 const cay = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0V-26" stroke="#7a5a3a" stroke-width="6"/><ellipse cy="-40" rx="20" ry="24" fill="#4f9a48"/><path d="M0 0q-10 12 -16 22M0 0v26M0 0q10 12 16 22" fill="none" stroke="#c99a63" stroke-width="3"/></g>`;
@@ -18,14 +18,14 @@ export default function muaDoi(khung, { thamSo: c, xong }) {
   const bay = (mua, a, b) => san.replaceChildren(o('Đồi trọc', doi('troc', mua, a)), o('Đồi có cây', doi('cay', mua, b)));
   bay(false, 0, 0);
   nut.append(...c.doan.map((x, i) => tao('button', { class: 'nut to', type: 'button', onclick: () => {
-    bay(true, 0.95, 0.08); mam.noi(`${i === c.dung ? c.trung : c.lech} ${c.ketMua}`); keng(360, 0.4);
+    veCanh(khung); bay(true, 0.95, 0.08); mam.noi(`${i === c.dung ? c.trung : c.lech} ${c.ketMua}`); keng(360, 0.4);
     nut.replaceChildren(tao('button', { class: 'nut chinh to', type: 'button', onclick: cuu }, c.nutCuu)); nut.firstChild.focus({ preventScroll: true });
   } }, x)));
   function cuu() {
     const da = new Set(); mam.noi(c.cuu); san.className = 'hai-doi mot'; san.replaceChildren(o('Đồi trọc của ông', doi('troc', false, 0.3)));
     const so = tao('ul', { class: 'ds-tim', 'aria-label': 'Đất bị cuốn trôi' }, c.cach.map(x => tao('li', { 'data-c': x.id }, `${x.ten}: ?`)));
     nut.replaceChildren(...c.cach.map(x => tao('button', { class: 'nut to', type: 'button', onclick: e => {
-      san.replaceChildren(o(x.ten, doi(x.id, true, x.mat))); mam.noi(x.kq); x.mat > 0.5 ? ngo() : keng(700, 0.2);
+      veCanh(khung); san.replaceChildren(o(x.ten, doi(x.id, true, x.mat))); mam.noi(x.kq); x.mat > 0.5 ? ngo() : keng(700, 0.2);
       const li = so.querySelector(`[data-c=${x.id}]`); li.textContent = `${x.ten}: ${x.muc}`; li.classList.add('co'); e.currentTarget.classList.add('da-thu'); da.add(x.id);
       if (da.size === c.cach.length) { vui(); nut.replaceChildren(); mam.noi(`${x.kq} ${c.het}`); xong(); }
     } }, x.ten))); nut.after(so);

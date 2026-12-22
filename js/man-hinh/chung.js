@@ -28,6 +28,9 @@ export function bongThoai(anh, ten, cau) {
   return { el, noi(c) { p.textContent = c; el.classList.remove('nay'); void el.offsetWidth; el.classList.add('nay'); } };
 }
 
+// Điện thoại xoay ngang: vừa bấm một nút làm cảnh đổi thì đưa cảnh trở lại tầm mắt
+export const veCanh = khung => { if (innerHeight < 480 && khung.getBoundingClientRect().top < 0) khung.scrollIntoView({ block: 'start' }); };
+
 export const loiThoai = (anh, ten, cau) => tao('div', { class: 'loi-thoai' },
   tao('img', { src: `tranh/${anh}.svg`, alt: ten }),
   tao('div', { class: 'the' }, tao('p', {}, tao('strong', {}, `${ten}: `), cau), nutLoa(cau)));

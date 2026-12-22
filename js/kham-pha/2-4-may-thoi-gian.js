@@ -1,5 +1,5 @@
 // Trạm 2.4: kéo thanh thời gian xem một bờ phá đổi thay, rồi chọn ba việc để cứu và xem mười năm sau.
-import { tao, bongThoai } from '../man-hinh/chung.js';
+import { tao, bongThoai, veCanh } from '../man-hinh/chung.js';
 import { keng, ngo, vui } from '../loi/am-thanh.js';
 import { taiTranh } from '../man-hinh/chung.js';
 
@@ -35,7 +35,7 @@ export default async function mayThoiGian(khung, { thamSo: c, xong }) {
     if (+keo.value === c.doi.length - 1 && !den) { den = true; nut.append(tao('button', { class: 'nut chinh to ca-hang', type: 'button', onclick: cuu }, c.nutCuu)); }
   }
   function cuu() {
-    const chon = new Set(); mam.noi(c.cuu.moDau); ve(c.doi.at(-1).canh);
+    const chon = new Set(); veCanh(khung); mam.noi(c.cuu.moDau); ve(c.doi.at(-1).canh);
     const chay = tao('button', { class: 'nut chinh to ca-hang', type: 'button', disabled: true, onclick: sau }, 'Tới mười năm sau');
     const o = c.cuu.viec.map(v => tao('button', { class: 'nut viec-cuu', type: 'button', 'aria-pressed': 'false', onclick: e => {
       if (chon.has(v.id)) chon.delete(v.id); else if (chon.size === 3) { mam.noi('Chọn ba việc thôi. Bỏ bớt một việc nhé!'); return; } else chon.add(v.id);
@@ -46,8 +46,8 @@ export default async function mayThoiGian(khung, { thamSo: c, xong }) {
       const co = id => chon.has(id), nuoc = co('trieu'), trong = co('trong'), sach = co('sach');
       const cay = trong ? (nuoc && sach ? 8 : nuoc ? 6 : sach ? 3 : 2) : nuoc ? (sach ? 4 : 3) : 0;
       const kq = nuoc && trong && sach ? 'du' : trong && !nuoc ? 'thieuNuoc' : nuoc && !trong ? 'thieuTrong' : nuoc && trong ? 'conRac' : 'chuaCay';
-      const con = kq === 'du' ? 3 : sach && cay > 2 ? 1 : 0;
-      ve({ cay, con, ao: !nuoc, rac: !sach, be: co('be'), lo: cay > 5 ? 0 : cay > 2 || co('be') ? 1 : 2, kho: kq === 'thieuNuoc', ta: c.cuu.kq[kq] });
+      const con = kq === 'du' ? 3 : sach && nuoc && cay > 2 ? 1 : 0;
+      ve({ cay, con, ao: !nuoc, rac: !sach, be: co('be'), lo: cay > 5 ? 0 : cay > 2 || co('be') ? 1 : 2, kho: kq === 'thieuNuoc', ta: c.cuu.kq[kq] }); veCanh(khung);
       const them = c.cuu.viec.filter(v => co(v.id) && v.vi).map(v => v.vi)[0];
       mam.noi(`${c.cuu.kq[kq]} ${kq !== 'du' && them ? them : ''}`.trim());
       if (kq === 'du') { vui(); nut.replaceChildren(); xong(); } else { ngo(); chay.textContent = 'Đổi việc rồi thử lại'; }

@@ -1,5 +1,5 @@
 // Trạm 5.3: lọ men gắn bóng bay. Đổi nhiệt độ và đường, chờ một giờ, xem bóng phồng bao nhiêu.
-import { tao, bongThoai } from '../man-hinh/chung.js';
+import { tao, bongThoai, veCanh } from '../man-hinh/chung.js';
 import { keng, ngo, vui } from '../loi/am-thanh.js';
 
 const MAU = { lanh: '#6fb4dc', am: '#e8b04a', nong: '#e0533f' };
@@ -25,6 +25,7 @@ export default function loMen(khung, { thamSo: c, xong }) {
   const ve = (...o) => { san.innerHTML = o.map(lo).join(''); };
   function dat() { keng(480, 0.08); ve({ bong: 0, nhiet, duong, bot: 0 }); }
   function cho() {
+    veCanh(khung);
     const kq = nhiet !== 'am' ? nhiet : duong ? 'am' : 'doi';
     ve({ bong: { am: 1, doi: 0.18 }[kq] ?? 0, nhiet, duong, bot: { am: 12, doi: 2 }[kq] ?? 0 }); san.classList.remove('phong'); void san.offsetWidth; san.classList.add('phong');
     kq === 'am' ? vui() : ngo(); mam.noi(duong || kq === 'doi' ? c.kq[kq] : c.canDuong);
@@ -32,6 +33,7 @@ export default function loMen(khung, { thamSo: c, xong }) {
     if (da.size === 3) nut.replaceChildren(tao('p', { class: 'giua' }, tao('button', { class: 'nut chinh to', type: 'button', onclick: danhThuc }, c.nutThuc)));
   }
   function danhThuc() {
+    veCanh(khung);
     ve({ bong: 0.95, nhiet: 'am', duong: true, bot: 11 }, { bong: 0, nhiet: 'am', duong: true, bot: 0 }); san.classList.remove('phong'); void san.offsetWidth; san.classList.add('phong', 'hai-lo');
     [...san.children].forEach((s, i) => { const d = tao('div', { class: 'o-lo' }); s.replaceWith(d); d.append(s, tao('strong', {}, ['Lọ lạnh lúc nãy', 'Lọ nóng lúc nãy'][i])); });
     vui(); mam.noi(c.thuc); nut.replaceChildren(); xong();

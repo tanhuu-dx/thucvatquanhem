@@ -1,0 +1,251 @@
+{
+ "vung": 4,
+ "lop": 4,
+ "id": "4-2",
+ "ten": "Cây ăn gì?",
+ "yeuCauCanDat": [
+  "KH4-TV-02"
+ ],
+ "toMo": {
+  "canh": "4-2",
+  "moTa": "Mầm đứng cạnh một chiếc lá khổng lồ có nồi đang bốc hơi",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Cây không có miệng, thế mà vẫn lớn. Lạ ghê!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Trong lá có một nhà bếp. Cháu vào nấu thử nhé!",
+     "lon": "Trong mỗi chiếc lá có một nhà bếp tí hon. Cháu thử vận hành xem bếp cần những gì!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Cây lấy đồ ăn ở đâu ra?",
+  "luaChon": [
+   "Rễ hút đồ ăn từ đất",
+   "Lá tự làm ra đồ ăn",
+   "Người bón cho cây ăn"
+  ],
+  "nhinLai": [
+   "Rễ hút nước và chất khoáng thôi. Đường là do lá tự làm.",
+   "Đúng rồi! Lá dùng nắng, nước và các-bô-níc để làm ra đường.",
+   "Phân bón chỉ thêm chất khoáng. Đường thì lá tự làm lấy."
+  ]
+ },
+ "khamPha": {
+  "module": "4-2-nha-bep",
+  "thamSo": {
+   "nguyenLieu": [
+    {
+     "id": "nang",
+     "ten": "Ánh sáng",
+     "ngan": "nắng",
+     "anh": "y-nang"
+    },
+    {
+     "id": "nuoc",
+     "ten": "Nước",
+     "ngan": "nước",
+     "anh": "y-nuoc"
+    },
+    {
+     "id": "khi",
+     "ten": "Các-bô-níc",
+     "ngan": "các-bô-níc",
+     "anh": "y-khi"
+    }
+   ],
+   "don": [
+    {
+     "ten": "Đơn 1: làm một phần đường",
+     "can": 1,
+     "moi": "Kéo ba thanh dưới lá xem bếp cần gì nhé!",
+     "xong": "Ra lò rồi! Có đường, lại có bọt ô-xy bay lên.",
+     "nut": "Nhận đơn tiếp theo"
+    },
+    {
+     "ten": "Đơn 2: ba phần đường để nở hoa",
+     "can": 3,
+     "moi": "Cây sắp nở hoa, cần ba phần đường!",
+     "xong": "Đủ ba phần! Thứ nào ít nhất là thứ giữ chân cả bếp.",
+     "nut": "Trời tối rồi…"
+    },
+    {
+     "ten": "Đơn 3: nấu lúc trời tối",
+     "dem": true,
+     "can": 1,
+     "moi": "Trời tối, hết nắng. Thử nấu xem được không?",
+     "thu": "Có nguyên liệu mà bếp vẫn im. Thiếu nắng rồi!",
+     "nut": "Thế đêm cây lấy gì mà ăn?",
+     "dap": "Ban ngày lá làm dư đường để dành. Đêm cây lấy ra dùng!"
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Lá tự làm ra đường.",
+   "Lá cần nắng, nước và các-bô-níc.",
+   "Làm đường xong, lá thả ra ô-xy."
+  ],
+  "lon": [
+   "Lá dùng ánh sáng để biến nước và các-bô-níc thành đường. Việc đó gọi là quang hợp.",
+   "Quang hợp còn thả ra ô-xy cho mọi loài cùng thở.",
+   "Thiếu một nguyên liệu thì cả bếp chậm lại. Trời tối thì bếp nghỉ."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Ai làm việc gì trong bếp?",
+  "loiMo": "Nối mỗi bạn với việc của mình.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/n-re.svg",
+      "ten": "Rễ"
+     },
+     "b": "Hút nước cho bếp",
+     "dung": "Rễ gửi nước lên tận lá!",
+     "goiY": "Bạn này ở dưới đất."
+    },
+    {
+     "a": {
+      "anh": "mon/k-lokhi.svg",
+      "ten": "Lỗ khí"
+     },
+     "b": "Mở cửa cho khí vào",
+     "dung": "Những cửa bé xíu trên mặt lá!",
+     "goiY": "Trông như hai cánh cửa hé mở."
+    },
+    {
+     "a": {
+      "anh": "mon/k-luc.svg",
+      "ten": "Chất diệp lục"
+     },
+     "b": "Hứng ánh nắng",
+     "dung": "Nhờ bạn này mà lá màu xanh!",
+     "goiY": "Những hạt xanh nằm trong lá."
+    },
+    {
+     "a": {
+      "anh": "mon/k-duong.svg",
+      "ten": "Đường"
+     },
+     "b": "Nuôi cả cây lớn",
+     "dung": "Rễ, thân, hoa, quả đều được chia phần!",
+     "goiY": "Đây là món mà bếp nấu ra."
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/n-re.svg",
+      "ten": "Rễ"
+     },
+     "b": "Hút nước và chất khoáng",
+     "dung": "Nước theo ống dẫn lên lá.",
+     "goiY": "Bạn này ở dưới đất."
+    },
+    {
+     "a": {
+      "anh": "mon/k-lokhi.svg",
+      "ten": "Lỗ khí"
+     },
+     "b": "Cho các-bô-níc vào, ô-xy ra",
+     "dung": "Phần lớn lỗ khí nằm ở mặt dưới lá.",
+     "goiY": "Cửa ra vào của các loại khí."
+    },
+    {
+     "a": {
+      "anh": "mon/k-luc.svg",
+      "ten": "Chất diệp lục"
+     },
+     "b": "Bắt ánh sáng để có năng lượng",
+     "dung": "Màu xanh của lá là từ đây.",
+     "goiY": "Bạn này nằm trong các hạt lục lạp."
+    },
+    {
+     "a": {
+      "anh": "mon/k-duong.svg",
+      "ten": "Đường"
+     },
+     "b": "Nuôi cây và để dành",
+     "dung": "Có cây cất dưới dạng tinh bột, như khoai.",
+     "goiY": "Đây là món mà bếp nấu ra."
+    },
+    {
+     "a": {
+      "anh": "mon/k-oxyra.svg",
+      "ten": "Ô-xy"
+     },
+     "b": "Bay ra ngoài cho mọi loài thở",
+     "dung": "Món quà bếp lá tặng chúng ta!",
+     "goiY": "Mũi tên đang đi ra khỏi lá."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu tìm một chiếc lá úa và một chiếc lá xanh dưới gốc cây.",
+   "lon": "Cháu quan sát một cây trong nhà: lá quay về phía nào? Đoán xem vì sao rồi xem lại sau một tuần."
+  },
+  "anToan": "Chỉ nhặt lá đã rụng. Không nhìn thẳng vào mặt trời. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu nấu giỏi quá! Cây đủ đường nở hoa rồi. Cảm ơn cháu.",
+  "lon": "Cháu vận hành trơn tru nhà bếp trong lá. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "cai-xanh"
+  ],
+  "cayVuon": "cai-xanh"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Lá đỏ, lá tím có làm ra đường không?",
+   "dap": "Có. Trong lá ấy vẫn có chất diệp lục, chỉ bị màu đỏ, tím che mất thôi."
+  },
+  {
+   "hoi": "Xương rồng không có lá thì nấu ở đâu?",
+   "dap": "Nấu ở thân. Thân xương rồng xanh vì có chất diệp lục."
+  },
+  {
+   "hoi": "Đường cây làm ra sao rau không ngọt?",
+   "dap": "Cây dùng phần lớn đường để sống và lớn. Phần khác đổi thành tinh bột hay chất xơ nên không ngọt."
+  },
+  {
+   "hoi": "Cây ăn sâu bọ có cần nắng không?",
+   "dap": "Vẫn cần. Cây nắp ấm tự làm ra đường, bắt sâu bọ chỉ để thêm chất khoáng."
+  }
+ ],
+ "daoSau": [
+  "Quang hợp diễn ra trong lục lạp, nơi có chất diệp lục. Cây dùng năng lượng ánh sáng để biến nước và các-bô-níc thành đường, đồng thời thải ra ô-xy. Ô-xy ấy tách ra từ nước. Khí ra vào chủ yếu qua lỗ khí, phần nhiều nằm ở mặt dưới lá.",
+  "Trò chơi mô phỏng quy luật yếu tố giới hạn: tốc độ quang hợp bị giữ lại bởi thứ đang thiếu nhất. Thêm nước khi thiếu nắng không giúp cây làm thêm đường. Ngoài đời còn có thêm nhiệt độ, và khi quá nhiều nắng thì quang hợp không tăng nữa.",
+  "Chữ \"đồ ăn\" ở đây chỉ đường và các chất cây tự làm ra. Chất khoáng từ đất cần cho cây nhưng không cho cây năng lượng, vì thế không gọi phân bón là thức ăn của cây.",
+  "Hầu hết hệ sinh thái trên Trái Đất dựa vào quang hợp. Người và động vật ăn thực vật, hoặc ăn con vật đã ăn thực vật, nên năng lượng trong bữa cơm gần như đều bắt nguồn từ ánh nắng."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 8.1: Quang hợp (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+  },
+  {
+   "ten": "Wikipedia: Photosynthesis (quang hợp) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Photosynthesis"
+  },
+  {
+   "ten": "University of Georgia Extension: Phân bón và thức ăn của cây (tiếng Anh)",
+   "url": "https://site.extension.uga.edu/townsandunionag/?p=326"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

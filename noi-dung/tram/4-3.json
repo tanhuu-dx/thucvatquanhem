@@ -1,0 +1,259 @@
+{
+ "vung": 4,
+ "lop": 4,
+ "id": "4-3",
+ "ten": "Cây có thở không?",
+ "yeuCauCanDat": [
+  "KH4-TV-03"
+ ],
+ "toMo": {
+  "canh": "4-3",
+  "moTa": "Đốm bay trong đêm cạnh cây hướng dương và cây lưỡi hổ",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Đêm rồi mà lá cây vẫn bận rộn. Mình soi đèn cho bạn xem!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Cây có mũi đâu mà thở nhỉ? Cháu xem thử nhé!",
+     "lon": "Cây không có mũi, không có phổi. Vậy cây có thở không? Cháu theo dõi một chiếc lá suốt ngày đêm nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Cây hô hấp vào lúc nào?",
+  "luaChon": [
+   "Chỉ ban ngày",
+   "Chỉ ban đêm",
+   "Cả ngày lẫn đêm"
+  ],
+  "nhinLai": [
+   "Ban đêm cây vẫn hô hấp. Chỉ có quang hợp là nghỉ.",
+   "Ban ngày cây cũng hô hấp, cùng lúc với quang hợp.",
+   "Đúng rồi! Cây sống thì lúc nào cũng hô hấp, giống mình."
+  ]
+ },
+ "khamPha": {
+  "module": "4-3-dong-khi",
+  "thamSo": {
+   "nhiemVu": [
+    {
+     "loai": "manh",
+     "ten": "Tìm giờ quang hợp mạnh nhất",
+     "moi": "Kéo thanh giờ, nhìn mũi tên bên trái to nhỏ thế nào!",
+     "sai": "Chưa phải lúc mạnh nhất. Tìm lúc mũi tên to nhất xem!",
+     "dung": "Đúng rồi, gần trưa nắng nhiều nhất! Giờ tìm lúc quang hợp nghỉ hẳn nhé."
+    },
+    {
+     "loai": "nghi",
+     "ten": "Tìm giờ quang hợp nghỉ",
+     "moi": "",
+     "sai": "Lúc này vẫn còn nắng mà. Kéo tiếp xem!",
+     "dung": "Chuẩn, hết nắng là quang hợp nghỉ. Còn hô hấp thì nghỉ lúc nào nhỉ?"
+    },
+    {
+     "loai": "khong",
+     "ten": "Tìm giờ hô hấp nghỉ",
+     "moi": "",
+     "sai": "Nhìn bên phải kìa, hô hấp vẫn chạy. Bạn thử kéo hết một vòng xem!",
+     "dung": "Bạn tinh thật! Hô hấp chạy suốt 24 giờ, không nghỉ lúc nào."
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Cây hô hấp cả ngày lẫn đêm.",
+   "Hô hấp lấy ô-xy, thải các-bô-níc.",
+   "Quang hợp chỉ chạy khi có nắng."
+  ],
+  "lon": [
+   "Cây hô hấp suốt ngày đêm: lấy ô-xy vào, thải các-bô-níc ra, để có sức sống và lớn.",
+   "Khi có ánh sáng, cây làm thêm một việc nữa là quang hợp: lấy các-bô-níc, thả ô-xy.",
+   "Ban ngày nắng tốt, quang hợp mạnh hơn hô hấp nên cây thả ra nhiều ô-xy hơn."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Quang hợp hay hô hấp?",
+  "loiMo": "Việc này thuộc về bên nào?",
+  "deBe": {
+   "gio": [
+    {
+     "id": "qh",
+     "ten": "Quang hợp"
+    },
+    {
+     "id": "hh",
+     "ten": "Hô hấp"
+    }
+   ],
+   "mon": [
+    {
+     "id": "k-nang",
+     "ten": "Cần ánh nắng",
+     "gio": [
+      "qh"
+     ],
+     "dung": "Hết nắng là bếp lá nghỉ!",
+     "goiY": "Đêm tối, việc nào phải nghỉ?"
+    },
+    {
+     "id": "k-ngaydem",
+     "ten": "Cả ngày lẫn đêm",
+     "gio": [
+      "hh"
+     ],
+     "dung": "Hô hấp không nghỉ lúc nào!",
+     "goiY": "Việc nào chạy suốt 24 giờ?"
+    },
+    {
+     "id": "k-oxyvao",
+     "ten": "Lấy ô-xy vào",
+     "gio": [
+      "hh"
+     ],
+     "dung": "Giống mình hít thở vậy!",
+     "goiY": "Mình hít thở để lấy khí gì nhỉ?"
+    },
+    {
+     "id": "k-oxyra",
+     "ten": "Thả ô-xy ra",
+     "gio": [
+      "qh"
+     ],
+     "dung": "Quà của bếp lá đó!",
+     "goiY": "Lúc nấu đường, bếp thả ra khí gì?"
+    }
+   ]
+  },
+  "deLon": {
+   "nhieuGio": true,
+   "loiMo": "Có thẻ thuộc về cả hai bên. Nghĩ kỹ nhé!",
+   "gio": [
+    {
+     "id": "qh",
+     "ten": "Quang hợp"
+    },
+    {
+     "id": "hh",
+     "ten": "Hô hấp"
+    }
+   ],
+   "mon": [
+    {
+     "id": "k-co2vao",
+     "ten": "Lấy các-bô-níc",
+     "gio": [
+      "qh"
+     ],
+     "dung": "Đây là nguyên liệu để làm đường.",
+     "goiY": "Bếp lá cần khí nào để nấu?"
+    },
+    {
+     "id": "k-co2ra",
+     "ten": "Thải các-bô-níc",
+     "gio": [
+      "hh"
+     ],
+     "dung": "Giống hơi thở ra của mình.",
+     "goiY": "Mình thở ra khí gì nhiều hơn?"
+    },
+    {
+     "id": "k-ngaydem",
+     "ten": "Chạy cả ban đêm",
+     "gio": [
+      "hh"
+     ],
+     "dung": "Đêm chỉ còn hô hấp chạy.",
+     "goiY": "Đêm không có nắng thì việc nào dừng?"
+    },
+    {
+     "id": "k-nang",
+     "ten": "Cần ánh sáng",
+     "gio": [
+      "qh"
+     ],
+     "dung": "Không có sáng thì không quang hợp.",
+     "goiY": "Chữ \"quang\" nghĩa là ánh sáng đấy."
+    },
+    {
+     "id": "k-lokhi",
+     "ten": "Khí đi qua lỗ khí",
+     "gio": [
+      "qh",
+      "hh"
+     ],
+     "dung": {
+      "qh": "Đúng! Hô hấp có dùng lối này không nhỉ?",
+      "hh": "Đúng! Quang hợp có dùng lối này không nhỉ?"
+     },
+     "goiY": "Cả hai việc đều có khí ra vào lá."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Đặt tay lên ngực, cháu đếm nhịp thở. Rồi kể người nhà nghe cây thở thế nào.",
+   "lon": "Cháu cùng người lớn buộc túi ni lông trong quanh vài chiếc lá của cây trong chậu. Hai giờ sau xem trong túi có gì."
+  },
+  "anToan": "Làm cùng người lớn. Không trùm túi ni lông lên đầu, lên mặt. Xong thì tháo túi khỏi lá và cất đi."
+ },
+ "camOn": {
+  "be": "Cháu theo dõi lá cả ngày đêm. Ông cảm ơn cháu.",
+  "lon": "Cháu phân biệt được hai dòng khí của lá. Nhiều người lớn còn nhầm đấy! Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "luoi-ho"
+  ],
+  "cayVuon": "luoi-ho"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Trong túi buộc lá có gì đọng lại?",
+   "dap": "Những giọt nước nhỏ. Đó là hơi nước lá thoát ra, gặp túi ni lông thì đọng lại."
+  },
+  {
+   "hoi": "Để cây trong phòng ngủ có hết ô-xy không?",
+   "dap": "Vài chậu cây dùng rất ít ô-xy, ít hơn nhiều so với một người. Không cần lo đâu."
+  },
+  {
+   "hoi": "Rễ có hô hấp không?",
+   "dap": "Có. Rễ lấy không khí trong các khe đất. Đất ngập nước lâu, rễ thiếu khí và thối."
+  },
+  {
+   "hoi": "Hoa hướng dương quay theo mặt trời thật à?",
+   "dap": "Khi còn non thì có. Lúc hoa đã nở, phần lớn đứng yên và quay về hướng đông."
+  }
+ ],
+ "daoSau": [
+  "Hô hấp là quá trình tế bào dùng ô-xy để lấy năng lượng từ đường, thải ra các-bô-níc và nước. Mọi bộ phận sống của cây đều hô hấp, cả ngày lẫn đêm. Quang hợp chỉ xảy ra ở phần xanh khi có ánh sáng.",
+  "Vì hai quá trình chạy cùng lúc vào ban ngày, thứ ta đo được là phần chênh lệch. Nắng tốt thì quang hợp mạnh hơn, cây thả ra ô-xy. Sáng sớm và chiều muộn có lúc hai bên cân bằng. Đêm chỉ còn hô hấp. Vì thế không nên nói \"ban ngày cây thở ra ô-xy, ban đêm thở ra các-bô-níc\" như thể cây có hai kiểu thở.",
+  "Mô hình vẽ hô hấp đều đặn để dễ nhìn. Thực tế hô hấp mạnh yếu theo nhiệt độ và theo từng bộ phận của cây.",
+  "Phần lớn cây mở lỗ khí ban ngày và khép lại ban đêm; khi đó khí vẫn trao đổi được ít nhiều. Vài cây vùng khô như lưỡi hổ làm ngược lại: mở lỗ khí ban đêm để đỡ mất nước, lấy các-bô-níc cất sẵn rồi ban ngày mới dùng ánh sáng để làm đường."
+ ],
+ "nguon": [
+  {
+   "ten": "KidsGardening: Ban đêm cây làm gì? (tiếng Anh)",
+   "url": "https://kidsgardening.org/resources/digging-deeper-what-do-plants-do-at-night/"
+  },
+  {
+   "ten": "Wikipedia: Stoma (lỗ khí) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Stoma"
+  },
+  {
+   "ten": "Wikipedia: Compensation point (điểm bù) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Compensation_point"
+  },
+  {
+   "ten": "Wikipedia: Dracaena trifasciata (lưỡi hổ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Dracaena_trifasciata"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

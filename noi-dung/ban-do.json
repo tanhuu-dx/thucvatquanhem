@@ -114,31 +114,31 @@
     {
      "id": "4-1",
      "ten": "Cây cần gì để lớn?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "4-2",
      "ten": "Cây ăn gì?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "4-3",
      "ten": "Cây có thở không?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "4-4",
      "ten": "Vì sao phải bón phân?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "4-5",
      "ten": "Nếu cỏ biến mất thì sao?",
-     "sanSang": false
+     "sanSang": true
     }
    ],
    "huyHieu": "Kỹ sư ánh sáng",
-   "loiMung": "Cháu đã trả lại màu cho cả vùng này. Ông cảm ơn cháu!"
+   "loiMung": "Bếp lá đỏ lửa, đồng cỏ đông vui. Nhà Máy Ánh Sáng chạy lại rồi!"
   },
   {
    "id": 5,

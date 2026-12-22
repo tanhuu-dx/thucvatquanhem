@@ -1,0 +1,427 @@
+{
+ "vung": 4,
+ "lop": 4,
+ "id": "4-5",
+ "ten": "Nếu cỏ biến mất thì sao?",
+ "yeuCauCanDat": [
+  "KH4-ST-01"
+ ],
+ "toMo": {
+  "canh": "4-5",
+  "moTa": "Mầm nhìn đồng cỏ có châu chấu, ếch, rắn và diều hâu",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Đồng cỏ đông vui ghê! Ai cũng đang tìm bữa trưa."
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Bạn này là bữa trưa của bạn kia. Cháu xếp giúp ông nhé!",
+     "lon": "Mỗi loài là bữa ăn của một loài khác, nối nhau thành chuỗi. Cháu dựng chuỗi ấy, rồi thử cất đi một mắt xích xem!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Nếu cỏ biến mất, diều hâu có sao không?",
+  "luaChon": [
+   "Không sao, diều hâu ăn thịt mà",
+   "Rồi diều hâu cũng đói",
+   "Diều hâu càng dễ săn mồi"
+  ],
+  "nhinLai": [
+   "Diều hâu ăn thịt, nhưng con mồi lại sống nhờ cỏ. Rồi nó cũng đói.",
+   "Đúng rồi! Mất cỏ thì cả chuỗi đói theo, tới tận diều hâu.",
+   "Lúc đầu có thể dễ. Nhưng con mồi hết dần, diều hâu cũng đói."
+  ]
+ },
+ "khamPha": {
+  "module": "4-5-dong-co",
+  "thamSo": {
+   "muiTen": "Mũi tên nghĩa là: bị ăn bởi.",
+   "nutThu": "Thử cất một bạn đi",
+   "moiThu": "Đồng cỏ đang cân bằng. Cất thử một bạn xem chuyện gì xảy ra!",
+   "binhThuong": [
+    6,
+    5,
+    4,
+    3,
+    2
+   ],
+   "chuoi": [
+    {
+     "id": "t-co",
+     "ten": "Cỏ",
+     "hoi": "Cỏ tự làm ra đường từ nắng. Ai ăn cỏ nhỉ?",
+     "chua": "",
+     "dung": "",
+     "cat": {
+      "mo": "Cỏ biến mất rồi…",
+      "so": [
+       [
+        0,
+        5,
+        4,
+        3,
+        2
+       ],
+       [
+        0,
+        1,
+        3,
+        3,
+        2
+       ],
+       [
+        0,
+        0,
+        1,
+        1,
+        1
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "ket": "Hết cỏ, châu chấu đói, rồi ếch, rắn, diều hâu cũng đói theo!"
+     }
+    },
+    {
+     "id": "t-chauchau",
+     "ten": "Châu chấu",
+     "hoi": "Ai rình châu chấu nào?",
+     "chua": "Châu chấu chỉ thích ăn lá cỏ thôi!",
+     "dung": "Rau ráu! Châu chấu ăn cỏ.",
+     "cat": {
+      "mo": "Cất châu chấu đi…",
+      "so": [
+       [
+        6,
+        0,
+        4,
+        3,
+        2
+       ],
+       [
+        7,
+        0,
+        2,
+        2,
+        2
+       ],
+       [
+        8,
+        0,
+        0,
+        1,
+        1
+       ],
+       [
+        8,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "ket": "Cỏ mọc um tùm. Nhưng ếch, rắn và diều hâu lại đói!"
+     }
+    },
+    {
+     "id": "t-ech",
+     "ten": "Ếch",
+     "hoi": "Ai ăn ếch nhỉ?",
+     "chua": "Ếch ăn côn trùng nhỏ thôi. Nghĩ lại nhé!",
+     "dung": "Phập! Ếch thè lưỡi bắt châu chấu.",
+     "cat": {
+      "mo": "Cất ếch đi…",
+      "so": [
+       [
+        6,
+        5,
+        0,
+        3,
+        2
+       ],
+       [
+        4,
+        7,
+        0,
+        2,
+        2
+       ],
+       [
+        2,
+        8,
+        0,
+        1,
+        1
+       ],
+       [
+        1,
+        5,
+        0,
+        0,
+        0
+       ]
+      ],
+      "ket": "Vắng ếch, châu chấu đông quá, cỏ bị ăn trụi! Rắn cũng đói."
+     }
+    },
+    {
+     "id": "t-ran",
+     "ten": "Rắn",
+     "hoi": "Trên trời kia, ai săn được rắn?",
+     "chua": "Rắn không ăn cỏ, cũng ít khi bắt châu chấu. Con mồi của nó to hơn!",
+     "dung": "Vút! Rắn đớp được ếch.",
+     "cat": {
+      "mo": "Cất rắn đi…",
+      "so": [
+       [
+        6,
+        5,
+        4,
+        0,
+        2
+       ],
+       [
+        6,
+        4,
+        5,
+        0,
+        1
+       ],
+       [
+        7,
+        3,
+        6,
+        0,
+        0
+       ],
+       [
+        7,
+        2,
+        5,
+        0,
+        0
+       ]
+      ],
+      "ket": "Ếch đông lên, châu chấu ít đi. Còn diều hâu thì đói!"
+     }
+    },
+    {
+     "id": "t-dieuhau",
+     "ten": "Diều hâu",
+     "hoi": "",
+     "chua": "Diều hâu ở tít trên cao, đứng cuối chuỗi cơ!",
+     "dung": "Diều hâu lao xuống bắt rắn.",
+     "cat": {
+      "mo": "Cất diều hâu đi…",
+      "so": [
+       [
+        6,
+        5,
+        4,
+        3,
+        0
+       ],
+       [
+        6,
+        5,
+        3,
+        5,
+        0
+       ],
+       [
+        5,
+        6,
+        2,
+        5,
+        0
+       ],
+       [
+        4,
+        7,
+        1,
+        3,
+        0
+       ]
+      ],
+      "ket": "Không ai bắt rắn, rắn đông lên. Ếch ít đi, châu chấu lại nhiều!"
+     }
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Cỏ là mắt xích đầu tiên.",
+   "Loài này là bữa ăn của loài kia.",
+   "Mất một loài, các loài khác đổi theo."
+  ],
+  "lon": [
+   "Chuỗi thức ăn thường bắt đầu từ cây xanh, vì cây tự làm ra đồ ăn từ ánh nắng.",
+   "Mũi tên đi từ loài bị ăn tới loài ăn nó.",
+   "Mất một mắt xích, cả chuỗi thay đổi. Vì thế loài nhỏ bé cũng quan trọng."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Ai ăn gì nào?",
+  "loiMo": "Nối mỗi bạn với món bạn ấy thích.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/t-sau.svg",
+      "ten": "Sâu"
+     },
+     "b": "Lá cây",
+     "dung": "Sâu gặm lá để lớn!",
+     "goiY": "Bạn này đang nằm trên món ăn của mình."
+    },
+    {
+     "a": {
+      "anh": "mon/t-chimsau.svg",
+      "ten": "Chim sâu"
+     },
+     "b": "Sâu bọ",
+     "dung": "Tên bạn ấy nói lên hết rồi!",
+     "goiY": "Đọc tên bạn này lên xem."
+    },
+    {
+     "a": {
+      "anh": "mon/t-meo.svg",
+      "ten": "Mèo"
+     },
+     "b": "Chuột",
+     "dung": "Mèo rình chuột trong bếp!",
+     "goiY": "Bạn này có ria và đi rất êm."
+    },
+    {
+     "a": {
+      "anh": "mon/t-trau.svg",
+      "ten": "Trâu"
+     },
+     "b": "Cỏ và rơm",
+     "dung": "Trâu ăn cỏ, kéo cày khỏe!",
+     "goiY": "Bạn này to nhất, mà chỉ ăn thực vật."
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/t-sau.svg",
+      "ten": "Sâu"
+     },
+     "b": "Lá cây",
+     "dung": "Sâu ăn thực vật.",
+     "goiY": "Bạn này đang nằm trên món ăn của mình."
+    },
+    {
+     "a": {
+      "anh": "mon/t-chimsau.svg",
+      "ten": "Chim sâu"
+     },
+     "b": "Sâu bọ",
+     "dung": "Nhờ chim mà cây bớt bị cắn lá.",
+     "goiY": "Đọc tên bạn này lên xem."
+    },
+    {
+     "a": {
+      "anh": "mon/t-ran.svg",
+      "ten": "Rắn"
+     },
+     "b": "Chuột và ếch",
+     "dung": "Rắn giúp ruộng bớt chuột.",
+     "goiY": "Bạn này nuốt cả con mồi."
+    },
+    {
+     "a": {
+      "anh": "mon/t-trau.svg",
+      "ten": "Trâu"
+     },
+     "b": "Cỏ và rơm",
+     "dung": "Trâu to thế mà chỉ ăn thực vật.",
+     "goiY": "Bạn này có răng nghiền, không có vuốt."
+    },
+    {
+     "a": {
+      "anh": "mon/t-namdat.svg",
+      "ten": "Nấm trong đất"
+     },
+     "b": "Lá rụng, xác cây",
+     "dung": "Nấm làm lá mục, trả chất khoáng cho đất!",
+     "goiY": "Bạn này không nhai. Bạn ấy làm mọi thứ mục ra."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu tìm một chiếc lá bị cắn. Đoán xem ai đã ăn?",
+   "lon": "Cháu ngồi yên mười phút trong vườn, ghi lại các con vật mình thấy, rồi vẽ một chuỗi thức ăn."
+  },
+  "anToan": "Đi cùng người lớn. Chỉ nhìn, không bắt, không chạm con vật. Gặp rắn thì đứng xa và gọi người lớn ngay."
+ },
+ "camOn": {
+  "be": "Cháu dựng lại cả đồng cỏ. Ông cảm ơn cháu.",
+  "lon": "Cháu cho ông thấy ngọn cỏ nhỏ nuôi cả đồng cỏ lớn. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "co-ga"
+  ],
+  "cayVuon": "co-ga"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao không bắt hết rắn cho an toàn?",
+   "dap": "Rắn ăn chuột. Hết rắn, chuột sinh sôi, phá lúa. Mình chỉ cần tránh xa và báo người lớn."
+  },
+  {
+   "hoi": "Diều hâu chết thì ai ăn?",
+   "dap": "Nấm, vi khuẩn và côn trùng làm xác tan ra. Chất khoáng về đất, nuôi cỏ mới."
+  },
+  {
+   "hoi": "Người ở đâu trong chuỗi?",
+   "dap": "Tùy bữa! Ăn rau thì mình đứng ngay sau cây. Ăn cá thì mình đứng xa hơn."
+  },
+  {
+   "hoi": "Sao cỏ nhiều mà diều hâu lại ít?",
+   "dap": "Mỗi lần ăn, chỉ một phần nhỏ năng lượng được chuyển tiếp. Càng về cuối chuỗi càng ít."
+  }
+ ],
+ "daoSau": [
+  "Chuỗi thức ăn cho thấy chất dinh dưỡng và năng lượng truyền từ loài này sang loài khác. Phần lớn chuỗi trên cạn bắt đầu bằng thực vật, là sinh vật sản xuất. Mũi tên vẽ từ loài bị ăn sang loài ăn, theo hướng năng lượng đi.",
+  "Trung bình chỉ khoảng một phần mười năng lượng của bậc này chuyển được lên bậc sau, phần còn lại dùng cho hoạt động sống và tỏa ra thành nhiệt. Vì vậy chuỗi thường không dài quá năm mắt xích và loài săn mồi cuối chuỗi luôn ít.",
+  "Khi mất loài ăn thịt, loài ăn cỏ có thể tăng mạnh và làm cây cối giảm đi. Người ta đã thấy điều này khi rái cá biển bị săn bắt: cầu gai sinh sôi và gặm trụi rừng tảo bẹ.",
+  "Mô hình trong trò chơi chỉ có một đường duy nhất. Ngoài đời, ếch còn ăn nhiều côn trùng khác, rắn còn ăn chuột, diều hâu còn ăn chuột và chim. Nhiều chuỗi đan nhau thành lưới thức ăn, nên khi mất một loài, các loài khác có thể đổi món. Số lượng con vật trên màn hình là minh họa. Chuỗi cũng có thể bắt đầu từ lá mục, với nấm và giun."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 46.1: Hệ sinh thái (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems"
+  },
+  {
+   "ten": "Wikipedia: Food chain (chuỗi thức ăn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Food_chain"
+  },
+  {
+   "ten": "Wikipedia: Trophic cascade (hiệu ứng dây chuyền) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Trophic_cascade"
+  },
+  {
+   "ten": "Wikipedia: Grasshopper (châu chấu) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Grasshopper"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

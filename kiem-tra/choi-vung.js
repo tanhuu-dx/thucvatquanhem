@@ -95,6 +95,32 @@ const KHAM = {
     await t.locator(`[data-tim="${c.tim.mon.length}"]`).click();
     for (const [i, m] of c.tim.mon.entries()) { await t.locator(`[data-tim="${i}"]`).click(); if (!i) await chup('3b-hoi'); for (const x of [m.chon.find(x => x.sai), m.chon.find(x => !x.sai)]) await t.locator('.truy-nguoc button').nth(m.chon.indexOf(x)).click(); }
   },
+  async '4-1-hai-chau'(t, c, chup, bao) {
+    const bo = y => t.locator('.yeu-to', { hasText: y.nut }).click(), chay = () => t.click(`text=${c.nutChay}`);
+    await chay(); await bo(c.yeuTo[0]); await bo(c.yeuTo[1]); await chay(); await t.waitForTimeout(900); await chup('3b-hai-thu'); await bo(c.yeuTo[1]);
+    for (const [i, y] of c.yeuTo.entries()) { await chay(); await t.waitForTimeout(900); await chup(`3c-${y.id}`); if (await t.locator('.ds-tim .co').count() !== i + 1) bao('sổ thí nghiệm sai', y.id); await bo(y); if (c.yeuTo[i + 1]) await bo(c.yeuTo[i + 1]); }
+  },
+  async '4-2-nha-bep'(t, c, chup) {
+    const k = (id, n) => t.fill(`[data-nl=${id}]`, String(n));
+    await k('nuoc', 2); await k('khi', 1); await chup('3b-thieu-nang'); await k('nang', 1); await t.click('.nut-gio .chinh');
+    await k('nang', 3); await k('nuoc', 3); await k('khi', 3); await chup('3c-day'); await t.click('.nut-gio .chinh'); await k('nuoc', 3); await k('khi', 3); await chup('3d-dem'); await t.click('.nut-gio .chinh');
+  },
+  async '4-3-dong-khi'(t, c, chup) {
+    const gio = h => t.fill('.thanh-keo input', String(h)), chot = () => t.click('text=Chốt giờ này');
+    await gio(7); await chot(); await gio(12); await chup('3b-trua'); await chot(); await gio(22); await chup('3c-dem'); await chot(); await chot(); await t.click('text=Không có giờ nào');
+  },
+  async '4-4-bac-si'(t, c, chup, bao) {
+    for (const [i, b] of c.benh.entries()) {
+      if (!await t.locator('.tum .chinh').isDisabled()) bao('chưa khám đã cho chữa'); for (const x of c.cachKham) await t.locator('.tum button', { hasText: x.chu }).click(); await chup(`3b-${b.id}`); await t.click('.tum .chinh');
+      for (const x of c.cachChua) if (x.id !== b.chua) { if (!b.sai[x.id]) bao('thiếu lời sai', b.id, x.id); await t.locator('.tum button', { hasText: x.chu }).click(); }
+      if (!i) await chup('3c-chua'); await t.locator('.tum button', { hasText: c.cachChua.find(x => x.id === b.chua).chu }).click(); if (i < c.benh.length - 1) await t.click('.tum .chinh');
+    }
+  },
+  async '4-5-dong-co'(t, c, chup) {
+    const o = m => t.locator('.tum button', { hasText: new RegExp(`${m.ten}$`) }).click();
+    await o(c.chuoi[3]); await chup('3b-sai'); for (const m of c.chuoi.slice(1)) await o(m); await chup('3c-chuoi'); await t.click('.tum .chinh');
+    for (const m of c.chuoi) { await t.locator('.tum button', { hasText: `Cất ${m.ten.toLowerCase()} đi` }).click(); await t.waitForTimeout(3000); await chup(`3d-${m.id}`); }
+  },
 };
 async function timHet(t, d, chup) {
   await t.locator(`[data-tim="${d.mon.length}"]`).click(); await chup('3b-nham');
@@ -102,7 +128,7 @@ async function timHet(t, d, chup) {
 }
 const CHOI = {
   async 'phan-loai'(t, d, chup) {
-    for (const [i, m] of d.mon.entries()) for (const g of d.nhieuGio ? m.gio : m.gio.slice(0, 1)) { const v = t.locator('.tro-choi .mon', { hasText: m.ten }); if (!i) { await v.click(); await t.click(`.gio[data-dich=${d.gio.find(x => !m.gio.includes(x.id)).id}]`); await chup('5b-sai'); } await v.click(); await t.click(`.gio[data-dich=${g}]`); }
+    for (const [i, m] of d.mon.entries()) for (const g of d.nhieuGio ? m.gio : m.gio.slice(0, 1)) { const v = t.locator('.tro-choi .mon', { hasText: new RegExp(`${m.ten}(Còn 1 chỗ)?$`) }); if (!i) { await v.click(); await t.click(`.gio[data-dich=${d.gio.find(x => !m.gio.includes(x.id)).id}]`); await chup('5b-sai'); } await v.click(); await t.click(`.gio[data-dich=${g}]`); }
   },
   async 'noi-cap'(t, d, chup) {
     for (const i of d.cap.keys()) { const v = t.locator(`.tro-choi [data-vat="${i}"]`); if (!i) { await v.click(); await t.click('.o-noi[data-dich="1"]'); await chup('5b-sai'); } await v.click(); await t.click(`.o-noi[data-dich="${i}"]`); }

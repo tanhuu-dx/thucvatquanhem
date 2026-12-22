@@ -8,7 +8,7 @@
 | 1. Trạm mẫu 1.2 | xong |
 | 2. Vùng 1 | xong 5 trạm, 12 thẻ; `tham-dinh` đã soi, đã sửa hết lỗi vừa |
 | 3. Vùng 2, 3 | xong 10 trạm, 21 thẻ (tổng 33), 4 phiếu in, Góc thầy cô; `tham-dinh` đã soi, đã sửa |
-| 4. Vùng 4, 5 | kế tiếp: 4.1 |
+| 4. Vùng 4, 5 | xong Vùng 4 (5 trạm, 5 thẻ, tổng 38); kế tiếp: 5.1 |
 | 5. Vùng 6, 7 | chưa |
 | 6. Mài giũa | chưa |
 

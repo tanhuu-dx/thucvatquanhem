@@ -1,0 +1,344 @@
+{
+ "vung": 4,
+ "lop": 4,
+ "id": "4-4",
+ "ten": "Vì sao phải bón phân?",
+ "yeuCauCanDat": [
+  "KH4-TV-04",
+  "KH4-TV-01"
+ ],
+ "toMo": {
+  "canh": "4-4",
+  "moTa": "Ông đứng cạnh ba chậu đậu: một chậu lá vàng, một chậu khỏe, một chậu cháy mép lá",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Mấy chậu đậu ốm rồi. Bác sĩ cây ơi, khám giúp ông!",
+     "lon": "Mấy chậu đậu của ông ốm, mỗi chậu một kiểu. Mời bác sĩ cây khám kỹ rồi hãy chữa nhé!"
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Cây không nói được, nhưng lá thì kể nhiều chuyện lắm!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Cây có lá vàng thì nên làm gì?",
+  "luaChon": [
+   "Bón thật nhiều phân",
+   "Tưới thật nhiều nước",
+   "Khám xem vì sao đã"
+  ],
+  "nhinLai": [
+   "Bón nhiều quá, rễ cây bị hại. Phải tìm nguyên nhân trước.",
+   "Lá vàng có khi lại vì quá nhiều nước. Khám trước đã nhé.",
+   "Đúng rồi! Lá vàng có nhiều nguyên nhân, khám rồi mới chữa."
+  ]
+ },
+ "khamPha": {
+  "module": "4-4-bac-si",
+  "thamSo": {
+   "cachKham": [
+    {
+     "id": "la",
+     "chu": "Nhìn kỹ lá"
+    },
+    {
+     "id": "dat",
+     "chu": "Sờ đất"
+    },
+    {
+     "id": "hoi",
+     "chu": "Hỏi ông"
+    }
+   ],
+   "cachChua": [
+    {
+     "id": "phan",
+     "chu": "Bón một ít phân"
+    },
+    {
+     "id": "nuoc",
+     "chu": "Tưới nước"
+    },
+    {
+     "id": "nang",
+     "chu": "Đưa dần ra nắng"
+    },
+    {
+     "id": "rua",
+     "chu": "Ngừng bón, xả nước"
+    }
+   ],
+   "benh": [
+    {
+     "id": "vang",
+     "ta": "Cây đậu còi, lá dưới vàng",
+     "moi": "Bệnh nhân thứ nhất: còi quá! Khám ít nhất hai cách nhé.",
+     "kham": {
+      "la": "Lá già phía dưới vàng trước, lá non còn xanh.",
+      "dat": "Đất ẩm vừa, tơi xốp.",
+      "hoi": "Chậu này để nơi nắng. Hai năm rồi ông chưa thay đất, chưa bón phân."
+     },
+     "hoi": "Đủ nắng, đủ nước mà vẫn còi. Thiếu gì nhỉ?",
+     "chua": "phan",
+     "dung": "Đất cũ hết chất khoáng. Bón ít phân, lá mới xanh lại!",
+     "sai": {
+      "nuoc": "Đất đang ẩm rồi mà. Tưới thêm dễ thối rễ đấy.",
+      "nang": "Chậu này ở chỗ nắng sẵn rồi. Xem lại lời ông nhé.",
+      "rua": "Hai năm chưa bón gì, đâu có phân mà xả!"
+     }
+    },
+    {
+     "id": "toi",
+     "ta": "Cây đậu cao lêu nghêu, lá nhạt",
+     "moi": "Bệnh nhân thứ hai: cao mà gầy nhom!",
+     "kham": {
+      "la": "Lá nhỏ, nhạt màu, thân nghiêng về một phía.",
+      "dat": "Đất ẩm vừa.",
+      "hoi": "Chậu này ông để trong góc nhà, mới bón phân tháng trước."
+     },
+     "hoi": "Cây vươn dài về một phía. Nó đang tìm gì?",
+     "chua": "nang",
+     "dung": "Cây tìm nắng đấy! Chuyển ra dần dần để lá khỏi cháy.",
+     "sai": {
+      "phan": "Mới bón tháng trước rồi. Cây đang vươn về phía nào nhỉ?",
+      "nuoc": "Đất đủ ẩm rồi. Cây nghiêng về phía cửa sổ kìa!",
+      "rua": "Lá không cháy mép. Chưa phải do thừa phân đâu."
+     }
+    },
+    {
+     "id": "kho",
+     "ta": "Cây đậu lá rũ xuống",
+     "moi": "Bệnh nhân thứ ba: lá rũ hết rồi!",
+     "kham": {
+      "la": "Lá mềm oặt, rũ xuống, mép hơi khô.",
+      "dat": "Đất khô cứng, nứt cả mặt.",
+      "hoi": "Cả tuần trước ông về quê, không ai trông cây."
+     },
+     "hoi": "Đất nứt nẻ thế này, cây cần gì nhất?",
+     "chua": "nuoc",
+     "dung": "Tưới từ từ cho ngấm. Vài giờ sau lá đứng dậy!",
+     "sai": {
+      "phan": "Khoan! Đất khô mà bón phân thì rễ càng dễ bị hại.",
+      "nang": "Đang khát mà phơi nắng thì héo thêm mất!",
+      "rua": "Ông không hề bón phân. Cây chỉ đang khát thôi."
+     }
+    },
+    {
+     "id": "chay",
+     "ta": "Cây đậu mép lá cháy nâu, mặt đất có vệt trắng",
+     "moi": "Bệnh nhân cuối: mép lá nâu như bị cháy!",
+     "kham": {
+      "la": "Mép lá khô nâu, lá dưới bị trước.",
+      "dat": "Đất ẩm, nhưng trên mặt có vệt trắng như muối.",
+      "hoi": "Ông thương cây nên ngày nào cũng bón phân!"
+     },
+     "hoi": "Ngày nào cũng bón phân. Chuyện gì xảy ra với rễ?",
+     "chua": "rua",
+     "dung": "Phân thừa làm rễ khó hút nước. Xả nước cho trôi bớt!",
+     "sai": {
+      "phan": "Bón nữa thì cây nguy mất! Xem lại lời ông kể.",
+      "nuoc": "Gần đúng! Nhưng cứ bón tiếp thì tưới cũng không lại.",
+      "nang": "Đủ nắng rồi. Vệt trắng trên đất là gì nhỉ?"
+     }
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Đất có chất khoáng cho cây.",
+   "Phân bón thêm chất khoáng vào đất.",
+   "Bón vừa đủ, nhiều quá là hại cây."
+  ],
+  "lon": [
+   "Cây hút chất khoáng trong đất. Trồng lâu, đất nghèo đi, nên ta bón phân để bù lại.",
+   "Phân không phải đồ ăn của cây. Cây tự làm ra đường, chất khoáng giúp cây làm việc đó tốt hơn.",
+   "Bón quá nhiều làm hại rễ. Khám trước, chữa sau."
+  ]
+ },
+ "choi": {
+  "loai": "tinh-huong",
+  "ten": "Chăm cây cho khéo",
+  "deBe": {
+   "canh": [
+    {
+     "anh": "y-khoang",
+     "ke": "Bao phân ghi một thìa. Bạn cho mấy thìa?",
+     "chon": [
+      {
+       "chu": "Một thìa",
+       "kq": "Vừa đủ. Đúng như hướng dẫn trên bao!",
+       "tot": true
+      },
+      {
+       "chu": "Năm thìa cho mau lớn",
+       "kq": "Ôi, mép lá cháy nâu rồi! Nhiều quá là hại rễ."
+      }
+     ]
+    },
+    {
+     "anh": "y-nang",
+     "ke": "Trưa nắng gắt, đất hơi khô. Tưới lúc nào?",
+     "chon": [
+      {
+       "chu": "Tưới ngay giữa trưa",
+       "kq": "Nước bay hơi nhanh, cây uống được ít. Chờ mát hơn nhé."
+      },
+      {
+       "chu": "Chờ chiều mát",
+       "kq": "Chiều mát, nước kịp ngấm xuống rễ!",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "la-rung",
+     "ke": "Lá rụng đầy gốc cây. Bạn làm gì?",
+     "chon": [
+      {
+       "chu": "Gom lại ủ thành phân",
+       "kq": "Lá mục trả chất khoáng về cho đất!",
+       "tot": true
+      },
+      {
+       "chu": "Nhờ người đốt cho sạch",
+       "kq": "Khói làm mọi người ho. Còn cách khác hay hơn đấy."
+      }
+     ]
+    }
+   ]
+  },
+  "deLon": {
+   "canh": [
+    {
+     "anh": "y-khoang",
+     "ke": "Rau sắp thu hoạch. Có nên bón thêm phân không?",
+     "chon": [
+      {
+       "chu": "Bón thêm cho rau to",
+       "kq": "Phân chưa kịp dùng hết sẽ còn lại trong rau. Không nên."
+      },
+      {
+       "chu": "Không, theo hướng dẫn trên bao",
+       "kq": "Đúng! Phải ngừng bón đủ ngày rồi mới hái.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "y-nuoc",
+     "ke": "Trời sắp mưa rất to. Bón phân bây giờ được không?",
+     "chon": [
+      {
+       "chu": "Bón luôn, mưa hòa phân giúp",
+       "kq": "Mưa cuốn phân ra ao, làm bẩn nước. Phí quá!"
+      },
+      {
+       "chu": "Để hôm khác",
+       "kq": "Đúng! Mưa to cuốn phân trôi xuống ao, xuống sông.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "la-rung",
+     "ke": "Có cách nào trả chất khoáng cho đất mà không cần mua phân?",
+     "chon": [
+      {
+       "chu": "Ủ lá rụng, vỏ rau",
+       "kq": "Hay lắm! Lá mục biến thành phân ủ.",
+       "tot": true
+      },
+      {
+       "chu": "Đổ nước ngọt vào gốc",
+       "kq": "Nước ngọt nhiều đường, gọi kiến tới và làm hại rễ."
+      }
+     ]
+    },
+    {
+     "anh": "t-trau",
+     "ke": "Ruộng lúa vừa gặt. Bác nông dân trồng đậu. Vì sao nhỉ?",
+     "chon": [
+      {
+       "chu": "Rễ đậu giúp đất thêm đạm",
+       "kq": "Đúng! Vi khuẩn ở rễ đậu lấy đạm từ không khí.",
+       "tot": true
+      },
+      {
+       "chu": "Đậu không cần đất tốt",
+       "kq": "Đậu cũng cần đất. Nhưng rễ đậu có những người bạn đặc biệt!"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu khám một cây trong nhà: nhìn lá, sờ đất.",
+   "lon": "Cháu lập sổ khám cho một cây trong nhà: màu lá, độ ẩm đất, chỗ đặt. Đoán xem cây cần gì."
+  },
+  "anToan": "Không tự lấy phân bón, thuốc trừ sâu. Việc bón phân để người lớn làm. Sờ đất xong thì rửa tay."
+ },
+ "camOn": {
+  "be": "Bốn chậu đậu khỏe lại rồi. Ông cảm ơn bác sĩ!",
+  "lon": "Cháu khám kỹ rồi mới chữa, đúng là bác sĩ giỏi. Từ nay ông không bón phân mỗi ngày nữa. Cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "huong-duong"
+  ],
+  "cayVuon": "huong-duong"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao cây trong rừng không ai bón mà vẫn xanh?",
+   "dap": "Lá rụng, cây chết mục đi, trả chất khoáng về đất. Nấm và vi khuẩn giúp việc này."
+  },
+  {
+   "hoi": "Phân ủ khác phân mua thế nào?",
+   "dap": "Phân ủ từ lá, rau, cho chất khoáng từ từ và làm đất tơi. Phân mua đậm đặc nên phải đong cẩn thận."
+  },
+  {
+   "hoi": "Lá vàng có luôn là do thiếu phân không?",
+   "dap": "Không. Tưới quá nhiều, thiếu nắng, sâu bệnh hay lá già cũng làm lá vàng."
+  },
+  {
+   "hoi": "Chất khoáng gồm những gì?",
+   "dap": "Nhiều lắm! Ba thứ cây cần nhiều là đạm, lân và ka-li. Trên bao phân thường ghi N, P, K."
+  }
+ ],
+ "daoSau": [
+  "Phân bón cung cấp chất khoáng, không cung cấp năng lượng. Nhiều người gọi phân là \"thức ăn của cây\", nhưng cây tự làm ra đường nhờ quang hợp; chất khoáng giống vitamin trong bữa ăn của người hơn.",
+  "Khi thiếu đạm, lá già phía dưới thường vàng trước vì cây chuyển đạm lên nuôi lá non, và cây còi cọc. Tuy vậy triệu chứng này dễ nhầm với bệnh khác. Muốn chắc chắn phải thử đất hoặc phân tích lá, nên trò chơi luôn bắt khám nhiều cách trước khi chữa.",
+  "Bón thừa làm nước trong đất đặc muối khoáng, rễ khó hút nước, mép lá khô nâu và mặt đất có vệt trắng. Cách xử lý thường là ngừng bón và tưới đẫm để nước cuốn bớt muối ra khỏi chậu; chậu phải có lỗ thoát nước.",
+  "Trong trò chơi, cây khỏe lại ngay để bé thấy kết quả. Ngoài đời, lá đã vàng hẳn hoặc cháy mép thường không xanh lại, chỉ các lá mới mọc ra khỏe hơn. Cây đậu có vi khuẩn sống ở rễ giúp lấy đạm từ không khí, nên thường ít thiếu đạm; ở đây dùng cây đậu cho dễ so với trạm 4.1."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 31.1: Cây cần chất khoáng nào (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants"
+  },
+  {
+   "ten": "Wikipedia: Nitrogen deficiency (thiếu đạm) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Nitrogen_deficiency"
+  },
+  {
+   "ten": "Wikipedia: Fertilizer burn (cháy phân) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Fertilizer_burn"
+  },
+  {
+   "ten": "University of Georgia Extension: Phân bón và thức ăn của cây (tiếng Anh)",
+   "url": "https://site.extension.uga.edu/townsandunionag/?p=326"
+  },
+  {
+   "ten": "Wikipedia: Mung bean (đậu xanh) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mung_bean"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

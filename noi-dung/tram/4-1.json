@@ -1,0 +1,298 @@
+{
+ "vung": 4,
+ "lop": 4,
+ "id": "4-1",
+ "ten": "Cây cần gì để lớn?",
+ "yeuCauCanDat": [
+  "KH4-TV-01"
+ ],
+ "toMo": {
+  "canh": "4-1",
+  "moTa": "Ông đứng cạnh bàn có hai chậu đậu, một chậu xanh tốt, một chậu héo",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Hai chậu đậu giống nhau. Sao một chậu lại héo?",
+     "lon": "Ông trồng hai chậu đậu cùng một ngày. Vậy mà một chậu xanh, một chậu héo. Cháu tìm nguyên nhân giúp ông!"
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Mình làm thí nghiệm đi! Đổi thử xem cây cần gì."
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Muốn biết cây có cần nắng không, em làm thế nào?",
+  "luaChon": [
+   "Trồng một chậu trong bóng tối",
+   "Trồng hai chậu, chỉ khác nhau chuyện nắng",
+   "Trồng hai chậu, khác nhau thật nhiều thứ"
+  ],
+  "nhinLai": [
+   "Một chậu thì không có gì để so. Cần thêm một chậu đủ nắng.",
+   "Đúng rồi! Chỉ khác một điều thì mới biết chính điều đó gây ra.",
+   "Khác nhiều thứ thì không biết thứ nào làm cây yếu."
+  ]
+ },
+ "khamPha": {
+  "module": "4-1-hai-chau",
+  "thamSo": {
+   "moDau": "Bạn muốn thử bỏ thứ gì ở chậu B?",
+   "nutChay": "Chờ ba tuần xem sao",
+   "giong": "Hai chậu y hệt nhau, nên chưa biết thêm gì. Thử bỏ đi một thứ xem!",
+   "nhieu": "Chậu B yếu quá! Nhưng vì thiếu {x} nhỉ? Khác nhiều thứ quá, không biết được.",
+   "nua": "Thử thêm thứ khác nhé!",
+   "du": "Ba lần thử, ba điều cây cần!",
+   "yeuTo": [
+    {
+     "id": "nang",
+     "ten": "Ánh sáng",
+     "anh": "y-nang",
+     "nut": "Bỏ ánh sáng",
+     "bo": "Che kín chậu B bằng một chiếc hộp.",
+     "kq": "toi",
+     "ta": "cây cao lêu nghêu, lá vàng nhạt",
+     "thay": "Thiếu nắng, cây vươn dài, yếu và nhạt màu."
+    },
+    {
+     "id": "nuoc",
+     "ten": "Nước",
+     "anh": "y-nuoc",
+     "nut": "Bỏ nước",
+     "bo": "Từ giờ chậu B không được tưới.",
+     "kq": "kho",
+     "ta": "lá rũ xuống, khô vàng",
+     "thay": "Thiếu nước, lá rũ xuống rồi khô."
+    },
+    {
+     "id": "khi",
+     "ten": "Không khí",
+     "anh": "y-khi",
+     "nut": "Bỏ không khí",
+     "bo": "Bôi sáp trong lên khắp mặt lá, khí không qua được.",
+     "kq": "bi",
+     "ta": "cây còi, lá vàng",
+     "thay": "Khí không vào được lá. Cây yếu dần, lá vàng."
+    },
+    {
+     "id": "khoang",
+     "ten": "Chất khoáng",
+     "anh": "y-khoang",
+     "nut": "Bỏ chất khoáng",
+     "bo": "Trồng chậu B trong cát rửa thật sạch.",
+     "kq": "doi",
+     "ta": "cây nhỏ, lá dưới vàng",
+     "thay": "Cát sạch gần như không có chất khoáng. Cây còi, lá dưới vàng."
+    },
+    {
+     "id": "am",
+     "ten": "Ấm áp",
+     "anh": "y-am",
+     "nut": "Bỏ ấm áp",
+     "bo": "Đặt chậu B ở chỗ rất lạnh.",
+     "kq": "lanh",
+     "ta": "cây lùn, lá xỉn màu",
+     "thay": "Lạnh quá, cây đậu gần như không lớn."
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Cây cần nắng, nước và không khí.",
+   "Cây cần cả chất khoáng và ấm áp.",
+   "Mỗi lần thử, chỉ đổi một thứ."
+  ],
+  "lon": [
+   "Cây cần ánh sáng, nước, không khí, chất khoáng và nhiệt độ thích hợp.",
+   "Thiếu một thứ thôi, cây cũng khó lớn khỏe.",
+   "Muốn biết chắc nguyên nhân, mỗi lần chỉ đổi một yếu tố."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Phòng thí nghiệm của ông",
+  "loiMo": "Thứ nào cây cần để lớn?",
+  "deBe": {
+   "gio": [
+    {
+     "id": "can",
+     "ten": "Cây cần"
+    },
+    {
+     "id": "khong",
+     "ten": "Cây không cần"
+    }
+   ],
+   "mon": [
+    {
+     "id": "y-nang",
+     "ten": "Ánh sáng",
+     "gio": [
+      "can"
+     ],
+     "dung": "Có nắng, lá mới làm việc được!",
+     "goiY": "Trong bóng tối, cây đậu ra sao nhỉ?"
+    },
+    {
+     "id": "x-keo",
+     "ten": "Kẹo",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Cây tự làm ra đường, không cần kẹo!",
+     "goiY": "Cây có răng để nhai kẹo không?"
+    },
+    {
+     "id": "y-nuoc",
+     "ten": "Nước",
+     "gio": [
+      "can"
+     ],
+     "dung": "Không có nước, cây rũ ngay!",
+     "goiY": "Không tưới thì lá thế nào?"
+    },
+    {
+     "id": "x-ao",
+     "ten": "Áo ấm",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Cây cần chỗ ấm, chứ không mặc áo!",
+     "goiY": "Cây mặc áo thì lá hứng nắng kiểu gì?"
+    },
+    {
+     "id": "y-khi",
+     "ten": "Không khí",
+     "gio": [
+      "can"
+     ],
+     "dung": "Khí ra vào lá suốt ngày!",
+     "goiY": "Khi lá bị bôi kín, cây thế nào?"
+    },
+    {
+     "id": "x-nuocngot",
+     "ten": "Nước ngọt",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Nước ngọt làm hại rễ. Cây cần nước thường!",
+     "goiY": "Thứ này nhiều đường và có ga đấy."
+    }
+   ]
+  },
+  "deLon": {
+   "loiMo": "Thí nghiệm nào giúp ta biết chắc nguyên nhân?",
+   "gio": [
+    {
+     "id": "can",
+     "ten": "Công bằng"
+    },
+    {
+     "id": "khong",
+     "ten": "Chưa công bằng"
+    }
+   ],
+   "mon": [
+    {
+     "id": "hc-1",
+     "ten": "Chỉ khác nước",
+     "gio": [
+      "can"
+     ],
+     "dung": "Đều có nắng, chỉ khác nước. Công bằng!",
+     "goiY": "So từng biểu tượng hai bên: khác mấy thứ?"
+    },
+    {
+     "id": "hc-3",
+     "ten": "Khác nắng và nước",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Khác hai thứ, không biết do đâu.",
+     "goiY": "Đếm xem hai bên khác nhau mấy thứ."
+    },
+    {
+     "id": "hc-2",
+     "ten": "Chỉ khác nắng",
+     "gio": [
+      "can"
+     ],
+     "dung": "Đều được tưới, chỉ khác nắng. Công bằng!",
+     "goiY": "Cả hai chậu đều có nước. Còn gì khác?"
+    },
+    {
+     "id": "hc-4",
+     "ten": "Đổi cả hai chậu",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Mỗi chậu thiếu một thứ khác nhau, khó so.",
+     "goiY": "Chậu nào cũng thiếu một thứ. Thế thì so với ai?"
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu gieo đậu vào hai cốc. Một cốc để sáng, một cốc để tối.",
+   "lon": "Cháu gieo đậu xanh vào hai cốc giống hệt nhau, chỉ đổi một điều. Mỗi ngày đo chiều cao và ghi lại."
+  },
+  "anToan": "Nhờ người lớn khi cần cắt hay khoan cốc. Không ăn hạt, mầm trong thí nghiệm. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu tìm ra điều cây cần. Ông cảm ơn cháu.",
+  "lon": "Cháu làm thí nghiệm rất công bằng. Giờ ông biết cách chăm hai chậu đậu rồi. Cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "dau-xanh"
+  ],
+  "cayVuon": "dau-xanh"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao cây trong tối lại cao hơn?",
+   "dap": "Cây dồn sức vươn dài để tìm ánh sáng. Cao đấy, nhưng thân mảnh và lá nhạt."
+  },
+  {
+   "hoi": "Sao hạt đậu trong tối vẫn nảy mầm?",
+   "dap": "Trong hạt có sẵn đồ ăn để dành. Hết phần ấy, cây con phải có nắng."
+  },
+  {
+   "hoi": "Cây trồng trong nước không có đất vẫn sống à?",
+   "dap": "Được, nếu trong nước có đủ chất khoáng. Người ta trồng rau như thế gọi là thủy canh."
+  },
+  {
+   "hoi": "Cây nào cũng cần nhiều nắng như nhau à?",
+   "dap": "Không. Hướng dương thích nắng gắt, còn dương xỉ thích chỗ râm. Mỗi loài cần một lượng khác nhau."
+  }
+ ],
+ "daoSau": [
+  "Cây cần ánh sáng, nước, không khí (các-bô-níc cho quang hợp, ô-xy cho hô hấp), chất khoáng và nhiệt độ thích hợp. Nước chiếm khoảng 80 đến 90% khối lượng cây. Trong phần khô còn lại, khoảng 45% là các-bon, lấy từ không khí chứ không phải từ đất.",
+  "Thí nghiệm đối chứng giữ mọi điều kiện như nhau, chỉ đổi một yếu tố. Chậu A gọi là chậu đối chứng. Trong lớp học nên trồng mỗi bên vài cây, vì một cây có thể yếu do hạt xấu chứ không do điều đang thử.",
+  "Cây lớn lên trong tối có thân dài, mảnh, lá nhỏ và vàng nhạt vì thiếu chất diệp lục. Hiện tượng này giúp cây non dưới lớp lá mục vươn nhanh tới chỗ sáng.",
+  "Mốc ba tuần và mức độ héo trong trò chơi là minh họa. Ngoài đời, cây thiếu nước có thể héo sau vài ngày, còn thiếu chất khoáng thường lâu hơn mới thấy rõ, vì hạt có sẵn một ít để dành."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 31.1: Cây cần chất khoáng nào (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 8.1: Quang hợp (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+  },
+  {
+   "ten": "Wikipedia: Etiolation (cây vươn trong tối) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Etiolation"
+  },
+  {
+   "ten": "Wikipedia: Mung bean (đậu xanh) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mung_bean"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

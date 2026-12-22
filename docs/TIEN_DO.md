@@ -59,3 +59,6 @@
 
 ## Chặng 6, vòng mài giũa 9
 - Nội dung: 0 nặng, 0 vừa. Chơi thử: 1 vừa, đã sửa: xoay ngang điện thoại ở 2.4 (và 5.3, 6.3, 7.2, 7.3 cùng kiểu) nay tự đưa cảnh kết quả vào tầm mắt. Sửa thêm: lời sờ đất ở 1.4 tính theo trời nắng hay râm.
+
+## Chặng 6, vòng mài giũa 10
+- 0 nặng, 0 vừa ở cả nội dung lẫn chơi thử. Sửa 5 lỗi nhẹ (1.4 đất kiệt nước, 2.4 thả cá, câu chữ 6.1, 6.4, 7.4).

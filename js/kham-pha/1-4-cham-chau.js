@@ -47,7 +47,7 @@ export default function chamChau(khung, { thamSo: c, xong }) {
   function tuoi(gao) {
     am = kep(am + gao * 32, 0, 120);
     const ungNay = am > 85;
-    am = kep(am - (c.troi[ngay].nang ? 30 : 18), 0, 100);
+    am = kep(am - (c.troi[ngay].nang ? 30 : 18), 10, 100); // giữ mức đáy 10 để một gáo luôn đủ khi đất khô
     const khoNay = am < 12;
     heo = kep(heo + (khoNay ? 0.38 : -0.4), 0, 1);
     ung = kep(ung + (ungNay ? 0.34 : -0.22), 0, 1);

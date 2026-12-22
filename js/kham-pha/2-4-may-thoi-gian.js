@@ -46,7 +46,7 @@ export default async function mayThoiGian(khung, { thamSo: c, xong }) {
       const co = id => chon.has(id), nuoc = co('trieu'), trong = co('trong'), sach = co('sach');
       const cay = trong ? (nuoc && sach ? 8 : nuoc ? 6 : sach ? 3 : 2) : nuoc ? (sach ? 4 : 3) : 0;
       const kq = nuoc && trong && sach ? 'du' : trong && !nuoc ? 'thieuNuoc' : nuoc && !trong ? 'thieuTrong' : nuoc && trong ? 'conRac' : 'chuaCay';
-      const con = kq === 'du' ? 3 : sach && nuoc && cay > 2 ? 1 : 0;
+      const con = kq === 'du' ? 3 : sach && nuoc && cay > 2 && !co('ca') ? 1 : 0;
       ve({ cay, con, ao: !nuoc, rac: !sach, be: co('be'), lo: cay > 5 ? 0 : cay > 2 || co('be') ? 1 : 2, kho: kq === 'thieuNuoc', ta: c.cuu.kq[kq] }); veCanh(khung);
       const them = c.cuu.viec.filter(v => co(v.id) && v.vi).map(v => v.vi)[0];
       mam.noi(`${c.cuu.kq[kq]} ${kq !== 'du' && them ? them : ''}`.trim());

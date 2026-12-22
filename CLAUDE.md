@@ -1,19 +1,18 @@
 # Cây cối quanh em
 
-Trang web tĩnh tiếng Việt giúp trẻ 6–11 tuổi khám phá thực vật. Bản vẽ đầy đủ: `KE_HOACH.md`.
-Trạng thái và việc kế tiếp: `docs/TIEN_DO.md` (đọc trước, cập nhật trong mỗi commit).
+Web tĩnh tiếng Việt giúp học sinh tiểu học khám phá thực vật. Bản vẽ đầy đủ: `KE_HOACH.md`. Đọc `docs/TIEN_DO.md` trước khi làm.
 
 ## Quy tắc cốt lõi
-- Ưu tiên khi phân vân: (1) đúng khoa học và an toàn, (2) bé tự tay khám phá, (3) đẹp và vui.
-- HTML + CSS + JS thuần (ES modules), không bước build, không thư viện ngoài, không gửi yêu cầu nào ra ngoài.
-- Đường dẫn tương đối; tên file không dấu, chữ thường.
-- Nội dung nằm trong `noi-dung/` (JSON), tách khỏi mã.
-- Vùng bấm từ 48px, tương phản WCAG AA, dùng được bằng bàn phím, tôn trọng "giảm chuyển động".
-- Không tài khoản, quảng cáo, bảng xếp hạng, thu thập dữ liệu, chatbot.
-- An toàn: không bảo trẻ nếm, ăn, ngửi sát cây/nấm lạ; không mẹo nhận nấm độc bằng mắt (mục 6).
-- Không bịa nguồn. Trạm để `"duyet": "chua-duyet"`.
-- Lời ông xưng "ông", gọi "cháu"; không gán bé là trai hay gái.
+- HTML, CSS, JavaScript thuần (ES modules). Không bước build, không thư viện ngoài, không gửi yêu cầu ra ngoài khi trang chạy.
+- Đường dẫn tương đối, chữ thường, không dấu. Trang nằm tại `/thucvatquanhem/`.
+- Nội dung ở `noi-dung/`, không viết cứng câu dạy học trong `js/`.
+- Đúng khoa học và an toàn cho trẻ đứng trước đẹp và vui (mục 6 của kế hoạch).
+- Không bịa nguồn: chỉ ghi đường dẫn đã thực sự mở. Mọi trạm để `"duyet": "chua-duyet"`.
+- Không thu thập dữ liệu trẻ em. Tiến độ chỉ nằm trong localStorage.
+- Trả lời sai không bị trừ điểm: gợi ý và cho thử lại.
+- Vùng bấm từ 48px, dùng được bằng bàn phím, tôn trọng "giảm chuyển động".
 
-## Cách làm
-- Nhánh `claude/phat-trien`, không đẩy `main`. Commit tiếng Việt, push sau mỗi phần chạy được.
-- Chạy thử: `python3 -m http.server 8000`; chụp ảnh: `node kiem-tra/chup.js`.
+## Git
+- Làm trên `claude/phat-trien`, không đẩy lên `main`, không force push.
+- Commit tiếng Việt, push sau mỗi phần chạy được. Cập nhật `docs/TIEN_DO.md` trong mỗi commit.
+- Không tự đổi repo sang công khai, không tự bật Pages.

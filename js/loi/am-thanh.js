@@ -32,7 +32,8 @@ export function doc(cau) {
   u.voice = giong; u.lang = giong.lang; u.rate = 0.9;
   speechSynthesis.speak(u);
 }
-export const vui = () => [523, 659, 784].forEach((c, i) => setTimeout(() => keng(c, 0.25), i * 110));
-// Mỗi lần thử chưa đúng đều được tính vào huy hiệu "Dám thử lại"
-export const ngo = () => { ghiThu(); keng(330, 0.12); setTimeout(() => keng(262, 0.18), 120); };
+// Lần thử chưa đúng chỉ được tính vào huy hiệu "Dám thử lại" khi bé làm tiếp tới lúc xong, mỗi hoạt động tối đa 2
+let chua = 0;
+export const vui = () => { if (chua) ghiThu(Math.min(2, chua)); chua = 0; [523, 659, 784].forEach((c, i) => setTimeout(() => keng(c, 0.25), i * 110)); };
+export const ngo = () => { chua++; keng(330, 0.12); setTimeout(() => keng(262, 0.18), 120); };
 // TODO: ưu tiên tệp thu âm am-thanh/loi-doc/<ma>.mp3 khi chủ dự án có tệp

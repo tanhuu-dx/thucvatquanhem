@@ -5,7 +5,7 @@ import { ghiSao, ghiDoan, trao, saoCuaTram, xongVung } from '../loi/phan-thuong.
 import { lay } from '../loi/luu-tru.js';
 import { ghiViec, huyMoi } from '../loi/huy-hieu.js';
 import { keng, vui, dung } from '../loi/am-thanh.js';
-import { hienDan, itChuyenDong } from '../loi/hoat-canh.js';
+import { hienDan } from '../loi/hoat-canh.js';
 
 const NHIP = ['Tò mò', 'Đoán', 'Khám phá', 'Vỡ lẽ', 'Chơi', 'Ngoài đời', 'Quà'];
 const TEN = { ong: 'Ông', mam: 'Mầm', dom: 'Đốm' };
@@ -51,8 +51,6 @@ export async function manTram(id) {
     hienDan(san);
     if (cuon) { san.focus({ preventScroll: true }); dau.scrollIntoView({ block: 'start' }); }
   }
-  // Nút đi tiếp vừa hiện thì đưa vào tầm mắt
-  const hienNut = cho => setTimeout(() => { if (cho.isConnected) cho.scrollIntoView({ block: 'nearest', behavior: itChuyenDong() ? 'auto' : 'smooth' }); }, 250);
   const tiep = (chu = 'Đi tiếp') => nut(chu, () => { keng(); toi(nhip + 1); });
 
   const VE = [
@@ -74,7 +72,7 @@ export async function manTram(id) {
       await chay(cho2, { thamSo: t.khamPha.thamSo, xong() {
         if (da) return;
         da = true; ghiSao(id, 'khamPha'); vui();
-        cho.replaceChildren(tao('p', { class: 'giua' }, tiep('Vì sao lại thế nhỉ?'))); hienNut(cho);
+        cho.replaceChildren(tao('p', { class: 'giua' }, tiep('Vì sao lại thế nhỉ?')));
       } });
       return [cho2, cho];
     },
@@ -97,7 +95,7 @@ export async function manTram(id) {
       await chay(san2, { ...t.choi, ...theoMuc({ be: t.choi.deBe, lon: t.choi.deLon ?? t.choi.deBe }), xong() {
         if (da) return;
         da = true; ghiSao(id, 'choi'); vui();
-        cho.replaceChildren(tao('p', { class: 'giua' }, tiep('Ra ngoài xem cây thật'))); hienNut(cho);
+        cho.replaceChildren(tao('p', { class: 'giua' }, tiep('Ra ngoài xem cây thật')));
       } });
       return [tao('h2', {}, t.choi.ten), san2, cho];
     },
@@ -136,7 +134,7 @@ export async function manTram(id) {
     return [
       tao('details', { class: 'the ngan', ontoggle: e => e.target.open && ghiViec('hoi', id) }, tao('summary', {}, 'Vì sao nữa?'),
         t.viSaoNua.map(q => tao('div', { class: 'hoi-dap' }, tao('h3', {}, q.hoi), tao('p', {}, q.dap), nutLoa(`${q.hoi} ${q.dap}`)))),
-      tao('details', { class: 'the ngan', open: moSan, ontoggle: e => e.target.open && ghiViec('daoSau', id) }, tao('summary', {}, 'Đào sâu', laBe() ? tao('span', { class: 'phu' }, ' (dành cho anh chị và người lớn)') : null),
+      tao('details', { class: 'the ngan', open: moSan }, tao('summary', { onclick: e => !e.currentTarget.parentNode.open && ghiViec('daoSau', id) }, 'Đào sâu', laBe() ? tao('span', { class: 'phu' }, ' (dành cho anh chị và người lớn)') : null),
         t.daoSau.map(d => tao('p', {}, d)),
         tao('p', { class: 'phu' }, 'Nguồn:'),
         tao('ul', { class: 'phu' }, t.nguon.map(n => tao('li', {}, tao('a', { href: n.url, target: '_blank', rel: 'noopener' }, n.ten)))))];

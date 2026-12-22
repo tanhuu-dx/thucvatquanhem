@@ -10,11 +10,11 @@ export default function namLa(khung, { thamSo: c, xong }) {
   const mot = (chu, viec) => { nut.replaceChildren(n(chu, viec, true)); };
   function luot(i) {
     const l = c.phieu[i]; if (i) mam.noi(l.hoi);
-    const o = [0, 1].map(k => tao('div', { class: 'the' }, tao('img', { src: 'tranh/mon/m-la1.svg', alt: 'Một cây nấm lạ' }), tao('strong', {}, `Cây số ${k + 1}`), tao('span', { class: 'phieu-xn' }, 'Phiếu còn dán kín')));
+    const o = [0, 1].map(k => tao('div', { class: 'the' }, tao('img', { src: 'tranh/mon/m-la1.svg', alt: 'Một cây nấm lạ' }), tao('strong', {}, `Nấm số ${k + 1}`), tao('span', { class: 'phieu-xn' }, 'Phiếu còn dán kín')));
     san.replaceChildren(...o);
-    const mo = doan => { keng(560, 0.2); o.forEach((x, k) => { const p = x.querySelector('.phieu-xn'); p.textContent = l.kq[k] ? 'Phiếu: RẤT ĐỘC' : 'Phiếu: chưa rõ'; p.classList.add(l.kq[k] ? 'doc' : 'ro'); });
+    const mo = doan => { keng(560, 0.2); o.forEach((x, k) => { const p = x.querySelector('.phieu-xn'); p.textContent = l.kq[k] ? 'Phiếu: RẤT ĐỘC' : 'Phiếu: CHƯA RÕ, có thể độc'; p.classList.add(l.kq[k] ? 'doc' : 'ro'); });
       mam.noi(l.kq[doan] && !l.kq[1 - doan] ? l.trung : l.truot); mot(i + 1 < c.phieu.length ? 'Cặp nấm khác' : 'Vậy là sao nhỉ?', () => i + 1 < c.phieu.length ? luot(i + 1) : hoi()); };
-    nut.replaceChildren(n('Cây số 1 độc', () => mo(0)), n('Cây số 2 độc', () => mo(1)));
+    nut.replaceChildren(...[0, 1].map(k => n(`${i ? 'Mở phiếu' : 'Nấm'} số ${k + 1}`, () => mo(k))));
   }
   function hoi() {
     mam.noi(c.hoi); nut.replaceChildren(...c.chon.map(x => n(x.chu, () => { mam.noi(x.kq); if (!x.tot) { ngo(); return; } keng(740, 0.25); mot('Đi phá lời đồn', () => don(0)); })));

@@ -39,7 +39,7 @@
  "khamPha": {
   "module": "5-2-nam-la",
   "thamSo": {
-   "moDau": "Phòng xét nghiệm gửi phiếu kín. Đoán xem cây nào độc?",
+   "moDau": "Phòng xét nghiệm gửi phiếu kín. Đoán xem nấm nào độc?",
    "phieu": [
     {
      "kq": [
@@ -50,22 +50,22 @@
      "truot": "Cả hai đều độc! Nếu tin mắt mình thì nguy rồi."
     },
     {
-     "hoi": "Cặp này nữa. Bạn đoán cây nào độc?",
+     "hoi": "Cặp này nữa. Bạn mở phiếu nào trước?",
      "kq": [
       true,
       false
      ],
-     "trung": "Trúng, nhưng do may thôi! Hai cây giống hệt nhau mà.",
-     "truot": "Trật rồi! Hai cây giống hệt nhau, đoán sao được."
+     "trung": "Một nấm rất độc. Nấm kia chưa rõ, nên cũng có thể độc!",
+     "truot": "Một nấm rất độc. Nấm kia chưa rõ, nên cũng có thể độc!"
     },
     {
-     "hoi": "Lần cuối nhé. Cây nào độc?",
+     "hoi": "Cặp cuối nhé. Bạn mở phiếu nào trước?",
      "kq": [
       false,
       true
      ],
-     "trung": "Trúng, nhưng vẫn là may! Có ai nhìn ra được đâu.",
-     "truot": "Trật rồi! Lần trước là cây số 1, lần này lại khác."
+     "trung": "Lại một phiếu chưa rõ. Chưa rõ thì cũng không chạm, không hái!",
+     "truot": "Lại một phiếu chưa rõ. Chưa rõ thì cũng không chạm, không hái!"
     }
    ],
    "hoi": "Vậy nhìn bằng mắt có biết nấm độc không?",
@@ -266,7 +266,7 @@
    "be": "Cháu kể cho cả nhà nghe: vì sao không ăn nấm lạ.",
    "lon": "Cháu làm một tấm biển nhỏ \"Nấm lạ: không chạm, không hái, không ăn\" rồi giải thích cho cả nhà."
   },
-  "anToan": "Không đi tìm nấm hoang. Lỡ chạm nấm lạ thì rửa tay bằng xà phòng. Rồi báo người lớn ngay."
+  "anToan": "Không đi tìm nấm hoang. Lỡ chạm nấm lạ thì báo người lớn ngay và rửa tay bằng xà phòng."
  },
  "camOn": {
   "be": "Cháu biết dừng lại, ông yên tâm lắm. Cảm ơn cháu.",

@@ -29,10 +29,10 @@ export default function soiNam(khung, { thamSo: c, xong }) {
       mot(c.nutBaoTu, baoTu);
     } }, x.chu)));
   }
-  // Chạm mũ nấm cho bào tử bay
+  // Xem bào tử rơi ra từ phiến dưới mũ nấm
   function baoTu() {
     mam.noi(c.baoTu.moDau); nut.replaceChildren(); san.className = 'san-nam';
-    san.replaceChildren(anh, tao('button', { class: 'cham-soi', type: 'button', style: `left:${c.boPhan[0].x}%;top:${c.boPhan[0].y}%`, 'aria-label': 'Chạm mũ nấm', onclick: e => {
+    san.replaceChildren(anh, tao('button', { class: 'cham-soi', type: 'button', style: `left:${c.boPhan[0].x}%;top:${c.boPhan[0].y}%`, 'aria-label': 'Xem dưới mũ nấm', onclick: e => {
       e.currentTarget.remove(); keng(700, 0.3); mam.noi(c.baoTu.bay); san.append(...Array.from({ length: 22 }, (_, i) => tao('span', { class: 'bao-tu', style: `--n:${i};--x:${(i * 37) % 100};--y:${(i * 53) % 60}` })));
       mot('Xem bào tử rơi xuống đâu', dap);
     } }, '!'));

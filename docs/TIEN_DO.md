@@ -34,3 +34,7 @@
 - Chương trình chưa đối chiếu với văn bản chính thức.
 - Máy kiểm không có giọng Việt nên nút "Nghe" chưa được thử.
 - Số ngày sống ở trạm 2.3 và số cây ở 2.4 là số minh họa (đã ghi trong "Đào sâu").
+
+## Chặng 6, vòng mài giũa 2
+- Lỗi vòng 1 kiểm lại đã hết. Vòng 2: 1 nặng, 11 vừa, đã sửa: bỏ nút "Em đã gặp cây này" ở thẻ nấm; phiếu 5.2 "chưa rõ" không còn bị hiểu là an toàn; 5.1 không bảo chạm nấm; bỏ lời khuyên trẻ bắt sâu; xưng hô Mầm, Đốm; chạm đúp nút bật/tắt; nút đi tiếp dính đáy; khung lời giữ chiều cao; cây trong vườn tự nhỏ lại khi đông.
+- Từ vòng này `noi-dung/tram/*.json` là bản gốc duy nhất, sửa thẳng trên JSON.

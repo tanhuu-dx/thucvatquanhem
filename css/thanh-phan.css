@@ -344,3 +344,9 @@ button,.nut,.loi-thoai,.kham-pha,.tro-choi{-webkit-user-select:none;user-select:
 @media (prefers-reduced-motion:reduce){
 .hat-bay{animation:none!important}.di-gio.duoc .hat-bay{left:calc(26% + var(--n)*16%);top:calc(30% + var(--n)*8%)}.di-nuoc.duoc .hat-bay{left:calc(74% - var(--n)*14%)}.di-nuoc.hong .hat-bay{top:74%;left:calc(20% + var(--n)*12%)}.di-gio.hong .hat-bay,.di-bung.hong .hat-bay{top:72%;left:calc(8% + var(--n)*9%)}.di-bung.duoc .hat-bay{left:calc(12% + var(--n)*17%);top:64%}.di-vat.duoc .hat-bay{left:12%;top:70%}
 .phan-bay{opacity:0}.thoi-ngo .phan-bay{opacity:1;left:calc(30% + var(--n)*4%);top:calc(38% + var(--y)*.6%)}.lang .phan-bay{opacity:1;top:88%}}
+
+/* Nút đi tiếp dính đáy màn, không cuộn trang nên lời kết không bị đẩy khuất */
+.cho-tiep{position:sticky;bottom:6px;z-index:2;pointer-events:none}.cho-tiep .nut{pointer-events:auto}.cho-tiep p{margin:8px 0}
+.trong-toi .the{background:#46505e;color:#fff}.trong-toi .the:first-child img{transform:scale(1.12)}
+@media (max-width:640px){.kham-pha .loi-thoai.gon .the{min-height:108px}.nha-bep svg{max-height:31vh}}
+.vuon{--co-nho:.3}@media (max-width:640px){.vuon{--co-nho:.61}.vuon.dong{min-height:480px}}

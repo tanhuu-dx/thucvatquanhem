@@ -88,8 +88,8 @@
    },
    "nutBaoTu": "Nấm sinh con thế nào?",
    "baoTu": {
-    "moDau": "Nấm không có hạt. Chạm nhẹ vào mũ nấm xem!",
-    "bay": "Bụi mịn bay ra! Mỗi hạt bụi là một bào tử."
+    "moDau": "Nấm không có hạt. Bấm dấu ! để xem dưới mũ có gì!",
+    "bay": "Từ phiến nấm, bụi mịn rơi ra. Mỗi hạt bụi là một bào tử."
    },
    "noi": {
     "hoi": "Bào tử rơi khắp nơi. Bấm vào từng chỗ để thả xuống!",
@@ -243,7 +243,7 @@
       "nam"
      ],
      "dung": "Có mũ, có phiến, có cuống.",
-     "goiY": "Bạn mình vừa soi xong đấy!"
+     "goiY": "Bạn vừa soi xong đấy!"
     }
    ]
   }

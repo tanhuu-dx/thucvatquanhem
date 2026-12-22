@@ -44,14 +44,23 @@ function veNutTieng() {
   nutTieng.textContent = batTieng() ? 'Tiếng: bật' : 'Tiếng: tắt';
 }
 nutTieng.addEventListener('click', () => { doiTieng(); veNutTieng(); keng(); });
-// Bé hay chạm đúp: bỏ qua cú chạm thứ hai nếu nút dưới ngón tay vừa đổi thành nút khác
+// Bé hay chạm đúp: bỏ qua cú chạm thứ hai nếu nút dưới ngón tay vừa đổi thành nút khác, hoặc là nút bật/tắt
 let lucCham = -1e4, choCham = [0, 0], nutCham = null;
 khung.addEventListener('click', e => {
   if (!e.detail) return; // bấm bằng bàn phím
   const nut = e.target.closest('button,a,summary');
-  if (e.timeStamp - lucCham < 400 && Math.hypot(e.clientX - choCham[0], e.clientY - choCham[1]) < 40 && nut !== nutCham) { e.preventDefault(); e.stopPropagation(); return; }
+  if (e.timeStamp - lucCham < 400 && Math.hypot(e.clientX - choCham[0], e.clientY - choCham[1]) < 40 && (nut !== nutCham || nut?.hasAttribute('aria-pressed'))) { e.preventDefault(); e.stopPropagation(); return; }
   lucCham = e.timeStamp; choCham = [e.clientX, e.clientY]; nutCham = nut;
 }, true);
+// Bấm phím mà nút vừa bấm bị thay mất: đưa tiêu điểm tới nút kế tiếp của hoạt động, khỏi phải Tab lại từ đầu trang
+khung.addEventListener('click', e => {
+  if (e.detail) return;
+  setTimeout(() => {
+    if (document.activeElement !== document.body) return;
+    const nut = [...khung.querySelectorAll('.cho-tiep button, .kham-pha .tum button, .kham-pha button, .kham-pha input, .tro-choi button')].find(b => !b.disabled && b.offsetParent && !b.matches('.loa'));
+    nut?.focus({ preventScroll: true }); nut?.scrollIntoView({ block: 'nearest' });
+  }, 60);
+});
 addEventListener('hashchange', () => ve(true));
 addEventListener('ve-lai', () => { veNutTieng(); ve(false); });
 veNutTieng();

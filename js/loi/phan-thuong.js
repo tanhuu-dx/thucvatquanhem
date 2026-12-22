@@ -16,8 +16,8 @@ export function trao(id, qua) {
   sua(d => {
     for (const t of qua.theCay ?? []) if (!d.the.includes(t)) d.the.push(t);
     if (qua.cayVuon && !d.vuon.some(c => c.tram === id)) {
-      const n = d.vuon.length;
-      d.vuon.push({ tram: id, cay: qua.cayVuon, x: 12 + (38 + n * 31) % 80, y: 64 + (12 + n * 13) % 32 });
+      const o = (d.vuon.length * 13) % 35, hang = Math.floor(o / 7); // 35 chỗ, 5 hàng so le
+      d.vuon.push({ tram: id, cay: qua.cayVuon, x: 8 + (o % 7) * 13 + (hang % 2) * 6, y: 60 + hang * 9 });
     }
   });
 }

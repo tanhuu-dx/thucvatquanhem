@@ -19,7 +19,7 @@
    },
    {
     "ai": "mam",
-    "cau": "Hả? Thế nấm không phải họ hàng của tớ à?"
+    "cau": "Hả? Thế nấm không phải họ hàng của mình à?"
    }
   ]
  },
@@ -92,10 +92,10 @@
      "dung": "Cả hai! Vì thế nấm hay mọc sau mưa."
     }
    ],
-   "nutBaoTu": "Gõ nhẹ vào mũ nấm",
+   "nutBaoTu": "Xem bào tử bay",
    "baoTu": {
-    "moDau": "Ồ, bụi bay ra! Mỗi hạt bụi là một bào tử.",
-    "ket": "Bào tử rơi vào rơm ẩm, mọc thành sợi, rồi thành nấm mới!"
+    "moDau": "Nấm già thả ra bụi mịn. Mỗi hạt bụi là một bào tử.",
+    "ket": "Bào tử rơi vào rơm ẩm rồi mọc thành sợi. Nấm mới ra đời!"
    }
   }
  },
@@ -108,7 +108,7 @@
   "lon": [
    "Nấm không phải thực vật, cũng không phải động vật. Nấm là một nhóm riêng.",
    "Nấm không có chất diệp lục nên không tự làm ra đường. Sợi nấm hút chất dinh dưỡng từ rơm, gỗ, lá mục.",
-   "Nấm có mũ, phiến, cuống và sợi nấm. Nấm sinh sôi bằng bào tử."
+   "Nấm rơm có mũ, phiến, cuống và sợi nấm. Nấm sinh sôi bằng bào tử."
   ]
  },
  "choi": {
@@ -232,10 +232,10 @@
  },
  "ngoaiDoi": {
   "viec": {
-   "be": "Cùng người lớn, cháu xem nấm mua ở chợ. Tìm mũ, phiến, cuống nhé!",
-   "lon": "Cháu nhờ người lớn chẻ đôi một cây nấm mua ở chợ, rồi vẽ lại mũ, phiến và cuống."
+   "be": "Cùng người lớn, cháu xem nấm trồng mua về. Tìm mũ, phiến, cuống nhé!",
+   "lon": "Cháu nhờ người lớn chẻ đôi một cây nấm trồng mua về, rồi vẽ lại mũ, phiến và cuống."
   },
-  "anToan": "Chỉ dùng nấm mua ở chợ, ở cửa hàng. Gặp nấm mọc ngoài vườn, ngoài rừng thì chỉ nhìn, không chạm. Xong nhớ rửa tay."
+  "anToan": "Chỉ dùng nấm trồng, người lớn mua ở nơi tin cậy. Gặp nấm mọc ngoài vườn, ngoài rừng thì chỉ nhìn, không chạm. Xong nhớ rửa tay."
  },
  "camOn": {
   "be": "Nhờ cháu mà hang nấm sáng lại rồi. Ông cảm ơn cháu.",

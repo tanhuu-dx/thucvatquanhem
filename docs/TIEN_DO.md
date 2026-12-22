@@ -8,7 +8,7 @@
 | 1. Trạm mẫu 1.2 | xong |
 | 2. Vùng 1 | xong 5 trạm, 12 thẻ; `tham-dinh` đã soi, đã sửa hết lỗi vừa |
 | 3. Vùng 2, 3 | xong 10 trạm, 21 thẻ (tổng 33), 4 phiếu in, Góc thầy cô; `tham-dinh` đã soi, đã sửa |
-| 4. Vùng 4, 5 | xong 9 trạm, 9 thẻ (tổng 42); đang chờ `tham-dinh` soi |
+| 4. Vùng 4, 5 | xong 9 trạm, 9 thẻ (tổng 42); `tham-dinh` đã soi, đã sửa |
 | 5. Vùng 6, 7 | kế tiếp: 6.1 |
 | 6. Mài giũa | chưa |
 
@@ -25,8 +25,9 @@
 - Trong lời kể, sương phủ lên cây, không làm ông quên. Mầm và Đốm gọi người chơi là "bạn", ông gọi "cháu", lời trang gọi "em".
 
 ## Lỗi và việc còn tồn
+- Trạm 5.2: các bài báo có nhắc gây nôn hoặc tả hình nấm độc bị loại khỏi nguồn. Ý "mang theo phần nấm còn lại" và số 115 cần người có chuyên môn y tế xác nhận.
 - Chương trình chưa đối chiếu với văn bản chính thức.
 - Chưa có `sw.js`, `manifest.json`, `docs/LOI_DOC.csv`, 10 huy hiệu hành vi. Đã có huy hiệu vùng và giấy khen.
 - Máy kiểm không có giọng Việt nên nút "Nghe" chưa được thử.
-- `dong-vai-be` chưa chơi thử Vùng 1–3.
+- `dong-vai-be` chưa chơi thử Vùng 1–5.
 - Số ngày sống ở trạm 2.3 và số cây ở 2.4 là số minh họa (đã ghi trong "Đào sâu").

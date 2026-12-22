@@ -32,7 +32,7 @@
   ],
   "nhinLai": [
    "Màu nào cũng có thể độc, kể cả màu trắng. Không đoán được đâu.",
-   "Nhìn kỹ mấy cũng nhầm được, cả người hái nấm lâu năm cũng nhầm.",
+   "Nhìn kỹ mấy cũng nhầm được. Người hái nấm lâu năm còn nhầm!",
    "Đúng rồi! Vì thế nấm lạ thì không chạm, không hái, không ăn."
   ]
  },
@@ -40,14 +40,14 @@
   "module": "5-2-nam-la",
   "thamSo": {
    "moDau": "Hai cây nấm này, cây nào độc? Bạn đoán thử xem!",
-   "doan1": "Bạn dựa vào đâu? Hai cây giống nhau quá mà! Nghĩ lại nhé.",
+   "doan1": "Bạn dựa vào đâu? Giống hay khác, nhìn cũng không biết được.",
    "doan2": "Lỡ cả hai cùng độc thì sao? Nghĩ lại nhé.",
    "dung": "Đúng! Có thể cả hai đều độc. Nhìn thôi thì không ai biết chắc.",
    "hoiDon": "Mình nghe người ta đồn thế này. Tin được không?",
    "loiDon": [
     {
      "chu": "Nấm màu trắng thì hiền, ăn được.",
-     "tin": "Khoan! Bộ Y tế dặn: nấm trắng mọc hoang cũng không ăn.",
+     "tin": "Khoan! Màu nào cũng có thể độc, cả màu trắng.",
      "that": "Đúng, không tin! Có nấm trắng tinh mà cực kỳ độc."
     },
     {
@@ -202,7 +202,7 @@
    "be": "Cháu kể cho cả nhà nghe: vì sao không ăn nấm lạ.",
    "lon": "Cháu làm một tấm biển nhỏ \"Nấm lạ: không chạm, không hái, không ăn\" rồi giải thích cho cả nhà."
   },
-  "anToan": "Không đi tìm nấm hoang. Lỡ chạm vào nấm lạ thì rửa tay thật kỹ bằng xà phòng và báo người lớn."
+  "anToan": "Không đi tìm nấm hoang. Lỡ chạm nấm lạ thì rửa tay bằng xà phòng. Rồi báo người lớn ngay."
  },
  "camOn": {
   "be": "Cháu biết dừng lại, ông yên tâm lắm. Cảm ơn cháu.",
@@ -221,7 +221,7 @@
   },
   {
    "hoi": "Sao người bán nấm biết nấm nào ăn được?",
-   "dap": "Nấm bán ở chợ thường được trồng từ giống đã biết rõ, không phải hái ngoài rừng."
+   "dap": "Nơi bán tin cậy bán nấm trồng từ giống đã biết rõ. Nấm hái ngoài rừng thì dù ai cho, ai bán, mình cũng không ăn."
   },
   {
    "hoi": "Dùng ứng dụng chụp ảnh nhận ra nấm được không?",
@@ -233,19 +233,23 @@
   }
  ],
  "daoSau": [
-  "Trạm này cố ý không đưa ra bất kỳ dấu hiệu nào để phân biệt nấm độc. Trẻ em, và cả người lớn, rất dễ coi các dấu hiệu ấy là phép thử an toàn. Báo chí dẫn lời ngành y tế khuyến cáo không ăn nấm lạ, nấm hoang dại, kể cả nấm màu trắng.",
-  "Trên thế giới đã xác định hơn mười nghìn loài nấm, trong đó hàng trăm loài có độc. Nhiều loài gần nhau khó phân biệt ngay cả với chuyên gia. Phần lớn ca ngộ độc là do nhận nhầm. Có độc tố không bị nhiệt phá hủy, và có loài gây triệu chứng muộn, khi gan hoặc thận đã bị tổn thương.",
+  "Trạm này cố ý không đưa ra bất kỳ dấu hiệu nào để phân biệt nấm độc. Trẻ em, và cả người lớn, rất dễ coi các dấu hiệu ấy là phép thử an toàn. Khuyến cáo của ngành y tế rất rõ: không hái, không ăn nấm rừng, nấm lạ.",
+  "Trong rất nhiều loài nấm đã biết, có những loài cực độc trông gần như nấm ăn được. Báo Sức khỏe và Đời sống kể chuyện một người phải cấp cứu vì ăn nấm mọc trong vườn, trông giống nấm rơm vẫn ăn hằng ngày. Phần lớn ca ngộ độc là do nhận nhầm. Có độc tố không bị nhiệt phá hủy, và có loài gây triệu chứng muộn, khi gan hoặc thận đã bị tổn thương.",
   "Khi nghi có người ăn phải nấm độc: đưa tới cơ sở y tế gần nhất ngay hoặc gọi cấp cứu 115; đưa cả những người cùng ăn đi khám dù chưa có triệu chứng; mang theo phần nấm hoặc thức ăn còn lại. Không tự chữa bằng mẹo dân gian, không chờ xem có đỡ không.",
   "Thầy cô có thể nhấn mạnh rằng dừng lại và hỏi là hành động dũng cảm, và khen trẻ khi các em nói \"em không biết chắc\"."
  ],
  "nguon": [
   {
-   "ten": "VTC News: Tuyệt đối không ăn nấm lạ, nấm hoang dại kể cả nấm màu trắng",
-   "url": "https://vtcnews.vn/tuyet-doi-khong-an-nam-la-nam-hoang-dai-ke-ca-nam-mau-trang-ar914213.html"
+   "ten": "Báo Sức khỏe và Đời sống: Ăn nấm hái ở vườn, một người phải cấp cứu",
+   "url": "https://suckhoedoisong.vn/an-nam-hai-o-vuon-nguoi-phu-nu-phai-nhap-vien-cap-cuu-169260110150304212.htm"
   },
   {
-   "ten": "Báo Đại Đoàn Kết: Chủ động phòng chống ngộ độc nấm",
-   "url": "https://daidoanket.vn/chu-dong-phong-chong-ngo-doc-nam-10302281.html"
+   "ten": "Báo Sức khỏe và Đời sống: Vụ nghi ngộ độc nấm tại Sơn La",
+   "url": "https://suckhoedoisong.vn/khan-truong-dieu-tra-vu-nghi-ngo-doc-nam-khien-1-nguoi-tu-vong-tai-son-la-169260507211423537.htm"
+  },
+  {
+   "ten": "Báo Nhân Dân: Bộ Y tế yêu cầu điều tra vụ ngộ độc nấm rừng",
+   "url": "https://nhandan.vn/son-la-6-nguoi-nghi-ngo-doc-do-an-nam-rung-bo-y-te-yeu-cau-khan-truong-dieu-tra-post960722.html"
   },
   {
    "ten": "Wikipedia: Mushroom poisoning (ngộ độc nấm) (tiếng Anh)",

@@ -45,7 +45,7 @@
      "ten": "Tìm giờ quang hợp mạnh nhất",
      "moi": "Kéo thanh giờ, nhìn mũi tên bên trái to nhỏ thế nào!",
      "sai": "Chưa phải lúc mạnh nhất. Tìm lúc mũi tên to nhất xem!",
-     "dung": "Đúng rồi, gần trưa nắng nhiều nhất! Giờ tìm lúc quang hợp nghỉ hẳn nhé."
+     "dung": "Đúng rồi, quanh trưa nắng mạnh nhất! Giờ tìm lúc quang hợp nghỉ hẳn nhé."
     },
     {
      "loai": "nghi",
@@ -160,7 +160,7 @@
       "hh"
      ],
      "dung": "Giống hơi thở ra của mình.",
-     "goiY": "Mình thở ra khí gì nhiều hơn?"
+     "goiY": "So với lúc hít vào, hơi thở ra có thêm khí gì?"
     },
     {
      "id": "k-ngaydem",
@@ -199,9 +199,9 @@
  "ngoaiDoi": {
   "viec": {
    "be": "Đặt tay lên ngực, cháu đếm nhịp thở. Rồi kể người nhà nghe cây thở thế nào.",
-   "lon": "Cháu cùng người lớn buộc túi ni lông trong quanh vài chiếc lá của cây trong chậu. Hai giờ sau xem trong túi có gì."
+   "lon": "Cháu thả một chiếc lá tươi vừa rụng vào cốc nước trong, để ra chỗ nắng. Một giờ sau xem trên lá có gì."
   },
-  "anToan": "Làm cùng người lớn. Không trùm túi ni lông lên đầu, lên mặt. Xong thì tháo túi khỏi lá và cất đi."
+  "anToan": "Thở bình thường, đừng nín thở. Không hái lá trên cây, không uống nước ngâm lá. Xong nhớ rửa tay."
  },
  "camOn": {
   "be": "Cháu theo dõi lá cả ngày đêm. Ông cảm ơn cháu.",
@@ -215,8 +215,8 @@
  },
  "viSaoNua": [
   {
-   "hoi": "Trong túi buộc lá có gì đọng lại?",
-   "dap": "Những giọt nước nhỏ. Đó là hơi nước lá thoát ra, gặp túi ni lông thì đọng lại."
+   "hoi": "Lá ngâm trong nước để ngoài nắng, sao có bọt?",
+   "dap": "Đó là khí thoát ra từ lá, có cả ô-xy. Nước ấm lên cũng thả ra một ít bọt khí nữa."
   },
   {
    "hoi": "Để cây trong phòng ngủ có hết ô-xy không?",
@@ -235,7 +235,7 @@
   "Hô hấp là quá trình tế bào dùng ô-xy để lấy năng lượng từ đường, thải ra các-bô-níc và nước. Mọi bộ phận sống của cây đều hô hấp, cả ngày lẫn đêm. Quang hợp chỉ xảy ra ở phần xanh khi có ánh sáng.",
   "Vì hai quá trình chạy cùng lúc vào ban ngày, thứ ta đo được là phần chênh lệch. Nắng tốt thì quang hợp mạnh hơn, cây thả ra ô-xy. Sáng sớm và chiều muộn có lúc hai bên cân bằng. Đêm chỉ còn hô hấp. Vì thế không nên nói \"ban ngày cây thở ra ô-xy, ban đêm thở ra các-bô-níc\" như thể cây có hai kiểu thở.",
   "Mô hình vẽ hô hấp đều đặn để dễ nhìn. Thực tế hô hấp mạnh yếu theo nhiệt độ và theo từng bộ phận của cây.",
-  "Phần lớn cây mở lỗ khí ban ngày và khép lại ban đêm; khi đó khí vẫn trao đổi được ít nhiều. Vài cây vùng khô như lưỡi hổ làm ngược lại: mở lỗ khí ban đêm để đỡ mất nước, lấy các-bô-níc cất sẵn rồi ban ngày mới dùng ánh sáng để làm đường."
+  "Phần lớn cây mở lỗ khí ban ngày và khép lại ban đêm; khi đó khí vẫn trao đổi được ít nhiều. Vài cây chịu hạn như lưỡi hổ làm ngược lại: mở lỗ khí ban đêm để đỡ mất nước, lấy các-bô-níc cất sẵn rồi ban ngày mới dùng ánh sáng để làm đường."
  ],
  "nguon": [
   {
@@ -253,6 +253,10 @@
   {
    "ten": "Wikipedia: Dracaena trifasciata (lưỡi hổ) (tiếng Anh)",
    "url": "https://en.wikipedia.org/wiki/Dracaena_trifasciata"
+  },
+  {
+   "ten": "Wikipedia: Helianthus annuus (hướng dương) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Helianthus_annuus"
   }
  ],
  "duyet": "chua-duyet"

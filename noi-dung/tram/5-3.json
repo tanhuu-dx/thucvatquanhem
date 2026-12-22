@@ -39,7 +39,7 @@
  "khamPha": {
   "module": "5-3-lo-men",
   "thamSo": {
-   "moDau": "Lọ này có men và nước. Chọn nhiệt độ rồi chờ một giờ nhé!",
+   "moDau": "Lọ này có men, nước và đường. Chọn nhiệt độ rồi chờ một giờ nhé!",
    "nhiet": [
     {
      "id": "lanh",
@@ -60,6 +60,7 @@
     "doi": "Chỉ phồng tí xíu. Ấm rồi mà men không có đường ăn!",
     "nong": "Bóng vẫn xẹp. Men chịu nóng thế này được không nhỉ?"
    },
+   "canDuong": "Bóng xẹp. Nhưng vừa đổi nước, vừa bỏ đường thì khó so. Cho đường vào nhé!",
    "nutThuc": "Đưa lọ lạnh và lọ nóng ra chỗ ấm",
    "thuc": "Lọ lạnh phồng lên: men chỉ ngủ thôi! Lọ nóng vẫn xẹp: men đã chết rồi."
   }
@@ -71,7 +72,7 @@
    "Men thích ấm, sợ nóng quá."
   ],
   "lon": [
-   "Nấm men là loài nấm có ích, mỗi bạn chỉ là một tế bào.",
+   "Men làm bánh là nấm có ích, mỗi bạn chỉ là một tế bào.",
    "Men ăn đường trong bột, thả ra khí các-bô-níc. Bọt khí bị giữ trong bột nên bánh phồng lên.",
    "Ấm thì men làm việc nhanh, lạnh thì chậm lại, nóng quá thì chết."
   ]
@@ -118,7 +119,7 @@
      "id": "m-buoc-men",
      "ten": "Đánh thức men",
      "dung": "Nước ấm có chút đường, men sủi bọt!",
-     "quaMuon": "Men còn ngủ thì trộn vào bột chưa ăn thua.",
+     "quaMuon": "Men còn ngủ thì bột chưa nở được.",
      "quaSom": ""
     },
     {
@@ -145,7 +146,7 @@
     {
      "id": "m-buoc-nuong",
      "ten": "Nướng bánh",
-     "dung": "Nóng làm men chết, bọt khí đông lại thành lỗ.",
+     "dung": "Nóng làm men chết, ruột bánh cứng lại quanh bọt khí.",
      "quaMuon": "",
      "quaSom": "Nướng sớm thì bánh đặc và cứng đấy!"
     }
@@ -184,7 +185,7 @@
   },
   {
    "hoi": "Nấm men còn giúp làm gì?",
-   "dap": "Người ta dùng men làm bánh bao, cơm rượu và cả nhiều thứ trong phòng thí nghiệm."
+   "dap": "Người ta dùng men làm bánh bao và nghiên cứu trong phòng thí nghiệm."
   }
  ],
  "daoSau": [

@@ -18,7 +18,7 @@ export default function haiChau(khung, { thamSo: c, xong }) {
   } }, y.nut));
   const so = tao('ul', { class: 'ds-tim', 'aria-label': 'Sổ thí nghiệm' }, c.yeuTo.map(y => tao('li', { 'data-yeu-to': y.id }, y.ten)));
   const chay = tao('button', { class: 'nut chinh to', type: 'button', onclick: cho }, c.nutChay);
-  khung.append(mam.el, san, tao('p', { class: 'giua phu' }, 'Chậu A có đủ cả. Chậu B thì bạn bỏ bớt:'), tao('div', { class: 'tum' }, nut), tao('p', { class: 'giua' }, chay), tao('p', { class: 'giua phu' }, 'Sổ thí nghiệm:'), so);
+  khung.append(mam.el, san, tao('p', { class: 'giua phu' }, 'Chậu A có đủ cả. Chậu B thì em bỏ bớt:'), tao('div', { class: 'tum' }, nut), tao('p', { class: 'giua' }, chay), tao('p', { class: 'giua phu' }, 'Sổ thí nghiệm:'), so);
   function ve() { kyHieu.replaceChildren(...c.yeuTo.map(y => bieu(y, !co.has(y.id)))); }
   function non() { for (const [a, t] of [[anhA, 'A'], [anhB, 'B']]) { a.src = 'tranh/chau/non.svg'; a.alt = `Chậu ${t}: cây đậu non`; } ve(); }
   function cho() {

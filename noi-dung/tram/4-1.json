@@ -88,9 +88,9 @@
     },
     {
      "id": "am",
-     "ten": "Ấm áp",
+     "ten": "Hơi ấm",
      "anh": "y-am",
-     "nut": "Bỏ ấm áp",
+     "nut": "Bỏ hơi ấm",
      "bo": "Đặt chậu B ở chỗ rất lạnh.",
      "kq": "lanh",
      "ta": "cây lùn, lá xỉn màu",
@@ -102,7 +102,7 @@
  "voLe": {
   "be": [
    "Cây cần nắng, nước và không khí.",
-   "Cây cần cả chất khoáng và ấm áp.",
+   "Cây cần cả chất khoáng và hơi ấm.",
    "Mỗi lần thử, chỉ đổi một thứ."
   ],
   "lon": [
@@ -151,7 +151,7 @@
      "gio": [
       "can"
      ],
-     "dung": "Không có nước, cây rũ ngay!",
+     "dung": "Thiếu nước vài ngày, cây rũ xuống!",
      "goiY": "Không tưới thì lá thế nào?"
     },
     {
@@ -169,7 +169,7 @@
      "gio": [
       "can"
      ],
-     "dung": "Khí ra vào lá suốt ngày!",
+     "dung": "Khí ra vào lá cả ngày lẫn đêm!",
      "goiY": "Khi lá bị bôi kín, cây thế nào?"
     },
     {
@@ -271,7 +271,7 @@
   }
  ],
  "daoSau": [
-  "Cây cần ánh sáng, nước, không khí (các-bô-níc cho quang hợp, ô-xy cho hô hấp), chất khoáng và nhiệt độ thích hợp. Nước chiếm khoảng 80 đến 90% khối lượng cây. Trong phần khô còn lại, khoảng 45% là các-bon, lấy từ không khí chứ không phải từ đất.",
+  "Cây cần ánh sáng, nước, không khí (các-bô-níc cho quang hợp, ô-xy cho hô hấp), chất khoáng và nhiệt độ thích hợp. Ở cây thân mềm, nước chiếm khoảng 80 đến 90% khối lượng. Trong phần khô còn lại, khoảng 45% là các-bon, lấy từ không khí chứ không phải từ đất.",
   "Thí nghiệm đối chứng giữ mọi điều kiện như nhau, chỉ đổi một yếu tố. Chậu A gọi là chậu đối chứng. Trong lớp học nên trồng mỗi bên vài cây, vì một cây có thể yếu do hạt xấu chứ không do điều đang thử.",
   "Cây lớn lên trong tối có thân dài, mảnh, lá nhỏ và vàng nhạt vì thiếu chất diệp lục. Hiện tượng này giúp cây non dưới lớp lá mục vươn nhanh tới chỗ sáng.",
   "Mốc ba tuần và mức độ héo trong trò chơi là minh họa. Ngoài đời, cây thiếu nước có thể héo sau vài ngày, còn thiếu chất khoáng thường lâu hơn mới thấy rõ, vì hạt có sẵn một ít để dành."

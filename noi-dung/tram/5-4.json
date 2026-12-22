@@ -132,7 +132,7 @@
      "kq": "Nhìn qua kính xem! Sợi mốc đã ăn sâu vào trong rồi."
     },
     {
-     "chu": "Bỏ cả lát",
+     "chu": "Bỏ cả lát, cả gói",
      "tot": true,
      "kq": "Đúng! Đốm chỉ là phần nổi, sợi mốc đã luồn khắp ruột bánh."
     }
@@ -143,12 +143,12 @@
   "be": [
    "Nấm mốc làm hỏng bánh mì.",
    "Mốc thích nơi ấm và ẩm.",
-   "Bánh mốc thì bỏ cả lát."
+   "Bánh mốc thì bỏ cả gói."
   ],
   "lon": [
    "Bào tử nấm mốc bay khắp nơi, rơi vào thức ăn ẩm và ấm thì mọc thành sợi.",
    "Làm khô, làm lạnh, ướp muối hoặc đường đều khiến mốc khó mọc.",
-   "Bánh đã mốc thì bỏ cả, vì sợi mốc ăn sâu và có loại tạo ra chất độc."
+   "Một lát đã mốc thì bỏ cả gói, vì sợi mốc ăn sâu và có loại tạo ra chất độc."
   ]
  },
  "choi": {
@@ -159,7 +159,7 @@
    "gio": [
     {
      "id": "lau",
-     "ten": "Lâu hỏng"
+     "ten": "Giữ được lâu hơn"
     },
     {
      "id": "mau",
@@ -182,7 +182,7 @@
      "gio": [
       "mau"
      ],
-     "dung": "Ấm và ẩm, cơm thiu ngay!",
+     "dung": "Ấm và ẩm, vi khuẩn làm cơm thiu nhanh!",
      "goiY": "Trời nóng, cơm lại ướt. Ai thích nào?"
     },
     {
@@ -275,7 +275,7 @@
    "be": "Cháu xem ngày hết hạn trên gói bánh cùng người lớn.",
    "lon": "Cháu cùng người lớn xem bếp nhà mình: món nào được làm khô, làm lạnh, ướp muối hay đường?"
   },
-  "anToan": "Không chạm, không ngửi, không nếm đồ mốc. Thấy đồ mốc thì báo người lớn gói kín lại rồi bỏ đi. Không nuôi mốc trong nhà."
+  "anToan": "Không chạm, không ngửi, không nếm đồ mốc. Thấy đồ mốc thì báo người lớn. Người lớn sẽ gói kín rồi bỏ đi. Không nuôi mốc trong nhà."
  },
  "camOn": {
   "be": "Cháu tìm ra thủ phạm rồi! Ông cảm ơn cháu.",

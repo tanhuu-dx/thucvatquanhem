@@ -80,7 +80,7 @@
      "kham": {
       "la": "Lá già phía dưới vàng trước, lá non còn xanh.",
       "dat": "Đất ẩm vừa, tơi xốp.",
-      "hoi": "Chậu này để nơi nắng. Hai năm rồi ông chưa thay đất, chưa bón phân."
+      "hoi": "Ông kể: chậu này để nơi nắng. Hai năm rồi ông chưa thay đất, chưa bón phân."
      },
      "hoi": "Đủ nắng, đủ nước mà vẫn còi. Thiếu gì nhỉ?",
      "chua": "phan",
@@ -98,7 +98,7 @@
      "kham": {
       "la": "Lá nhỏ, nhạt màu, thân nghiêng về một phía.",
       "dat": "Đất ẩm vừa.",
-      "hoi": "Chậu này ông để trong góc nhà, mới bón phân tháng trước."
+      "hoi": "Ông kể: chậu này để trong góc nhà, mới bón phân tháng trước."
      },
      "hoi": "Cây vươn dài về một phía. Nó đang tìm gì?",
      "chua": "nang",
@@ -116,7 +116,7 @@
      "kham": {
       "la": "Lá mềm oặt, rũ xuống, mép hơi khô.",
       "dat": "Đất khô cứng, nứt cả mặt.",
-      "hoi": "Cả tuần trước ông về quê, không ai trông cây."
+      "hoi": "Ông kể: cả tuần trước ông về quê, không ai trông cây."
      },
      "hoi": "Đất nứt nẻ thế này, cây cần gì nhất?",
      "chua": "nuoc",
@@ -134,14 +134,14 @@
      "kham": {
       "la": "Mép lá khô nâu, lá dưới bị trước.",
       "dat": "Đất ẩm, nhưng trên mặt có vệt trắng như muối.",
-      "hoi": "Ông thương cây nên ngày nào cũng bón phân!"
+      "hoi": "Ông kể: thương cây nên ngày nào cũng bón phân!"
      },
      "hoi": "Ngày nào cũng bón phân. Chuyện gì xảy ra với rễ?",
      "chua": "rua",
      "dung": "Phân thừa làm rễ khó hút nước. Xả nước cho trôi bớt!",
      "sai": {
       "phan": "Bón nữa thì cây nguy mất! Xem lại lời ông kể.",
-      "nuoc": "Gần đúng! Nhưng cứ bón tiếp thì tưới cũng không lại.",
+      "nuoc": "Gần đúng! Nhưng phải ngừng bón phân trước đã.",
       "nang": "Đủ nắng rồi. Vệt trắng trên đất là gì nhỉ?"
      }
     }
@@ -167,7 +167,7 @@
    "canh": [
     {
      "anh": "y-khoang",
-     "ke": "Bao phân ghi một thìa. Bạn cho mấy thìa?",
+     "ke": "Bao phân ghi một thìa. Bạn nhắc người lớn cho mấy thìa?",
      "chon": [
       {
        "chu": "Một thìa",

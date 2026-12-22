@@ -18,7 +18,7 @@
     "ai": "ong",
     "cau": {
      "be": "Bạn này là bữa trưa của bạn kia. Cháu xếp giúp ông nhé!",
-     "lon": "Mỗi loài là bữa ăn của một loài khác, nối nhau thành chuỗi. Cháu dựng chuỗi ấy, rồi thử cất đi một mắt xích xem!"
+     "lon": "Loài này là bữa ăn của loài kia, nối nhau thành chuỗi. Cháu dựng chuỗi ấy, rồi thử cất đi một mắt xích xem!"
     }
    }
   ]
@@ -39,7 +39,7 @@
  "khamPha": {
   "module": "4-5-dong-co",
   "thamSo": {
-   "muiTen": "Mũi tên nghĩa là: bị ăn bởi.",
+   "muiTen": "Mũi tên nghĩa là: làm thức ăn cho.",
    "nutThu": "Thử cất một bạn đi",
    "moiThu": "Đồng cỏ đang cân bằng. Cất thử một bạn xem chuyện gì xảy ra!",
    "binhThuong": [
@@ -88,7 +88,7 @@
         0
        ]
       ],
-      "ket": "Hết cỏ, châu chấu đói, rồi ếch, rắn, diều hâu cũng đói theo!"
+      "ket": "Hết cỏ, châu chấu đói. Rồi ếch, rắn, diều hâu đói theo!"
      }
     },
     {

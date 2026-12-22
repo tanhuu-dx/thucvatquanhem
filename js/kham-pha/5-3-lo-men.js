@@ -27,8 +27,8 @@ export default function loMen(khung, { thamSo: c, xong }) {
   function cho() {
     const kq = nhiet !== 'am' ? nhiet : duong ? 'am' : 'doi';
     ve({ bong: { am: 1, doi: 0.18 }[kq] ?? 0, nhiet, duong, bot: { am: 12, doi: 2 }[kq] ?? 0 }); san.classList.remove('phong'); void san.offsetWidth; san.classList.add('phong');
-    kq === 'am' ? vui() : ngo(); mam.noi(c.kq[kq]);
-    if (kq !== 'doi') { da.add(kq); so.querySelector(`[data-n=${kq}]`).classList.add('co'); }
+    kq === 'am' ? vui() : ngo(); mam.noi(duong || kq === 'doi' ? c.kq[kq] : c.canDuong);
+    if (duong) { da.add(kq); so.querySelector(`[data-n=${kq}]`).classList.add('co'); }
     if (da.size === 3) nut.replaceChildren(tao('p', { class: 'giua' }, tao('button', { class: 'nut chinh to', type: 'button', onclick: danhThuc }, c.nutThuc)));
   }
   function danhThuc() {

@@ -94,7 +94,7 @@
   ],
   "lon": [
    "Lá dùng ánh sáng để biến nước và các-bô-níc thành đường. Việc đó gọi là quang hợp.",
-   "Quang hợp còn thả ra ô-xy cho mọi loài cùng thở.",
+   "Quang hợp còn thả ra ô-xy cho người và muôn loài thở.",
    "Thiếu một nguyên liệu thì cả bếp chậm lại. Trời tối thì bếp nghỉ."
   ]
  },
@@ -185,7 +185,7 @@
       "anh": "mon/k-oxyra.svg",
       "ten": "Ô-xy"
      },
-     "b": "Bay ra ngoài cho mọi loài thở",
+     "b": "Bay ra ngoài cho muôn loài thở",
      "dung": "Món quà bếp lá tặng chúng ta!",
      "goiY": "Mũi tên đang đi ra khỏi lá."
     }
@@ -194,7 +194,7 @@
  },
  "ngoaiDoi": {
   "viec": {
-   "be": "Cháu tìm một chiếc lá úa và một chiếc lá xanh dưới gốc cây.",
+   "be": "Cháu nhặt một lá úa và một lá xanh đã rụng.",
    "lon": "Cháu quan sát một cây trong nhà: lá quay về phía nào? Đoán xem vì sao rồi xem lại sau một tuần."
   },
   "anToan": "Chỉ nhặt lá đã rụng. Không nhìn thẳng vào mặt trời. Xong nhớ rửa tay."
@@ -215,7 +215,7 @@
    "dap": "Có. Trong lá ấy vẫn có chất diệp lục, chỉ bị màu đỏ, tím che mất thôi."
   },
   {
-   "hoi": "Xương rồng không có lá thì nấu ở đâu?",
+   "hoi": "Xương rồng không có lá xanh thì nấu ở đâu?",
    "dap": "Nấu ở thân. Thân xương rồng xanh vì có chất diệp lục."
   },
   {

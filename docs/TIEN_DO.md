@@ -50,3 +50,6 @@
 
 ## Chặng 6, vòng mài giũa 6
 - 0 nặng, 3 vừa, đã sửa: lời dặn nhặt lá rụng ở 2.3, 3.3, 4.2 và phiếu in nay là "của cây mà người lớn biết rõ" (lá trúc đào khô vẫn độc); vườn tự vào tầm mắt khi mở, cả khi xoay ngang điện thoại. Mở thử 32 trang nguồn: đều có thật và khớp ý đang dùng.
+
+## Chặng 6, vòng mài giũa 7
+- 0 nặng, 3 vừa, đã sửa: cây ở 1.1 không đè lên nút đi tiếp; điện thoại xoay ngang luôn thấy lời của Mầm, Đốm (chạy đủ 7 vùng ở 740x360: `NGANG=1 node kiem-tra/choi-vung.js <vùng>`); 4.3 thêm lời dặn khi nhặt lá.

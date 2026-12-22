@@ -1,5 +1,5 @@
 // Chơi trọn các trạm của một vùng ở 3 cỡ màn hình, rồi lễ mừng: node kiem-tra/choi-vung.js <vùng> [trạm...]
-// (trạm 1.2 có bài riêng: choi-1-2.js)
+// (trạm 1.2 có bài riêng: choi-1-2.js). NGANG=1 để chơi ở cỡ điện thoại xoay ngang
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const may = require('./may-chu.js');
@@ -239,6 +239,6 @@ const CHOI = {
     for (const [d, s] of [[`mung/${VUNG}`, '.giay-khen'], ['vuon', '.cay-vuon'], ['so-tay', '.the-cay'], [`vung/${VUNG}`, '.tram']]) { await t.goto(`${m.url}#/${d}`); await t.waitForSelector(s).catch(() => bao('thiếu', d)); if (d.startsWith('mung')) await t.fill('#ten-be', 'Nguyễn Khuê').catch(() => {}); await chup(d.replace('/', '-')); }
     await t.close();
   };
-  await Promise.all([[360, 640, 'be'], [768, 1024, 'be'], [1366, 768, 'lon']].map(choi));
+  await Promise.all((process.env.NGANG ? [[740, 360, 'be']] : [[360, 640, 'be'], [768, 1024, 'be'], [1366, 768, 'lon']]).map(choi));
   await b.close(); m.dong(); console.log('Số lỗi:', loi); process.exit(loi ? 1 : 0);
 })();

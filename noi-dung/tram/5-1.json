@@ -1,0 +1,293 @@
+{
+ "vung": 5,
+ "lop": 4,
+ "id": "5-1",
+ "ten": "Nấm có phải là cây không?",
+ "yeuCauCanDat": [
+  "KH4-NAM-01"
+ ],
+ "toMo": {
+  "canh": "5-1",
+  "moTa": "Ông đứng trong hang, bên những cây nấm rơm mọc trên rơm",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Nấm không phải là cây đâu. Cháu soi xem vì sao nhé!",
+     "lon": "Ai cũng gọi là cây nấm, vậy mà nấm không phải là cây. Cháu soi kỹ xem khác ở đâu nhé!"
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Hả? Thế nấm không phải họ hàng của tớ à?"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Vì sao nấm không phải là cây?",
+  "luaChon": [
+   "Vì nấm bé quá",
+   "Vì nấm không tự làm ra đồ ăn",
+   "Vì nấm không có hoa"
+  ],
+  "nhinLai": [
+   "Có cây bé hơn nấm nhiều, như rêu. Khác nhau ở cách kiếm ăn cơ.",
+   "Đúng rồi! Nấm không có chất xanh, phải ăn nhờ rơm, gỗ mục.",
+   "Dương xỉ cũng không có hoa, mà vẫn là cây. Khác ở cách kiếm ăn."
+  ]
+ },
+ "khamPha": {
+  "module": "5-1-soi-nam",
+  "thamSo": {
+   "moDau": "Đây là nấm rơm ông trồng. Bấm vào từng số nhé!",
+   "boPhan": [
+    {
+     "ten": "Mũ nấm",
+     "x": 38,
+     "y": 24,
+     "noi": "Mũ nấm! Trông như chiếc ô che cho phần bên dưới."
+    },
+    {
+     "ten": "Phiến nấm",
+     "x": 70,
+     "y": 45,
+     "noi": "Dưới mũ có nhiều lá mỏng gọi là phiến nấm. Bào tử ở đó!"
+    },
+    {
+     "ten": "Cuống nấm",
+     "x": 35,
+     "y": 52,
+     "noi": "Cuống nấm đỡ chiếc mũ lên cao."
+    },
+    {
+     "ten": "Sợi nấm",
+     "x": 40,
+     "y": 84,
+     "noi": "Không phải rễ đâu! Đây là sợi nấm, chuyên đi tìm đồ ăn."
+    }
+   ],
+   "so": [
+    {
+     "hoi": "Ai có lá xanh để hứng nắng?",
+     "dap": "cay",
+     "goiY": "Nhìn màu xem. Bạn nào có lá xanh?",
+     "dung": "Đúng, nấm không có lá, cũng không có chất xanh."
+    },
+    {
+     "hoi": "Ai tự làm ra đường từ nắng?",
+     "dap": "cay",
+     "goiY": "Phải có chất xanh mới làm được đấy.",
+     "dung": "Chuẩn! Nấm không làm được việc này."
+    },
+    {
+     "hoi": "Ai lấy đồ ăn từ rơm, gỗ mục?",
+     "dap": "nam",
+     "goiY": "Bạn nào mọc trên rơm kia?",
+     "dung": "Đúng! Sợi nấm làm rơm mục ra rồi hút lấy."
+    },
+    {
+     "hoi": "Ai cần nước để sống?",
+     "dap": "ca",
+     "goiY": "Thiếu nước, liệu bạn nào chịu được?",
+     "dung": "Cả hai! Vì thế nấm hay mọc sau mưa."
+    }
+   ],
+   "nutBaoTu": "Gõ nhẹ vào mũ nấm",
+   "baoTu": {
+    "moDau": "Ồ, bụi bay ra! Mỗi hạt bụi là một bào tử.",
+    "ket": "Bào tử rơi vào rơm ẩm, mọc thành sợi, rồi thành nấm mới!"
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Nấm không phải là cây.",
+   "Nấm không có chất xanh như lá.",
+   "Nấm lấy đồ ăn từ rơm, gỗ mục."
+  ],
+  "lon": [
+   "Nấm không phải thực vật, cũng không phải động vật. Nấm là một nhóm riêng.",
+   "Nấm không có chất diệp lục nên không tự làm ra đường. Sợi nấm hút chất dinh dưỡng từ rơm, gỗ, lá mục.",
+   "Nấm có mũ, phiến, cuống và sợi nấm. Nấm sinh sôi bằng bào tử."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Ai là nấm, ai là cây?",
+  "loiMo": "Xếp các bạn về đúng nhà.",
+  "deBe": {
+   "gio": [
+    {
+     "id": "nam",
+     "ten": "Nấm"
+    },
+    {
+     "id": "cay",
+     "ten": "Cây"
+    }
+   ],
+   "mon": [
+    {
+     "id": "m-namrom",
+     "ten": "Nấm rơm",
+     "gio": [
+      "nam"
+     ],
+     "dung": "Nấm rơm ăn nhờ rơm rạ!",
+     "goiY": "Bạn này có lá xanh không?"
+    },
+    {
+     "id": "cay-con",
+     "ten": "Cây non",
+     "gio": [
+      "cay"
+     ],
+     "dung": "Có lá xanh, tự làm ra đường!",
+     "goiY": "Nhìn màu lá xem."
+    },
+    {
+     "id": "m-mocnhi",
+     "ten": "Mộc nhĩ",
+     "gio": [
+      "nam"
+     ],
+     "dung": "Trông như cái tai mọc trên gỗ mục!",
+     "goiY": "Bạn này mọc trên gỗ mục, không có lá."
+    },
+    {
+     "id": "m-duongxi",
+     "ten": "Dương xỉ",
+     "gio": [
+      "cay"
+     ],
+     "dung": "Không có hoa, nhưng có lá xanh!",
+     "goiY": "Lá xanh mướt thế kia mà!"
+    }
+   ]
+  },
+  "deLon": {
+   "loiMo": "Có những loài nấm bé tới mức phải soi kính!",
+   "gio": [
+    {
+     "id": "cay",
+     "ten": "Cây"
+    },
+    {
+     "id": "nam",
+     "ten": "Nấm thấy rõ bằng mắt"
+    },
+    {
+     "id": "nho",
+     "ten": "Nấm bé, phải soi kính"
+    }
+   ],
+   "mon": [
+    {
+     "id": "m-mocnhi",
+     "ten": "Mộc nhĩ",
+     "gio": [
+      "nam"
+     ],
+     "dung": "Mộc nhĩ mọc trên gỗ, không có mũ tròn.",
+     "goiY": "Mọc trên gỗ mục, to bằng cái tai."
+    },
+    {
+     "id": "m-reu",
+     "ten": "Rêu",
+     "gio": [
+      "cay"
+     ],
+     "dung": "Rêu bé xíu nhưng xanh và tự làm ra đường.",
+     "goiY": "Bé thật, nhưng màu xanh nói lên điều gì?"
+    },
+    {
+     "id": "m-men",
+     "ten": "Nấm men",
+     "gio": [
+      "nho"
+     ],
+     "dung": "Mỗi bạn men chỉ là một tế bào!",
+     "goiY": "Hình này đang được nhìn qua kính hiển vi đấy."
+    },
+    {
+     "id": "m-duongxi",
+     "ten": "Dương xỉ",
+     "gio": [
+      "cay"
+     ],
+     "dung": "Dương xỉ sinh sôi bằng bào tử, mà vẫn là cây.",
+     "goiY": "Bạn này có lá xanh, rễ và thân."
+    },
+    {
+     "id": "m-namrom",
+     "ten": "Nấm rơm",
+     "gio": [
+      "nam"
+     ],
+     "dung": "Có mũ, có phiến, có cuống.",
+     "goiY": "Bạn mình vừa soi xong đấy!"
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cùng người lớn, cháu xem nấm mua ở chợ. Tìm mũ, phiến, cuống nhé!",
+   "lon": "Cháu nhờ người lớn chẻ đôi một cây nấm mua ở chợ, rồi vẽ lại mũ, phiến và cuống."
+  },
+  "anToan": "Chỉ dùng nấm mua ở chợ, ở cửa hàng. Gặp nấm mọc ngoài vườn, ngoài rừng thì chỉ nhìn, không chạm. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Nhờ cháu mà hang nấm sáng lại rồi. Ông cảm ơn cháu.",
+  "lon": "Cháu soi rõ từng bộ phận của nấm. Từ nay ông không gọi nhầm nấm là cây nữa. Cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "nam-rom"
+  ],
+  "cayVuon": "nam-rom"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Nấm gần với cây hay gần với con vật hơn?",
+   "dap": "Lạ lắm: khi so kỹ bên trong tế bào, nấm lại gần với động vật hơn là với cây."
+  },
+  {
+   "hoi": "Sao nấm hay mọc sau mưa?",
+   "dap": "Sợi nấm nằm sẵn trong đất. Có nước, chúng hút no rồi đẩy mũ nấm lên rất nhanh."
+  },
+  {
+   "hoi": "Phần lớn nhất của nấm ở đâu?",
+   "dap": "Ở dưới đất hay trong gỗ. Cây nấm mình thấy chỉ là phần mọc lên để thả bào tử."
+  },
+  {
+   "hoi": "Nấm có ích gì cho khu vườn?",
+   "dap": "Nấm làm lá rụng, cành khô mục ra, trả chất khoáng về đất cho cây dùng."
+  }
+ ],
+ "daoSau": [
+  "Trước đây người ta từng xếp nấm vào giới thực vật. Ngày nay nấm là một giới riêng. Nấm không có lục lạp, không quang hợp; thành tế bào chứa ki-tin, chất cũng có trong vỏ tôm, vỏ côn trùng. So sánh phân tử cho thấy nấm gần động vật hơn thực vật.",
+  "Nấm tiêu hóa ở bên ngoài cơ thể: sợi nấm tiết ra chất phân giải rồi hấp thụ những phân tử nhỏ. Mạng sợi ấy gọi là hệ sợi nấm. Phần có mũ mà ta gọi là \"cây nấm\" chỉ là cơ quan sinh bào tử.",
+  "Nhiều loài nấm sống bằng chất hữu cơ đã chết, có loài ký sinh, có loài sống chung với rễ cây và trao đổi chất khoáng lấy đường. Bào tử không phải dấu hiệu riêng của nấm: rêu và dương xỉ cũng sinh sản bằng bào tử nhưng vẫn là thực vật.",
+  "Trong tiếng Việt, \"cây nấm\" là cách gọi quen. Trang này vẫn để nấm rơm và mộc nhĩ trong sổ tay cùng các thẻ cây, kèm lời ghi rõ rằng chúng không phải là cây. Nấm rơm ở đây là nấm trồng; hình vẽ không dùng để nhận biết nấm ngoài tự nhiên."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 24.1: Đặc điểm của nấm (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+  },
+  {
+   "ten": "Wikipedia: Mushroom (nấm mũ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mushroom"
+  },
+  {
+   "ten": "Wikipedia: Volvariella volvacea (nấm rơm) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Volvariella_volvacea"
+  },
+  {
+   "ten": "Wikipedia: Auricularia heimuer (mộc nhĩ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Auricularia_heimuer"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "nam-rom",
+ "ten": "Nấm rơm",
+ "moTa": "Nấm rơm mọc trên rơm",
+ "noiSong": "Trồng trên rơm rạ.",
+ "batNgo": "Không phải cây! Nấm không có chất xanh.",
+ "nguon": [
+  {
+   "ten": "Wikipedia: Volvariella volvacea (nấm rơm) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Volvariella_volvacea"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 24.1: Đặc điểm của nấm (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+  }
+ ]
+}

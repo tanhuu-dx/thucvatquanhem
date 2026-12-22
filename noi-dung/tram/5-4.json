@@ -1,0 +1,333 @@
+{
+ "vung": 5,
+ "lop": 4,
+ "id": "5-4",
+ "ten": "Ai làm hỏng bánh mì?",
+ "yeuCauCanDat": [
+  "KH4-NAM-03"
+ ],
+ "toMo": {
+  "canh": "5-4",
+  "moTa": "Ông đứng cạnh hai lát bánh mì, một lát sạch và một lát bị mốc",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Bánh của ông mọc đốm xanh rồi. Ai làm thế nhỉ?",
+     "lon": "Ông để quên lát bánh mì mấy hôm, giờ nó mọc đốm xanh đốm xám. Cháu tìm thủ phạm giúp ông!"
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Đốm này có lông nữa! Mình nhìn thôi, đừng ngửi nhé."
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Để lát bánh ở đâu thì mau mốc nhất?",
+  "luaChon": [
+   "Trong túi kín để ngoài bàn",
+   "Trong tủ lạnh",
+   "Sấy khô giòn"
+  ],
+  "nhinLai": [
+   "Đúng rồi! Vừa ấm vừa ẩm, nấm mốc thích lắm.",
+   "Tủ lạnh làm mốc mọc chậm hơn nhiều. Túi kín ngoài bàn mới mau mốc.",
+   "Khô giòn thì mốc không có nước để mọc. Túi kín ngoài bàn mới mau mốc."
+  ]
+ },
+ "khamPha": {
+  "module": "5-4-banh-moc",
+  "thamSo": {
+   "moDau": "Bốn lát bánh, bốn chỗ để. Kéo cho ngày trôi đi nhé!",
+   "noi": [
+    {
+     "id": "ban",
+     "ten": "Túi kín, để bàn",
+     "moc": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      3,
+      4,
+      4
+     ]
+    },
+    {
+     "id": "tu",
+     "ten": "Tủ lạnh",
+     "moc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "da",
+     "ten": "Ngăn đá",
+     "moc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "say",
+     "ten": "Sấy khô giòn",
+     "moc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "loi": [
+    {
+     "tu": 0,
+     "noi": "Lát nào cũng thơm ngon. Kéo tiếp xem nào!"
+    },
+    {
+     "tu": 3,
+     "noi": "Ơ, lát để bàn có một đốm nhỏ kìa!"
+    },
+    {
+     "tu": 5,
+     "noi": "Đốm lan ra nhanh quá! Ba lát kia thì chưa sao."
+    },
+    {
+     "tu": 7,
+     "noi": "Lát trong tủ lạnh cũng có đốm. Lạnh chỉ làm mốc mọc chậm thôi!"
+    },
+    {
+     "tu": 8,
+     "noi": "Tám ngày rồi. Lát ngăn đá và lát khô vẫn sạch."
+    }
+   ],
+   "nutHoi": "Lát này mới có một đốm",
+   "hoi": "Cạo đốm mốc đi rồi ăn được không nhỉ?",
+   "chon": [
+    {
+     "chu": "Cạo đi là ăn được",
+     "kq": "Nhìn qua kính xem! Sợi mốc đã ăn sâu vào trong rồi."
+    },
+    {
+     "chu": "Bỏ cả lát",
+     "tot": true,
+     "kq": "Đúng! Đốm chỉ là phần nổi, sợi mốc đã luồn khắp ruột bánh."
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Nấm mốc làm hỏng bánh mì.",
+   "Mốc thích nơi ấm và ẩm.",
+   "Bánh mốc thì bỏ cả lát."
+  ],
+  "lon": [
+   "Bào tử nấm mốc bay khắp nơi, rơi vào thức ăn ẩm và ấm thì mọc thành sợi.",
+   "Làm khô, làm lạnh, ướp muối hoặc đường đều khiến mốc khó mọc.",
+   "Bánh đã mốc thì bỏ cả, vì sợi mốc ăn sâu và có loại tạo ra chất độc."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Giữ thức ăn cho khéo",
+  "loiMo": "Để thế này thì lâu hỏng hay mau hỏng?",
+  "deBe": {
+   "gio": [
+    {
+     "id": "lau",
+     "ten": "Lâu hỏng"
+    },
+    {
+     "id": "mau",
+     "ten": "Mau hỏng"
+    }
+   ],
+   "mon": [
+    {
+     "id": "m-cakho",
+     "ten": "Cá phơi khô",
+     "gio": [
+      "lau"
+     ],
+     "dung": "Hết nước thì mốc khó mọc!",
+     "goiY": "Phơi nắng thì nước trong cá đi đâu?"
+    },
+    {
+     "id": "m-comthiu",
+     "ten": "Cơm để ngoài nóng",
+     "gio": [
+      "mau"
+     ],
+     "dung": "Ấm và ẩm, cơm thiu ngay!",
+     "goiY": "Trời nóng, cơm lại ướt. Ai thích nào?"
+    },
+    {
+     "id": "m-sua",
+     "ten": "Sữa trong tủ lạnh",
+     "gio": [
+      "lau"
+     ],
+     "dung": "Lạnh làm mốc và vi khuẩn chậm lại!",
+     "goiY": "Trong tủ có bông tuyết kìa."
+    },
+    {
+     "id": "m-banhtui",
+     "ten": "Bánh trong túi ẩm",
+     "gio": [
+      "mau"
+     ],
+     "dung": "Túi ẩm là nơi mốc thích nhất!",
+     "goiY": "Nhìn mấy giọt nước trong túi xem."
+    }
+   ]
+  },
+  "deLon": {
+   "loiMo": "Người ta giữ món này bằng cách nào?",
+   "gio": [
+    {
+     "id": "kho",
+     "ten": "Làm khô"
+    },
+    {
+     "id": "lanh",
+     "ten": "Làm lạnh"
+    },
+    {
+     "id": "man",
+     "ten": "Ướp muối, đường"
+    }
+   ],
+   "mon": [
+    {
+     "id": "m-cakho",
+     "ten": "Cá khô",
+     "gio": [
+      "kho"
+     ],
+     "dung": "Phơi nắng rút hết nước ra.",
+     "goiY": "Con cá đang treo dưới nắng kìa."
+    },
+    {
+     "id": "m-mut",
+     "ten": "Mứt",
+     "gio": [
+      "man"
+     ],
+     "dung": "Đường đặc hút nước, mốc khó sống.",
+     "goiY": "Món này ngọt lắm!"
+    },
+    {
+     "id": "m-thitda",
+     "ten": "Thịt ngăn đá",
+     "gio": [
+      "lanh"
+     ],
+     "dung": "Đóng đá thì mốc ngừng mọc.",
+     "goiY": "Nhìn bông tuyết kìa."
+    },
+    {
+     "id": "m-namkho",
+     "ten": "Nấm khô",
+     "gio": [
+      "kho"
+     ],
+     "dung": "Nấm mà cũng sợ nấm mốc đấy!",
+     "goiY": "Sờ vào món này thì giòn, nhẹ tênh."
+    },
+    {
+     "id": "m-ruocmuoi",
+     "ten": "Dưa muối",
+     "gio": [
+      "man"
+     ],
+     "dung": "Muối và vị chua cùng giữ dưa lâu hỏng.",
+     "goiY": "Tên món này nói lên rồi!"
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu xem ngày hết hạn trên gói bánh cùng người lớn.",
+   "lon": "Cháu cùng người lớn xem bếp nhà mình: món nào được làm khô, làm lạnh, ướp muối hay đường?"
+  },
+  "anToan": "Không chạm, không ngửi, không nếm đồ mốc. Thấy đồ mốc thì báo người lớn gói kín lại rồi bỏ đi. Không nuôi mốc trong nhà."
+ },
+ "camOn": {
+  "be": "Cháu tìm ra thủ phạm rồi! Ông cảm ơn cháu.",
+  "lon": "Từ nay ông biết cất bánh cho đúng, và không cạo mốc để ăn cố nữa. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "moc-nhi"
+  ],
+  "cayVuon": "moc-nhi"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Nấm mốc từ đâu tới?",
+   "dap": "Từ bào tử bé xíu bay trong không khí. Chúng có ở khắp nơi, chỉ chờ chỗ ẩm để mọc."
+  },
+  {
+   "hoi": "Nấm mốc có lúc nào giúp mình không?",
+   "dap": "Có. Có loại giúp làm tương, có loại cho ta thuốc kháng sinh. Nhưng mốc lạ trên thức ăn thì không ăn."
+  },
+  {
+   "hoi": "Sao không được ngửi đồ mốc?",
+   "dap": "Bào tử nhẹ như bụi, hít vào có thể làm mình ho hoặc khó thở."
+  },
+  {
+   "hoi": "Nướng lại bánh mốc có ăn được không?",
+   "dap": "Không. Nóng giết được mốc, nhưng chất độc nó để lại có thể vẫn còn."
+  }
+ ],
+ "daoSau": [
+  "Mốc là nấm dạng sợi. Phần có màu mà ta thấy là nơi mang bào tử; phía dưới là mạng sợi trong suốt luồn vào thức ăn. Với đồ mềm, xốp như bánh mì, Bộ Nông nghiệp Mỹ khuyên bỏ cả, không cắt phần mốc để ăn phần còn lại. Một số loài mốc tạo ra độc tố.",
+  "Mốc bánh mì thường gặp lớn nhanh nhất ở khoảng 25 đến 30 độ C. Ít loài mốc mọc được ở 4 độ C trở xuống, nên tủ lạnh chỉ làm chậm chứ không ngăn hẳn. Làm khô rút nước; muối và đường kéo nước ra khỏi thức ăn và khỏi tế bào vi sinh vật.",
+  "Số ngày trong trò chơi là minh họa. Bánh có chất bảo quản, trời hanh khô hay ẩm sẽ cho kết quả khác nhiều.",
+  "Nếu lớp muốn làm thí nghiệm thật, thầy cô nên để bánh trong túi kín trong suốt, dán chặt, không mở ra khi đã mốc và bỏ nguyên cả túi khi xong. Dưa muối giữ được lâu còn nhờ vi khuẩn lên men tạo vị chua."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Mold (nấm mốc) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mold"
+  },
+  {
+   "ten": "Wikipedia: Rhizopus stolonifer (mốc bánh mì) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Rhizopus_stolonifer"
+  },
+  {
+   "ten": "Wikipedia: Food preservation (bảo quản thức ăn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Food_preservation"
+  },
+  {
+   "ten": "Tasting Table: Bánh mì mốc có ăn được không? (dẫn Bộ Nông nghiệp Mỹ, tiếng Anh)",
+   "url": "https://tastingtable.com/803918/is-it-safe-to-eat-moldy-bread"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

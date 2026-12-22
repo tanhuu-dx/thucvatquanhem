@@ -1,0 +1,256 @@
+{
+ "vung": 5,
+ "lop": 4,
+ "id": "5-2",
+ "ten": "Vì sao không được ăn nấm lạ?",
+ "yeuCauCanDat": [
+  "KH4-NAM-02"
+ ],
+ "toMo": {
+  "canh": "5-2",
+  "moTa": "Đốm bay trước một cây nấm lạ mọc ở bìa rừng",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Dừng lại đã! Có nấm lạ mọc kìa."
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Nhìn thôi, đừng chạm nhé. Ông cũng không biết nấm này!",
+     "lon": "Cháu chỉ nhìn thôi, đừng chạm. Ông sống từng này tuổi mà cũng không dám nói chắc nấm này là nấm gì!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Nhìn bằng mắt có biết nấm nào độc không?",
+  "luaChon": [
+   "Có, nhìn màu là biết",
+   "Có, nếu nhìn thật kỹ",
+   "Không, không ai đoán chắc được"
+  ],
+  "nhinLai": [
+   "Màu nào cũng có thể độc, kể cả màu trắng. Không đoán được đâu.",
+   "Nhìn kỹ mấy cũng nhầm được, cả người hái nấm lâu năm cũng nhầm.",
+   "Đúng rồi! Vì thế nấm lạ thì không chạm, không hái, không ăn."
+  ]
+ },
+ "khamPha": {
+  "module": "5-2-nam-la",
+  "thamSo": {
+   "moDau": "Hai cây nấm này, cây nào độc? Bạn đoán thử xem!",
+   "doan1": "Bạn dựa vào đâu? Hai cây giống nhau quá mà! Nghĩ lại nhé.",
+   "doan2": "Lỡ cả hai cùng độc thì sao? Nghĩ lại nhé.",
+   "dung": "Đúng! Có thể cả hai đều độc. Nhìn thôi thì không ai biết chắc.",
+   "hoiDon": "Mình nghe người ta đồn thế này. Tin được không?",
+   "loiDon": [
+    {
+     "chu": "Nấm màu trắng thì hiền, ăn được.",
+     "tin": "Khoan! Bộ Y tế dặn: nấm trắng mọc hoang cũng không ăn.",
+     "that": "Đúng, không tin! Có nấm trắng tinh mà cực kỳ độc."
+    },
+    {
+     "chu": "Sâu bọ ăn được thì mình cũng ăn được.",
+     "tin": "Khoan! Bụng sâu bọ khác bụng mình nhiều lắm.",
+     "that": "Đúng, không tin! Có nấm độc vẫn đầy sâu bọ."
+    },
+    {
+     "chu": "Nấu thật chín là hết độc.",
+     "tin": "Khoan! Có chất độc đun sôi mãi vẫn còn.",
+     "that": "Đúng, không tin! Nấu chín không làm hết độc."
+    },
+    {
+     "chu": "Nếm thử một tí, thấy ngon là được.",
+     "tin": "Đừng bao giờ thử! Có nấm độc mà vị lại ngon.",
+     "that": "Đúng, không tin! Không bao giờ nếm thử nấm lạ."
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Không ai nhìn mà biết nấm độc.",
+   "Nấm lạ: không chạm, không hái, không ăn.",
+   "Lỡ ăn rồi thì báo người lớn ngay."
+  ],
+  "lon": [
+   "Không có mẹo nào nhìn bằng mắt mà biết chắc nấm độc hay không.",
+   "Chỉ ăn nấm người lớn mua ở nơi bán tin cậy. Nấm mọc hoang thì không chạm, không hái, không nếm.",
+   "Nếu ai đã ăn nấm lạ, phải tới bệnh viện ngay, kể cả khi chưa thấy đau."
+  ]
+ },
+ "choi": {
+  "loai": "tinh-huong",
+  "ten": "Gặp chuyện này, em làm gì?",
+  "deBe": {
+   "canh": [
+    {
+     "anh": "m-la1",
+     "ke": "Sau mưa, vườn mọc lên một cây nấm. Bạn làm gì?",
+     "chon": [
+      {
+       "chu": "Hái về khoe ông",
+       "kq": "Khoan! Nấm lạ thì không chạm, không hái. Chọn lại nhé."
+      },
+      {
+       "chu": "Đứng nhìn rồi gọi người lớn",
+       "kq": "Giỏi quá! Nhìn bằng mắt, gọi người lớn tới.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "m-lagio",
+     "ke": "Bạn của bạn hái một giỏ nấm rừng, rủ nấu ăn.",
+     "chon": [
+      {
+       "chu": "Cùng nấu cho vui",
+       "kq": "Nấu chín vẫn có thể độc. Dừng lại nhé!"
+      },
+      {
+       "chu": "Nói không, rồi báo người lớn",
+       "kq": "Đúng! Bạn vừa giúp cả hai được an toàn.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "m-goi",
+     "ke": "Em bé lỡ cho nấm lạ vào miệng!",
+     "chon": [
+      {
+       "chu": "Báo người lớn ngay lập tức",
+       "kq": "Đúng! Báo ngay để người lớn đưa em đi khám.",
+       "tot": true
+      },
+      {
+       "chu": "Chờ xem em có đau không",
+       "kq": "Đừng chờ! Có nấm độc mãi sau mới thấy đau."
+      }
+     ]
+    }
+   ]
+  },
+  "deLon": {
+   "canh": [
+    {
+     "anh": "m-la1",
+     "ke": "Bạn bè bảo: nấm này giống nấm ở chợ, hái đi!",
+     "chon": [
+      {
+       "chu": "Giống thì hái được",
+       "kq": "Nấm độc có thể rất giống nấm ở chợ. Chọn lại nhé."
+      },
+      {
+       "chu": "Không hái, vì không ai biết chắc",
+       "kq": "Chuẩn! Giống nhau bên ngoài không có nghĩa là an toàn.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "m-noi",
+     "ke": "Nhà bạn được cho nấm rừng, người lớn định nấu.",
+     "chon": [
+      {
+       "chu": "Nhắc nhà mình bỏ đi",
+       "kq": "Đúng! Nghi ngờ thì bỏ, nấu chín không hết độc.",
+       "tot": true
+      },
+      {
+       "chu": "Nấu thật kỹ rồi ăn",
+       "kq": "Có chất độc không mất khi đun sôi. Chọn lại nhé."
+      }
+     ]
+    },
+    {
+     "anh": "m-goi",
+     "ke": "Cả nhà hàng xóm ăn nấm rừng, một người đau bụng.",
+     "chon": [
+      {
+       "chu": "Đưa một người đó đi khám",
+       "kq": "Người chưa đau cũng có thể đã trúng độc. Nghĩ lại nhé."
+      },
+      {
+       "chu": "Nhắc tất cả cùng đi bệnh viện",
+       "kq": "Đúng! Ai đã ăn đều cần được khám. Có thể gọi 115.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "m-lagio",
+     "ke": "Đi bệnh viện, nên mang theo gì cho bác sĩ?",
+     "chon": [
+      {
+       "chu": "Phần nấm còn lại, bọc kín",
+       "kq": "Đúng! Để người lớn bọc, bác sĩ xem sẽ rõ hơn.",
+       "tot": true
+      },
+      {
+       "chu": "Không cần gì cả",
+       "kq": "Mang theo nấm còn lại sẽ giúp bác sĩ rất nhiều."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu kể cho cả nhà nghe: vì sao không ăn nấm lạ.",
+   "lon": "Cháu làm một tấm biển nhỏ \"Nấm lạ: không chạm, không hái, không ăn\" rồi giải thích cho cả nhà."
+  },
+  "anToan": "Không đi tìm nấm hoang. Lỡ chạm vào nấm lạ thì rửa tay thật kỹ bằng xà phòng và báo người lớn."
+ },
+ "camOn": {
+  "be": "Cháu biết dừng lại, ông yên tâm lắm. Cảm ơn cháu.",
+  "lon": "Cháu gỡ được bốn lời đồn nguy hiểm. Nhờ cháu mà cả xóm an toàn hơn. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "duong-xi"
+  ],
+  "cayVuon": "duong-xi"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao nấm lại có chất độc?",
+   "dap": "Có thể để động vật bớt ăn nó. Các nhà khoa học vẫn đang tìm hiểu thêm."
+  },
+  {
+   "hoi": "Sao người bán nấm biết nấm nào ăn được?",
+   "dap": "Nấm bán ở chợ thường được trồng từ giống đã biết rõ, không phải hái ngoài rừng."
+  },
+  {
+   "hoi": "Dùng ứng dụng chụp ảnh nhận ra nấm được không?",
+   "dap": "Không nên tin. Ảnh không đủ để biết chắc, mà nhầm một lần là rất nguy hiểm."
+  },
+  {
+   "hoi": "Sao chưa đau bụng mà vẫn phải đi khám?",
+   "dap": "Có loại nấm độc nhiều giờ sau mới làm người ta đau. Đi sớm thì bác sĩ dễ giúp hơn."
+  }
+ ],
+ "daoSau": [
+  "Trạm này cố ý không đưa ra bất kỳ dấu hiệu nào để phân biệt nấm độc. Trẻ em, và cả người lớn, rất dễ coi các dấu hiệu ấy là phép thử an toàn. Báo chí dẫn lời ngành y tế khuyến cáo không ăn nấm lạ, nấm hoang dại, kể cả nấm màu trắng.",
+  "Trên thế giới đã xác định hơn mười nghìn loài nấm, trong đó hàng trăm loài có độc. Nhiều loài gần nhau khó phân biệt ngay cả với chuyên gia. Phần lớn ca ngộ độc là do nhận nhầm. Có độc tố không bị nhiệt phá hủy, và có loài gây triệu chứng muộn, khi gan hoặc thận đã bị tổn thương.",
+  "Khi nghi có người ăn phải nấm độc: đưa tới cơ sở y tế gần nhất ngay hoặc gọi cấp cứu 115; đưa cả những người cùng ăn đi khám dù chưa có triệu chứng; mang theo phần nấm hoặc thức ăn còn lại. Không tự chữa bằng mẹo dân gian, không chờ xem có đỡ không.",
+  "Thầy cô có thể nhấn mạnh rằng dừng lại và hỏi là hành động dũng cảm, và khen trẻ khi các em nói \"em không biết chắc\"."
+ ],
+ "nguon": [
+  {
+   "ten": "VTC News: Tuyệt đối không ăn nấm lạ, nấm hoang dại kể cả nấm màu trắng",
+   "url": "https://vtcnews.vn/tuyet-doi-khong-an-nam-la-nam-hoang-dai-ke-ca-nam-mau-trang-ar914213.html"
+  },
+  {
+   "ten": "Báo Đại Đoàn Kết: Chủ động phòng chống ngộ độc nấm",
+   "url": "https://daidoanket.vn/chu-dong-phong-chong-ngo-doc-nam-10302281.html"
+  },
+  {
+   "ten": "Wikipedia: Mushroom poisoning (ngộ độc nấm) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mushroom_poisoning"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

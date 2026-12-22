@@ -121,6 +121,23 @@ const KHAM = {
     await o(c.chuoi[3]); await chup('3b-sai'); for (const m of c.chuoi.slice(1)) await o(m); await chup('3c-chuoi'); await t.click('.tum .chinh');
     for (const m of c.chuoi) { await t.locator('.tum button', { hasText: `Cất ${m.ten.toLowerCase()} đi` }).click(); await t.waitForTimeout(3000); await chup(`3d-${m.id}`); }
   },
+  async '5-1-soi-nam'(t, c, chup) {
+    for (const i of c.boPhan.keys()) await t.locator('.cham-soi').nth(i).click(); await chup('3b-soi'); await t.click('.tum .chinh'); const ds = ['nam', 'cay', 'ca'];
+    for (const [i, q] of c.so.entries()) { await t.locator('.tum button').nth((ds.indexOf(q.dap) + 1) % 3).click(); if (!i) await chup('3c-so'); await t.locator('.tum button').nth(ds.indexOf(q.dap)).click(); await t.click('.tum .chinh'); }
+    await t.waitForTimeout(900); await chup('3d-bao-tu'); await t.click('.tum .chinh');
+  },
+  async '5-2-nam-la'(t, c, chup) {
+    for (const i of [0, 1, 2]) await t.locator('.tum button').nth(i).click(); await t.click('.tum .chinh');
+    for (const i of c.loiDon.keys()) { await t.click('text=Tin được'); if (!i) await chup('3b-tin'); await t.click('text=Không tin'); await chup(`3c-don-${i}`); if (i < c.loiDon.length - 1) await t.click('.tum .chinh'); }
+  },
+  async '5-3-lo-men'(t, c, chup, bao) {
+    const cho = async ten => { await t.click('.kham-pha .nut.chinh'); await t.waitForTimeout(1500); await chup(ten); }, n = i => t.locator('.tum button', { hasText: c.nhiet[i].ten }).click();
+    await cho('3b-lanh'); await n(1); await t.click('text=Có đường'); await cho('3c-doi'); await t.click('text=Không đường'); await cho('3d-am'); await n(2); if (await t.locator('.cho-tiep .nut').count()) bao('xong quá sớm'); await t.click('.kham-pha .nut.chinh'); await t.click(`text=${c.nutThuc}`); await t.waitForTimeout(1500); await chup('3e-thuc');
+  },
+  async '5-4-banh-moc'(t, c, chup) {
+    for (const d of [3, 5, 8]) { await t.fill('.thanh-keo input', String(d)); await chup(`3b-ngay-${d}`); } await t.click(`text=${c.nutHoi}`);
+    await t.click(`text=${c.chon[0].chu}`); await chup('3c-soi'); await t.click(`text=${c.chon[1].chu}`);
+  },
 };
 async function timHet(t, d, chup) {
   await t.locator(`[data-tim="${d.mon.length}"]`).click(); await chup('3b-nham');

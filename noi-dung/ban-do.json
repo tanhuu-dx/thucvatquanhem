@@ -149,26 +149,26 @@
     {
      "id": "5-1",
      "ten": "Nấm có phải là cây không?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "5-2",
      "ten": "Vì sao không được ăn nấm lạ?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "5-3",
      "ten": "Ai thổi phồng ổ bánh mì?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "5-4",
      "ten": "Ai làm hỏng bánh mì?",
-     "sanSang": false
+     "sanSang": true
     }
    ],
    "huyHieu": "Nhà thám hiểm hang nấm",
-   "loiMung": "Cháu đã trả lại màu cho cả vùng này. Ông cảm ơn cháu!"
+   "loiMung": "Hang nấm sáng lên rồi! Cháu biết nấm nào giúp mình, nấm nào phải tránh."
   },
   {
    "id": 6,

@@ -1,0 +1,211 @@
+{
+ "vung": 5,
+ "lop": 4,
+ "id": "5-3",
+ "ten": "Ai thổi phồng ổ bánh mì?",
+ "yeuCauCanDat": [
+  "KH4-NAM-01"
+ ],
+ "toMo": {
+  "canh": "5-3",
+  "moTa": "Mầm đứng bên thau bột nở, ổ bánh mì và cốc men sủi bọt",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Lúc nãy cục bột bé tí, giờ phồng to thế này!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Trong bột có bạn nấm tí hon. Cháu tìm xem bạn ấy thích gì!",
+     "lon": "Trong bột có hàng triệu bạn nấm men, bé tới mức không nhìn thấy. Cháu thử xem các bạn ấy thích điều gì!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Men thích nước thế nào nhất?",
+  "luaChon": [
+   "Nước lạnh như trong tủ lạnh",
+   "Nước ấm",
+   "Nước gần sôi"
+  ],
+  "nhinLai": [
+   "Lạnh quá, men nằm ngủ, chẳng thổi được mấy.",
+   "Đúng rồi! Đủ ấm và có đường, men thổi bong bóng rất nhanh.",
+   "Nóng quá, men chết mất, không thổi được nữa."
+  ]
+ },
+ "khamPha": {
+  "module": "5-3-lo-men",
+  "thamSo": {
+   "moDau": "Lọ này có men và nước. Chọn nhiệt độ rồi chờ một giờ nhé!",
+   "nhiet": [
+    {
+     "id": "lanh",
+     "ten": "Nước lạnh"
+    },
+    {
+     "id": "am",
+     "ten": "Nước ấm"
+    },
+    {
+     "id": "nong",
+     "ten": "Nước rất nóng"
+    }
+   ],
+   "kq": {
+    "lanh": "Bóng xẹp lép. Men đang ngủ, hay là chết rồi nhỉ?",
+    "am": "Phồng to quá! Men ăn đường, thả khí các-bô-níc vào bóng.",
+    "doi": "Chỉ phồng tí xíu. Ấm rồi mà men không có đường ăn!",
+    "nong": "Bóng vẫn xẹp. Men chịu nóng thế này được không nhỉ?"
+   },
+   "nutThuc": "Đưa lọ lạnh và lọ nóng ra chỗ ấm",
+   "thuc": "Lọ lạnh phồng lên: men chỉ ngủ thôi! Lọ nóng vẫn xẹp: men đã chết rồi."
+  }
+ },
+ "voLe": {
+  "be": [
+   "Nấm men bé xíu, ăn đường.",
+   "Men thả khí, làm bột phồng lên.",
+   "Men thích ấm, sợ nóng quá."
+  ],
+  "lon": [
+   "Nấm men là loài nấm có ích, mỗi bạn chỉ là một tế bào.",
+   "Men ăn đường trong bột, thả ra khí các-bô-níc. Bọt khí bị giữ trong bột nên bánh phồng lên.",
+   "Ấm thì men làm việc nhanh, lạnh thì chậm lại, nóng quá thì chết."
+  ]
+ },
+ "choi": {
+  "loai": "sap-thu-tu",
+  "ten": "Làm một ổ bánh mì",
+  "loiMo": "Xếp các bước làm bánh mì nào!",
+  "deBe": {
+   "buoc": [
+    {
+     "id": "m-buoc-tron",
+     "ten": "Trộn bột",
+     "dung": "Bột, nước và men gặp nhau!",
+     "quaMuon": "Phải có bột trộn sẵn thì mới làm tiếp được.",
+     "quaSom": ""
+    },
+    {
+     "id": "m-buoc-nhao",
+     "ten": "Nhào bột",
+     "dung": "Nhào cho bột dẻo và dai!",
+     "quaMuon": "Nhào bột trước, rồi mới để bột nghỉ.",
+     "quaSom": "Chưa trộn thì lấy gì mà nhào?"
+    },
+    {
+     "id": "m-buoc-u",
+     "ten": "Ủ cho nở",
+     "dung": "Men đang thổi bong bóng đấy!",
+     "quaMuon": "Phải nở xong mới cho vào lò chứ!",
+     "quaSom": "Bột phải nhào xong đã."
+    },
+    {
+     "id": "m-buoc-nuong",
+     "ten": "Nướng bánh",
+     "dung": "Thơm quá! Bánh chín vàng rồi.",
+     "quaMuon": "",
+     "quaSom": "Khoan nướng! Men chưa kịp làm việc."
+    }
+   ]
+  },
+  "deLon": {
+   "buoc": [
+    {
+     "id": "m-buoc-men",
+     "ten": "Đánh thức men",
+     "dung": "Nước ấm có chút đường, men sủi bọt!",
+     "quaMuon": "Men còn ngủ thì trộn vào bột chưa ăn thua.",
+     "quaSom": ""
+    },
+    {
+     "id": "m-buoc-tron",
+     "ten": "Trộn bột",
+     "dung": "Men được trộn đều vào bột.",
+     "quaMuon": "Phải có khối bột rồi mới nhào.",
+     "quaSom": "Đánh thức men trước đã."
+    },
+    {
+     "id": "m-buoc-nhao",
+     "ten": "Nhào bột",
+     "dung": "Bột dai như lưới, giữ được bọt khí.",
+     "quaMuon": "Phải nhào cho dai thì lúc ủ mới giữ được khí.",
+     "quaSom": "Chưa trộn thì lấy gì mà nhào?"
+    },
+    {
+     "id": "m-buoc-u",
+     "ten": "Ủ cho nở",
+     "dung": "Men thả khí, bột phồng gấp đôi!",
+     "quaMuon": "Bột nở rồi mới cho vào lò.",
+     "quaSom": "Bột phải nhào dai đã."
+    },
+    {
+     "id": "m-buoc-nuong",
+     "ten": "Nướng bánh",
+     "dung": "Nóng làm men chết, bọt khí đông lại thành lỗ.",
+     "quaMuon": "",
+     "quaSom": "Nướng sớm thì bánh đặc và cứng đấy!"
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu bẻ một miếng bánh mì. Đếm các lỗ nhỏ bên trong nhé!",
+   "lon": "Cháu cùng người lớn cho men, đường và nước ấm vào chai, chụp bóng bay lên miệng chai rồi chờ một giờ."
+  },
+  "anToan": "Làm cùng người lớn. Không dùng nước nóng, không đậy kín nắp chai, không uống nước men. Không lại gần lò nướng."
+ },
+ "camOn": {
+  "be": "Ổ bánh phồng to rồi! Ông cảm ơn cháu.",
+  "lon": "Cháu tìm ra điều men thích và điều men sợ. Bánh hôm nay nở rất đẹp. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "lua-mi"
+  ],
+  "cayVuon": "lua-mi"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Ăn bánh mì là ăn cả men sống à?",
+   "dap": "Không. Lò nướng rất nóng, men đã chết hết từ lâu rồi."
+  },
+  {
+   "hoi": "Men sinh ra men con thế nào?",
+   "dap": "Trên mình men mọc ra một chồi nhỏ. Chồi lớn dần rồi tách ra thành bạn men mới."
+  },
+  {
+   "hoi": "Có bánh nào phồng mà không cần men không?",
+   "dap": "Có. Nhiều loại bánh dùng bột nở. Bột nở tạo khí mà không cần sinh vật nào."
+  },
+  {
+   "hoi": "Nấm men còn giúp làm gì?",
+   "dap": "Người ta dùng men làm bánh bao, cơm rượu và cả nhiều thứ trong phòng thí nghiệm."
+  }
+ ],
+ "daoSau": [
+  "Nấm men là nấm đơn bào, đường kính thường khoảng 3 đến 4 phần nghìn mi-li-mét. Loài dùng làm bánh biến đường thành khí các-bô-níc và một ít cồn; phần lớn cồn bay hơi khi nướng. Mạng gluten trong bột mì giữ khí lại nên bột phồng lên.",
+  "Men trong bột phát triển tốt nhất ở khoảng 27 đến 32 độ C, chậm hẳn trong tủ lạnh và chết ở khoảng 55 đến 60 độ C. Vì thế thợ làm bánh có thể để bột trong tủ lạnh qua đêm rồi hôm sau làm tiếp.",
+  "Trong lò, hơi nước nở ra còn đẩy bánh phồng thêm trước khi vỏ bánh cứng lại. Khí do men tạo ra không phải nguyên nhân duy nhất làm bánh nở ở giai đoạn này.",
+  "Trong thí nghiệm bóng bay, lọ không có đường vẫn có thể phồng nhẹ vì men còn chất dự trữ. Kích thước bóng trong trò chơi là minh họa; ngoài đời tùy lượng men, lượng đường và cỡ chai."
+ ],
+ "nguon": [
+  {
+   "ten": "Exploratorium: Nhiệt độ và men (tiếng Anh)",
+   "url": "https://annex.exploratorium.edu/cooking/bread/yeast_temp.html"
+  },
+  {
+   "ten": "Wikipedia: Yeast (nấm men) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Yeast"
+  },
+  {
+   "ten": "Wikipedia: Bread (bánh mì) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Bread"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

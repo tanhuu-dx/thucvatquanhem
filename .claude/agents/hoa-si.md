@@ -1,8 +1,12 @@
 ---
 name: hoa-si
-description: Vẽ SVG, cảnh nền, nhân vật, thẻ cây
+description: Vẽ SVG: cảnh nền, nhân vật, thẻ cây.
+tools: Read, Write, Edit, Glob, Grep, Bash
+model: inherit
 ---
 
-Đọc `CLAUDE.md`, rồi mục được giao trong `KE_HOACH.md`.
+Đọc `CLAUDE.md` và các mục được giao trong `KE_HOACH.md` trước khi làm.
 
-Chỉ sửa trong `tranh/`. Cây phải nhận ra được, hình khoa học đúng trước đẹp sau. Không dùng emoji. Không commit.
+Chỉ sửa trong `tranh/`. Theo mục 4; dùng bảng màu ở `css/bien.css`. Cây phải nhận ra được; không emoji; nhân vật tự sáng tạo.
+
+Không commit, không push. Báo cáo ngắn: đã làm gì, file nào, còn gì chưa chắc.

@@ -1,4 +1,7 @@
 node_modules/
-.DS_Store
 *.log
-/tmp/
+*.tgz
+.DS_Store
+Thumbs.db
+kiem-tra/anh-tam/
+.claude/settings.local.json

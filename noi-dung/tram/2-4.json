@@ -1,0 +1,365 @@
+{
+ "vung": 2,
+ "lop": 2,
+ "id": "2-4",
+ "ten": "Ai làm mất nhà của cây?",
+ "yeuCauCanDat": [
+  "TNXH2-TV-03",
+  "TNXH2-TV-04"
+ ],
+ "toMo": {
+  "canh": "2-4",
+  "moTa": "Đốm bay trên bờ phá chỉ còn một cây đước, có gốc cây bị chặt và rác",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Ngày trước chỗ này xanh um. Giờ chỉ còn một bạn đước!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Ông có cỗ máy thời gian. Cháu quay lại xem nhé!",
+     "lon": "Ông có cỗ máy thời gian. Cháu quay lại xem điều gì đã xảy ra, rồi tìm cách cứu nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Muốn rừng ven phá mọc lại, chỉ cần trồng cây thôi à?",
+  "luaChon": [
+   "Chỉ cần trồng thật nhiều cây",
+   "Cần cả nước triều và nước sạch",
+   "Không làm gì được nữa"
+  ],
+  "nhinLai": [
+   "Trồng nhiều mà thiếu nước triều hay bẩn quá, cây con vẫn chết.",
+   "Đúng rồi! Cây cần chỗ sống tốt thì mới mọc lại được.",
+   "Vẫn cứu được! Sửa lại chỗ sống rồi trồng, rừng sẽ về."
+  ]
+ },
+ "khamPha": {
+  "module": "2-4-may-thoi-gian",
+  "thamSo": {
+   "moDau": "Kéo thanh thời gian từ từ nhé. Nhìn xem ai biến mất!",
+   "doi": [
+    {
+     "ten": "Ngày xưa",
+     "noi": "Rừng xanh um! Cá, cua và cò ở chung vui vẻ.",
+     "canh": {
+      "cay": 8,
+      "con": 3,
+      "lo": 0,
+      "ta": "Bờ phá có rừng đước dày, có cá, cua, cò"
+     }
+    },
+    {
+     "ten": "Chặt cây",
+     "noi": "Người ta chặt bớt cây. Cò bay đi tìm chỗ khác.",
+     "canh": {
+      "cay": 5,
+      "con": 2,
+      "lo": 0,
+      "ta": "Rừng thưa hơn, còn ít cá cua"
+     }
+    },
+    {
+     "ten": "Đào ao",
+     "noi": "Đắp bờ, đào ao nuôi tôm. Nước triều bị chặn lại.",
+     "canh": {
+      "cay": 2,
+      "con": 1,
+      "ao": true,
+      "lo": 1,
+      "ta": "Hai ao tôm chiếm chỗ, chỉ còn hai cây"
+     }
+    },
+    {
+     "ten": "Xả rác",
+     "noi": "Rác và nước bẩn đổ ra. Cá cũng bỏ đi rồi!",
+     "canh": {
+      "cay": 1,
+      "con": 0,
+      "ao": true,
+      "rac": true,
+      "lo": 1,
+      "ta": "Nước đục, có rác, còn một cây"
+     }
+    },
+    {
+     "ten": "Bây giờ",
+     "noi": "Không còn cây chắn sóng. Bờ lở, nhà nghiêng rồi!",
+     "canh": {
+      "cay": 0,
+      "con": 0,
+      "ao": true,
+      "rac": true,
+      "lo": 2,
+      "ta": "Không còn cây, bờ sạt lở, ngôi nhà bị nghiêng"
+     }
+    }
+   ],
+   "nutCuu": "Mình cứu chỗ này!",
+   "cuu": {
+    "moDau": "Chọn ba việc, rồi tới mười năm sau xem sao.",
+    "viec": [
+     {
+      "id": "trieu",
+      "chu": "Mở bờ ao cũ cho nước triều vào"
+     },
+     {
+      "id": "trong",
+      "chu": "Trồng đước, bần, giá trên bùn"
+     },
+     {
+      "id": "phuong",
+      "chu": "Trồng phượng cho đẹp",
+      "vi": "Phượng gặp nước mặn thì chết mất."
+     },
+     {
+      "id": "sach",
+      "chu": "Dọn rác, giữ nước sạch"
+     },
+     {
+      "id": "be",
+      "chu": "Xây tường bê tông",
+      "vi": "Tường cản sóng, nhưng cá cua không ở được."
+     },
+     {
+      "id": "ca",
+      "chu": "Thả thêm cá vào phá",
+      "vi": "Cá mới thả không có chỗ trốn, bơi đi mất."
+     }
+    ],
+    "kq": {
+     "du": "Rừng về rồi! Cá, cua, cò cũng về. Bờ hết lở!",
+     "thieuNuoc": "Cây con vàng úa vì nước triều không vào được.",
+     "thieuTrong": "Nước vào rồi. Cây tự mọc lại, nhưng còn thưa lắm.",
+     "conRac": "Cây lớn rồi, nhưng rác làm cá cua chưa dám về.",
+     "chuaCay": "Vẫn chưa có cây nào mọc nổi. Bờ còn lở tiếp."
+    }
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Chặt cây, đổ rác làm cây mất nhà.",
+   "Cây mất nhà, cá cua cũng mất nhà.",
+   "Mình sửa lại được, nếu cùng làm."
+  ],
+  "lon": [
+   "Con người có thể làm hẹp hoặc làm bẩn nơi sống của cây.",
+   "Khi rừng ven phá mất, cá cua mất chỗ ở và bờ dễ sạt lở.",
+   "Muốn rừng về, phải sửa lại nơi sống trước, rồi trồng đúng loài cây."
+  ]
+ },
+ "choi": {
+  "loai": "tinh-huong",
+  "ten": "Em giữ nhà cho cây",
+  "deBe": {
+   "canh": [
+    {
+     "anh": "tui-rac",
+     "ke": "Bạn thấy túi rác trôi ở bờ ao. Mình làm gì?",
+     "chon": [
+      {
+       "chu": "Lội xuống vớt ngay",
+       "kq": "Khoan! Bờ ao trơn, dễ ngã lắm. Chọn cách khác nhé."
+      },
+      {
+       "chu": "Gọi người lớn cùng vớt bằng vợt",
+       "kq": "Hay quá! Ao sạch mà bạn vẫn an toàn.",
+       "tot": true
+      },
+      {
+       "chu": "Kệ nó, rác tự tan",
+       "kq": "Túi nhựa rất lâu mới tan. Cá còn tưởng là mồi!"
+      }
+     ]
+    },
+    {
+     "anh": "cay-con",
+     "ke": "Bóng bay vào chỗ cây con mới trồng. Sao đây?",
+     "chon": [
+      {
+       "chu": "Chạy ào vào lấy",
+       "kq": "Rắc! Một cây con gãy mất. Thử cách khác nhé."
+      },
+      {
+       "chu": "Đi vòng, bước khẽ, nhờ người lớn lấy",
+       "kq": "Cây con không sao cả. Bạn khéo ghê!",
+       "tot": true
+      },
+      {
+       "chu": "Nhổ hàng rào ra",
+       "kq": "Mất rào, trâu bò vào ăn cây mất!"
+      }
+     ]
+    },
+    {
+     "anh": "hai-sen",
+     "ke": "Na muốn hái hết hoa sen mang về. Bạn nói gì?",
+     "chon": [
+      {
+       "chu": "Hái hết cho nhanh",
+       "kq": "Hết hoa thì hết hạt, ong cũng hết chỗ ghé."
+      },
+      {
+       "chu": "Mình ngắm và vẽ lại nhé",
+       "kq": "Hoa vẫn còn đó cho ong và mọi người!",
+       "tot": true
+      },
+      {
+       "chu": "Bẻ cả lá về chơi",
+       "kq": "Lá là chỗ sen lấy không khí mà!"
+      }
+     ]
+    }
+   ]
+  },
+  "deLon": {
+   "canh": [
+    {
+     "anh": "ong-xa",
+     "ke": "Em thấy một ống xả nước đen ra phá. Em làm gì?",
+     "chon": [
+      {
+       "chu": "Tự lấy đất bịt ống lại",
+       "kq": "Nước bẩn có thể gây hại cho em. Đừng tới gần!"
+      },
+      {
+       "chu": "Nhớ chỗ đó, báo thầy cô hoặc bố mẹ",
+       "kq": "Đúng! Người lớn sẽ báo cho xã để kiểm tra.",
+       "tot": true
+      },
+      {
+       "chu": "Bỏ qua, phá rộng mà",
+       "kq": "Nước bẩn lan theo dòng, cỏ biển thiếu ánh sáng mất."
+      }
+     ]
+    },
+    {
+     "anh": "cay-con",
+     "ke": "Lớp muốn trồng cây ở bãi bùn mặn. Chọn cây gì?",
+     "chon": [
+      {
+       "chu": "Phượng, vì hoa đẹp",
+       "kq": "Phượng không chịu được bùn mặn. Cây sẽ chết."
+      },
+      {
+       "chu": "Hỏi người trồng rừng, chọn cây chịu mặn",
+       "kq": "Chuẩn! Đúng cây, đúng chỗ thì mới sống.",
+       "tot": true
+      },
+      {
+       "chu": "Loại nào rẻ thì trồng",
+       "kq": "Cây rẻ mà sai chỗ thì vẫn chết, phí công lắm."
+      }
+     ]
+    },
+    {
+     "anh": "to-chim",
+     "ke": "Có tổ chim trên cành sắp cưa. Em nói sao?",
+     "chon": [
+      {
+       "chu": "Mang tổ về nhà nuôi",
+       "kq": "Chim mẹ sẽ không tìm thấy con đâu."
+      },
+      {
+       "chu": "Nhờ người lớn đợi chim non bay đi",
+       "kq": "Hay lắm! Cây là nhà của chim nữa mà.",
+       "tot": true
+      },
+      {
+       "chu": "Cưa nhanh cho xong",
+       "kq": "Tổ rơi mất. Một cái cây là nhà của nhiều bạn."
+      }
+     ]
+    },
+    {
+     "anh": "tui-rac",
+     "ke": "Sau buổi chơi ở bờ phá, còn nhiều rác. Làm gì?",
+     "chon": [
+      {
+       "chu": "Chôn xuống cát",
+       "kq": "Sóng moi cát ra, rác lại trôi xuống phá."
+      },
+      {
+       "chu": "Đốt cho sạch",
+       "kq": "Đốt nhựa sinh khói độc. Đừng làm thế nhé!"
+      },
+      {
+       "chu": "Gom lại, mang về bỏ đúng thùng",
+       "kq": "Bờ phá sạch như lúc em tới!",
+       "tot": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu cùng người lớn nhặt rác quanh một gốc cây nhé.",
+   "lon": "Cháu hỏi ông bà: ngày xưa quanh nhà có cây gì mà nay không còn? Vì sao?"
+  },
+  "anToan": "Nhặt rác phải đeo găng, có người lớn đi cùng. Không chạm kim tiêm, mảnh kính. Không lội xuống nước."
+ },
+ "camOn": {
+  "be": "Cháu đã cứu được rừng bên phá. Ông cảm ơn cháu.",
+  "lon": "Cháu tìm ra ba việc để rừng bên phá trở về. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "duoc",
+   "sim"
+  ],
+  "cayVuon": "sim"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao cá thích rừng đước?",
+   "dap": "Rễ đước đan nhau như mê cung. Cá con, tôm, cua trốn ở đó, cá lớn khó vào."
+  },
+  {
+   "hoi": "Cây chắn sóng bằng cách nào?",
+   "dap": "Sóng va vào thân và rễ thì yếu dần. Rễ còn giữ bùn lại, nên bờ ít lở."
+  },
+  {
+   "hoi": "Nuôi tôm là xấu à?",
+   "dap": "Không. Người ta cần tôm để sống. Nhưng phải chừa chỗ cho rừng và không xả nước bẩn."
+  },
+  {
+   "hoi": "Rừng mọc lại mất bao lâu?",
+   "dap": "Mất nhiều năm lắm. Giữ rừng đang có thì dễ hơn trồng lại."
+  }
+ ],
+ "daoSau": [
+  "Trên thế giới, rừng ngập mặn mất đi chủ yếu vì bị chuyển thành ao nuôi tôm, ruộng, khu nhà ở và du lịch. Đập và đường sá chặn dòng nước cũng làm rừng yếu dần. Ở phá Tam Giang, báo Nhân Dân ghi lại rằng nhiều bãi triều và rừng ngập mặn từng được chuyển sang nuôi trồng thủy sản.",
+  "Từ năm 2015, một dự án đã trồng lại đước, vẹt, bần, sú, mắm quanh phá. Gần mười năm sau, người dân thấy một số loài cá tôm trở lại và bờ đê được che chắn tốt hơn. Ở Rú Chá, loài chủ đạo là cây giá, người địa phương gọi là chá.",
+  "Các nhà khoa học khuyên sửa dòng nước triều trước. Khi nước ra vào đúng nhịp và có hạt giống trôi tới, rừng có thể tự mọc lại; trồng cây chỉ là bước bổ sung. Nhiều nơi trồng một loài hàng loạt mà không xem đất và nước nên cây chết.",
+  "Cảnh trong trò chơi là câu chuyện chung, không phải một địa điểm có thật. Thời gian mười năm và số cây được rút gọn để dễ so sánh."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Mangrove restoration (phục hồi rừng ngập mặn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mangrove_restoration"
+  },
+  {
+   "ten": "Báo Nhân Dân: Hồi sinh những bức tường xanh bên phá Tam Giang",
+   "url": "https://nhandan.vn/hoi-sinh-nhung-buc-tuong-xanh-ben-pha-tam-giang-post853805.html"
+  },
+  {
+   "ten": "VnEconomy: Huế phủ xanh thêm rừng Rú Chá",
+   "url": "https://vneconomy.vn/hue-phu-xanh-them-rung-ru-cha-tao-tam-khien-sinh-thai-truoc-bien-doi-khi-hau.htm"
+  },
+  {
+   "ten": "Wikipedia: Mangrove (cây rừng ngập mặn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mangrove"
+  },
+  {
+   "ten": "NOAA: Rừng ngập mặn là gì? (tiếng Anh)",
+   "url": "https://oceanservice.noaa.gov/facts/mangroves.html"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

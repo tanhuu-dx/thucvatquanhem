@@ -13,6 +13,10 @@
 | Loại | Dữ liệu |
 |---|---|
 | `phan-loai` | `loiMo`, `gio[{id,ten}]`, `mon[{id,ten,gio[],dung,goiY}]`; tranh món ở `tranh/mon/<id>.svg` |
+| `noi-cap` | `loiMo`, `cap[{a:{anh,ten}, b, dung, goiY}]` |
+| `tim-tranh` | `loiMo`, `tranh`, `moTa`, `mon[{ten,x,y,de,dung}]`, `nhieu[{ten,x,y,noi}]` (x, y theo % tranh) |
+
+Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi `js/man-hinh/phieu.js`.
 
 ## Đồ dùng chung
 - `js/loi/keo-tha.js`: vật có `data-vat`, đích có `data-dich`. Tự có cách chạm chọn rồi chạm đích, và phím Enter.
@@ -26,3 +30,4 @@
 ## Kiểm tra
 - `node kiem-tra/du-lieu.js`: đủ trường, đủ tệp. `node kiem-tra/chup.js`: mọi màn, 3 cỡ.
 - `node kiem-tra/choi-1-2.js`: chơi trọn trạm 1.2 ở 3 cỡ, ảnh ở `kiem-tra/anh-tam/`.
+- `node kiem-tra/choi-vung.js <vùng> [trạm...]`: chơi trọn các trạm của một vùng ở 3 cỡ.

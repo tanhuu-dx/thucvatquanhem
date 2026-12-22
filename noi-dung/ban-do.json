@@ -44,31 +44,31 @@
     {
      "id": "2-1",
      "ten": "Cây có nhà không?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "2-2",
      "ten": "Vì sao sen không chết đuối?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "2-3",
      "ten": "Cây sống trên cát uống nước ở đâu?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "2-4",
      "ten": "Ai làm mất nhà của cây?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "2-5",
      "ten": "Quanh em có cây gì?",
-     "sanSang": false
+     "sanSang": true
     }
    ],
    "huyHieu": "Người thám hiểm phá",
-   "loiMung": "Cháu đã trả lại màu cho cả vùng này. Ông cảm ơn cháu!"
+   "loiMung": "Từ đồi ra biển, cây nào cũng về nhà rồi. Phá lại xanh nhờ cháu đấy!"
   },
   {
    "id": 3,

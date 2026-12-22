@@ -1,0 +1,63 @@
+[
+ {
+  "id": "tham-hiem",
+  "ten": "Phiếu nhà thám hiểm",
+  "lop": "Lớp 2, trạm Quanh em có cây gì?",
+  "tram": "2-5",
+  "muc": [
+   {
+    "loai": "dong",
+    "chu": "Ngày và nơi em xem cây:"
+   },
+   {
+    "loai": "dong",
+    "chu": "Tên cây (chưa biết thì ghi \"chưa biết\"):"
+   },
+   {
+    "loai": "chon",
+    "chu": "Cây sống ở:",
+    "o": [
+     "trên cạn",
+     "dưới nước",
+     "trong chậu"
+    ]
+   },
+   {
+    "loai": "chon",
+    "chu": "So với em, cây:",
+    "o": [
+     "thấp hơn",
+     "cao bằng",
+     "cao hơn",
+     "cao hơn mái nhà"
+    ]
+   },
+   {
+    "loai": "chon",
+    "chu": "Em thấy:",
+    "o": [
+     "hoa",
+     "quả",
+     "rễ nổi",
+     "lá rụng",
+     "con vật"
+    ]
+   },
+   {
+    "loai": "khung",
+    "chu": "Em vẽ cả cái cây:",
+    "cao": 230
+   },
+   {
+    "loai": "khung",
+    "chu": "Em vẽ thật to một chiếc lá:",
+    "cao": 170
+   },
+   {
+    "loai": "dong",
+    "chu": "Điều lạ nhất em thấy:"
+   }
+  ],
+  "anToan": "Đi cùng người lớn. Chỉ nhìn, không nếm, không bẻ cành. Xong thì rửa tay."
+ }
+]

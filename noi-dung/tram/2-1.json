@@ -1,0 +1,499 @@
+{
+ "vung": 2,
+ "lop": 2,
+ "id": "2-1",
+ "ten": "Cây có nhà không?",
+ "yeuCauCanDat": [
+  "TNXH2-TV-01"
+ ],
+ "toMo": {
+  "canh": "2-1",
+  "moTa": "Ông và Mầm nhìn từ đồi thông xuống ao sen và bờ phá trong sương",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Từ đồi ra biển, chỗ nào cũng có cây. Nhưng cây lạc nhà rồi!",
+     "lon": "Từ đồi cao ra tới biển, nơi nào cũng có cây. Sương Quên làm các bạn ấy lạc nhà hết rồi!"
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Mình đưa từng bạn về nhà nhé!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Đem cây lúa nước lên đồi khô thì sao?",
+  "luaChon": [
+   "Lúa vẫn lớn như ở ruộng",
+   "Lúa khát và héo dần",
+   "Lúa biến thành cây khác"
+  ],
+  "nhinLai": [
+   "Lúa nước quen ruộng có nước. Lên đồi khô, nó thiếu nước ngay.",
+   "Đúng rồi! Lúa nước quen chân ngập nước, lên đồi khô là héo.",
+   "Cây không đổi thành cây khác được. Lúa nước lên đồi khô sẽ héo."
+  ]
+ },
+ "khamPha": {
+  "module": "2-1-dua-ve-nha",
+  "thamSo": {
+   "moDau": "Chọn một bạn cây, rồi chạm vào nơi bạn ấy ở.",
+   "noi": [
+    {
+     "id": "doi",
+     "ten": "Đồi"
+    },
+    {
+     "id": "ruong",
+     "ten": "Ruộng"
+    },
+    {
+     "id": "ao",
+     "ten": "Ao"
+    },
+    {
+     "id": "cat",
+     "ten": "Bãi cát"
+    },
+    {
+     "id": "pha",
+     "ten": "Bờ phá"
+    },
+    {
+     "id": "bien",
+     "ten": "Dưới biển"
+    }
+   ],
+   "cay": [
+    {
+     "id": "thong",
+     "ten": "Thông",
+     "nha": "doi",
+     "gioiThieu": "Tớ có lá như kim. Tớ thích đất cao, thoáng nước.",
+     "dung": "Gió đồi mát quá! Rễ tớ được thở rồi.",
+     "sai": {
+      "ruong": [
+       "ngap",
+       "Chân tớ ngập nước, rễ không thở được!"
+      ],
+      "ao": [
+       "ngap",
+       "Ùm! Tớ chìm mất, tớ có biết bơi đâu!"
+      ],
+      "cat": [
+       "man",
+       "Gió ở đây mặn quá, lá tớ cháy sém rồi."
+      ],
+      "pha": [
+       "man",
+       "Bùn vừa mặn vừa ngập, rễ tớ ngạt mất!"
+      ],
+      "bien": [
+       "ngap",
+       "Nước mặn ngập tới ngọn, tớ chịu thua!"
+      ]
+     }
+    },
+    {
+     "id": "lua",
+     "ten": "Lúa nước",
+     "nha": "ruong",
+     "gioiThieu": "Tớ thích đứng trong nước nông, dưới nắng.",
+     "dung": "Mát chân quá! Nước ngập vừa tới gốc.",
+     "sai": {
+      "doi": [
+       "kho",
+       "Khát quá! Nước trôi tuột xuống chân đồi rồi."
+      ],
+      "ao": [
+       "ngap",
+       "Ao sâu quá, nước ngập quá đầu tớ!"
+      ],
+      "cat": [
+       "kho",
+       "Cát không giữ nước, tớ khô queo mất."
+      ],
+      "pha": [
+       "man",
+       "Nước mặn quá, lá tớ vàng hết rồi!"
+      ],
+      "bien": [
+       "man",
+       "Vừa mặn vừa sâu, tớ không sống nổi!"
+      ]
+     }
+    },
+    {
+     "id": "sen",
+     "ten": "Sen",
+     "nha": "ao",
+     "gioiThieu": "Củ tớ nằm trong bùn, lá tớ vươn lên mặt nước.",
+     "dung": "Bùn êm, nước đủ sâu. Đúng nhà tớ đây!",
+     "sai": {
+      "doi": [
+       "kho",
+       "Không có nước, lá to của tớ rũ xuống rồi."
+      ],
+      "ruong": [
+       "ngap",
+       "Nước nông quá, cuống dài của tớ ngả nghiêng."
+      ],
+      "cat": [
+       "kho",
+       "Cát nóng khô thế này, củ tớ héo mất."
+      ],
+      "pha": [
+       "man",
+       "Nước mặn quá! Tớ chỉ quen nước ngọt thôi."
+      ],
+      "bien": [
+       "song",
+       "Sóng đánh, nước mặn, lá tớ tả tơi rồi!"
+      ]
+     }
+    },
+    {
+     "id": "rau-muong-bien",
+     "ten": "Rau muống biển",
+     "nha": "cat",
+     "gioiThieu": "Tớ bò sát cát. Nắng to, gió mặn tớ không sợ.",
+     "dung": "Nắng, cát và gió biển. Nhà tớ đây rồi!",
+     "sai": {
+      "doi": [
+       "ngap",
+       "Cây cao che hết nắng, tớ thấy tối quá!"
+      ],
+      "ruong": [
+       "ngap",
+       "Ngập nước mãi, thân bò của tớ thối mất."
+      ],
+      "ao": [
+       "ngap",
+       "Tớ bò trên cát, đâu có mọc dưới ao!"
+      ],
+      "pha": [
+       "ngap",
+       "Bùn ngập lên xuống, tớ không bám được."
+      ],
+      "bien": [
+       "song",
+       "Hạt tớ nổi được, chứ cây tớ thì chìm!"
+      ]
+     }
+    },
+    {
+     "id": "duoc",
+     "ten": "Đước",
+     "nha": "pha",
+     "gioiThieu": "Rễ tớ như cái nơm, đứng vững trên bùn.",
+     "dung": "Triều lên triều xuống, tớ vẫn đứng vững!",
+     "sai": {
+      "doi": [
+       "kho",
+       "Đất khô thế này, rễ nơm chẳng cắm được."
+      ],
+      "ruong": [
+       "song",
+       "Ruộng cấy cày mỗi vụ, tớ chưa kịp lớn!"
+      ],
+      "ao": [
+       "ngap",
+       "Ao sâu quá, cây con của tớ chìm mất."
+      ],
+      "cat": [
+       "kho",
+       "Cát khô bỏng, tớ cần bùn ướt cơ."
+      ],
+      "bien": [
+       "song",
+       "Sóng lớn quá, cây con tớ không bám nổi!"
+      ]
+     }
+    },
+    {
+     "id": "co-bien",
+     "ten": "Cỏ biển",
+     "nha": "bien",
+     "gioiThieu": "Tớ sống hẳn dưới nước mặn, và biết nở hoa đấy.",
+     "dung": "Nước trong, nắng rọi xuống tận nơi. Thích quá!",
+     "sai": {
+      "doi": [
+       "kho",
+       "Ra khỏi nước, lá mềm của tớ khô liền."
+      ],
+      "ruong": [
+       "ngap",
+       "Nước này ngọt và cạn quá, tớ không quen."
+      ],
+      "ao": [
+       "ngap",
+       "Ao nước ngọt, đục nữa. Tớ cần nước mặn."
+      ],
+      "cat": [
+       "kho",
+       "Nóng quá! Lá tớ khô giòn trên cát rồi."
+      ],
+      "pha": [
+       "kho",
+       "Triều rút là tớ phơi nắng, khô mất!"
+      ]
+     },
+     "caRe": true
+    }
+   ],
+   "doiNha": "Đủ nhà rồi! Giờ thử nghịch: gửi một bạn đi nhầm nhà."
+  }
+ },
+ "voLe": {
+  "be": [
+   "Mỗi loài cây có nơi sống hợp với mình.",
+   "Có cây ở cạn, có cây ở nước.",
+   "Nhầm nhà, cây sẽ héo hoặc ngập."
+  ],
+  "lon": [
+   "Nơi sống cho cây nước, đất, nắng và không khí vừa với nó.",
+   "Có cây sống trên cạn, có cây dưới nước ngọt, có cây chịu được nước mặn.",
+   "Cơ thể mỗi loài hợp với nơi mình sống, nên đổi nhà đột ngột cây dễ yếu đi."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Ai ở cạn, ai ở nước?",
+  "loiMo": "Đưa mỗi bạn về đúng nơi sống.",
+  "thuMuc": "cay",
+  "deBe": {
+   "gio": [
+    {
+     "id": "can",
+     "ten": "Trên cạn"
+    },
+    {
+     "id": "nuoc",
+     "ten": "Dưới nước"
+    }
+   ],
+   "mon": [
+    {
+     "id": "xoai",
+     "ten": "Xoài",
+     "gio": [
+      "can"
+     ],
+     "dung": "Xoài đứng trên đất vườn. Chuẩn!",
+     "goiY": "Xoài thân gỗ to, ông trồng trong vườn mà."
+    },
+    {
+     "id": "beo-tay",
+     "ten": "Bèo tây",
+     "gio": [
+      "nuoc"
+     ],
+     "dung": "Bèo tây nổi bồng bềnh trên mặt nước!",
+     "goiY": "Nhìn chỗ phồng ở cuống xem. Giống cái phao nhỉ?"
+    },
+    {
+     "id": "sen",
+     "ten": "Sen",
+     "gio": [
+      "nuoc"
+     ],
+     "dung": "Sen vươn lên từ bùn dưới đáy ao!",
+     "goiY": "Bạn này hay ở trong ao làng đấy."
+    },
+    {
+     "id": "nha-dam",
+     "ten": "Nha đam",
+     "gio": [
+      "can"
+     ],
+     "dung": "Nha đam thích đất khô ráo!",
+     "goiY": "Lá mập đầy nước. Để dành cho lúc khô đấy."
+    },
+    {
+     "id": "co-bien",
+     "ten": "Cỏ biển",
+     "gio": [
+      "nuoc"
+     ],
+     "dung": "Cỏ biển sống hẳn dưới biển luôn!",
+     "goiY": "Lá mềm như dải lụa, đứng trên cạn sao nổi?"
+    },
+    {
+     "id": "chuoi",
+     "ten": "Chuối",
+     "gio": [
+      "can"
+     ],
+     "dung": "Chuối mọc trên đất ẩm cạnh nhà!",
+     "goiY": "Bạn hay thấy chuối ở vườn hay dưới ao?"
+    }
+   ]
+  },
+  "deLon": {
+   "loiMo": "Nhìn kỹ nơi sống: khô, nước ngọt hay mặn?",
+   "gio": [
+    {
+     "id": "kho",
+     "ten": "Đất cạn, ít mặn"
+    },
+    {
+     "id": "ngot",
+     "ten": "Nước ngọt"
+    },
+    {
+     "id": "man",
+     "ten": "Nơi nhiều muối"
+    }
+   ],
+   "mon": [
+    {
+     "id": "thong",
+     "ten": "Thông",
+     "gio": [
+      "kho"
+     ],
+     "dung": "Thông ưa đất cao, thoát nước tốt.",
+     "goiY": "Rễ thông sợ ngập, lá lại sợ gió mặn."
+    },
+    {
+     "id": "beo-tay",
+     "ten": "Bèo tây",
+     "gio": [
+      "ngot"
+     ],
+     "dung": "Bèo tây trôi trên sông, ao nước ngọt.",
+     "goiY": "Em hay thấy bạn này trôi trên sông, trên ao."
+    },
+    {
+     "id": "duoc",
+     "ten": "Đước",
+     "gio": [
+      "man"
+     ],
+     "dung": "Rễ đước lọc bớt muối ngay từ cửa vào!",
+     "goiY": "Bạn này đứng trên bùn, nơi triều lên xuống."
+    },
+    {
+     "id": "sim",
+     "ten": "Sim",
+     "gio": [
+      "kho"
+     ],
+     "dung": "Sim nở hoa tím hồng trên đồi.",
+     "goiY": "Hoa tím hồng này hay nở trên đồi đấy."
+    },
+    {
+     "id": "rau-muong-bien",
+     "ten": "Rau muống biển",
+     "gio": [
+      "man"
+     ],
+     "dung": "Ở trên cạn, mà gió và cát đầy muối!",
+     "goiY": "Bạn này bò trên bãi cát, sát mép biển."
+    },
+    {
+     "id": "co-bien",
+     "ten": "Cỏ biển",
+     "gio": [
+      "man"
+     ],
+     "dung": "Loài cây có hoa sống chìm dưới biển!",
+     "goiY": "Tên bạn ấy đã mách nơi ở rồi đó."
+    },
+    {
+     "id": "sen",
+     "ten": "Sen",
+     "gio": [
+      "ngot"
+     ],
+     "dung": "Sen thích ao hồ nước ngọt, có bùn.",
+     "goiY": "Ông hay chèo thuyền hái bạn này ở hồ."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu cùng người lớn tìm một cây ở cạn, một cây ở nước.",
+   "lon": "Cháu chọn một cây gần nhà rồi ghi lại: chỗ ấy nắng hay râm, đất khô hay ướt?"
+  },
+  "anToan": "Ra gần ao, sông, phá phải có người lớn đi cùng. Đứng trên bờ mà nhìn."
+ },
+ "camOn": {
+  "be": "Cháu đưa sáu bạn cây về đúng nhà. Ông cảm ơn cháu.",
+  "lon": "Cháu đưa cây về nhà, từ đồi cao ra tới đáy biển. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "lua",
+   "thong",
+   "co-bien"
+  ],
+  "cayVuon": "lua"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Cây có tự đi tìm nhà được không?",
+   "dap": "Cây lớn thì đứng yên. Nhưng hạt có thể theo gió, nước hay con vật đi tới nơi mới."
+  },
+  {
+   "hoi": "Cỏ biển có phải là rong biển không?",
+   "dap": "Không. Cỏ biển có rễ, có hoa và hạt. Rong biển là tảo, không có những thứ ấy."
+  },
+  {
+   "hoi": "Sao cây đước không sợ mặn?",
+   "dap": "Rễ đước giữ lại phần lớn muối, chỉ cho nước đi vào. Muối còn sót dồn vào lá già rồi rụng đi."
+  },
+  {
+   "hoi": "Trồng cây khác nơi sống được không?",
+   "dap": "Được, nếu mình cho nó thứ nó cần. Nha đam vẫn sống trong chậu ở nhà em đấy!"
+  }
+ ],
+ "daoSau": [
+  "Nơi sống của một loài là nơi có đủ điều kiện để nó lớn và sinh con cháu: nước, ánh sáng, chất khoáng, nhiệt độ, độ mặn. Lúa nước được cấy trong ruộng có bờ giữ nước nông vài xăng-ti-mét, dù cũng có giống lúa trồng trên đất cạn. Vì thế \"nhà của lúa\" trong trò chơi là nhà của lúa nước.",
+  "Đất ngập nước rất nghèo khí ô-xy, vì vi sinh vật dùng hết nhanh hơn lượng khí ngấm vào. Rễ cây cạn bị úng nên ngạt. Cây ở nước thường có mô xốp chứa khí để đưa không khí xuống dưới.",
+  "Muối là thử thách khác. Cây rừng ngập mặn như đước chặn phần lớn muối ngay ở rễ. Rau muống biển chịu được gió cát và bụi nước mặn. Cỏ biển là nhóm thực vật có hoa sống chìm trong nước biển, cần nước nông và trong để nhận đủ ánh sáng.",
+  "Ở phá Tam Giang, nước ngọt từ sông gặp nước mặn từ biển nên độ mặn thay đổi theo mùa và theo nơi. Trò chơi vẽ gọn lại thành sáu nơi cho dễ nhìn."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Rice (lúa) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Rice"
+  },
+  {
+   "ten": "Wikipedia: Aerenchyma (mô khí) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Aerenchyma"
+  },
+  {
+   "ten": "Wikipedia: Rhizophora apiculata (đước) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Rhizophora_apiculata"
+  },
+  {
+   "ten": "Wikipedia: Ipomoea pes-caprae (rau muống biển) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Ipomoea_pes-caprae"
+  },
+  {
+   "ten": "Wikipedia: Seagrass (cỏ biển) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Seagrass"
+  },
+  {
+   "ten": "Wikipedia: Pinus merkusii (thông hai lá) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Pinus_merkusii"
+  },
+  {
+   "ten": "Wikipedia: Pontederia crassipes (bèo tây) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Pontederia_crassipes"
+  },
+  {
+   "ten": "Wikipedia: Rhodomyrtus tomentosa (sim) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Rhodomyrtus_tomentosa"
+  },
+  {
+   "ten": "NOAA: Rừng ngập mặn là gì? (tiếng Anh)",
+   "url": "https://oceanservice.noaa.gov/facts/mangroves.html"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

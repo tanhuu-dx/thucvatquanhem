@@ -8,7 +8,7 @@ export default function sapThuTu(khung, { loiMo, buoc, xong }) {
   const n = buoc.length, tron = buoc.map((_, i) => i).sort((a, b) => ((a * 7 + 3) % (n + 1)) - ((b * 7 + 3) % (n + 1)) || b - a);
   let ke = 0;
   khung.append(mam.el,
-    tao('div', { class: 'day-buoc' }, buoc.map((_, i) => tao('button', { class: 'gio o-buoc', type: 'button', 'data-dich': i }, tao('span', { class: 'ten-gio' }, `Bước ${i + 1}`), tao('span', { class: 'trong-gio' })))),
+    tao('div', { class: `day-buoc ${n === 4 ? 'bon' : ''}` }, buoc.map((_, i) => tao('button', { class: 'gio o-buoc', type: 'button', 'data-dich': i }, tao('span', { class: 'ten-gio' }, `Bước ${i + 1}`), tao('span', { class: 'trong-gio' })))),
     tao('div', { class: 'khay' }, tron.map(i => tao('button', { class: 'mon', type: 'button', 'data-vat': i, 'aria-pressed': 'false' }, tao('img', { src: `tranh/mon/${buoc[i].id}.svg`, alt: '', draggable: 'false' }), buoc[i].ten))));
   keoTha({ khung, khiTha(vat, dich) {
     const v = +vat.dataset.vat, d = +dich.dataset.dich, b = buoc[v];

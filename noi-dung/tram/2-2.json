@@ -1,0 +1,255 @@
+{
+ "vung": 2,
+ "lop": 2,
+ "id": "2-2",
+ "ten": "Vì sao sen không chết đuối?",
+ "yeuCauCanDat": [
+  "TNXH2-TV-01"
+ ],
+ "toMo": {
+  "canh": "2-2",
+  "moTa": "Ông đứng bên ao sen đang nở hoa",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Củ sen ở dưới bùn sâu. Dưới ấy ngột ngạt lắm!",
+     "lon": "Củ sen nằm trong bùn, dưới lớp nước sâu. Ở đó có rất ít không khí."
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Tớ mà ngập nước là ngạt ngay! Sao sen lại không nhỉ?"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Củ sen dưới bùn lấy không khí từ đâu?",
+  "luaChon": [
+   "Củ sen không cần không khí",
+   "Không khí đi theo cuống xuống",
+   "Củ sen ngoi lên mặt nước để thở"
+  ],
+  "nhinLai": [
+   "Củ sen cũng cần không khí. Không khí đi theo ống trong cuống xuống.",
+   "Đúng rồi! Trong cuống có nhiều ống dẫn khí xuống tận củ.",
+   "Củ sen nằm yên trong bùn. Không khí tự đi theo ống xuống."
+  ]
+ },
+ "khamPha": {
+  "module": "2-2-ong-khi",
+  "thamSo": {
+   "moDau": "Ba cái cuống, một bát nước. Cuống nào cho hơi đi qua?",
+   "cuong": [
+    {
+     "id": "sen",
+     "ten": "Cuống sen",
+     "thong": true,
+     "gioiThieu": "Cuống sen dài, sờ hơi ráp tay.",
+     "taMat": "Ồ, bên trong đầy những lỗ tròn!",
+     "thoi": "Ục ục! Hơi chạy suốt cuống, bọt nổi lên kìa!"
+    },
+    {
+     "id": "go",
+     "ten": "Cành dâm bụt",
+     "thong": false,
+     "gioiThieu": "Đây là một cành gỗ của cây trên cạn.",
+     "taMat": "Bên trong đặc, chẳng thấy lỗ to nào.",
+     "thoi": "Phù… phù… Không có bọt. Hơi không qua được!"
+    },
+    {
+     "id": "rau-muong",
+     "ten": "Thân rau muống",
+     "thong": true,
+     "gioiThieu": "Rau muống cũng hay sống dưới nước.",
+     "taMat": "Chỉ một lỗ thôi, nhưng to ơi là to!",
+     "thoi": "Ục! Bọt to nổi lên. Bạn này cũng có ống!"
+    }
+   ],
+   "nutAo": "Xuống ao xem củ sen",
+   "ao": {
+    "moDau": "Kéo thanh cho nước dâng. Nhìn bọt khí đi đâu nhé!",
+    "muc": [
+     "Nước cạn. Khí theo cuống xuống củ. Củ cười kìa!",
+     "Nước dâng. Cuống ngập, khí vẫn xuống được!",
+     "Nước sát lá rồi. Lá còn ở trên, củ vẫn thở!",
+     "Ôi, lá chìm rồi! Khí hết đường xuống, củ ngạt."
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Trong cuống sen có nhiều ống nhỏ.",
+   "Không khí theo ống xuống nuôi củ.",
+   "Vì thế sen sống được trong bùn."
+  ],
+  "lon": [
+   "Trong cuống và củ sen có những ống khí nối liền nhau.",
+   "Lá trên mặt nước lấy không khí, rồi khí theo ống xuống củ trong bùn.",
+   "Khi cả lá cũng chìm lâu, đường khí bị chặn và cây sẽ yếu đi."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Mẹo sống dưới nước",
+  "loiMo": "Mỗi bạn có một mẹo riêng. Nối bạn với mẹo nhé!",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/sen.svg#vuon",
+      "ten": "Sen"
+     },
+     "b": "Cuống có nhiều ống nhỏ dẫn khí",
+     "dung": "Đúng rồi, bạn vừa thổi thử xong!",
+     "goiY": "Bạn nhớ bát nước và bọt khí không?"
+    },
+    {
+     "a": {
+      "anh": "cay/beo-tay.svg#vuon",
+      "ten": "Bèo tây"
+     },
+     "b": "Cuống phồng lên như cái phao",
+     "dung": "Cuống xốp đầy khí, nên bèo nổi!",
+     "goiY": "Nhìn chỗ phồng dưới lá bèo xem."
+    },
+    {
+     "a": {
+      "anh": "cay/duoc.svg",
+      "ten": "Đước"
+     },
+     "b": "Rễ chống như cái nơm trên bùn",
+     "dung": "Rễ nơm giúp đước đứng vững!",
+     "goiY": "Nhìn xuống chân bạn đước xem."
+    },
+    {
+     "a": {
+      "anh": "cay/co-bien.svg#vuon",
+      "ten": "Cỏ biển"
+     },
+     "b": "Lá mềm, uốn theo dòng nước",
+     "dung": "Lá mềm thì sóng không làm gãy!",
+     "goiY": "Lá bạn này giống dải lụa mềm."
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/sen.svg#vuon",
+      "ten": "Sen"
+     },
+     "b": "Ống khí chạy từ lá xuống tận củ",
+     "dung": "Đúng, cả củ sen cũng có lỗ khí!",
+     "goiY": "Bạn này có củ nằm sâu trong bùn."
+    },
+    {
+     "a": {
+      "anh": "cay/beo-tay.svg#vuon",
+      "ten": "Bèo tây"
+     },
+     "b": "Cuống phồng xốp giúp nổi, rễ thả lơ lửng",
+     "dung": "Bèo không cần cắm rễ xuống đáy.",
+     "goiY": "Bạn này trôi khắp nơi, không đứng một chỗ."
+    },
+    {
+     "a": {
+      "anh": "cay/duoc.svg",
+      "ten": "Đước"
+     },
+     "b": "Rễ chống giữ cây và lọc bớt muối",
+     "dung": "Một bộ rễ làm hai việc liền!",
+     "goiY": "Bạn này sống ở bãi bùn mặn."
+    },
+    {
+     "a": {
+      "anh": "cay/co-bien.svg#vuon",
+      "ten": "Cỏ biển"
+     },
+     "b": "Thụ phấn được ngay dưới nước",
+     "dung": "Hoa cỏ biển nở và thụ phấn dưới nước!",
+     "goiY": "Bạn này sống chìm cả đời dưới biển."
+    },
+    {
+     "a": {
+      "anh": "cay/rau-muong.svg#vuon",
+      "ten": "Rau muống"
+     },
+     "b": "Thân rỗng một ống to, bò nổi trên mặt nước",
+     "dung": "Bẻ ngọn rau ra là thấy ống rỗng ngay.",
+     "goiY": "Nhớ thân có một lỗ to lúc nãy không?"
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Khi nhà nấu củ sen, cháu đếm lỗ trong một lát nhé.",
+   "lon": "Khi nhà có củ sen hoặc rau muống, cháu nhờ người lớn cắt ngang rồi vẽ lại các lỗ."
+  },
+  "anToan": "Để người lớn dùng dao. Không tự lội xuống ao hái sen, không ngậm cuống hái dưới ao."
+ },
+ "camOn": {
+  "be": "Cháu tìm ra ống thở của sen. Ông cảm ơn cháu.",
+  "lon": "Cháu thổi thử ba cái cuống và tìm ra đường thở của sen. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "sen",
+   "beo-tay"
+  ],
+  "cayVuon": "sen"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao nước không dính lên lá sen?",
+   "dap": "Mặt lá có lớp sáp và những nốt tí hon. Giọt nước lăn tròn, cuốn luôn bụi bẩn đi."
+  },
+  {
+   "hoi": "Hoa sen có ấm không?",
+   "dap": "Có đấy! Khi nở, hoa sen giữ ấm khoảng 30 đến 35 độ. Có lẽ côn trùng thích ghé vì thế."
+  },
+  {
+   "hoi": "Củ sen là rễ phải không?",
+   "dap": "Không phải. Củ sen là thân mọc ngang trong bùn. Rễ sen là những sợi nhỏ quanh các đốt."
+  },
+  {
+   "hoi": "Sen ngủ được bao lâu?",
+   "dap": "Hạt sen ngủ rất lâu. Có hạt chừng 1.300 tuổi vẫn nảy mầm được!"
+  }
+ ],
+ "daoSau": [
+  "Bùn dưới ao gần như không có khí ô-xy, trong khi mọi phần sống của cây, kể cả củ và rễ, đều cần ô-xy để hô hấp. Cây sống ở nơi ngập nước thường có mô khí: những khoang rỗng nối nhau, dẫn khí giữa phần trên mặt nước và phần chìm.",
+  "Ở sen, các ống khí nối củ, cuống lá và lá thành một hệ thống. Các nhà khoa học Đại học Adelaide thấy không khí không chỉ ngấm chậm mà còn được đẩy thành dòng từ lá, qua cuống, xuống củ, rồi thoát ra ngoài. Giữa mỗi lá có một vùng nhạt màu với các lỗ khí lớn; họ cho rằng cây đóng mở các lỗ này để điều chỉnh dòng khí.",
+  "Hình ao trong trò chơi vẽ đơn giản: khí chỉ đi một chiều xuống củ. Thật ra khí đi theo cả hai chiều, ở những ống khác nhau. Cành gỗ cũng có mạch dẫn, nhưng mạch rất nhỏ và chứa nước, nên thổi bình thường không thấy bọt."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Nelumbo nucifera (sen) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Nelumbo_nucifera"
+  },
+  {
+   "ten": "Botany One: Ống khí của cây sen (tiếng Anh)",
+   "url": "https://www.botany.one/new-lotus-effect/"
+  },
+  {
+   "ten": "Wikipedia: Aerenchyma (mô khí) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Aerenchyma"
+  },
+  {
+   "ten": "Wikipedia: Pontederia crassipes (bèo tây) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Pontederia_crassipes"
+  },
+  {
+   "ten": "Wikipedia: Mangrove (cây rừng ngập mặn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mangrove"
+  },
+  {
+   "ten": "Wikipedia: Seagrass (cỏ biển) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Seagrass"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

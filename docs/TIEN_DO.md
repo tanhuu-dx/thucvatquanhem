@@ -7,7 +7,7 @@
 | 0. Dựng móng | xong |
 | 1. Trạm mẫu 1.2 | xong |
 | 2. Vùng 1 | xong 5 trạm, 12 thẻ; `tham-dinh` đã soi, đã sửa hết lỗi vừa |
-| 3. Vùng 2, 3 | kế tiếp: 2.1 |
+| 3. Vùng 2, 3 | Vùng 2 xong 5 trạm, 11 thẻ, phiếu in; `tham-dinh` chưa soi Vùng 2; kế tiếp: 3.1 |
 | 4. Vùng 4, 5 | chưa |
 | 5. Vùng 6, 7 | chưa |
 | 6. Mài giũa | chưa |
@@ -27,6 +27,6 @@
 ## Lỗi và việc còn tồn
 - Chương trình chưa đối chiếu với văn bản chính thức.
 - Chưa có `sw.js`, `manifest.json`, `docs/LOI_DOC.csv`, 10 huy hiệu hành vi. Đã có huy hiệu vùng và giấy khen.
-- Trò chơi còn thiếu theo kế hoạch: nối cặp, tìm trong tranh.
 - Máy kiểm không có giọng Việt nên nút "Nghe" chưa được thử.
-- `dong-vai-be` chưa chơi thử Vùng 1.
+- `dong-vai-be` chưa chơi thử Vùng 1, 2.
+- Số ngày sống ở trạm 2.3 và số cây ở 2.4 là số minh họa (đã ghi trong "Đào sâu").

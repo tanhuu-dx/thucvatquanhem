@@ -1,8 +1,11 @@
-// Chơi trọn trạm 1.1, 1.3, 1.4, 1.5 ở 3 cỡ màn hình, rồi lễ mừng: node kiem-tra/choi-vung-1.js
+// Chơi trọn các trạm của một vùng ở 3 cỡ màn hình, rồi lễ mừng: node kiem-tra/choi-vung.js <vùng> [trạm...]
+// (trạm 1.2 có bài riêng: choi-1-2.js)
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const may = require('./may-chu.js');
 const goc = path.resolve(__dirname, '..'), docTram = id => JSON.parse(fs.readFileSync(`${goc}/noi-dung/tram/${id}.json`));
+const VUNG = process.argv[2] || '1';
+const TRAM = process.argv.length > 3 ? process.argv.slice(3) : JSON.parse(fs.readFileSync(`${goc}/noi-dung/ban-do.json`)).vung.find(v => String(v.id) === VUNG).tram.filter(t => t.sanSang && t.id !== '1-2').map(t => t.id);
 const luu = muc => ({ v: 1, muc, tieng: true, tram: { '1-2': { khamPha: true, choi: true } }, the: [], vuon: [] });
 
 // Cách chơi từng hoạt động và trò chơi
@@ -40,8 +43,42 @@ const KHAM = {
       if (i < c.gap.length - 1) await t.click('text=Đi tiếp trên lối');
     }
   },
+  async '2-1-dua-ve-nha'(t, c, chup, bao) {
+    const dat = async (k, d) => { await t.click(`.khay [data-vat=${k.id}]`); await t.click(`[data-dich=${d}]`); };
+    for (const [i, k] of c.cay.entries()) { if (Object.keys(k.sai).length !== 5) bao('thiếu lời sai', k.id); await dat(k, Object.keys(k.sai)[i % 5]); await t.waitForTimeout(i ? 100 : 1200); if (!i) await chup('3b-nham-nha'); await dat(k, k.nha); }
+    await t.waitForTimeout(2700); await chup('3c-du-nha'); await dat(c.cay[1], 'doi'); await t.waitForTimeout(1200); await chup('3d-doi-nha');
+  },
+  async '2-2-ong-khi'(t, c, chup) {
+    for (const [i, k] of c.cuong.entries()) { await t.locator('.ca-hang button', { hasText: k.ten }).click(); await t.click('text=Cắt ngang >> nth=0'); await t.click('.nut-gio button:has-text("Thổi hơi vào")'); await t.waitForTimeout(700); if (i < 2) await chup(`3b-${k.id}`); }
+    await t.click(`text=${c.nutAo}`); await t.waitForTimeout(600); await chup('3c-ao'); for (const v of ['1', '2', '3']) await t.fill('.thanh-keo input', v); await chup('3d-ngap');
+  },
+  async '2-3-nang-lau'(t, c, chup, bao) {
+    await t.fill('.thanh-keo input', '7'); await chup('3b-ngay-7'); await t.fill('.thanh-keo input', '14'); await chup('3c-ngay-14'); await t.click(`text=${c.nutCat}`); await chup('3d-cat-la'); await t.click(`text=${c.nutGhep}`);
+    const ghep = async ds => { for (const x of ds) await t.locator('.phan-ghep button', { hasText: x }).click(); await t.click('.nut-gio .chinh'); await t.waitForTimeout(2300); };
+    await ghep(['To và mỏng', 'Không có áo', 'Ngắn']); await chup('3e-heo'); if (await t.locator('.cho-tiep .nut').count()) bao('cây yếu mà vẫn sống');
+    await ghep(['Dày', 'Lớp sáp', 'Lan rộng']); await chup('3f-tuoi');
+  },
+  async '2-4-may-thoi-gian'(t, c, chup) {
+    for (let i = 1; i < c.doi.length; i++) { await t.fill('.thanh-keo input', String(i)); if (i > 1) await chup(`3b-doi-${i}`); }
+    await t.click(`text=${c.nutCuu}`); const nhan = x => t.locator('.viec-cuu', { hasText: x }).click(), sau = () => t.click('.nut-gio .chinh');
+    for (const x of ['phượng', 'Trồng đước', 'tường']) await nhan(x); await sau(); await chup('3c-sai'); await nhan('phượng'); await nhan('tường'); await nhan('Mở bờ'); await nhan('Dọn rác'); await sau(); await t.waitForTimeout(900); await chup('3d-rung-ve');
+  },
+  async '2-5-tham-hiem'(t, c, chup) {
+    await timHet(t, c.tim, chup); await t.click(`text=${c.nutGhi}`); await chup('3c-phieu');
+    for (const d of c.ghi.dong) { const s = d.chon.find(x => x.sai), o = x => t.locator('.nut-gio button', { hasText: x.chu }).click(); await o(s); await o(d.chon.find(x => !x.sai)); }
+  },
 };
+async function timHet(t, d, chup) {
+  await t.locator(`[data-tim="${d.mon.length}"]`).click(); await chup('3b-nham');
+  for (const i of d.mon.keys()) await t.locator(`[data-tim="${i}"]`).click();
+}
 const CHOI = {
+  async 'phan-loai'(t, d, chup) {
+    for (const [i, m] of d.mon.entries()) for (const g of m.gio) { const v = t.locator('.tro-choi .mon', { hasText: m.ten }); if (!i) { await v.click(); await t.click(`.gio[data-dich=${d.gio.find(x => !m.gio.includes(x.id)).id}]`); await chup('5b-sai'); } await v.click(); await t.click(`.gio[data-dich=${g}]`); }
+  },
+  async 'noi-cap'(t, d, chup) {
+    for (const i of d.cap.keys()) { const v = t.locator(`.tro-choi [data-vat="${i}"]`); if (!i) { await v.click(); await t.click('.o-noi[data-dich="1"]'); await chup('5b-sai'); } await v.click(); await t.click(`.o-noi[data-dich="${i}"]`); }
+  },
   async 'doan-cay'(t, d, chup) {
     for (const [i, x] of d.do.entries()) {
       const ten = id => d.cay.find(c => c.id === id).ten, sai = d.cay.find(c => c.id !== x.dap).ten;
@@ -76,7 +113,7 @@ const CHOI = {
       await t.screenshot({ path: `${ra}/${id}-${ten}-${w}.jpg`, quality: 80 });
     };
     await t.addInitScript(x => { if (!localStorage.getItem('cay-quanh-em')) localStorage.setItem('cay-quanh-em', JSON.stringify(x)); }, luu(muc));
-    for (id of ['1-1', '1-3', '1-4', '1-5']) try {
+    for (id of TRAM) try {
       const d = docTram(id);
       await t.goto(`${m.url}#/tram/${id}`); await t.waitForSelector(`.canh-tram[src*="${id}"]`); await t.evaluate(() => document.fonts.ready); await chup('1-to-mo');
       await t.click('.nhip .nut.chinh'); await t.locator('.o-chon').first().click(); await t.waitForSelector('.kham-pha > *'); await chup('3a-kham-pha');
@@ -86,8 +123,8 @@ const CHOI = {
       await CHOI[d.choi.loai](t, { ...d.choi, ...(muc === 'be' ? d.choi.deBe : d.choi.deLon) }, chup);
       await t.click('.cho-tiep .nut'); await t.click('text=Em làm rồi'); await t.waitForSelector('.the-qua'); await chup('7-qua');
     } catch (e) { bao(e.message.slice(0, 400)); await chup('LOI'); }
-    id = 'vung-1';
-    for (const [d, s] of [['mung/1', '.giay-khen'], ['vuon', '.cay-vuon'], ['so-tay', '.the-cay'], ['vung/1', '.tram']]) { await t.goto(`${m.url}#/${d}`); await t.waitForSelector(s).catch(() => bao('thiếu', d)); if (d === 'mung/1') await t.fill('#ten-be', 'Nguyễn Khuê').catch(() => {}); await chup(d.replace('/', '-')); }
+    id = `vung-${VUNG}`; if (process.argv.length > 3) return t.close();
+    for (const [d, s] of [[`mung/${VUNG}`, '.giay-khen'], ['vuon', '.cay-vuon'], ['so-tay', '.the-cay'], [`vung/${VUNG}`, '.tram']]) { await t.goto(`${m.url}#/${d}`); await t.waitForSelector(s).catch(() => bao('thiếu', d)); if (d.startsWith('mung')) await t.fill('#ten-be', 'Nguyễn Khuê').catch(() => {}); await chup(d.replace('/', '-')); }
     await t.close();
   };
   await Promise.all([[360, 640, 'be'], [768, 1024, 'be'], [1366, 768, 'lon']].map(choi));

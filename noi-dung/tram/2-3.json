@@ -1,0 +1,337 @@
+{
+ "vung": 2,
+ "lop": 2,
+ "id": "2-3",
+ "ten": "Cây sống trên cát uống nước ở đâu?",
+ "yeuCauCanDat": [
+  "TNXH2-TV-01"
+ ],
+ "toMo": {
+  "canh": "2-3",
+  "moTa": "Mầm đứng trên đồi cát nắng, cạnh nha đam và phi lao",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Ôi, cát nóng quá! Ở đây chẳng thấy giọt nước nào."
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Thế mà vẫn có cây sống đấy. Cháu tìm mẹo của chúng nhé!",
+     "lon": "Mưa xuống cát là trôi tuột đi. Thế mà vẫn có cây sống khỏe. Cháu tìm mẹo của chúng nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Mười bốn ngày không mưa, cây nào còn tươi?",
+  "luaChon": [
+   "Húng quế lá mỏng",
+   "Nha đam lá mập",
+   "Cả hai cùng héo như nhau"
+  ],
+  "nhinLai": [
+   "Lá húng quế mỏng, mất nước nhanh nên héo trước.",
+   "Đúng rồi! Lá nha đam mập vì chứa đầy nước để dành.",
+   "Hai cây khác nhau: nha đam có nước để dành trong lá."
+  ]
+ },
+ "khamPha": {
+  "module": "2-3-nang-lau",
+  "thamSo": {
+   "moDau": "Hai chậu, không ai tưới. Kéo thanh cho ngày trôi nhé!",
+   "hai": [
+    {
+     "id": "hung-que",
+     "ten": "Húng quế",
+     "ta": "Lá húng quế cắt ngang: rất mỏng, chỉ có chút nước"
+    },
+    {
+     "id": "nha-dam",
+     "ten": "Nha đam",
+     "ta": "Lá nha đam cắt ngang: dày, bên trong đầy chất trong suốt chứa nước"
+    }
+   ],
+   "ngay": [
+    {
+     "tu": 0,
+     "noi": "Ngày đầu, cả hai bạn đều tươi."
+    },
+    {
+     "tu": 3,
+     "noi": "Húng quế bắt đầu rũ lá. Nha đam vẫn đứng thẳng."
+    },
+    {
+     "tu": 7,
+     "noi": "Húng quế khô rồi! Nha đam vẫn mập mạp."
+    },
+    {
+     "tu": 10,
+     "noi": "Nha đam gầy đi một chút. Nó đang uống nước để dành!"
+    },
+    {
+     "tu": 14,
+     "noi": "Nha đam vẫn sống. Trong lá có gì nhỉ?"
+    }
+   ],
+   "nutCat": "Cắt lá ra xem",
+   "catLa": "Lá nha đam như bình nước! Lá húng quế mỏng dính.",
+   "nutGhep": "Ghép cây sống trên cát",
+   "ghep": {
+    "moDau": "Chọn lá, áo và rễ. Cây cần sống qua mười hai ngày nắng!",
+    "nutThu": "Cho nắng mười hai ngày",
+    "dang": "Nắng lên rồi…",
+    "duoc": "Mười hai ngày rồi mà cây vẫn tươi! Bạn ghép giỏi quá!",
+    "phan": [
+     {
+      "id": "la",
+      "ten": "Lá",
+      "chon": [
+       {
+        "id": "mong",
+        "chu": "To và mỏng",
+        "ngay": 0,
+        "noi": "Lá to hứng nhiều nắng, mà cũng mất nhiều nước.",
+        "yeu": "Lá to mỏng làm nước bay đi nhanh quá."
+       },
+       {
+        "id": "day",
+        "chu": "Dày, mọng",
+        "ngay": 5,
+        "noi": "Lá này giữ nước được bên trong.",
+        "yeu": ""
+       },
+       {
+        "id": "kim",
+        "chu": "Nhỏ như kim",
+        "ngay": 4,
+        "noi": "Lá nhỏ xíu, nước khó bay ra.",
+        "yeu": ""
+       }
+      ]
+     },
+     {
+      "id": "ao",
+      "ten": "Áo của lá",
+      "chon": [
+       {
+        "id": "tran",
+        "chu": "Không có áo",
+        "ngay": 0,
+        "noi": "Lá trần, sờ mềm mềm.",
+        "yeu": "Lá không có lớp sáp nên nước thoát ra dễ."
+       },
+       {
+        "id": "sap",
+        "chu": "Lớp sáp bóng",
+        "ngay": 3,
+        "noi": "Lớp sáp như áo mưa, giữ nước ở trong.",
+        "yeu": ""
+       }
+      ]
+     },
+     {
+      "id": "re",
+      "ten": "Rễ",
+      "chon": [
+       {
+        "id": "ngan",
+        "chu": "Ngắn, ít nhánh",
+        "ngay": 0,
+        "noi": "Rễ ngắn chỉ chạm được chút cát.",
+        "yeu": "Rễ ngắn quá, chẳng với tới nước."
+       },
+       {
+        "id": "lan",
+        "chu": "Lan rộng, nông",
+        "ngay": 4,
+        "noi": "Rễ tỏa rộng, mưa nhỏ hay sương cũng hút được.",
+        "yeu": ""
+       },
+       {
+        "id": "sau",
+        "chu": "Đâm sâu",
+        "ngay": 4,
+        "noi": "Rễ đâm xuống sâu, nơi cát còn ẩm.",
+        "yeu": ""
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Lá dày cất nước để dành.",
+   "Áo sáp giữ nước không bay đi.",
+   "Rễ lan rộng hoặc đâm sâu tìm nước."
+  ],
+  "lon": [
+   "Cây nơi khô có ba kiểu mẹo: cất nước, giữ nước và tìm nước.",
+   "Nha đam cất nước trong lá; xương rồng cất trong thân.",
+   "Rễ lan rộng hút mưa nhỏ, rễ đâm sâu tới chỗ cát còn ẩm."
+  ]
+ },
+ "choi": {
+  "loai": "doan-cay",
+  "ten": "Đố cháu ai sống nơi khô?",
+  "cay": [
+   {
+    "id": "xuong-rong",
+    "ten": "Xương rồng",
+    "net": "có gai và thân mập."
+   },
+   {
+    "id": "nha-dam",
+    "ten": "Nha đam",
+    "net": "có lá mập, mép răng cưa."
+   },
+   {
+    "id": "rau-muong-bien",
+    "ten": "Rau muống biển",
+    "net": "bò trên cát, hoa tím hồng."
+   },
+   {
+    "id": "phi-lao",
+    "ten": "Phi lao",
+    "net": "cao, cành nhỏ rủ như kim."
+   },
+   {
+    "id": "beo-tay",
+    "ten": "Bèo tây",
+    "net": "nổi trên nước, cuống phồng."
+   }
+  ],
+  "deBe": {
+   "do": [
+    {
+     "goiY": [
+      "Bạn này cất nước trong thân mập.",
+      "Ai chạm vào là bị gai chích!"
+     ],
+     "dap": "xuong-rong",
+     "dung": "Đúng! Thân xương rồng là bình nước to."
+    },
+    {
+     "goiY": [
+      "Bạn này nằm bò, giữ cho cát khỏi bay.",
+      "Hoa của bạn ấy màu tím hồng."
+     ],
+     "dap": "rau-muong-bien",
+     "dung": "Giỏi quá! Rau muống biển ôm lấy cồn cát."
+    },
+    {
+     "goiY": [
+      "Bạn này đứng cao, chắn gió cho làng.",
+      "Gió thổi, cành kêu vi vu."
+     ],
+     "dap": "phi-lao",
+     "dung": "Hàng phi lao chắn gió cho làng ông đấy!"
+    }
+   ]
+  },
+  "deLon": {
+   "do": [
+    {
+     "goiY": [
+      "Lá thật của bạn này bé tí như vảy.",
+      "Thứ trông như lá kim lại là cành nhỏ."
+     ],
+     "dap": "phi-lao",
+     "dung": "Chuẩn! \"Lá kim\" của phi lao là cành nhỏ xanh."
+    },
+    {
+     "goiY": [
+      "Thân bạn này làm luôn việc của lá.",
+      "Lá đã biến thành thứ nhọn hoắt."
+     ],
+     "dap": "xuong-rong",
+     "dung": "Đúng! Gai xương rồng vốn là lá biến đổi."
+    },
+    {
+     "goiY": [
+      "Thân bạn này bén rễ ở nhiều đốt trên cát.",
+      "Hạt của bạn ấy nổi được trên biển."
+     ],
+     "dap": "rau-muong-bien",
+     "dung": "Hạt theo sóng tới bờ cát mới để mọc!"
+    },
+    {
+     "goiY": [
+      "Bạn này cất nước ngay trong lá.",
+      "Quê gốc ở vùng núi khô Ả Rập."
+     ],
+     "dap": "nha-dam",
+     "dung": "Nha đam gốc từ bán đảo Ả Rập khô hạn."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu so một lá dày với một lá mỏng rụng trong vườn nhé.",
+   "lon": "Cháu nhờ người lớn đặt một lá dày và một lá mỏng ra chỗ nắng. Chiều xem lá nào quắt trước."
+  },
+  "anToan": "Xương rồng và mép lá nha đam có gai, chỉ nhìn thôi. Không nếm nhựa vàng của nha đam."
+ },
+ "camOn": {
+  "be": "Cháu ghép được cây sống trên cát nóng. Ông cảm ơn cháu.",
+  "lon": "Cháu tìm ra mẹo cất nước và ghép được cây chịu nắng. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "nha-dam",
+   "rau-muong-bien",
+   "phi-lao"
+  ],
+  "cayVuon": "nha-dam"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Gai xương rồng để làm gì?",
+   "dap": "Gai làm con vật ngại ăn cây. Gai còn che bớt nắng và cản gió, nhờ thế cây ít mất nước."
+  },
+  {
+   "hoi": "Xương rồng quê ở đâu?",
+   "dap": "Hầu hết xương rồng có quê ở châu Mỹ. Con người mang chúng đi trồng khắp nơi."
+  },
+  {
+   "hoi": "Tưới xương rồng nhiều có tốt không?",
+   "dap": "Không đâu. Rễ ngâm nước lâu sẽ thối. Đợi đất khô rồi mới tưới lại."
+  },
+  {
+   "hoi": "Sao người ta trồng phi lao ven biển?",
+   "dap": "Hàng phi lao cản bớt gió, giữ cho cát đỡ bay vào làng và ruộng."
+  }
+ ],
+ "daoSau": [
+  "Cây mọng nước cất nước trong lá, thân hoặc rễ. Nha đam giữ một lớp gel trong suốt trong lá. Ở xương rồng, nước có thể chiếm tới 90% khối lượng, chủ yếu nằm trong thân; thân cũng thay lá làm việc quang hợp.",
+  "Nhiều loài xương rồng có rễ rất nông nhưng lan rộng, để hút nhanh những cơn mưa ngắn. Có cây xương rồng non rễ tỏa hai mét mà chỉ sâu mười xăng-ti-mét. Một số cây mọng nước chỉ mở lỗ khí vào ban đêm, khi trời mát, nên mất ít nước hơn.",
+  "Cát ven biển còn có gió mạnh và hơi muối. Rau muống biển bò sát mặt cát, bén rễ ở các đốt và giữ cồn cát khỏi trôi. Phi lao có lá thật chỉ là những vảy nhỏ quanh đốt cành.",
+  "Số ngày sống trong hai phần chơi là con số minh họa để so sánh, không phải kết quả đo. Ngoài đời, cây héo nhanh hay chậm còn tùy chậu to nhỏ, đất và thời tiết."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Succulent plant (cây mọng nước) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Succulent_plant"
+  },
+  {
+   "ten": "Wikipedia: Aloe vera (nha đam) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Aloe_vera"
+  },
+  {
+   "ten": "Wikipedia: Cactus (xương rồng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Cactus"
+  },
+  {
+   "ten": "Wikipedia: Ipomoea pes-caprae (rau muống biển) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Ipomoea_pes-caprae"
+  },
+  {
+   "ten": "Wikipedia: Casuarina equisetifolia (phi lao) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Casuarina_equisetifolia"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

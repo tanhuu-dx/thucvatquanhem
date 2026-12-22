@@ -1,0 +1,329 @@
+{
+ "vung": 2,
+ "lop": 2,
+ "id": "2-5",
+ "ten": "Quanh em có cây gì?",
+ "yeuCauCanDat": [
+  "TNXH2-TV-02"
+ ],
+ "toMo": {
+  "canh": "2-5",
+  "moTa": "Ông và Đốm đứng cạnh cây bàng và bụi dâm bụt",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Nhà thám hiểm giỏi biết nhìn thật kỹ. Cháu tập với ông nhé!",
+     "lon": "Nhà thám hiểm giỏi không cần đi xa. Chỉ cần nhìn thật kỹ một cái cây gần mình."
+    }
+   },
+   {
+    "ai": "dom",
+    "cau": "Tớ biết một cây bàng có nhiều bí mật. Đi nào!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Trên một cây bàng, em thấy được mấy thứ hay?",
+  "luaChon": [
+   "Một, hai thứ thôi",
+   "Chừng năm thứ",
+   "Nhiều, càng nhìn càng thấy"
+  ],
+  "nhinLai": [
+   "Nhìn kỹ thì có nhiều hơn: lá đỏ, quả, chim, rễ, bóng mát.",
+   "Mình vừa tìm được năm thứ. Nhìn tiếp còn thấy nữa đấy!",
+   "Đúng thế! Mỗi lần nhìn lại thấy thêm một điều mới."
+  ]
+ },
+ "khamPha": {
+  "module": "2-5-tham-hiem",
+  "thamSo": {
+   "tim": {
+    "loiMo": "Tìm năm bí mật của cây bàng nhé!",
+    "tranh": "canh/2-5-san",
+    "moTa": "Sân trường có cây bàng to, bụi dâm bụt, ghế đá và lớp học",
+    "mon": [
+     {
+      "ten": "Lá đỏ",
+      "x": 47,
+      "y": 91,
+      "de": "Tìm chiếc lá đỏ đã rụng xuống đất.",
+      "dung": "Lá bàng già đổi màu đỏ rồi mới rụng!"
+     },
+     {
+      "ten": "Quả bàng",
+      "x": 91,
+      "y": 58,
+      "de": "Tìm hai quả bàng màu vàng.",
+      "dung": "Quả bàng đây! Vỏ xốp nhẹ, nổi được trên nước."
+     },
+     {
+      "ten": "Chim nhỏ",
+      "x": 87.5,
+      "y": 30,
+      "de": "Tìm một bạn nhỏ đang đậu nhờ.",
+      "dung": "Suỵt! Bạn chim đang nghỉ trên cành."
+     },
+     {
+      "ten": "Rễ nổi",
+      "x": 80,
+      "y": 88,
+      "de": "Tìm chỗ rễ trồi lên mặt đất.",
+      "dung": "Rễ to thế này giữ cây đứng vững."
+     },
+     {
+      "ten": "Tầng tán lá",
+      "x": 52,
+      "y": 54,
+      "de": "Tìm nơi cho em bóng mát.",
+      "dung": "Cành bàng xòe từng tầng như chiếc ô!"
+     }
+    ],
+    "nhieu": [
+     {
+      "ten": "Bụi dâm bụt",
+      "x": 11,
+      "y": 72,
+      "noi": "Đây là bụi dâm bụt, bạn của cây bàng."
+     },
+     {
+      "ten": "Ghế đá",
+      "x": 31,
+      "y": 80,
+      "noi": "Ghế để ngồi ngắm cây thôi."
+     },
+     {
+      "ten": "Lá cờ",
+      "x": 14,
+      "y": 5,
+      "noi": "Lá cờ trên mái trường đấy!"
+     }
+    ]
+   },
+   "nutGhi": "Ghi vào phiếu",
+   "ghi": {
+    "dong": [
+     {
+      "ten": "Tên cây",
+      "hoi": "Đầu tiên, cây này tên là gì nhỉ?",
+      "dung": "Cây bàng, đúng rồi!",
+      "chon": [
+       {
+        "chu": "Cây phượng",
+        "sai": "Phượng có lá nhỏ li ti cơ. Lá này to lắm!"
+       },
+       {
+        "chu": "Cây bàng"
+       },
+       {
+        "chu": "Cây tre",
+        "sai": "Tre có thân chia đốt. Cây này thân gỗ to."
+       }
+      ]
+     },
+     {
+      "ten": "Nơi sống",
+      "hoi": "Bàng đang sống ở đâu?",
+      "dung": "Trên cạn, giữa sân nắng.",
+      "chon": [
+       {
+        "chu": "Trên cạn, trong sân trường"
+       },
+       {
+        "chu": "Dưới nước",
+        "sai": "Nhìn gốc cây xem, đất khô mà!"
+       }
+      ]
+     },
+     {
+      "ten": "Cao so với em",
+      "hoi": "Cây cao hơn hay thấp hơn bạn?",
+      "dung": "Cao gần bằng mái trường luôn!",
+      "chon": [
+       {
+        "chu": "Thấp hơn em",
+        "sai": "Cây che cả mái trường kìa. Nhìn lại nhé!"
+       },
+       {
+        "chu": "Cao hơn em rất nhiều"
+       }
+      ]
+     },
+     {
+      "ten": "Lá",
+      "hoi": "Lá bàng trông thế nào?",
+      "dung": "To, có cả lá xanh lẫn lá đỏ.",
+      "chon": [
+       {
+        "chu": "To, xanh, có lá đỏ"
+       },
+       {
+        "chu": "Nhỏ như kim",
+        "sai": "Đó là lá thông. Lá bàng to hơn bàn tay bạn!"
+       }
+      ]
+     },
+     {
+      "ten": "Ai ghé thăm",
+      "hoi": "Bạn vừa thấy ai trên cây?",
+      "dung": "",
+      "chon": [
+       {
+        "chu": "Một chú chim"
+       },
+       {
+        "chu": "Một con cá",
+        "sai": "Cá thì ở dưới nước cơ mà!"
+       }
+      ]
+     }
+    ],
+    "ket": "Đầy một phiếu rồi! Giờ in phiếu trống, ra xem cây thật nhé."
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Quanh ta có rất nhiều cây.",
+   "Nhìn kỹ mới thấy điều hay.",
+   "Ghi lại thì sẽ nhớ lâu."
+  ],
+  "lon": [
+   "Muốn biết một cây, hãy hỏi: tên gì, sống ở đâu, trông thế nào, ai ghé thăm?",
+   "Ghi và vẽ lại giúp em so sánh các cây với nhau.",
+   "Quay lại xem cùng một cây vào mùa khác, em sẽ thấy nó đổi thay."
+  ]
+ },
+ "choi": {
+  "loai": "sap-thu-tu",
+  "ten": "Đi thám hiểm đúng cách",
+  "loiMo": "Xếp các bước đi xem cây cho đúng thứ tự.",
+  "deBe": {
+   "buoc": [
+    {
+     "id": "p-hoi",
+     "ten": "Rủ người lớn",
+     "dung": "Có người lớn đi cùng, vui và an toàn!",
+     "quaMuon": "",
+     "quaSom": "Bước này làm trước khi ra khỏi nhà cơ."
+    },
+    {
+     "id": "p-nhin",
+     "ten": "Nhìn từ xa",
+     "dung": "Từ xa mới thấy cả dáng cây!",
+     "quaMuon": "Nhìn cả cây trước, rồi mới lại gần chứ.",
+     "quaSom": "Khoan, phải có người lớn đi cùng đã."
+    },
+    {
+     "id": "p-gan",
+     "ten": "Xem gần bằng kính",
+     "dung": "Gân lá hiện ra rõ quá!",
+     "quaMuon": "Xem kỹ xong rồi mới rửa tay chứ.",
+     "quaSom": "Đứng xa ngắm cả cây trước đã."
+    },
+    {
+     "id": "p-rua",
+     "ten": "Rửa tay",
+     "dung": "Tay sạch rồi, về ăn cơm thôi!",
+     "quaMuon": "",
+     "quaSom": "Rửa tay là việc cuối cùng nhé."
+    }
+   ]
+  },
+  "deLon": {
+   "buoc": [
+    {
+     "id": "p-hoi",
+     "ten": "Rủ người lớn",
+     "dung": "An toàn trước đã. Chuẩn!",
+     "quaMuon": "",
+     "quaSom": ""
+    },
+    {
+     "id": "p-nhin",
+     "ten": "Nhìn dáng cả cây",
+     "dung": "Dáng cây là manh mối đầu tiên.",
+     "quaMuon": "Lại gần rồi thì khó thấy cả dáng cây.",
+     "quaSom": "Chưa rủ người lớn mà đã đi à?"
+    },
+    {
+     "id": "p-gan",
+     "ten": "Soi lá, thân, hoa",
+     "dung": "Chi tiết nhỏ giúp nhận ra loài cây.",
+     "quaMuon": "Phải soi kỹ rồi mới có cái để vẽ.",
+     "quaSom": "Ngắm cả dáng cây trước, rồi hãy lại gần."
+    },
+    {
+     "id": "p-ve",
+     "ten": "Vẽ và ghi lại",
+     "dung": "Vẽ ngay tại chỗ thì không quên.",
+     "quaMuon": "Rửa tay rồi mới vẽ thì phải ra lại đấy!",
+     "quaSom": "Chưa soi kỹ thì vẽ gì bây giờ?"
+    },
+    {
+     "id": "p-rua",
+     "ten": "Rửa tay",
+     "dung": "Xong chuyến đi! Tay sạch, sổ đầy.",
+     "quaMuon": "",
+     "quaSom": "Để cuối cùng, vì lát nữa tay còn bẩn."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu in phiếu, rủ người lớn ra xem một cái cây thật.",
+   "lon": "Cháu in phiếu thám hiểm, chọn một cây ở trường hoặc gần nhà. Tháng sau quay lại xem nó đổi gì."
+  },
+  "anToan": "Chỉ nhìn, không bẻ cành hái lá. Cây lạ thì không chạm, không nếm. Luôn có người lớn đi cùng."
+ },
+ "camOn": {
+  "be": "Cháu nhìn kỹ lắm, tìm ra năm bí mật. Ông cảm ơn cháu.",
+  "lon": "Cháu tìm và ghi đủ một phiếu về cây bàng. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "bang"
+  ],
+  "cayVuon": "bang"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao lá bàng đổi màu đỏ?",
+   "dap": "Trước khi rụng, chất xanh trong lá mất dần. Màu vàng có sẵn hiện ra, còn màu đỏ do lá làm thêm."
+  },
+  {
+   "hoi": "Sao cây bàng trông như nhiều tầng?",
+   "dap": "Cành bàng mọc ngang thành từng vòng quanh thân. Mỗi vòng là một tầng."
+  },
+  {
+   "hoi": "Quả bàng đi xa bằng cách nào?",
+   "dap": "Vỏ quả xốp nhẹ nên nổi trên nước. Dơi cũng mang quả đi ăn rồi thả hạt."
+  },
+  {
+   "hoi": "Không biết tên cây thì làm sao?",
+   "dap": "Em cứ vẽ lại và ghi \"chưa biết\". Rồi mang hỏi người lớn hoặc thầy cô."
+  }
+ ],
+ "daoSau": [
+  "Quan sát là kỹ năng đầu tiên của người làm khoa học. Một phiếu ghi tốt tách điều nhìn thấy (\"lá đỏ, rơi dưới đất\") khỏi điều suy đoán (\"chắc cây bị ốm\"). Ghi thêm ngày, nơi và thời tiết thì lần sau mới so sánh được.",
+  "Cây bàng có thể cao tới 35 mét ở nơi thuận lợi, tán có các cành ngang xếp tầng. Lá to, chuyển đỏ hồng hoặc vàng nâu rồi rụng vào mùa khô. Lá xanh nhờ chất diệp lục; trước lúc rụng, chất này bị phân giải nên màu vàng có sẵn lộ ra, còn sắc đỏ do lá mới tạo thêm. Quả có lớp vỏ xốp nên nổi được, theo nước đi xa.",
+  "Gợi ý cho người lớn: hãy để trẻ tự nói trước khi mách tên cây. Những câu hỏi mở như \"Con thấy gì khác với cây bên cạnh?\" giúp trẻ nhìn lâu hơn câu hỏi \"Đây là cây gì?\". Nếu dùng ứng dụng nhận diện cây, nên coi kết quả là gợi ý, không dùng để quyết định cây nào ăn được."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Terminalia catappa (bàng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Terminalia_catappa"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 8.2: Các phản ứng cần ánh sáng của quang hợp (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+  },
+  {
+   "ten": "Wikipedia: Autumn leaf color (lá đổi màu) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Autumn_leaf_color"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

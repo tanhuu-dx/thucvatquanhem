@@ -21,9 +21,9 @@ for (const v of doc('noi-dung/ban-do.json').vung) for (const t of v.tram) {
   can(d.viSaoNua.length >= 3 && d.viSaoNua.length <= 5, o('cần 3–5 câu vì sao'));
   const chu = d.daoSau.join(' ').split(/\s+/).length; can(chu >= 140 && chu <= 320, o(`đào sâu ${chu} chữ`));
   can(d.ngoaiDoi.anToan, o('thiếu lời dặn an toàn'));
-  for (const de of [d.choi.deBe, d.choi.deLon]) for (const m of de?.mon ?? []) {
-    can(co(`tranh/mon/${m.id}.svg`), o(`thiếu tranh ${m.id}`));
-    if (m.gio) m.gio.forEach(g => can(d.choi.gio.some(x => x.id === g), o(`giỏ lạ ${g}`)));
+  for (const de of [d.choi.deBe, d.choi.deLon]) for (const m of de?.mon ?? []) { const gio = de.gio ?? d.choi.gio, tm = d.choi.thuMuc ?? "mon";
+    can(co(`tranh/${tm}/${m.id}.svg`), o(`thiếu tranh ${m.id}`));
+    if (m.gio) m.gio.forEach(g => can(gio.some(x => x.id === g), o(`giỏ lạ ${g}`)));
   }
   for (const c of [...d.qua.theCay, d.qua.cayVuon]) { can(co(`noi-dung/cay/${c}.json`), o(`thiếu thẻ ${c}`)); can(co(`tranh/cay/${c}.svg`) && fs.readFileSync(path.join(goc, `tranh/cay/${c}.svg`), 'utf8').includes('<view id="vuon"'), o(`tranh cây ${c} thiếu, hoặc thiếu khung nhìn #vuon`)); }
   const be = [...(d.voLe.be ?? []), ...d.toMo.loi.map(l => l.cau.be ?? l.cau)].join(' ');

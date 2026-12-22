@@ -1,15 +1,142 @@
-// Chặng 0: mới có màn chờ. Bảy nhịp của trạm làm ở Chặng 1.
-import { tao, loiThoai } from './chung.js';
+// Một trạm đi qua bảy nhịp: tò mò, đoán, khám phá, vỡ lẽ, chơi, ra ngoài đời, quà.
+import { tao, taiJson, loiThoai, nutLoa, theoMuc, laBe } from './chung.js';
 import { taiBanDo, banDo } from './ban-do.js';
+import { ghiSao, ghiDoan, trao, saoCuaTram } from '../loi/phan-thuong.js';
+import { lay } from '../loi/luu-tru.js';
+import { keng, vui, dung } from '../loi/am-thanh.js';
+import { hienDan } from '../loi/hoat-canh.js';
+
+const NHIP = ['Tò mò', 'Đoán', 'Khám phá', 'Vỡ lẽ', 'Chơi', 'Ngoài đời', 'Quà'];
+const TEN = { ong: 'Ông', mam: 'Mầm', dom: 'Đốm' };
+const thoai = l => loiThoai(l.ai, TEN[l.ai], theoMuc(l.cau));
+const nut = (chu, lam, chinh = true) => tao('button', { class: `nut ${chinh ? 'chinh to' : ''}`, type: 'button', onclick: lam }, chu);
+export const hinhSao = sang => {
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('class', `sao ${sang ? 'sang' : ''}`); s.setAttribute('aria-hidden', 'true');
+  s.innerHTML = '<path d="M12 2l3 6.6 7.2.8-5.4 4.8 1.6 7.1L12 17.6l-6.4 3.7 1.6-7.1L1.8 9.4 9 8.6z"/>';
+  return s;
+};
 
 export async function manTram(id) {
   const { vung } = await taiBanDo();
   const v = vung.find(x => x.tram.some(t => t.id === id));
   if (!v) return banDo();
-  const t = v.tram.find(x => x.id === id);
-  return tao('div', {},
-    tao('h1', {}, t.ten),
-    tao('img', { class: 'dom', src: 'tranh/dom.svg', alt: 'Đốm' }),
-    loiThoai('ong', 'Ông', 'Góc này ông còn đang dọn. Cháu quay lại sau nhé.'),
-    tao('p', {}, tao('a', { class: 'nut chinh', href: `#/vung/${v.id}` }, `Về ${v.ten}`)));
+  const muc = v.tram.find(x => x.id === id);
+  if (!muc.sanSang) {
+    return tao('div', {}, tao('h1', {}, muc.ten),
+      loiThoai('ong', 'Ông', 'Góc này ông còn đang dọn. Cháu quay lại sau nhé.'),
+      tao('p', {}, tao('a', { class: 'nut chinh', href: `#/vung/${v.id}` }, `Về ${v.ten}`)));
+  }
+  const t = await taiJson(`noi-dung/tram/${id}.json`);
+  const san = tao('section', { class: 'nhip', tabindex: '-1', 'aria-live': 'off' });
+  const thanh = tao('ol', { class: 'thanh-nhip', 'aria-label': 'Các bước của trạm' });
+  let nhip = 0, xaNhat = 0, doan = lay().tram[id]?.doan ?? null, luot = 0;
+
+  function veThanh() {
+    thanh.replaceChildren(...NHIP.map((ten, i) => tao('li', {},
+      tao('button', { type: 'button', class: i < xaNhat && i !== nhip ? 'qua' : '', disabled: i > xaNhat, 'aria-current': i === nhip ? 'step' : false, 'aria-label': `Bước ${i + 1}: ${ten}`, onclick: () => toi(i) },
+        tao('span', { class: 'cham' }, String(i + 1)), tao('span', { class: 'ten' }, ten)))));
+  }
+  async function toi(i, cuon = true) {
+    const l = ++luot;
+    nhip = i; xaNhat = Math.max(xaNhat, i);
+    dung();
+    const noi = await VE[i]();
+    if (l !== luot) return;
+    veThanh();
+    san.replaceChildren(...noi.flat().filter(Boolean));
+    hienDan(san);
+    if (cuon) { san.focus({ preventScroll: true }); dau.scrollIntoView({ block: 'start' }); }
+  }
+  const tiep = (chu = 'Đi tiếp') => nut(chu, () => { keng(); toi(nhip + 1); });
+
+  const VE = [
+    () => [
+      tao('img', { class: 'canh-tram', src: `tranh/canh/${t.toMo.canh}.svg`, alt: t.toMo.moTa }),
+      ...t.toMo.loi.map(thoai),
+      tao('p', { class: 'giua' }, tiep('Mình cùng đoán nào'))],
+
+    () => [
+      tao('h2', {}, t.doan.cauHoi), nutLoa([t.doan.cauHoi, ...t.doan.luaChon].join('. ')),
+      tao('p', { class: 'phu' }, 'Đoán thử thôi, chưa cần đúng.'),
+      tao('div', { class: 'lua-chon' }, t.doan.luaChon.map((c, i) => tao('button', { class: 'the o-chon', type: 'button', 'aria-pressed': String(doan === i), onclick: () => { doan = i; ghiDoan(id, i); keng(); toi(2); } }, c)))],
+
+    async () => {
+      const cho = tao('div', { class: 'cho-tiep', 'aria-live': 'polite' });
+      const cho2 = tao('div', { class: 'kham-pha' });
+      const { default: chay } = await import(`../kham-pha/${t.khamPha.module}.js`);
+      let da = false;
+      await chay(cho2, { thamSo: t.khamPha.thamSo, xong() {
+        if (da) return;
+        da = true; ghiSao(id, 'khamPha'); vui();
+        cho.append(tao('p', { class: 'giua' }, tiep('Vì sao lại thế nhỉ?')));
+      } });
+      return [cho2, cho];
+    },
+
+    () => {
+      const cau = theoMuc(t.voLe);
+      return [
+        tao('h2', {}, 'À, ra là thế!'),
+        loiThoai('ong', 'Ông', cau.join(' ')),
+        doan !== null && tao('div', { class: 'the nhin-lai' }, tao('p', {}, tao('strong', {}, 'Lúc đầu em đoán: '), t.doan.luaChon[doan]), tao('p', {}, t.doan.nhinLai[doan])),
+        ...ngan(),
+        tao('p', { class: 'giua' }, tiep('Chơi với ông nào'))];
+    },
+
+    async () => {
+      const cho = tao('div', { class: 'cho-tiep', 'aria-live': 'polite' });
+      const san2 = tao('div', { class: 'tro-choi' });
+      const { default: chay } = await import(`../tro-choi/${t.choi.loai}.js`);
+      let da = false;
+      await chay(san2, { ...t.choi, ...theoMuc({ be: t.choi.deBe, lon: t.choi.deLon ?? t.choi.deBe }), xong() {
+        if (da) return;
+        da = true; ghiSao(id, 'choi'); vui();
+        cho.append(tao('p', { class: 'giua' }, tiep('Ra ngoài xem cây thật')));
+      } });
+      return [tao('h2', {}, t.choi.ten), san2, cho];
+    },
+
+    () => [
+      tao('h2', {}, 'Ra ngoài đời'),
+      loiThoai('ong', 'Ông', theoMuc(t.ngoaiDoi.viec)),
+      tao('p', { class: 'the an-toan' }, tao('strong', {}, 'Nhớ nhé: '), t.ngoaiDoi.anToan),
+      tao('p', { class: 'giua hang' },
+        nut('Em làm rồi', () => { ghiSao(id, 'ngoaiDoi'); vui(); toi(6); }),
+        nut('Để lúc khác', () => toi(6), false))],
+
+    async () => {
+      trao(id, t.qua);
+      const the = await Promise.all(t.qua.theCay.map(c => taiJson(`noi-dung/cay/${c}.json`)));
+      const n = saoCuaTram(id);
+      return [
+        tao('h2', { class: 'giua' }, 'Góc vườn đã có màu!'),
+        tao('p', { class: 'giua cac-sao', role: 'img', 'aria-label': `${n} trên 3 sao` }, [0, 1, 2].map(i => hinhSao(i < n))),
+        n < 3 && tao('p', { class: 'giua phu' }, 'Sao còn lại đang chờ em. Lúc nào quay lại cũng được.'),
+        loiThoai('ong', 'Ông', theoMuc(t.camOn)),
+        tao('div', { class: 'qua-tang' }, the.map(c => tao('div', { class: 'the the-qua' },
+          tao('img', { src: `tranh/cay/${c.id}.svg`, alt: '' }), tao('strong', {}, `Thẻ mới: ${c.ten}`)))),
+        tao('p', { class: 'giua hang' },
+          tao('a', { class: 'nut chinh to', href: '#/vuon' }, 'Xem vườn của em'),
+          tao('a', { class: 'nut', href: '#/so-tay' }, 'Mở sổ tay'),
+          tao('a', { class: 'nut', href: `#/vung/${v.id}` }, 'Trạm khác'))];
+    },
+  ];
+
+  function ngan() {
+    const moSan = lay().muc === 'nguoi-lon';
+    return [
+      tao('details', { class: 'the ngan' }, tao('summary', {}, 'Vì sao nữa?'),
+        t.viSaoNua.map(q => tao('div', { class: 'hoi-dap' }, tao('h3', {}, q.hoi), tao('p', {}, q.dap), nutLoa(`${q.hoi} ${q.dap}`)))),
+      tao('details', { class: 'the ngan', open: moSan }, tao('summary', {}, 'Đào sâu', laBe() ? tao('span', { class: 'phu' }, ' (dành cho anh chị và người lớn)') : null),
+        t.daoSau.map(d => tao('p', {}, d)),
+        tao('p', { class: 'phu' }, 'Nguồn:'),
+        tao('ul', { class: 'phu' }, t.nguon.map(n => tao('li', {}, tao('a', { href: n.url, target: '_blank', rel: 'noopener' }, n.ten)))))];
+  }
+
+  const dau = tao('div', { class: 'dau-tram' },
+    tao('a', { class: 'nut', href: `#/vung/${v.id}`, 'aria-label': `Về ${v.ten}` }, 'Về vườn'),
+    tao('h1', {}, t.ten));
+  await toi(0, false);
+  return tao('div', { class: 'man-tram' }, dau, thanh, san);
 }

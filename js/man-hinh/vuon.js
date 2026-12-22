@@ -1,0 +1,39 @@
+// Vườn của em: mỗi trạm xong mọc một cây; bé kéo, hoặc dùng phím mũi tên, để đặt chỗ
+import { tao, taiJson, loiThoai } from './chung.js';
+import { lay, sua } from '../loi/luu-tru.js';
+
+const kep = (so, a, b) => Math.min(b, Math.max(a, so));
+export async function manVuon() {
+  const ds = lay().vuon;
+  const trang = tao('div', {}, tao('h1', {}, 'Vườn của em'));
+  if (!ds.length) {
+    trang.append(loiThoai('mam', 'Mầm', 'Vườn còn trống. Mỗi trạm làm xong sẽ mọc thêm một cây.'), tao('p', {}, tao('a', { class: 'nut chinh to', href: '#/' }, 'Đi tìm cây')));
+    return trang;
+  }
+  const ten = await Promise.all(ds.map(c => taiJson(`noi-dung/cay/${c.cay}.json`).then(x => x.ten, () => 'Cây')));
+  const vuon = tao('div', { class: 'vuon', role: 'group', 'aria-label': 'Khu vườn' });
+  ds.forEach((c, i) => {
+    const nut = tao('button', { class: 'cay-vuon', type: 'button', 'aria-label': `${ten[i]}. Dùng phím mũi tên để dời chỗ` }, tao('img', { src: `tranh/cay/${c.cay}.svg`, alt: '', draggable: 'false' }));
+    const dat = (x, y) => {
+      c.x = kep(x, 8, 92); c.y = kep(y, 50, 97);
+      Object.assign(nut.style, { left: `${c.x}%`, top: `${c.y}%`, zIndex: Math.round(c.y), '--co': 0.55 + (c.y - 50) / 80 });
+    };
+    dat(c.x, c.y);
+    const luu = () => sua(() => {});
+    nut.addEventListener('pointerdown', e => { nut.setPointerCapture(e.pointerId); nut.classList.add('dang-doi'); });
+    nut.addEventListener('pointermove', e => {
+      if (!nut.classList.contains('dang-doi')) return;
+      const o = vuon.getBoundingClientRect();
+      dat((e.clientX - o.left) / o.width * 100, (e.clientY - o.top) / o.height * 100 + 6);
+    });
+    for (const s of ['pointerup', 'pointercancel']) nut.addEventListener(s, () => { nut.classList.remove('dang-doi'); luu(); });
+    nut.addEventListener('keydown', e => {
+      const b = { ArrowLeft: [-3, 0], ArrowRight: [3, 0], ArrowUp: [0, -3], ArrowDown: [0, 3] }[e.key];
+      if (!b) return;
+      e.preventDefault(); dat(c.x + b[0], c.y + b[1]); luu();
+    });
+    vuon.append(nut);
+  });
+  trang.append(loiThoai('mam', 'Mầm', 'Vườn của bạn đó! Kéo cây tới chỗ bạn thích nhé.'), vuon);
+  return trang;
+}

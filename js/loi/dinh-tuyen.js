@@ -1,8 +1,10 @@
 // Chuyển màn theo #/duong-dan
 import { banDo, manVung } from '../man-hinh/ban-do.js';
 import { manTram } from '../man-hinh/tram.js';
-import { manVuon, manSoTay, manGocThayCo, manTacGia, manCaiDat } from '../man-hinh/trang-phu.js';
-import { batTieng, doiTieng, keng, dung, khiCoGiong } from './am-thanh.js';
+import { manVuon } from '../man-hinh/vuon.js';
+import { manSoTay } from '../man-hinh/so-tay.js';
+import { manGocThayCo, manTacGia, manCaiDat } from '../man-hinh/trang-phu.js';
+import { batTieng, doiTieng, keng, dung } from './am-thanh.js';
 import { hienDan } from './hoat-canh.js';
 import { lay } from './luu-tru.js';
 
@@ -18,7 +20,7 @@ export async function ve(chuyenTieuDiem) {
   document.documentElement.dataset.muc = lay().muc;
   let noiDung;
   try {
-    noiDung = await (MAN[ten] ?? banDo)(thamSo);
+    noiDung = await (Object.hasOwn(MAN, ten) ? MAN[ten] : banDo)(thamSo);
   } catch (loi) {
     console.error(loi);
     noiDung = document.createElement('p');
@@ -40,6 +42,5 @@ function veNutTieng() {
 nutTieng.addEventListener('click', () => { doiTieng(); veNutTieng(); keng(); });
 addEventListener('hashchange', () => ve(true));
 addEventListener('ve-lai', () => { veNutTieng(); ve(false); });
-khiCoGiong(() => ve(false));
 veNutTieng();
 ve(false);

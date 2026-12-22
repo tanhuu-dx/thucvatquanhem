@@ -1,0 +1,153 @@
+{
+ "id": "1-2", "vung": 1, "lop": 1,
+ "ten": "Cây có \"tay chân\" không?",
+ "yeuCauCanDat": ["TNXH1-TV-03"],
+ "toMo": {
+  "canh": "1-2",
+  "moTa": "Mầm đứng nhìn một cây cà chua đung đưa trong vườn",
+  "loi": [
+   { "ai": "mam", "cau": "Bạn có tay để cầm, có chân để đứng. Còn cây cà chua kia thì sao?" },
+   { "ai": "ong", "cau": { "be": "Sương Quên làm cây của ông rời ra rồi. Cháu lắp lại giúp ông nhé!", "lon": "Sương Quên làm cây cà chua của ông rời ra từng phần. Cháu giúp ông lắp lại, rồi mình xem mỗi phần làm việc gì." } }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Theo em, cái gì giữ cho cây đứng vững?",
+  "luaChon": ["Lá, vì cây có nhiều lá", "Rễ, ở dưới đất", "Quả, vì quả nặng"],
+  "nhinLai": [
+   "Lá có việc khác: đón nắng. Em đã thấy rễ mới giữ cây đứng trước gió.",
+   "Em thử gió rồi đó: có rễ thì cây đứng, không rễ thì cây đổ.",
+   "Quả nặng còn kéo cành trĩu xuống nữa. Rễ mới là bạn giữ cây."
+  ]
+ },
+ "khamPha": {
+  "module": "1-2-lap-cay",
+  "thamSo": {
+   "moDau": "Kéo từng phần vào vòng tròn. Lắp sai cũng vui lắm!",
+   "thuTuKhay": ["qua", "la", "re", "hoa", "than"],
+   "ten": { "re": "Rễ", "than": "Thân", "la": "Lá", "hoa": "Hoa", "qua": "Quả" },
+   "tenDich": { "dat": "Dưới đất", "than": "Từ mặt đất vươn lên", "la": "Bên cạnh, chỗ nhiều nắng", "canh": "Đầu cành" },
+   "hoiCho": {
+    "re": "Rễ đây! Bạn đặt mình ở đâu?",
+    "than": "Thân đây! Mình thích vươn cao.",
+    "la": "Lá đây! Mình mê nắng lắm.",
+    "hoa": "Hoa đây! Mình muốn ong nhìn thấy.",
+    "qua": "Quả đây! Mình treo ở đâu nhỉ?"
+   },
+   "phanUng": {
+    "re": {
+     "than": "Ối, rễ ngọ nguậy tìm đất! Trên này khô quá.",
+     "la": "Rễ quờ quạng giữa trời. Ở đây chẳng có nước!",
+     "canh": "Rễ đội lên đầu à? Trông như tóc rối!"
+    },
+    "than": {
+     "dat": "Thân chui xuống đất thì ai nâng lá lên?",
+     "la": "Thân nằm ngang thế này thì ngã mất!",
+     "canh": "Thân lơ lửng rồi! Thân phải mọc từ đất lên."
+    },
+    "la": {
+     "dat": "Tối quá! Dưới đất lá không thấy nắng.",
+     "than": "Ở đây cần một bạn thật cứng cáp. Lá mềm lắm.",
+     "canh": "Cành này để dành cho hoa và quả. Lá thử chỗ nhiều nắng nhé."
+    },
+    "hoa": {
+     "dat": "Hoa trốn dưới đất thì ong tìm sao thấy?",
+     "than": "Cuống hoa bé xíu, không đỡ nổi cả cây đâu!",
+     "la": "Chỗ này lá xin đón nắng rồi. Hoa thử đầu cành nhé."
+    },
+    "qua": {
+     "dat": "Quả cà chua không nằm dưới đất đâu. Nhìn lên cành xem!",
+     "than": "Quả tròn vo, lăn mất rồi! Ở đây cần bạn cứng cáp.",
+     "la": "Chỗ này lá xin đón nắng rồi. Quả thử đầu cành nhé."
+    }
+   },
+   "chuaCoThan": {
+    "la": "Lá rơi mất rồi! Chưa có gì để bám vào cả.",
+    "hoa": "Hoa rơi mất rồi! Phải có bạn nào nâng hoa chứ.",
+    "qua": "Bịch! Quả rơi rồi. Chưa có gì đỡ quả cả."
+   },
+   "lapDung": {
+    "re": "Mát quá! Rễ bám chặt vào đất rồi.",
+    "than": "Thân đứng thẳng lên rồi, cao ghê!",
+    "la": "Lá xòe ra đón nắng. Ấm quá!",
+    "hoa": "Hoa nở rồi! Ong sẽ nhìn thấy ngay.",
+    "qua": "Quả treo lủng lẳng, đỏ mọng!"
+   },
+   "moiHoi": "Cây sống lại rồi! Bấm từng bạn để hỏi việc nhé.",
+   "viec": {
+    "re": "Rễ: Mình giữ cây đứng và hút nước trong đất.",
+    "than": "Thân: Mình nâng lá, hoa, quả. Mình đưa nước lên cao.",
+    "la": "Lá: Mình dùng nắng để làm ra thức ăn cho cây.",
+    "hoa": "Hoa: Mình nở ra, rồi sẽ tạo thành quả.",
+    "qua": "Quả: Mình ôm hạt ở bên trong."
+   },
+   "nutSangGio": "Thử thổi gió xem sao",
+   "gio": {
+    "mo": "Gió sắp tới! Bạn thử cả hai cách nhé.",
+    "nutCoRe": "Thổi gió khi có rễ",
+    "nutKhongRe": "Thổi gió khi không có rễ",
+    "coRe": "Cây lắc lư nhưng vẫn đứng. Rễ giữ chặt lắm!",
+    "khongRe": "Ầm! Không có rễ, cây đổ rồi.",
+    "ket": "Có rễ thì cây đứng. Không rễ thì cây đổ!"
+   }
+  }
+ },
+ "voLe": {
+  "be": ["Cây không có tay chân như cháu.", "Cây có rễ, thân, lá, hoa và quả.", "Mỗi bạn một việc, giúp cây sống và lớn."],
+  "lon": ["Cây không có tay chân, nhưng có các bộ phận: rễ, thân, lá, hoa, quả.", "Rễ giữ cây và hút nước. Thân nâng đỡ và đưa nước đi khắp cây.", "Lá dùng ánh nắng để tạo chất dinh dưỡng. Hoa tạo thành quả, quả ôm hạt."]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Ông hái được bộ phận nào?",
+  "loiMo": "Ông vừa đi hái về. Mỗi món là phần nào của cây?",
+  "gio": [
+   { "id": "re", "ten": "Rễ" }, { "id": "than", "ten": "Thân" }, { "id": "la", "ten": "Lá" }, { "id": "hoa", "ten": "Hoa" }, { "id": "qua", "ten": "Quả" }
+  ],
+  "deBe": {
+   "mon": [
+    { "id": "xoai", "ten": "Xoài", "gio": ["qua"], "dung": "Xoài là quả. Bên trong có một hạt to!", "goiY": "Xoài treo trên cành, bên trong có hạt. Là bạn nào nhỉ?" },
+    { "id": "ca-rot", "ten": "Cà rốt", "gio": ["re"], "dung": "Đúng rồi, cà rốt là rễ. Rễ này phình to ra!", "goiY": "Cà rốt nằm dưới đất và hút nước. Bạn nào làm việc đó?" },
+    { "id": "la-chuoi", "ten": "Lá chuối", "gio": ["la"], "dung": "Lá chuối to thật! Ông hay dùng gói bánh.", "goiY": "Món này xanh, mỏng, thích đón nắng." },
+    { "id": "hoa-sen", "ten": "Hoa sen", "gio": ["hoa"], "dung": "Hoa sen có nhiều cánh hồng xếp lớp.", "goiY": "Món này có cánh màu hồng, ong rất thích." },
+    { "id": "mia", "ten": "Mía", "gio": ["than"], "dung": "Mía là thân cây. Thân này chứa nước ngọt!", "goiY": "Mía đứng cao và nâng lá lên. Giống bạn nào?" }
+   ]
+  },
+  "deLon": {
+   "mon": [
+    { "id": "ca-rot", "ten": "Cà rốt", "gio": ["re"], "dung": "Cà rốt là rễ cái phình to để dự trữ.", "goiY": "Cà rốt mọc đâm xuống đất và hút nước." },
+    { "id": "khoai-tay", "ten": "Khoai tây", "gio": ["than"], "dung": "Bất ngờ chưa! Khoai tây là thân nằm dưới đất. Các mắt của nó mọc ra chồi.", "goiY": "Nhìn kỹ các mắt: chúng mọc ra chồi. Rễ không có mắt như vậy." },
+    { "id": "dua-chuot", "ten": "Dưa chuột", "gio": ["qua"], "dung": "Dưa chuột là quả, vì nó lớn lên từ hoa và chứa hạt.", "goiY": "Cắt ngang dưa chuột, em thấy gì ở giữa?" },
+    { "id": "khoai-lang", "ten": "Khoai lang", "gio": ["re"], "dung": "Khoai lang là rễ phình to. Khác với khoai tây nhé!", "goiY": "Củ này không có mắt xếp như khoai tây. Nó là phần hút nước phình ra." },
+    { "id": "mia", "ten": "Mía", "gio": ["than"], "dung": "Mía là thân, có từng đốt rõ ràng.", "goiY": "Mía đứng cao, có đốt, và nâng lá." },
+    { "id": "la-chuoi", "ten": "Lá chuối", "gio": ["la"], "dung": "Lá chuối rất to, đón được nhiều nắng.", "goiY": "Món này có gân lá và có màu xanh." },
+    { "id": "hoa-sen", "ten": "Hoa sen", "gio": ["hoa"], "dung": "Đúng, đây là hoa. Hoa tàn thì gương sen lớn lên.", "goiY": "Món này có cánh hoa màu hồng." },
+    { "id": "xoai", "ten": "Xoài", "gio": ["qua"], "dung": "Xoài là quả, ôm một hạt lớn bên trong.", "goiY": "Món này lớn lên từ hoa và ôm hạt." }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": { "be": "Cháu tìm một cây gần nhà. Chỉ cho người lớn xem thân, lá, hoa, quả. Rễ trốn ở đâu nhỉ?", "lon": "Cháu chọn một cây gần nhà rồi vẽ lại. Ghi tên các bộ phận cháu nhìn thấy, và đánh dấu bộ phận đang trốn." },
+  "anToan": "Đi cùng người lớn. Chỉ nhìn, không nhổ cây, không bẻ cành. Không cho lá hay quả lạ vào miệng. Về nhà rửa tay."
+ },
+ "camOn": { "be": "Cháu lắp lại cả cây cho ông rồi. Cây đứng vững trước gió nữa! Ông cảm ơn cháu.", "lon": "Cháu đã lắp lại cây cà chua và thử gió để biết rễ quan trọng ra sao. Ông cảm ơn cháu." },
+ "qua": { "theCay": ["ca-chua"], "cayVuon": "ca-chua" },
+ "viSaoNua": [
+  { "hoi": "Ngắt lá thì cây có đau không?", "dap": "Cây không có não và dây thần kinh, nên không đau như mình. Nhưng cây bị thương và phải tốn sức để lành. Vì thế ta đừng bẻ cành chơi." },
+  { "hoi": "Cây nào cũng có đủ hoa và quả à?", "dap": "Nhiều cây chưa tới mùa nên em chưa thấy hoa. Cũng có cây không bao giờ ra hoa, như dương xỉ." },
+  { "hoi": "Sao rễ không có màu xanh như lá?", "dap": "Màu xanh giúp lá làm việc với ánh nắng. Rễ nằm trong đất tối nên thường không cần màu xanh." },
+  { "hoi": "Cây không có chân, vậy cây đi chơi bằng cách nào?", "dap": "Cây đứng yên một chỗ, nhưng hạt của cây đi được rất xa. Gió, nước và con vật chở hạt giúp cây." }
+ ],
+ "daoSau": [
+  "Cơ thể một cây có hoa gồm hai phần lớn. Phần dưới là hệ rễ, thường nằm trong đất. Phần trên là hệ chồi, gồm thân, lá, hoa và quả. Rễ, thân, lá là cơ quan sinh dưỡng, giúp cây sống và lớn. Hoa và quả (cùng hạt) là cơ quan sinh sản.",
+  "Rễ có ba việc chính: neo cây vào đất, hút nước cùng chất khoáng, và dự trữ chất dinh dưỡng. Thân nâng đỡ lá, hoa và nối rễ với lá, giúp vận chuyển nước và chất khoáng. Lá là nơi quang hợp chủ yếu.",
+  "Sau khi hoa được thụ tinh, bầu nhụy thường phát triển thành quả, còn noãn thành hạt. Vì vậy, xét theo thực vật học, cà chua và dưa chuột là quả, dù trong bếp ta gọi là rau.",
+  "Không phải thứ gì nằm dưới đất cũng là rễ. Cà rốt và khoai lang là rễ phình to. Khoai tây lại là thân: các \"mắt\" của nó là chồi, có thể mọc thành cây mới."
+ ],
+ "nguon": [
+  { "ten": "OpenStax, Biology 2e, mục 30.1: Cơ thể thực vật (tiếng Anh)", "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body" },
+  { "ten": "OpenStax, Biology 2e, mục 30.2: Thân (tiếng Anh)", "url": "https://openstax.org/books/biology-2e/pages/30-2-stems" },
+  { "ten": "OpenStax, Biology 2e, mục 30.3: Rễ (tiếng Anh)", "url": "https://openstax.org/books/biology-2e/pages/30-3-roots" },
+  { "ten": "OpenStax, Biology 2e, mục 32.2: Thụ phấn và thụ tinh (tiếng Anh)", "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization" },
+  { "ten": "NC State Extension: Khoai lang (tiếng Anh)", "url": "https://plants.ces.ncsu.edu/plants/ipomoea-batatas/" }
+ ],
+ "duyet": "chua-duyet"
+}

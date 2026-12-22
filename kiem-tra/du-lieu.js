@@ -1,0 +1,34 @@
+// Chạy: node kiem-tra/du-lieu.js  (đủ trường, tệp được nhắc tới đều tồn tại, câu cho bé không quá dài)
+const fs = require('fs'), path = require('path');
+const goc = path.resolve(__dirname, '..'), co = p => fs.existsSync(path.join(goc, p));
+const doc = p => JSON.parse(fs.readFileSync(path.join(goc, p), 'utf8'));
+const loi = [], nhac = [];
+const can = (dk, cau) => dk || loi.push(cau);
+const ma = new Set([...fs.readFileSync(path.join(goc, 'docs/CHUONG_TRINH.md'), 'utf8').matchAll(/\b(?:TNXH|KH)\d-[A-Z]+-\d\d\b/g)].map(m => m[0]));
+for (const v of doc('noi-dung/ban-do.json').vung) for (const t of v.tram) {
+  const p = `noi-dung/tram/${t.id}.json`;
+  if (!t.sanSang) continue;
+  if (!co(p)) { loi.push(`thiếu ${p}`); continue; }
+  const d = doc(p), o = s => `${t.id}: ${s}`;
+  for (const k of ['ten', 'yeuCauCanDat', 'toMo', 'doan', 'khamPha', 'voLe', 'choi', 'ngoaiDoi', 'camOn', 'qua', 'viSaoNua', 'daoSau', 'nguon', 'duyet']) can(d[k], o(`thiếu trường ${k}`));
+  can(d.id === t.id && d.ten === t.ten, o('mã hoặc tên lệch với bản đồ'));
+  d.yeuCauCanDat.forEach(m => can(ma.has(m), o(`mã lạ ${m}`)));
+  can(d.doan.luaChon.length === d.doan.nhinLai.length, o('đoán và nhìn lại lệch số'));
+  can(co(`tranh/canh/${d.toMo.canh}.svg`), o('thiếu cảnh'));
+  can(co(`js/kham-pha/${d.khamPha.module}.js`), o('thiếu hoạt động khám phá'));
+  can(co(`js/tro-choi/${d.choi.loai}.js`), o('thiếu trò chơi'));
+  can(d.nguon.length >= 2, o('cần ít nhất 2 nguồn'));
+  can(d.viSaoNua.length >= 3 && d.viSaoNua.length <= 5, o('cần 3–5 câu vì sao'));
+  const chu = d.daoSau.join(' ').split(/\s+/).length; can(chu >= 140 && chu <= 320, o(`đào sâu ${chu} chữ`));
+  can(d.ngoaiDoi.anToan, o('thiếu lời dặn an toàn'));
+  for (const de of [d.choi.deBe, d.choi.deLon]) for (const m of de?.mon ?? []) {
+    can(co(`tranh/mon/${m.id}.svg`), o(`thiếu tranh ${m.id}`));
+    if (m.gio) m.gio.forEach(g => can(d.choi.gio.some(x => x.id === g), o(`giỏ lạ ${g}`)));
+  }
+  for (const c of [...d.qua.theCay, d.qua.cayVuon]) { can(co(`noi-dung/cay/${c}.json`), o(`thiếu thẻ ${c}`)); can(co(`tranh/cay/${c}.svg`), o(`thiếu tranh cây ${c}`)); }
+  const be = [...(d.voLe.be ?? []), ...d.toMo.loi.map(l => l.cau.be ?? l.cau)].join(' ');
+  for (const c of be.split(/[.!?:]\s*/)) if (c.trim().split(/\s+/).length > 12) nhac.push(o(`câu dài cho bé: ${c.trim()}`));
+}
+for (const f of fs.readdirSync(path.join(goc, 'noi-dung/cay'))) { const c = doc(`noi-dung/cay/${f}`); for (const k of ['id', 'ten', 'moTa', 'noiSong', 'batNgo', 'nguon']) can(c[k], `${f}: thiếu ${k}`); }
+nhac.forEach(n => console.log('nhắc:', n)); loi.forEach(l => console.log('LỖI:', l));
+console.log(`Số lỗi: ${loi.length}, nhắc: ${nhac.length}`); process.exit(loi.length ? 1 : 0);

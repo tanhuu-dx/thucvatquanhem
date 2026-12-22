@@ -1,14 +1,10 @@
-// Vườn, sổ tay, góc thầy cô, tác giả, cài đặt. Bản khung cho Chặng 0.
-import { tao, taiJson, loiThoai } from './chung.js';
+// Góc thầy cô, tác giả, cài đặt. Bản khung cho Chặng 0.
+import { tao, taiJson } from './chung.js';
 import { lay, sua, xoaHet, xuatMa, nhapMa } from '../loi/luu-tru.js';
 
 const trang = (ten, ...con) => tao('div', {}, tao('h1', {}, ten), ...con);
 const veLai = () => dispatchEvent(new Event('ve-lai'));
 
-export const manVuon = () => trang('Vườn của em',
-  loiThoai('mam', 'Mầm', 'Vườn còn trống. Mỗi trạm làm xong sẽ mọc thêm một cây.'));
-export const manSoTay = () => trang('Sổ tay thẻ cây',
-  loiThoai('dom', 'Đốm', 'Chưa có thẻ nào. Mình sẽ soi đường cho bạn đi tìm.'));
 export const manGocThayCo = () => trang('Góc thầy cô',
   tao('p', { class: 'the' }, 'Góc này đang được soạn. Các trạm bám môn Tự nhiên và Xã hội lớp 1–3, Khoa học lớp 4–5.'));
 
@@ -25,7 +21,7 @@ export function manCaiDat() {
   const muc = (gia, ten) => tao('button', { class: 'nut', type: 'button', 'aria-pressed': String(lay().muc === gia), onclick: () => { sua(d => { d.muc = gia; }); veLai(); } }, ten);
   return trang('Cài đặt',
     tao('section', { class: 'the' }, tao('h2', {}, 'Em học lớp mấy?'),
-      tao('div', { class: 'hang' }, muc('be', 'Lớp 1–2'), muc('lon', 'Lớp 3–5'))),
+      tao('div', { class: 'hang' }, muc('be', 'Lớp 1–2'), muc('lon', 'Lớp 3–5'), muc('nguoi-lon', 'Người lớn'))),
     tao('section', { class: 'the' }, tao('h2', {}, 'Mã tiến độ'),
       tao('label', { for: 'ma' }, 'Lấy mã ở máy này, dán vào máy khác.'), o,
       tao('div', { class: 'hang' },

@@ -1,5 +1,6 @@
 // Hàm dựng phần tử dùng chung cho các màn hình
-import { doc, docDuoc } from '../loi/am-thanh.js';
+import { doc } from '../loi/am-thanh.js';
+import { lay } from '../loi/luu-tru.js';
 
 export function tao(the, thuocTinh = {}, ...con) {
   const el = document.createElement(the);
@@ -11,8 +12,21 @@ export function tao(the, thuocTinh = {}, ...con) {
   return el;
 }
 
-// Nút loa chỉ hiện khi máy có giọng tiếng Việt
-export const nutLoa = cau => docDuoc() && tao('button', { class: 'nut', type: 'button', onclick: () => doc(cau) }, 'Nghe');
+// Nút loa chỉ hiện khi máy có giọng tiếng Việt (CSS: [data-co-giong]). cau: chuỗi hoặc hàm trả chuỗi
+export const nutLoa = cau => tao('button', { class: 'nut loa', type: 'button', onclick: () => doc(typeof cau === 'function' ? cau() : cau) }, 'Nghe');
+
+export const laBe = () => lay().muc === 'be';
+// Chọn phần nội dung theo mức tuổi: { be, lon } hoặc dùng chung
+export const theoMuc = o => (o && typeof o === 'object' && !Array.isArray(o) && ('be' in o || 'lon' in o)) ? (laBe() ? o.be : o.lon) ?? o.be ?? o.lon : o;
+
+// Khung lời thoại đổi được câu, có đọc cho trình đọc màn hình
+export function bongThoai(anh, ten, cau) {
+  const p = tao('span', {}, cau);
+  const el = tao('div', { class: 'loi-thoai gon' },
+    tao('img', { src: `tranh/${anh}.svg`, alt: '' }),
+    tao('div', { class: 'the', 'aria-live': 'polite' }, tao('p', {}, tao('strong', {}, `${ten}: `), p), nutLoa(() => p.textContent)));
+  return { el, noi(c) { p.textContent = c; el.classList.remove('nay'); void el.offsetWidth; el.classList.add('nay'); } };
+}
 
 export const loiThoai = (anh, ten, cau) => tao('div', { class: 'loi-thoai' },
   tao('img', { src: `tranh/${anh}.svg`, alt: ten }),
@@ -23,4 +37,12 @@ export async function taiJson(duong) {
   kho[duong] ??= fetch(duong).then(r => { if (!r.ok) throw new Error(duong); return r.json(); })
     .catch(e => { delete kho[duong]; throw e; });
   return kho[duong];
+}
+
+// Lấy tranh SVG để nhúng trực tiếp (khi cần cử động từng bộ phận)
+const khoTranh = {};
+export async function taiTranh(duong) {
+  khoTranh[duong] ??= fetch(duong).then(r => { if (!r.ok) throw new Error(duong); return r.text(); }).catch(e => { delete khoTranh[duong]; throw e; });
+  const svg = new DOMParser().parseFromString(await khoTranh[duong], 'image/svg+xml').documentElement;
+  return document.importNode(svg, true);
 }

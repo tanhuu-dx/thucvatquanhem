@@ -18,8 +18,10 @@ export function keng(cao = 660, dai = 0.15) {
 }
 
 const giongViet = () => window.speechSynthesis?.getVoices().find(v => v.lang.replace('_', '-').toLowerCase().startsWith('vi'));
-export const docDuoc = () => !!giongViet();
-export function khiCoGiong(ham) { window.speechSynthesis?.addEventListener('voiceschanged', ham, { once: true }); }
+// Nút loa luôn được dựng sẵn; CSS ẩn khi máy chưa có giọng Việt, nên không phải vẽ lại màn hình đang chơi.
+const danhDau = () => document.documentElement.toggleAttribute('data-co-giong', !!giongViet());
+danhDau();
+window.speechSynthesis?.addEventListener('voiceschanged', danhDau);
 export function dung() { window.speechSynthesis?.cancel(); }
 export function doc(cau) {
   const giong = giongViet();
@@ -29,4 +31,6 @@ export function doc(cau) {
   u.voice = giong; u.lang = giong.lang; u.rate = 0.9;
   speechSynthesis.speak(u);
 }
-// TODO: ưu tiên tệp thu âm am-thanh/loi-doc/<ma>.mp3 khi có lời thoại trạm
+export const vui = () => [523, 659, 784].forEach((c, i) => setTimeout(() => keng(c, 0.25), i * 110));
+export const ngo = () => { keng(330, 0.12); setTimeout(() => keng(262, 0.18), 120); };
+// TODO: ưu tiên tệp thu âm am-thanh/loi-doc/<ma>.mp3 khi chủ dự án có tệp

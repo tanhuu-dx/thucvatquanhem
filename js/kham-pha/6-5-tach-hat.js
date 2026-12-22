@@ -21,9 +21,9 @@ export default function tachHat(khung, { thamSo: c, xong }) {
   }
   function keoNgay(chon) {
     mam.noi(c.keo.replace('{x}', chon.toLowerCase())); nut.replaceChildren();
-    let truoc = 0; const nhan = tao('strong', {}, 'Ngày 0');
+    let truoc = 0, xa = 0; const nhan = tao('strong', {}, 'Ngày 0');
     const keo = tao('input', { type: 'range', min: 0, max: 8, step: 1, value: 0, 'aria-label': 'Kéo từng ngày', oninput: () => {
-      const d = +keo.value; nhan.textContent = `Ngày ${d}`; keo.setAttribute('aria-valuetext', `Ngày ${d}`);
+      const d = Math.min(+keo.value, xa + 2); keo.value = d; xa = Math.max(xa, d); nhan.textContent = `Ngày ${d}`; keo.setAttribute('aria-valuetext', `Ngày ${d}`);
       const n = c.ngay.filter(x => x.tu <= d).at(-1); if (n.anh !== truoc) { truoc = n.anh; doi(n.anh, n.ta); mam.noi(n.noi.replace('{y}', chon === c.chon[c.dung] ? c.trung : c.lech)); }
       if (d === 8) { vui(); xong(); }
     } });

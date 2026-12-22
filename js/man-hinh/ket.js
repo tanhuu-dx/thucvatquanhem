@@ -11,9 +11,9 @@ export async function manKet() {
   const ten = tao('p', { class: 'ten-be' }), hua = Array.isArray(lay().hua) ? lay().hua : [], tui = tao('div', {});
   const mo = tao('button', { class: 'nut chinh to', type: 'button', onclick: () => {
     mo.remove(); tui.append(tao('div', { class: 'the hien-ra' }, tao('h2', {}, 'Hạt giống của hai ông cháu'),
-      tao('p', {}, 'Trong túi là hạt đậu xanh. Cháu cùng người lớn trồng thật nhé:'),
+      tao('p', {}, 'Trong túi là hạt đậu xanh. Em cùng người lớn trồng thật nhé:'),
       tao('ol', {}, ['Ngâm vài hạt đậu xanh qua một đêm.', 'Gieo vào chậu đất ẩm, sâu bằng một đốt ngón tay.', 'Để chỗ có nắng. Tưới khi mặt đất khô.', 'Mỗi ngày ghé thăm và vẽ lại cây.'].map(x => tao('li', {}, x))),
-      tao('p', {}, tao('strong', {}, 'Nhớ nhé: '), 'Không ăn hạt sống, không cho hạt vào mũi, tai. Làm vườn xong thì rửa tay.')));
+      tao('p', {}, tao('strong', {}, 'Nhớ nhé: '), 'Dùng hạt đậu để nấu ăn, không dùng hạt đã tẩm thuốc. Không ăn hạt sống, không cho hạt vào mũi, tai. Làm vườn xong thì rửa tay.')));
   } }, tao('img', { src: 'tranh/mon/h-hatgiong.svg', alt: '' }), 'Mở túi hạt giống');
   mo.classList.add('co-anh');
   return tao('div', {},

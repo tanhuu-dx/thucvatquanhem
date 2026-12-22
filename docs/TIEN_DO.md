@@ -9,8 +9,8 @@
 | 2. Vùng 1 | xong 5 trạm, 12 thẻ; `tham-dinh` đã soi, đã sửa hết lỗi vừa |
 | 3. Vùng 2, 3 | xong 10 trạm, 21 thẻ (tổng 33), 4 phiếu in, Góc thầy cô; `tham-dinh` đã soi, đã sửa |
 | 4. Vùng 4, 5 | xong 9 trạm, 9 thẻ (tổng 42); `tham-dinh` đã soi, đã sửa |
-| 5. Vùng 6, 7 | xong 10 trạm, 10 thẻ (tổng 52), màn kết `#/ket`; đang chờ `tham-dinh` |
-| 6. Mài giũa | chưa |
+| 5. Vùng 6, 7 | xong 10 trạm, 10 thẻ (tổng 52), màn kết `#/ket`; `tham-dinh` đã soi, đã sửa |
+| 6. Mài giũa | đang làm: sw.js, manifest, huy hiệu hành vi, `dong-vai-be` vòng 1 |
 
 ## Quyết định đã tự đưa ra
 - Danh sách vùng và trạm ở `noi-dung/ban-do.json`; vùng chưa khám phá hiện màu nhạt, đậm dần theo số trạm xong.

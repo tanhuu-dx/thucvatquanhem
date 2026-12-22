@@ -32,7 +32,7 @@
    "Nhiều hạt nhỏ hơn"
   ],
   "nhinLai": [
-   "Có chất bột thật, nhưng đó là đồ ăn để dành cho cây con bên trong.",
+   "Có bột thật. Đó là đồ ăn để dành cho cây con.",
    "Đúng rồi! Cây con nằm ngủ trong hạt, có sẵn đồ ăn.",
    "Trong mỗi hạt đậu chỉ có một cây con, kèm đồ ăn để dành."
   ]
@@ -136,7 +136,7 @@
      "id": "d-2",
      "ten": "Rễ nhú ra",
      "dung": "Rễ ra trước tiên!",
-     "quaMuon": "Lá mọc sau, rễ ra trước cơ.",
+     "quaMuon": "Lúc mới nứt vỏ, hạt cần hút gì nhỉ?",
      "quaSom": "Hạt phải uống nước đã."
     },
     {

@@ -97,7 +97,8 @@
     "dang": "Ong đang ở bông này rồi. Bay sang bông khác đi!",
     "dao": "Phấn đào rơi lên nhụy hoa đào. Thụ phấn rồi!",
     "bi": "Phấn bí rơi lên nhụy hoa bí cái. Sắp có quả bí rồi!",
-    "khac": "Nhầm loài rồi! Phấn này không giúp được bông này kết quả.",
+    "khac": "Phấn cũ khác loài, không giúp được bông này. Nhưng ong vừa lấy phấn mới rồi!",
+    "nham": "Đây là phấn đào. Hoa bí cần phấn của hoa bí cơ!",
     "duc": "Bông này là hoa đực, không có nhụy để nhận phấn.",
     "lay": "Ong chui vào hoa, phấn dính đầy lông!",
     "khong": "Hoa bí cái có mật, nhưng không có phấn để mang đi."
@@ -108,7 +109,7 @@
     "chon": [
      {
       "chu": "Gọi ong tới",
-      "kq": "Ong có thể ghé xin phấn trên ngọn, nhưng hiếm khi đậu vào râu ngô."
+      "kq": "Ong có khi ghé lấy phấn. Nhưng ong ít đậu vào râu ngô."
      },
      {
       "chu": "Đợi trời lặng gió",

@@ -88,7 +88,7 @@
      "ta": "Hoa đỏ, giữa hoa có ống dài mang nhiều hạt phấn vàng, đầu ống có mấy chấm đỏ",
      "hoi": "Dâm bụt có cái ống dài ở giữa. Nhìn kỹ nhé!",
      "loai": "ca",
-     "goiY": "Dọc ống có phấn vàng. Đầu ống lại có mấy chấm đỏ là nhụy.",
+     "goiY": "Nhìn dọc ống có gì vàng vàng? Rồi nhìn lên đầu ống nữa.",
      "dung": "Có cả hai: gọi là hoa lưỡng tính! Một bông đủ nhị và nhụy."
     }
    ],
@@ -307,6 +307,22 @@
   {
    "ten": "Wikipedia: Hibiscus rosa-sinensis (dâm bụt) (tiếng Anh)",
    "url": "https://en.wikipedia.org/wiki/Hibiscus_rosa-sinensis"
+  },
+  {
+   "ten": "NParks Singapore: Bưởi (tiếng Anh)",
+   "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2809"
+  },
+  {
+   "ten": "Wikipedia: Nelumbo nucifera (sen) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Nelumbo_nucifera"
+  },
+  {
+   "ten": "Wikipedia: Papaya (đu đủ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Papaya"
+  },
+  {
+   "ten": "Wikipedia: Date palm (chà là) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Date_palm"
   }
  ],
  "duyet": "chua-duyet"

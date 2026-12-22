@@ -16,10 +16,10 @@ export default function laiOng(khung, { thamSo: c, xong }) {
     ong.style.left = `${h.x}%`; ong.style.top = `${h.y - 17}%`; tai = i;
     let loi, duoc = false;
     if (mang && mang.loai === h.loai && h.nhuy) { duoc = true; loi = h.loai === 'dao' ? c.loi.dao : c.loi.bi; }
-    else if (mang && mang.loai !== h.loai) loi = c.loi.khac;
+    else if (mang && mang.loai !== h.loai) loi = h.nhi ? c.loi.khac : c.loi.nham;
     else if (mang) loi = c.loi.duc;
     else loi = h.nhi ? c.loi.lay : c.loi.khong;
-    if (duoc) { keng(760, 0.25); da.add(h.loai); hoa[i].classList.add('dau'); } else (mang && mang.loai !== h.loai ? ngo : () => keng(500, 0.12))();
+    if (duoc) { keng(760, 0.25); da.add(h.loai); hoa[i].classList.add('dau'); } else (mang && mang.loai !== h.loai && !h.nhi ? ngo : () => keng(500, 0.12))();
     if (h.nhi) mang = { loai: h.loai };
     mam.noi(loi); ghi();
     if (da.size === can.length && !nut.firstChild) nut.append(tao('button', { class: 'nut chinh to', type: 'button', onclick: ngoGio }, c.ngo.nut));

@@ -22,7 +22,7 @@ export default function lacDat(khung, { thamSo: c, xong }) {
   function cho(doan) {
     keng(500, 0.12); mam.noi(c.choDoi); let xa = 0; const nhan = tao('strong', {}, c.moc[0].ten);
     const keo = tao('input', { type: 'range', min: 0, max: 4, step: 1, value: 0, 'aria-label': 'Chờ đất lắng', oninput: () => {
-      const m = +keo.value; san.classList.remove('dang-lac'); san.innerHTML = lo(m); nhan.textContent = c.moc[m].ten; keo.setAttribute('aria-valuetext', c.moc[m].ten); keng(420 + m * 50, 0.08);
+      const m = Math.min(+keo.value, xa + 1); keo.value = m; san.classList.remove('dang-lac'); san.innerHTML = lo(m); nhan.textContent = c.moc[m].ten; keo.setAttribute('aria-valuetext', c.moc[m].ten); keng(420 + m * 50, 0.08);
       mam.noi(m === 1 ? `${doan === c.dung ? c.trung : c.lech} ${c.moc[1].noi}` : c.moc[m].noi); xa = Math.max(xa, m);
       if (xa === 4 && !nut.firstChild) mot(c.nutBot, bot);
     } });

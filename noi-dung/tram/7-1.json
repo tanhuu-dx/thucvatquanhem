@@ -31,7 +31,7 @@
    "Chỉ có đất và nước"
   ],
   "nhinLai": [
-   "Ngoài hạt đất, còn có nước, không khí, lá mục và nhiều sinh vật nhỏ.",
+   "Còn có nước, không khí, lá mục. Có cả sinh vật nhỏ nữa.",
    "Đúng rồi! Đất là một ngôi nhà đông vui.",
    "Có nước thật, nhưng còn không khí, lá mục và nhiều sinh vật nhỏ nữa."
   ]
@@ -86,7 +86,7 @@
     {
      "anh": "s-sointam",
      "ten": "Sợi nấm",
-     "noi": "Sợi nấm làm lá rụng mục ra, trả thức ăn cho đất."
+     "noi": "Sợi nấm làm lá rụng mục ra, trả chất khoáng cho đất."
     },
     {
      "anh": "s-vk",
@@ -109,7 +109,7 @@
   ],
   "lon": [
    "Đất gồm hạt khoáng (cát, bột, sét), mùn, nước, không khí và sinh vật.",
-   "Mùn đến từ lá, cành và xác sinh vật mục ra. Mùn giữ nước và nuôi cây.",
+   "Mùn đến từ lá, cành và xác sinh vật mục ra. Mùn giữ nước và cho cây chất khoáng.",
    "Cây cần đất để bám rễ, lấy nước, chất khoáng và không khí cho rễ."
   ]
  },
@@ -133,7 +133,7 @@
       "anh": "mon/s-mun.svg",
       "ten": "Mùn"
      },
-     "b": "Nuôi cây, giữ nước",
+     "b": "Cho chất khoáng, giữ nước",
      "dung": "Mùn từ lá mục, bổ lắm!",
      "goiY": "Màu sẫm, từ lá cây mục ra."
     },
@@ -191,8 +191,8 @@
  },
  "ngoaiDoi": {
   "viec": {
-   "be": "Cùng người lớn, cháu lắc một lọ đất với nước. Mai xem nó thành mấy lớp!",
-   "lon": "Cháu cùng người lớn lấy đất vườn, cho vào lọ nước, lắc rồi để yên. Vẽ lại các lớp sau một phút, một giờ, một ngày."
+   "be": "Cùng người lớn, cháu lắc đất với nước trong lọ nhựa. Mai xem nó thành mấy lớp!",
+   "lon": "Cháu cùng người lớn lấy đất vườn, cho vào lọ nhựa trong có nước, vặn chặt nắp, lắc rồi để yên. Vẽ lại các lớp sau một phút, một giờ, một ngày."
   },
   "anToan": "Đeo găng khi bới đất, coi chừng mảnh sắc. Không lấy đất ở chỗ có rác hay thuốc trừ sâu. Không để đất dính vào miệng, mắt. Rửa tay bằng xà phòng."
  },

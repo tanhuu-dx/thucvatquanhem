@@ -99,9 +99,9 @@
      "id": "gung",
      "ten": "Củ gừng",
      "ngan": "Gừng",
-     "hoi": "Củ gừng có đốt, có mắt. Đoán xem?",
+     "hoi": "Củ gừng sần sùi này là phần nào? Đoán xem!",
      "phan": "than",
-     "goiY": "Có đốt, có mắt mầm như mía. Vậy không phải rễ.",
+     "goiY": "Tìm đốt và mắt trên củ xem. Giống mẩu nào mình đã trồng?",
      "dung": "Thân! Gừng là thân mọc ngang dưới đất, gọi là thân rễ.",
      "moc": "Nhánh gừng đâm chồi lên khỏi mặt đất rồi!"
     }
@@ -223,7 +223,7 @@
       "hat"
      ],
      "dung": "Trong hạt có sẵn cây con!",
-     "goiY": "Em vừa bóc bạn này ở trạm trước."
+     "goiY": "Bạn vừa bóc hạt này ở trạm trước."
     },
     {
      "id": "v-khoaitay",
@@ -251,7 +251,7 @@
    "be": "Cùng người lớn, cháu đặt củ khoai lang vào ly nước. Chờ xem nó nảy chồi!",
    "lon": "Cháu cùng người lớn giâm một cành rau muống hoặc đặt khoai lang vào ly nước. Ghi lại ngày ra rễ, ngày ra lá."
   },
-  "anToan": "Người lớn cắt cành, cắt củ. Thay nước hai ngày một lần. Không ăn khoai tây đã mọc mầm hay vỏ xanh. Không cho gà, trâu, bò ăn lá bỏng."
+  "anToan": "Người lớn cắt cành, cắt củ. Thay nước hai ngày một lần. Không ăn khoai tây đã mọc mầm hay vỏ xanh. Không cho lá bỏng vào miệng, cũng không cho trâu, bò ăn."
  },
  "camOn": {
   "be": "Vườn có thêm bao nhiêu cây con! Ông cảm ơn cháu.",

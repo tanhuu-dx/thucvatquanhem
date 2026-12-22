@@ -119,6 +119,6 @@ ongc=f'<g transform="translate(46 156) scale(1.12)">{ruot("ong")}</g>'
 canh('6-1',nen()+hoac(320,60,.8)+cay('hoa-dao',570,290,.4)+ongc)
 canh('6-2',nen()+cay('muop',440,312,.66)+nv('mam',70,150,1.4))
 canh('6-3',nen()+cay('bi-do',470,320,.55)+cay('hoa-dao',330,280,.36)+f'<g class="m">{nho(ong(1.5),280,110,1)}</g>'+nv('dom',60,140,1.4))
-canh('6-4',nen()+cay('dau-tay',470,312,.72)+f'<g transform="translate(290 180) scale(.9)">{ruot("mon/p-hoa")}</g>'+ongc)
+canh('6-4',nen()+f'<g transform="translate(270 170) scale(1.1)">{ruot("mon/p-hoa")}</g><g transform="translate(450 180) scale(1.15)">{ruot("mon/p-qua")}</g>'+ongc)
 canh('6-5',nen()+''.join(f'<g transform="translate({x} 196) scale(.95)">{ruot("mon/"+i)}</g>' for x,i in((250,'d-1'),(372,'d-3'),(494,'d-5')))+nv('mam',60,130,1.5))
 canh('6-6',nen()+cay('la-bong',500,300,.56)+f'<g transform="translate(270 190) scale(1.05)">{ruot("mon/w-labong")}</g>'+ongc)

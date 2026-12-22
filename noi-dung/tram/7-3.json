@@ -32,7 +32,7 @@
    "Đổ thật nhiều phân hóa học"
   ],
   "nhinLai": [
-   "Đúng rồi! Lá mục, phân ủ thành mùn, nuôi cả đất lẫn cây.",
+   "Đúng rồi! Lá mục, phân ủ thành mùn, giúp cả đất lẫn cây.",
    "Đốt thì mất mùn, lại khói bụi. Lá mục, phân ủ mới giúp đất khỏe.",
    "Dùng quá nhiều sẽ hại đất, hại nước. Lá mục, phân ủ bồi bổ lâu bền."
   ]
@@ -65,7 +65,7 @@
      ]
     },
     {
-     "ke": "Mùa hè. Đất cứng và nghèo. Cho đất ăn gì đây?",
+     "ke": "Mùa hè. Đất cứng và nghèo. Bồi bổ cho đất bằng gì?",
      "chon": [
       {
        "chu": "Trộn phân ủ từ lá, vỏ rau",
@@ -163,7 +163,7 @@
      "gio": [
       "u"
      ],
-     "dung": "Vỏ chuối mục ra, nuôi cây!",
+     "dung": "Vỏ chuối mục ra, trả chất khoáng cho đất!",
      "goiY": "Món này từ cây mà ra."
     },
     {

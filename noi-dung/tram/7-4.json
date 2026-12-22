@@ -32,8 +32,8 @@
   ],
   "nhinLai": [
    "Việc to cũng quý. Nhưng cây sống mỗi ngày nên cần được chăm đều.",
-   "Đúng rồi! Tưới một cây mỗi ngày cũng là giữ vườn.",
-   "Người lớn giúp được, nhưng bé cũng làm được nhiều việc nhỏ."
+   "Đúng rồi! Ghé thăm một cây mỗi ngày cũng là giữ vườn.",
+   "Người lớn giúp được, nhưng em cũng làm được nhiều việc nhỏ."
   ]
  },
  "khamPha": {
@@ -98,7 +98,7 @@
     "Mỗi người giữ một cây"
    ],
    "hua": [
-    "Tưới một cây mỗi ngày",
+    "Thăm cây mỗi ngày, đất khô thì tưới",
     "Không bẻ cành, ngắt hoa",
     "Bỏ rác đúng chỗ",
     "Gom lá rụng ủ phân",
@@ -166,7 +166,7 @@
       },
       {
        "chu": "Lấy đất lấp lên",
-       "kq": "Lấp rồi rác vẫn còn dưới đất, em nhớ không?"
+       "kq": "Lấp rồi rác vẫn còn dưới đất, bạn nhớ không?"
       }
      ]
     }
@@ -176,7 +176,7 @@
    "canh": [
     {
      "anh": "h-tuoi",
-     "ke": "Trưa nắng gắt, em muốn tưới vườn.",
+     "ke": "Trưa nắng gắt, bạn muốn tưới vườn.",
      "chon": [
       {
        "chu": "Đợi sáng sớm hoặc chiều mát",
@@ -257,7 +257,7 @@
  "viSaoNua": [
   {
    "hoi": "Một đứa trẻ có làm thay đổi được gì không?",
-   "dap": "Có chứ. Một người tưới một cây, rủ thêm hai người bạn, là đã có ba cây được chăm."
+   "dap": "Có chứ. Một người chăm một cây, rủ thêm hai người bạn, là đã có ba cây được chăm."
   },
   {
    "hoi": "Bẻ một cành thì cây có chết không?",

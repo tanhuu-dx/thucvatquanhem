@@ -46,7 +46,7 @@
      "id": "dai",
      "ten": "Đài hoa",
      "noi": "Đài hoa màu xanh! Lúc còn là nụ, đài bọc kín cho hoa.",
-     "thieu": "Nụ mất áo che, nhưng hoa đã nở rồi thì vẫn có thể ra quả."
+     "thieu": "Nụ mất áo che. Nhưng hoa nở rồi, vẫn ra quả được."
     },
     {
      "id": "canh",
@@ -145,7 +145,7 @@
      },
      "b": "Tạo ra hạt phấn",
      "dung": "Bao phấn ở đầu nhị chứa hạt phấn.",
-     "goiY": "Phần đực của hoa làm ra thứ bột vàng."
+     "goiY": "Nhìn đầu bạn ấy xem, có gì vàng vàng?"
     },
     {
      "a": {

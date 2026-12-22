@@ -224,11 +224,11 @@
    "mon": [
     {
      "id": "m-cakho",
-     "ten": "Cá khô",
+     "ten": "Cá phơi nắng",
      "gio": [
       "kho"
      ],
-     "dung": "Phơi nắng rút hết nước ra.",
+     "dung": "Phơi nắng rút bớt nước, mốc khó mọc.",
      "goiY": "Con cá đang treo dưới nắng kìa."
     },
     {

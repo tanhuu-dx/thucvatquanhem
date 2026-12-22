@@ -4,7 +4,8 @@ exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'ve-vung-1.py'
 exec('CSS='+open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'ve-vung-1.py')).read().split('\nCSS=')[1].split("\ncanh('1-1'")[0])
 random.seed(7)
 # THÔNG: thân thẳng, chùm lá kim, nón
-kim=''.join(P(f'M0 0L{math.sin(a/57.3)*46:.0f} {-math.cos(a/57.3)*46:.0f}','none',c,3.4) for a,c in zip(range(-88,92,11),(G1,G2,G3)*6))
+# Mỗi bẹ mang đúng hai lá kim, các cặp mọc dọc cành
+kim=P('M0 8V-28','none','#7a5230',4)+''.join(P(f'M0 {y}L{math.sin((a+d)/57.3)*42:.0f} {y-math.cos((a+d)/57.3)*42:.0f}','none',c,3) for (y,a),c in zip(((4,-78),(4,78),(-7,-52),(-7,52),(-18,-27),(-18,27),(-28,0)),(G1,G2,G3)*3) for d in(-6,6))
 non=E(0,12,9,15,'#8a5a34')+P('M-8 6l16 8M-8 14l16 6M8 6l-16 8M8 14l-15 6','none','#5f3c20',1.6)
 b=thango(330,18)
 for y,w in((330,128),(280,118),(232,102),(186,84),(142,62)):

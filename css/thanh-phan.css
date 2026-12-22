@@ -349,4 +349,4 @@ button,.nut,.loi-thoai,.kham-pha,.tro-choi{-webkit-user-select:none;user-select:
 .cho-tiep{position:sticky;bottom:0;z-index:2}.cho-tiep p{margin:0;padding:8px 0;background:var(--nen);border-top:2px dashed var(--nang)}.cho-tiep .nut{background:var(--nang);color:var(--chu)}
 .trong-toi .the{background:#46505e;color:#fff}.trong-toi .the:first-child img{transform:scale(1.12)}
 @media (max-width:640px){.kham-pha .loi-thoai.gon .the{min-height:108px}.nha-bep svg{max-height:31vh}}
-.vuon{--co-nho:.3}@media (max-width:640px){.vuon{--co-nho:.61}.vuon.dong{min-height:480px}}
+.vuon{--co-nho:.3}@media (max-width:640px){.vuon{--co-nho:.61}.vuon.dong{min-height:480px}.vuon{background-position:50% 100%;aspect-ratio:auto;min-height:320px}}

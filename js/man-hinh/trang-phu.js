@@ -44,7 +44,7 @@ export function manCaiDat() {
     tao('section', { class: 'the' }, tao('h2', {}, 'Mã tiến độ'),
       tao('label', { for: 'ma' }, 'Lấy mã ở máy này, dán vào máy khác.'), o,
       tao('div', { class: 'hang' },
-        tao('button', { class: 'nut', type: 'button', onclick: () => { o.value = xuatMa(); o.select(); bao.textContent = 'Em chép mã này lại nhé.'; } }, 'Lấy mã'),
+        tao('button', { class: 'nut', type: 'button', onclick: () => { o.value = xuatMa(); o.select(); bao.textContent = 'Em chép mã này lại nhé.'; bao.scrollIntoView({ block: 'nearest' }); } }, 'Lấy mã'),
         tao('button', { class: 'nut', type: 'button', onclick: () => { if (nhapMa(o.value)) { tin = 'Đã nhập xong. Vườn của em đã về đây rồi!'; veLai(); } else bao.textContent = 'Mã chưa đúng. Em dán lại nhé.'; } }, 'Nhập mã'),
         tao('button', { class: 'nut', type: 'button', onclick: () => { if (confirm('Chơi lại từ đầu? Sao và cây sẽ mất hết.')) { xoaHet(); tin = 'Đã xóa xong. Em chơi lại từ đầu nhé.'; veLai(); } } }, 'Chơi lại từ đầu')),
       bao));

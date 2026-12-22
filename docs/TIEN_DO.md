@@ -44,3 +44,6 @@
 
 ## Chặng 6, vòng mài giũa 4
 - Đi trọn 34 trạm một mạch tới kết truyện: 0 lỗi. Nội dung: 0 nặng, 2 vừa, đã sửa: nhụy bí đỏ vẽ màu vàng cam; dặn an toàn về bóng bay ở 5.3. Lỗi nhẹ đã sửa hết trừ nút "Chờ ba tuần" ở 4.1 cần cuộn thêm trên điện thoại nhỏ.
+
+## Chặng 6, vòng mài giũa 5
+- Chơi thử: 0 nặng, 0 vừa. Tranh: 2 vừa, đã sửa: bí đỏ và húng quế vẽ rễ cọc; thông vẽ lá kim từng cặp. Sửa thêm lá bóng nước mọc so le, lá phượng có gân, ba câu trò chơi dễ có hai đáp án.

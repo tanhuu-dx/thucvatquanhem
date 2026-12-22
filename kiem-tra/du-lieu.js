@@ -33,5 +33,8 @@ for (const v of doc('noi-dung/ban-do.json').vung) for (const t of v.tram) {
   for (const c of be.split(/[.!?:]\s*/)) if (c.trim().split(/\s+/).length > 12) nhac.push(o(`câu dài cho bé: ${c.trim()}`));
 }
 for (const f of fs.readdirSync(path.join(goc, 'noi-dung/cay'))) { const c = doc(`noi-dung/cay/${f}`); for (const k of ['id', 'ten', 'moTa', 'noiSong', 'batNgo', 'nguon']) can(c[k], `${f}: thiếu ${k}`); }
+const dsTep = new Set(doc('danh-sach-tep.json'));
+for (const thu of ['css', 'js', 'fonts', 'noi-dung', 'tranh']) for (const f of fs.readdirSync(path.join(goc, thu), { recursive: true })) { const p = `${thu}/${f}`; if (/\.(css|js|json|svg|woff2|webp|png|mp3)$/.test(p)) { can(dsTep.has(p), `danh-sach-tep.json thiếu ${p}: chạy python3 cong-cu/danh-sach-tep.py`); dsTep.delete(p); } }
+for (const p of dsTep) can(p === './' || co(p), `danh-sach-tep.json thừa ${p}`);
 nhac.forEach(n => console.log('nhắc:', n)); loi.forEach(l => console.log('LỖI:', l));
 console.log(`Số lỗi: ${loi.length}, nhắc: ${nhac.length}`); process.exit(loi.length ? 1 : 0);

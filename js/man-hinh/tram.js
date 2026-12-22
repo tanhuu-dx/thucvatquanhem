@@ -3,6 +3,7 @@ import { tao, taiJson, loiThoai, nutLoa, theoMuc, laBe } from './chung.js';
 import { taiBanDo, banDo } from './ban-do.js';
 import { ghiSao, ghiDoan, trao, saoCuaTram, xongVung } from '../loi/phan-thuong.js';
 import { lay } from '../loi/luu-tru.js';
+import { ghiViec, huyMoi } from '../loi/huy-hieu.js';
 import { keng, vui, dung } from '../loi/am-thanh.js';
 import { hienDan } from '../loi/hoat-canh.js';
 
@@ -109,7 +110,7 @@ export async function manTram(id) {
     async () => {
       trao(id, t.qua);
       const the = await Promise.all(t.qua.theCay.map(c => taiJson(`noi-dung/cay/${c}.json`)));
-      const n = saoCuaTram(id);
+      const n = saoCuaTram(id), moi = huyMoi();
       return [
         tao('h2', { class: 'giua' }, 'Góc vườn đã có màu!'),
         tao('p', { class: 'giua cac-sao', role: 'img', 'aria-label': `${n} trên 3 sao` }, [0, 1, 2].map(i => hinhSao(i < n))),
@@ -117,6 +118,7 @@ export async function manTram(id) {
         loiThoai('ong', 'Ông', theoMuc(t.camOn)),
         tao('div', { class: 'qua-tang' }, the.map(c => tao('div', { class: 'the the-qua' },
           tao('img', { src: `tranh/cay/${c.id}.svg`, alt: '' }), tao('strong', {}, `Thẻ mới: ${c.ten}`)))),
+        moi.length > 0 && tao('p', { class: 'giua huy-moi' }, tao('strong', {}, `Huy hiệu mới: ${moi.map(h => h.ten).join(', ')}`)),
         tao('p', { class: 'giua hang' },
           tao('a', { class: 'nut chinh to', href: '#/vuon' }, 'Xem vườn của em'),
           tao('a', { class: 'nut', href: '#/so-tay' }, 'Mở sổ tay'),
@@ -128,9 +130,9 @@ export async function manTram(id) {
   function ngan() {
     const moSan = lay().muc === 'nguoi-lon';
     return [
-      tao('details', { class: 'the ngan' }, tao('summary', {}, 'Vì sao nữa?'),
+      tao('details', { class: 'the ngan', ontoggle: e => e.target.open && ghiViec('hoi', id) }, tao('summary', {}, 'Vì sao nữa?'),
         t.viSaoNua.map(q => tao('div', { class: 'hoi-dap' }, tao('h3', {}, q.hoi), tao('p', {}, q.dap), nutLoa(`${q.hoi} ${q.dap}`)))),
-      tao('details', { class: 'the ngan', open: moSan }, tao('summary', {}, 'Đào sâu', laBe() ? tao('span', { class: 'phu' }, ' (dành cho anh chị và người lớn)') : null),
+      tao('details', { class: 'the ngan', open: moSan, ontoggle: e => e.target.open && ghiViec('daoSau', id) }, tao('summary', {}, 'Đào sâu', laBe() ? tao('span', { class: 'phu' }, ' (dành cho anh chị và người lớn)') : null),
         t.daoSau.map(d => tao('p', {}, d)),
         tao('p', { class: 'phu' }, 'Nguồn:'),
         tao('ul', { class: 'phu' }, t.nguon.map(n => tao('li', {}, tao('a', { href: n.url, target: '_blank', rel: 'noopener' }, n.ten)))))];

@@ -1,9 +1,11 @@
 // Sao: khám phá, chơi, làm việc ngoài đời. Không thưởng vì nhanh hay vì không sai.
 import { lay, sua } from './luu-tru.js';
+import { ghiViec } from './huy-hieu.js';
 export const LOAI_SAO = ['khamPha', 'choi', 'ngoaiDoi'];
 export const saoCuaTram = id => LOAI_SAO.filter(l => lay().tram[id]?.[l]).length;
 export function ghiSao(id, loai) {
   if (!LOAI_SAO.includes(loai)) return;
+  if (loai === 'khamPha' && lay().tram[id]?.khamPha && lay().tram[id]?.choi) ghiViec('onLai', id);
   sua(d => { d.tram[id] = { ...d.tram[id], [loai]: true }; });
 }
 // Phần của vùng đã được trả lại màu, từ 0 đến 1

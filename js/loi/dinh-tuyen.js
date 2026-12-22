@@ -47,3 +47,5 @@ addEventListener('hashchange', () => ve(true));
 addEventListener('ve-lai', () => { veNutTieng(); ve(false); });
 veNutTieng();
 ve(false);
+// Lưu cả trang vào máy để mất mạng vẫn chơi được
+if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));

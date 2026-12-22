@@ -1,0 +1,554 @@
+﻿ma,nguoi_noi,cau_doc
+1-1-to-mo-1-be,Ông,"Sương dày quá, ông không nhìn rõ cây. Cháu soi giúp ông nhé!"
+1-1-to-mo-1-lon,Ông,"Sương Quên dày quá, ông không nhìn rõ cây nào vào cây nào. Cháu soi và tả từng cây giúp ông nhé!"
+1-1-to-mo-2,Đốm,"Mình có đèn đây. Mình soi, bạn nhìn thật kỹ nhé!"
+1-1-doan,Lời dẫn,"Trong vườn ông, bạn cây nào cao nhất?. Cây dâm bụt hoa đỏ. Khóm tre. Rau muống"
+1-1-kham-pha,Mầm,Bấm vào một bóng cây trong sương. Mình soi cho!
+1-1-vo-le-be,Ông,"Vườn ông có sáu bạn cây. Mỗi bạn cao thấp khác nhau. Lá, hoa và thân cũng khác nhau nữa."
+1-1-vo-le-lon,Ông,"Muốn nhận ra một cây, ta nhìn độ lớn, hình dạng và màu sắc. Lá, hoa và thân của mỗi loài có nét riêng. Nhìn kỹ rồi đặt câu hỏi: đó là cách nhà khoa học bắt đầu."
+1-1-vi-sao-1,Lời dẫn,Cây chuối có phải cây gỗ không? Không. Phần trông như thân là các bẹ lá cuộn chặt vào nhau. Bên trong không có gỗ.
+1-1-vi-sao-2,Lời dẫn,Cây tre lớn nhanh không? Rất nhanh! Có loài tre mỗi ngày cao thêm gần một mét khi còn là măng.
+1-1-vi-sao-3,Lời dẫn,"Làm sao biết tên một cây lạ? Em nhìn lá, hoa, thân thật kỹ, rồi vẽ lại hoặc nhờ người lớn chụp ảnh. Sau đó cùng tra sách hoặc hỏi người biết cây."
+1-1-vi-sao-4,Lời dẫn,"Trên đời có bao nhiêu loài cây? Nhiều lắm, tới vài trăm nghìn loài. Các nhà khoa học vẫn đang tìm thêm loài mới."
+1-1-ngoai-doi-be,Ông,Cháu tìm ba cây gần nhà. Cây nào cao nhất? Cây nào thấp nhất?
+1-1-ngoai-doi-lon,Ông,"Cháu tìm ba cây gần nhà, tả mỗi cây bằng ba từ: độ lớn, hình lá, màu sắc. Đố người lớn đoán ra cây nào nhé."
+1-1-cam-on-be,Ông,Cháu nhận ra cả sáu bạn cây cho ông. Sương tan hết rồi! Ông cảm ơn cháu.
+1-1-cam-on-lon,Ông,"Cháu đã tả đúng cả sáu cây, nên ông nhìn ra từng cây một. Ông cảm ơn cháu."
+1-2-to-mo-1,Mầm,"Bạn có tay để cầm, có chân để đứng. Còn cây cà chua kia thì sao?"
+1-2-to-mo-2-be,Ông,Sương Quên làm cây của ông rời ra rồi. Cháu lắp lại giúp ông nhé!
+1-2-to-mo-2-lon,Ông,"Sương Quên làm cây cà chua của ông rời ra từng phần. Cháu giúp ông lắp lại, rồi mình xem mỗi phần làm việc gì."
+1-2-doan,Lời dẫn,"Theo em, cái gì giữ cho cây đứng vững?. Lá, vì cây có nhiều lá. Rễ, ở dưới đất. Quả, vì quả nặng"
+1-2-kham-pha,Mầm,Kéo từng phần vào vòng tròn. Lắp sai cũng vui lắm!
+1-2-vo-le-be,Ông,"Cây không có tay chân như cháu. Cây có rễ, thân, lá, hoa và quả. Mỗi bạn một việc, giúp cây sống và lớn."
+1-2-vo-le-lon,Ông,"Cây không có tay chân, nhưng có các bộ phận: rễ, thân, lá, hoa, quả. Rễ giữ cây và hút nước. Thân nâng đỡ và đưa nước đi khắp cây. Lá dùng ánh nắng để tạo chất dinh dưỡng. Hoa tạo thành quả, quả ôm hạt."
+1-2-vi-sao-1,Lời dẫn,"Ngắt lá thì cây có đau không? Cây không có não và dây thần kinh, nên không đau như mình. Nhưng cây bị thương và phải tốn sức để lành. Vì thế ta đừng bẻ cành chơi."
+1-2-vi-sao-2,Lời dẫn,"Cây nào cũng có đủ hoa và quả à? Nhiều cây chưa tới mùa nên em chưa thấy hoa. Cũng có cây không bao giờ ra hoa, như dương xỉ."
+1-2-vi-sao-3,Lời dẫn,Sao rễ không có màu xanh như lá? Màu xanh giúp lá làm việc với ánh nắng. Rễ nằm trong đất tối nên thường không cần màu xanh.
+1-2-vi-sao-4,Lời dẫn,"Cây không có chân, vậy cây đi chơi bằng cách nào? Cây đứng yên một chỗ, nhưng hạt của cây đi được rất xa. Gió, nước và con vật chở hạt giúp cây."
+1-2-ngoai-doi-be,Ông,"Cháu tìm một cây gần nhà. Chỉ cho người lớn xem thân, lá, hoa, quả. Rễ trốn ở đâu nhỉ?"
+1-2-ngoai-doi-lon,Ông,"Cháu chọn một cây gần nhà rồi vẽ lại. Ghi tên các bộ phận cháu nhìn thấy, và đánh dấu bộ phận đang trốn."
+1-2-cam-on-be,Ông,Cháu lắp lại cả cây cho ông rồi. Cây đứng vững trước gió nữa! Ông cảm ơn cháu.
+1-2-cam-on-lon,Ông,Cháu đã lắp lại cây cà chua và thử gió để biết rễ quan trọng ra sao. Ông cảm ơn cháu.
+1-3-to-mo-1-be,Ông,Sương làm các khu vườn lẫn hết cả. Cháu xếp lại giúp ông nhé!
+1-3-to-mo-1-lon,Ông,"Vườn ông có bốn khu, nhưng Sương Quên làm lẫn hết cả. Cháu xếp cây về đúng khu giúp ông nhé!"
+1-3-to-mo-2,Mầm,Mỗi bạn cây có một món quà. Có bạn tặng tới hai món!
+1-3-doan,Lời dẫn,Cây xoài tặng ta món quà gì?. Chỉ có quả để ăn. Chỉ có bóng mát. Cả quả và bóng mát
+1-3-vo-le-be,Ông,"Có cây cho bóng mát, có cây cho quả. Có cây làm rau, có cây để ngắm hoa. Một cây có thể tặng nhiều món quà."
+1-3-vo-le-lon,Ông,"Người ta gọi tên nhóm cây theo ích lợi: cây bóng mát, cây ăn quả, cây rau, cây hoa. Một cây có thể ở nhiều nhóm, như xoài vừa cho quả vừa che nắng. Vì thế cách chia nhóm tùy vào việc ta cần cây để làm gì."
+1-3-vi-sao-1,Lời dẫn,"Cà chua là rau hay là quả? Cả hai cách gọi đều có lý. Cà chua lớn lên từ hoa và chứa hạt, nên là quả. Trong bếp, mình nấu nó như rau."
+1-3-vi-sao-2,Lời dẫn,"Sao đứng dưới cây lại mát? Tán lá chắn bớt nắng. Lá còn thả hơi nước ra không khí, nên quanh cây dịu hơn."
+1-3-vi-sao-3,Lời dẫn,Cây có cố ý tặng quà cho mình không? Cây làm ra quả để gieo hạt đi xa. Con vật và con người thấy ngon nên cùng hưởng.
+1-3-vi-sao-4,Lời dẫn,Quả đẹp thì ăn được phải không? Không phải đâu! Có quả rất đẹp mà có độc. Em luôn hỏi người lớn trước.
+1-3-ngoai-doi-be,Ông,"Trong bữa cơm hôm nay, cháu tìm xem món nào tới từ cây nhé."
+1-3-ngoai-doi-lon,Ông,Cháu chọn một cây gần nhà và hỏi người lớn: cây này được trồng để làm gì? Nó có món quà thứ hai không?
+1-3-cam-on-be,Ông,"Cháu xếp cây về đúng khu, còn tìm bóng mát cho ông. Ông cảm ơn cháu."
+1-3-cam-on-lon,Ông,"Cháu xếp lại bốn khu vườn, còn giúp ông nấu canh và mời khách. Ông cảm ơn cháu."
+1-4-to-mo-1,Mầm,"Ôi, chậu húng quế của ông rũ hết lá rồi!"
+1-4-to-mo-2-be,Ông,Ông có chậu mới đây. Cháu chăm nó bảy ngày giúp ông nhé!
+1-4-to-mo-2-lon,Ông,"Sương dày quá, ông không nhìn rõ đất khô hay ướt nên tưới lúc nhiều lúc ít. Ông có chậu mới đây, cháu chăm nó bảy ngày giúp ông nhé!"
+1-4-doan,Lời dẫn,"Muốn cây khỏe, em tưới thế nào?. Tưới thật nhiều, càng nhiều càng tốt. Sờ đất, thấy khô thì tưới. Một tuần tưới một lần là đủ"
+1-4-kham-pha,Mầm,"Mỗi sáng, bạn sờ đất rồi chọn tưới bao nhiêu nhé."
+1-4-vo-le-be,Ông,"Cây cũng biết khát như cháu. Thiếu nước thì lá rũ xuống. Nhiều nước quá, rễ không thở được."
+1-4-vo-le-lon,Ông,"Thiếu nước, lá mất độ căng nên rũ xuống. Thừa nước, đất hết chỗ chứa không khí, rễ bị hỏng và lá vàng đi. Vì vậy nên xem đất trước khi tưới, đừng tưới theo thói quen."
+1-4-vi-sao-1,Lời dẫn,"Cây uống nước bằng gì? Cây uống bằng rễ. Rễ hút nước trong đất, rồi thân đưa nước lên lá."
+1-4-vi-sao-2,Lời dẫn,"Rễ mà cũng cần thở à? Có chứ! Rễ cần không khí nằm trong các khe đất. Ngập nước thì các khe ấy đầy nước, rễ bị ngạt."
+1-4-vi-sao-3,Lời dẫn,"Cây héo có sống lại được không? Nếu mới héo, tưới nước vừa đủ thì cây thường tươi lại. Để khô quá lâu thì cây chết."
+1-4-vi-sao-4,Lời dẫn,Cây nào cũng cần tưới như nhau à? Không. Xương rồng giữ nước giỏi nên cần ít. Rau muống thì thích chỗ rất ẩm.
+1-4-ngoai-doi-be,Ông,Cháu chọn một chậu cây ở nhà. Chạm nhẹ vào đất xem khô hay ẩm.
+1-4-ngoai-doi-lon,Ông,"Cháu chăm một chậu cây bảy ngày. Mỗi ngày ghi lại: đất khô hay ẩm, cháu tưới bao nhiêu, lá trông thế nào."
+1-4-cam-on-be,Ông,Cháu chăm chậu húng quế đủ bảy ngày cho ông. Ông cảm ơn cháu.
+1-4-cam-on-lon,Ông,"Cháu chăm chậu húng quế bảy ngày, còn dạy ông sờ đất trước khi tưới. Ông cảm ơn cháu."
+1-5-to-mo-1,Đốm,Lối này nhiều bạn cây lạ lắm. Mình đi chậm thôi nhé!
+1-5-to-mo-2-be,Ông,"Đi với Đốm nhé. Không chắc thì dừng lại, hỏi ông!"
+1-5-to-mo-2-lon,Ông,"Phần lớn cây rất hiền, nhưng có cây tự vệ bằng gai hoặc nhựa độc. Không chắc thì cháu dừng lại, hỏi ông!"
+1-5-doan,Lời dẫn,"Thấy một cây lạ rất đẹp, em làm gì trước?. Sờ thử xem sao. Dừng lại, hỏi người lớn. Hái một bông mang về"
+1-5-kham-pha,Mầm,Đi chậm thôi nhé!
+1-5-vo-le-be,Ông,"Nhiều cây rất hiền với cháu. Có cây có gai, có cây có nhựa độc. Không chắc thì dừng lại, hỏi người lớn."
+1-5-vo-le-lon,Ông,"Cây không chạy được nên tự vệ bằng gai, lông ngứa hoặc chất độc. Nhìn bề ngoài không biết được cây có độc hay không. Vì thế, với cây lạ, ta luôn dừng lại và hỏi người lớn."
+1-5-vi-sao-1,Lời dẫn,Sao cây lại có gai? Cây không chạy được khi bị con vật ăn. Gai giúp cây tự vệ.
+1-5-vi-sao-2,Lời dẫn,Cây có độc là cây xấu à? Không. Chất độc giúp cây khỏi bị ăn hết. Mình chỉ cần giữ khoảng cách.
+1-5-vi-sao-3,Lời dẫn,"Cây độc thì có dấu hiệu gì không? Không có dấu hiệu nào chắc chắn cả. Vì vậy, cây lạ thì mình không chạm, không nếm."
+1-5-vi-sao-4,Lời dẫn,"Lỡ nuốt phải lá hay quả lạ thì sao? Báo người lớn ngay, đừng giấu. Người lớn sẽ gọi cấp cứu 115 hoặc đưa em tới cơ sở y tế."
+1-5-ngoai-doi-be,Ông,Cháu cùng người lớn đi quanh nhà. Hỏi xem cây nào không nên chạm.
+1-5-ngoai-doi-lon,Ông,"Cháu cùng người lớn đi quanh nhà hoặc sân trường, vẽ một bản đồ nhỏ và đánh dấu cây có gai, cây không nên chạm."
+1-5-cam-on-be,Ông,Cháu đi hết lối vườn mà vẫn an toàn. Ông yên tâm lắm! Ông cảm ơn cháu.
+1-5-cam-on-lon,Ông,"Cháu biết dừng lại và hỏi, còn biết giữ an toàn cho bạn và em bé. Ông cảm ơn cháu."
+2-1-to-mo-1-be,Ông,"Từ đồi ra biển, chỗ nào cũng có cây. Nhưng cây lạc nhà rồi!"
+2-1-to-mo-1-lon,Ông,"Từ đồi cao ra tới biển, nơi nào cũng có cây. Sương Quên làm các bạn ấy lạc nhà hết rồi!"
+2-1-to-mo-2,Mầm,Mình đưa từng bạn về nhà nhé!
+2-1-doan,Lời dẫn,Đem cây lúa nước lên đồi khô thì sao?. Lúa vẫn lớn như ở ruộng. Lúa khát và héo dần. Lúa biến thành cây khác
+2-1-kham-pha,Mầm,"Chọn một bạn cây, rồi chạm vào nơi bạn ấy ở."
+2-1-vo-le-be,Ông,"Mỗi loài cây có nơi sống hợp với mình. Có cây ở cạn, có cây ở nước. Nhầm nhà, cây sẽ héo hoặc ngập."
+2-1-vo-le-lon,Ông,"Nơi sống cho cây nước, đất, nắng và không khí vừa với nó. Có cây sống trên cạn, có cây dưới nước ngọt, có cây chịu được nước mặn. Cơ thể mỗi loài hợp với nơi mình sống, nên đổi nhà đột ngột cây dễ yếu đi."
+2-1-vi-sao-1,Lời dẫn,"Cây có tự đi tìm nhà được không? Cây lớn thì đứng yên. Nhưng hạt có thể theo gió, nước hay con vật đi tới nơi mới."
+2-1-vi-sao-2,Lời dẫn,"Cỏ biển có phải là rong biển không? Không. Cỏ biển có rễ, có hoa và hạt. Rong biển là tảo, không có những thứ ấy."
+2-1-vi-sao-3,Lời dẫn,"Sao cây đước không sợ mặn? Rễ đước giữ lại phần lớn muối, chỉ cho nước đi vào."
+2-1-vi-sao-4,Lời dẫn,"Trồng cây khác nơi sống được không? Được, nếu mình cho nó thứ nó cần. Nha đam vẫn sống trong chậu ở nhà em đấy!"
+2-1-ngoai-doi-be,Ông,"Cháu cùng người lớn tìm một cây cạn, một cây nước."
+2-1-ngoai-doi-lon,Ông,"Cháu chọn một cây gần nhà rồi ghi lại: chỗ ấy nắng hay râm, đất khô hay ướt?"
+2-1-cam-on-be,Ông,Cháu đưa sáu bạn cây về đúng nhà. Ông cảm ơn cháu.
+2-1-cam-on-lon,Ông,"Cháu đưa cây về nhà, từ đồi cao ra tới đáy biển. Ông cảm ơn cháu."
+2-2-to-mo-1-be,Ông,Củ sen ở dưới bùn sâu. Dưới ấy ngột ngạt lắm!
+2-2-to-mo-1-lon,Ông,"Củ sen nằm trong bùn, dưới lớp nước sâu. Ở đó có rất ít không khí."
+2-2-to-mo-2,Mầm,Tớ mà ngập nước là ngạt ngay! Sao sen lại không nhỉ?
+2-2-doan,Lời dẫn,Củ sen dưới bùn lấy không khí từ đâu?. Củ sen không cần không khí. Không khí đi theo cuống xuống. Củ sen ngoi lên mặt nước để thở
+2-2-kham-pha,Mầm,"Ba cái cuống, một bát nước. Cuống nào cho hơi đi qua?"
+2-2-vo-le-be,Ông,Trong cuống sen có nhiều ống nhỏ. Không khí theo ống xuống cho củ thở. Vì thế sen sống được trong bùn.
+2-2-vo-le-lon,Ông,"Trong cuống và củ sen có những ống khí nối liền nhau. Lá trên mặt nước lấy không khí, rồi khí theo ống xuống củ trong bùn. Khi cả lá cũng chìm lâu, đường khí bị chặn và cây sẽ yếu đi."
+2-2-vi-sao-1,Lời dẫn,"Sao nước không dính lên lá sen? Mặt lá có lớp sáp và những nốt tí hon. Giọt nước lăn tròn, cuốn luôn bụi bẩn đi."
+2-2-vi-sao-2,Lời dẫn,"Hoa sen có ấm không? Có đấy! Khi nở, hoa sen giữ ấm khoảng 30 đến 35 độ. Có lẽ côn trùng thích ghé vì thế."
+2-2-vi-sao-3,Lời dẫn,Củ sen là rễ phải không? Không phải. Củ sen là thân mọc ngang trong bùn. Rễ sen là những sợi nhỏ quanh các đốt.
+2-2-vi-sao-4,Lời dẫn,Sen ngủ được bao lâu? Hạt sen ngủ rất lâu. Có hạt chừng 1.300 tuổi vẫn nảy mầm được!
+2-2-ngoai-doi-be,Ông,"Khi nhà nấu củ sen, cháu đếm lỗ trong một lát nhé."
+2-2-ngoai-doi-lon,Ông,"Khi nhà có củ sen hoặc rau muống, cháu nhờ người lớn cắt ngang rồi vẽ lại các lỗ."
+2-2-cam-on-be,Ông,Cháu tìm ra ống thở của sen. Ông cảm ơn cháu.
+2-2-cam-on-lon,Ông,Cháu thổi thử ba cái cuống và tìm ra đường thở của sen. Ông cảm ơn cháu.
+2-3-to-mo-1,Mầm,"Ôi, cát nóng quá! Ở đây chẳng thấy giọt nước nào."
+2-3-to-mo-2-be,Ông,Thế mà vẫn có cây sống đấy. Cháu tìm mẹo của chúng nhé!
+2-3-to-mo-2-lon,Ông,Mưa xuống cát là trôi tuột đi. Thế mà vẫn có cây sống khỏe. Cháu tìm mẹo của chúng nhé!
+2-3-doan,Lời dẫn,"Mười bốn ngày không mưa, cây nào còn tươi?. Húng quế lá mỏng. Nha đam lá mập. Cả hai cùng héo như nhau"
+2-3-kham-pha,Mầm,"Hai chậu, không ai tưới. Kéo thanh cho ngày trôi nhé!"
+2-3-vo-le-be,Ông,Lá dày cất nước để dành. Áo sáp giữ nước không bay đi. Rễ lan rộng hoặc đâm sâu tìm nước.
+2-3-vo-le-lon,Ông,"Cây nơi khô có ba kiểu mẹo: cất nước, giữ nước và tìm nước. Nha đam cất nước trong lá; xương rồng cất trong thân. Rễ lan rộng hút mưa nhỏ, rễ đâm sâu tới chỗ cát còn ẩm."
+2-3-vi-sao-1,Lời dẫn,"Gai xương rồng để làm gì? Gai làm con vật ngại ăn cây. Gai còn che bớt nắng và cản gió, nhờ thế cây ít mất nước."
+2-3-vi-sao-2,Lời dẫn,Xương rồng quê ở đâu? Hầu hết xương rồng có quê ở châu Mỹ. Con người mang chúng đi trồng khắp nơi.
+2-3-vi-sao-3,Lời dẫn,Tưới xương rồng nhiều có tốt không? Không đâu. Rễ ngâm nước lâu sẽ thối. Đợi đất khô rồi mới tưới lại.
+2-3-vi-sao-4,Lời dẫn,"Sao người ta trồng phi lao ven biển? Hàng phi lao cản bớt gió, giữ cho cát đỡ bay vào làng và ruộng."
+2-3-ngoai-doi-be,Ông,"Cháu nhặt lá rụng, so lá dày với lá mỏng nhé."
+2-3-ngoai-doi-lon,Ông,Cháu nhờ người lớn đặt một lá dày và một lá mỏng ra chỗ nắng. Chiều xem lá nào quắt trước.
+2-3-cam-on-be,Ông,Cháu ghép được cây sống trên cát nóng. Ông cảm ơn cháu.
+2-3-cam-on-lon,Ông,Cháu tìm ra mẹo cất nước và ghép được cây chịu nắng. Ông cảm ơn cháu.
+2-4-to-mo-1,Đốm,Ngày trước chỗ này xanh um. Giờ chỉ còn một bạn đước!
+2-4-to-mo-2-be,Ông,Ông có cỗ máy thời gian. Cháu quay lại xem nhé!
+2-4-to-mo-2-lon,Ông,"Ông có cỗ máy thời gian. Cháu quay lại xem điều gì đã xảy ra, rồi tìm cách cứu nhé!"
+2-4-doan,Lời dẫn,"Muốn rừng ven phá mọc lại, chỉ cần trồng cây thôi à?. Chỉ cần trồng thật nhiều cây. Cần cả nước triều và nước sạch. Không làm gì được nữa"
+2-4-kham-pha,Mầm,Kéo thanh thời gian từ từ nhé. Nhìn xem ai biến mất!
+2-4-vo-le-be,Ông,"Chặt cây, đổ rác làm cây mất nhà. Cây mất nhà, cá cua cũng mất nhà. Mình sửa lại được, nếu cùng làm."
+2-4-vo-le-lon,Ông,"Con người có thể làm hẹp hoặc làm bẩn nơi sống của cây. Khi rừng ven phá mất, cá cua mất chỗ ở và bờ dễ sạt lở. Muốn rừng về, phải sửa lại nơi sống trước, rồi trồng đúng loài cây."
+2-4-vi-sao-1,Lời dẫn,"Sao cá thích rừng đước? Rễ đước đan nhau như mê cung. Cá con, tôm, cua trốn ở đó, cá lớn khó vào."
+2-4-vi-sao-2,Lời dẫn,"Cây chắn sóng bằng cách nào? Sóng va vào thân và rễ thì yếu dần. Rễ còn giữ bùn lại, nên bờ ít lở."
+2-4-vi-sao-3,Lời dẫn,Nuôi tôm là xấu à? Không. Người ta cần tôm để sống. Nhưng phải chừa chỗ cho rừng và không xả nước bẩn.
+2-4-vi-sao-4,Lời dẫn,Rừng mọc lại mất bao lâu? Mất nhiều năm lắm. Giữ rừng đang có thì dễ hơn trồng lại.
+2-4-ngoai-doi-be,Ông,Cháu cùng người lớn nhặt rác quanh một gốc cây nhé.
+2-4-ngoai-doi-lon,Ông,Cháu hỏi ông bà: ngày xưa quanh nhà có cây gì mà nay không còn? Vì sao?
+2-4-cam-on-be,Ông,Cháu đã cứu được rừng bên phá. Ông cảm ơn cháu.
+2-4-cam-on-lon,Ông,Cháu tìm ra ba việc để rừng bên phá trở về. Ông cảm ơn cháu.
+2-5-to-mo-1-be,Ông,Nhà thám hiểm giỏi biết nhìn thật kỹ. Cháu tập với ông nhé!
+2-5-to-mo-1-lon,Ông,Nhà thám hiểm giỏi không cần đi xa. Chỉ cần nhìn thật kỹ một cái cây gần mình.
+2-5-to-mo-2,Đốm,Tớ biết một cây bàng có nhiều bí mật. Đi nào!
+2-5-doan,Lời dẫn,"Trên một cây bàng, em thấy được mấy thứ hay?. Một, hai thứ thôi. Chừng năm thứ. Nhiều, càng nhìn càng thấy"
+2-5-vo-le-be,Ông,Quanh ta có rất nhiều cây. Nhìn kỹ mới thấy điều hay. Ghi lại thì sẽ nhớ lâu.
+2-5-vo-le-lon,Ông,"Muốn biết một cây, hãy hỏi: tên gì, sống ở đâu, trông thế nào, ai ghé thăm? Ghi và vẽ lại giúp cháu so sánh các cây với nhau. Quay lại xem cùng một cây vào mùa khác, cháu sẽ thấy nó đổi thay."
+2-5-vi-sao-1,Lời dẫn,"Sao lá bàng đổi màu đỏ? Trước khi rụng, chất xanh trong lá mất dần. Màu vàng có sẵn hiện ra, còn màu đỏ do lá làm thêm."
+2-5-vi-sao-2,Lời dẫn,Sao cây bàng trông như nhiều tầng? Cành bàng mọc ngang thành từng vòng quanh thân. Mỗi vòng là một tầng.
+2-5-vi-sao-3,Lời dẫn,Quả bàng đi xa bằng cách nào? Vỏ quả xốp nhẹ nên nổi trên nước. Dơi cũng mang quả đi ăn rồi thả hạt.
+2-5-vi-sao-4,Lời dẫn,"Không biết tên cây thì làm sao? Em cứ vẽ lại và ghi ""chưa biết"". Rồi mang hỏi người lớn hoặc thầy cô."
+2-5-ngoai-doi-be,Ông,"Cháu in phiếu, rủ người lớn ra xem một cái cây thật."
+2-5-ngoai-doi-lon,Ông,"Cháu in phiếu thám hiểm, chọn một cây ở trường hoặc gần nhà. Tháng sau quay lại xem nó đổi gì."
+2-5-cam-on-be,Ông,"Cháu nhìn kỹ lắm, tìm ra năm bí mật. Ông cảm ơn cháu."
+2-5-cam-on-lon,Ông,Cháu tìm và ghi đủ một phiếu về cây bàng. Ông cảm ơn cháu.
+3-1-to-mo-1,Mầm,Tớ từng ở dưới đất đấy. Ở đó bận rộn lắm!
+3-1-to-mo-2-be,Ông,Cháu gạt đất ra xem rễ nhé. Nhẹ tay thôi!
+3-1-to-mo-2-lon,Ông,Phần cây dưới đất lặng lẽ làm nhiều việc. Cháu gạt đất ra xem rễ nhé!
+3-1-doan,Lời dẫn,"Gió to, cây nào dễ đổ nhất?. Cây cao nhất. Cây bị cụt rễ. Cây có rễ nhỏ như râu"
+3-1-kham-pha,Mầm,Chạm hoặc vuốt để gạt đất ra nhé!
+3-1-vo-le-be,Ông,Rễ giữ cây đứng vững. Rễ hút nước cho cây. Có rễ cọc và rễ chùm.
+3-1-vo-le-lon,Ông,"Rễ giữ cây đứng vững, hút nước và chất khoáng từ đất. Rễ cọc có một rễ chính to, đâm sâu. Rễ chùm có nhiều rễ nhỏ tỏa ra từ gốc. Có rễ còn làm thêm việc, như rễ cà rốt cất chất dinh dưỡng."
+3-1-vi-sao-1,Lời dẫn,Rễ uống nước bằng gì? Gần đầu rễ có rất nhiều lông hút bé xíu. Chúng luồn vào đất và hút nước.
+3-1-vi-sao-2,Lời dẫn,"Khoai tây có phải là rễ không? Không. Khoai tây là thân phình to dưới đất, vì trên củ có mắt mọc ra chồi. Khoai lang mới là rễ."
+3-1-vi-sao-3,Lời dẫn,"Rễ có giữ đất không? Có. Rễ cỏ đan thành tấm lưới giữ đất, nên mưa khó cuốn đất đi."
+3-1-vi-sao-4,Lời dẫn,Rễ nào cũng ở dưới đất à? Không đâu. Cây đa thả rễ từ trên cành xuống. Rễ đước thì chống nghiêng phía trên mặt bùn.
+3-1-ngoai-doi-be,Ông,Cháu xem một cọng hành còn rễ trong bếp nhé.
+3-1-ngoai-doi-lon,Ông,"Khi nhà làm vườn, cháu xin một cây cỏ và một cây rau vừa nhổ, rồi so rễ của chúng."
+3-1-cam-on-be,Ông,"Cháu gạt đất thật khéo, còn thử cả gió to. Ông cảm ơn cháu."
+3-1-cam-on-lon,Ông,Cháu đào rễ ba cây và thử sức gió. Ông cảm ơn cháu.
+3-2-to-mo-1-be,Ông,"Rễ ở dưới thấp, hoa ở trên cao. Nước lên đó kiểu gì nhỉ?"
+3-2-to-mo-1-lon,Ông,"Rễ ở dưới đất, hoa ở tít trên cao. Không có máy bơm, nước lên bằng cách nào?"
+3-2-to-mo-2,Mầm,"Mình nhuộm màu cho nước, thế là thấy đường đi ngay!"
+3-2-doan,Lời dẫn,"Cắm cúc trắng vào nước màu một ngày, hoa sẽ sao?. Hoa vẫn trắng tinh. Cánh hoa ngả theo màu nước. Hoa héo ngay lập tức"
+3-2-kham-pha,Mầm,Chọn một màu pha vào cốc nước nhé!
+3-2-vo-le-be,Ông,"Trong thân có những ống rất nhỏ. Nước theo ống đi lên lá và hoa. Lá thả hơi nước, kéo nước lên tiếp."
+3-2-vo-le-lon,Ông,"Trong thân có nhiều ống dẫn nhỏ như sợi tóc, chạy từ rễ lên lá và hoa. Lá thoát hơi nước ra ngoài, kéo nước phía dưới lên theo. Mỗi nhóm ống nuôi một phần của cây, nên hoa có thể ra hai màu."
+3-2-vi-sao-1,Lời dẫn,"Cây cao mấy chục mét, nước vẫn lên được à? Được. Các hạt nước tí hon nắm tay nhau thành một dải. Lá kéo ở trên thì cả dải đi lên."
+3-2-vi-sao-2,Lời dẫn,Nước lên lá rồi đi đâu? Phần lớn bay ra ngoài thành hơi nước. Cây chỉ giữ lại một phần nhỏ.
+3-2-vi-sao-3,Lời dẫn,"Sao buổi trưa nắng cây hay rũ lá? Lá mất nước nhanh hơn rễ kịp hút. Chiều mát, cây uống đủ thì lá tươi lại."
+3-2-vi-sao-4,Lời dẫn,"Chất đường cây làm ra được chở đi đâu? Từ lá tới rễ, hoa và quả, theo một loại ống khác."
+3-2-ngoai-doi-be,Ông,Cháu cùng người lớn cắm hoa trắng vào nước màu nhé.
+3-2-ngoai-doi-lon,Ông,Cháu cùng người lớn cắm một cành cúc trắng vào nước pha màu thực phẩm. Cứ vài giờ vẽ lại một lần.
+3-2-cam-on-be,Ông,Cháu làm bông hoa uống nước màu. Ông cảm ơn cháu.
+3-2-cam-on-lon,Ông,"Cháu tìm ra đường đi của nước, còn tạo được bông hoa hai màu. Ông cảm ơn cháu."
+3-3-to-mo-1,Đốm,Tớ nhặt được sáu chiếc lá rụng. Chẳng chiếc nào giống chiếc nào!
+3-3-to-mo-2-be,Ông,Cháu xếp lá thành nhóm giúp ông. Chia kiểu gì cũng được!
+3-3-to-mo-2-lon,Ông,"Nhà khoa học hay xếp các vật thành nhóm. Cháu chọn cách chia, rồi thử đổi cách khác xem."
+3-3-doan,Lời dẫn,"Sáu chiếc lá, có mấy cách chia nhóm?. Chỉ một cách đúng. Nhiều cách, tùy mình nhìn gì. Không chia được"
+3-3-kham-pha,Mầm,Bạn muốn chia lá theo điều gì?
+3-3-vo-le-be,Ông,"Lá có nhiều hình, nhiều cỡ. Đổi cách nhìn thì nhóm cũng đổi. Hình lá giúp cây sống hợp chỗ."
+3-3-vo-le-lon,Ông,"Có nhiều cách phân loại lá: theo mép, theo dáng, theo gân. Cùng một chiếc lá có thể đổi nhóm khi ta đổi cách chia. Hình dạng lá thường hợp với nơi sống: hứng nắng, chịu gió hay giữ nước."
+3-3-vi-sao-1,Lời dẫn,"Lá kép khác một cành nhiều lá thế nào? Nhìn nách cuống: chồi mọc ở gốc cả chiếc lá kép, không mọc ở gốc từng lá con."
+3-3-vi-sao-2,Lời dẫn,"Sao trinh nữ khép lá? Khi bị chạm, nước ở gốc lá con chạy đi chỗ khác nên lá cụp xuống. Có lẽ để con vật bớt muốn ăn."
+3-3-vi-sao-3,Lời dẫn,"Gân lá để làm gì? Gân là đường ống đưa nước tới, chở chất dinh dưỡng đi. Gân còn làm khung cho lá căng."
+3-3-vi-sao-4,Lời dẫn,"Lá có phải lúc nào cũng xanh? Không. Có lá đỏ, tím hay vàng. Nhưng phần lớn vẫn có chất xanh để hứng nắng."
+3-3-ngoai-doi-be,Ông,Cháu nhặt năm chiếc lá rụng rồi xếp thành hai nhóm.
+3-3-ngoai-doi-lon,Ông,"Cháu nhặt năm chiếc lá rụng, chia theo hai cách khác nhau rồi đố người nhà đoán cách chia."
+3-3-cam-on-be,Ông,"Cháu xếp lá theo nhiều cách, hay quá! Ông cảm ơn cháu."
+3-3-cam-on-lon,Ông,Cháu cho ông thấy cùng một chiếc lá có thể ở nhiều nhóm. Ông cảm ơn cháu.
+3-4-to-mo-1,Mầm,Tớ là hạt mầm đấy! Ngày trước tớ nằm trong một quả.
+3-4-to-mo-2-be,Ông,"Hạt không có chân, mà đi xa lắm. Cháu xem chúng đi kiểu gì!"
+3-4-to-mo-2-lon,Ông,"Hạt không có chân mà vẫn đi được rất xa. Cháu bổ quả ra, rồi đoán cách đi của từng hạt nhé!"
+3-4-doan,Lời dẫn,Hạt cây đi xa bằng cách nào?. Chỉ nhờ gió thổi. Mỗi loài một cách. Hạt không đi đâu cả
+3-4-vo-le-be,Ông,"Trong quả có hạt. Hạt có thể mọc thành cây mới. Hạt đi bằng gió, nước, con vật hoặc tự bung."
+3-4-vo-le-lon,Ông,"Quả bao bọc và che chở cho hạt. Hạt đi xa nhờ gió, nước, con vật, hoặc nhờ vỏ tự bung ra. Đi xa cây mẹ, cây con có thêm chỗ, ánh sáng và nước."
+3-4-vi-sao-1,Lời dẫn,"Sao hạt phải đi xa cây mẹ? Ở sát gốc mẹ, cây con phải giành nắng và nước. Đi xa thì dễ có chỗ riêng hơn."
+3-4-vi-sao-2,Lời dẫn,Quả chuối sao không thấy hạt? Chuối mình ăn là giống không có hạt cứng. Người ta trồng nó bằng cây con mọc từ gốc.
+3-4-vi-sao-3,Lời dẫn,"Ăn nhầm hạt, cây có mọc trong bụng không? Không đâu! Bụng thiếu không khí, lại có dịch tiêu hóa. Nhưng đừng nuốt hạt, dễ hóc. Lỡ nuốt hạt lạ thì báo người lớn ngay."
+3-4-vi-sao-4,Lời dẫn,"Người có giúp hạt đi xa không? Có. Hạt bám vào quần áo, đế giày. Người ta còn chở hạt đi trồng khắp thế giới."
+3-4-ngoai-doi-be,Ông,"Khi ăn quả, cháu đếm xem có mấy hạt nhé."
+3-4-ngoai-doi-lon,Ông,"Trong một tuần, cháu gom hạt của các quả nhà ăn, rửa sạch, dán vào giấy và ghi tên."
+3-4-cam-on-be,Ông,Cháu giúp năm loại hạt đi xa. Ông cảm ơn cháu.
+3-4-cam-on-lon,Ông,Cháu bổ năm quả và tìm ra bốn cách hạt đi xa. Ông cảm ơn cháu.
+3-5-to-mo-1-be,Ông,"Trong nhà ông có nhiều cây lắm, mà chúng trốn kỹ!"
+3-5-to-mo-1-lon,Ông,"Trong nhà ông có rất nhiều cây, chỉ là chúng đã đổi hình dạng. Cháu tìm xem!"
+3-5-to-mo-2,Đốm,Cây trốn trong nhà á? Tớ soi đèn cho bạn nhé!
+3-5-doan,Lời dẫn,Đôi dép cao su làm từ đâu?. Từ nhựa trắng của một loài cây. Từ da con vật. Từ đá mềm
+3-5-vo-le-be,Ông,"Nhiều đồ trong nhà làm từ cây. Gỗ từ thân, cơm từ hạt, nón từ lá. Mình dùng tiết kiệm để giữ cây."
+3-5-vo-le-lon,Ông,"Người ta dùng gần như mọi bộ phận của cây: thân, lá, hạt, sợi, mủ. Nhiều vật đã đổi hình nên khó nhận ra, như giấy và cao su. Dùng giấy hai mặt, giữ đồ bền lâu cũng là cách giữ cây."
+3-5-vi-sao-1,Lời dẫn,Đồ nhựa có làm từ cây không? Phần lớn nhựa làm từ dầu mỏ. Dép nhựa và dép cao su trông giống nhau nhưng khác nguồn gốc.
+3-5-vi-sao-2,Lời dẫn,"Một tờ giấy dùng xong thì sao? Giấy sạch có thể ngâm, nghiền ra rồi làm thành giấy mới. Vì thế mình gom giấy vụn lại."
+3-5-vi-sao-3,Lời dẫn,Lấy mủ có làm cây cao su chết không? Không. Người thợ chỉ cạo một đường mỏng ở vỏ. Cây lành lại và cho mủ tiếp nhiều năm.
+3-5-vi-sao-4,Lời dẫn,"Mọi cái áo đều từ cây bông à? Không. Có áo từ sợi nhân tạo, từ len của cừu hay tơ của con tằm."
+3-5-ngoai-doi-be,Ông,Cháu tìm ba đồ vật từ cây trong nhà mình nhé.
+3-5-ngoai-doi-lon,Ông,"Cháu lập bảng: tên đồ vật, làm từ cây gì, từ bộ phận nào. Món nào không chắc thì hỏi người lớn."
+3-5-cam-on-be,Ông,Cháu tìm ra sáu bạn cây trốn trong nhà. Ông cảm ơn cháu.
+3-5-cam-on-lon,Ông,Cháu tìm đủ sáu món và biết mỗi món từ đâu mà ra. Ông cảm ơn cháu.
+4-1-to-mo-1-be,Ông,Hai chậu đậu giống nhau. Sao một chậu lại héo?
+4-1-to-mo-1-lon,Ông,"Ông trồng hai chậu đậu cùng một ngày. Vậy mà một chậu xanh, một chậu héo. Cháu tìm nguyên nhân giúp ông!"
+4-1-to-mo-2,Mầm,Mình làm thí nghiệm đi! Đổi thử xem cây cần gì.
+4-1-doan,Lời dẫn,"Muốn biết cây có cần nắng không, em làm thế nào?. Trồng một chậu trong bóng tối. Trồng hai chậu, chỉ khác nhau chuyện nắng. Trồng hai chậu, khác nhau thật nhiều thứ"
+4-1-kham-pha,Mầm,Bạn muốn thử bỏ thứ gì ở chậu B?
+4-1-vo-le-be,Ông,"Cây cần nắng, nước và không khí. Cây cần cả chất khoáng và hơi ấm. Mỗi lần thử, chỉ đổi một thứ."
+4-1-vo-le-lon,Ông,"Cây cần ánh sáng, nước, không khí, chất khoáng và nhiệt độ thích hợp. Thiếu một thứ thôi, cây cũng khó lớn khỏe. Muốn biết chắc nguyên nhân, mỗi lần chỉ đổi một yếu tố."
+4-1-vi-sao-1,Lời dẫn,"Sao cây trong tối lại cao hơn? Cây dồn sức vươn dài để tìm ánh sáng. Cao đấy, nhưng thân mảnh và lá nhạt."
+4-1-vi-sao-2,Lời dẫn,"Sao hạt đậu trong tối vẫn nảy mầm? Trong hạt có sẵn đồ ăn để dành. Hết phần ấy, cây con phải có nắng."
+4-1-vi-sao-3,Lời dẫn,"Cây trồng trong nước không có đất vẫn sống à? Được, nếu trong nước có đủ chất khoáng. Người ta trồng rau như thế gọi là thủy canh."
+4-1-vi-sao-4,Lời dẫn,"Cây nào cũng cần nhiều nắng như nhau à? Không. Hướng dương thích nắng gắt, còn dương xỉ thích chỗ râm. Mỗi loài cần một lượng khác nhau."
+4-1-ngoai-doi-be,Ông,"Cháu gieo đậu vào hai cốc. Một cốc để sáng, một cốc để tối."
+4-1-ngoai-doi-lon,Ông,"Cháu gieo đậu xanh vào hai cốc giống hệt nhau, chỉ đổi một điều. Mỗi ngày đo chiều cao và ghi lại."
+4-1-cam-on-be,Ông,Cháu tìm ra điều cây cần. Ông cảm ơn cháu.
+4-1-cam-on-lon,Ông,Cháu làm thí nghiệm rất công bằng. Giờ ông biết cách chăm hai chậu đậu rồi. Cảm ơn cháu.
+4-2-to-mo-1,Mầm,"Cây không có miệng, thế mà vẫn lớn. Lạ ghê!"
+4-2-to-mo-2-be,Ông,Trong lá có một nhà bếp. Cháu vào nấu thử nhé!
+4-2-to-mo-2-lon,Ông,Trong mỗi chiếc lá có một nhà bếp tí hon. Cháu thử vận hành xem bếp cần những gì!
+4-2-doan,Lời dẫn,Cây lấy đồ ăn ở đâu ra?. Rễ hút đồ ăn từ đất. Lá tự làm ra đồ ăn. Người bón cho cây ăn
+4-2-vo-le-be,Ông,"Lá tự làm ra đường. Lá cần nắng, nước và các-bô-níc. Làm đường xong, lá thả ra ô-xy."
+4-2-vo-le-lon,Ông,Lá dùng ánh sáng để biến nước và các-bô-níc thành đường. Việc đó gọi là quang hợp. Quang hợp còn thả ra ô-xy cho người và muôn loài thở. Thiếu một nguyên liệu thì cả bếp chậm lại. Trời tối thì bếp nghỉ.
+4-2-vi-sao-1,Lời dẫn,"Lá đỏ, lá tím có làm ra đường không? Có. Trong lá ấy vẫn có chất diệp lục, chỉ bị màu đỏ, tím che mất thôi."
+4-2-vi-sao-2,Lời dẫn,Xương rồng không có lá xanh thì nấu ở đâu? Nấu ở thân. Thân xương rồng xanh vì có chất diệp lục.
+4-2-vi-sao-3,Lời dẫn,Đường cây làm ra sao rau không ngọt? Cây dùng phần lớn đường để sống và lớn. Phần khác đổi thành tinh bột hay chất xơ nên không ngọt.
+4-2-vi-sao-4,Lời dẫn,"Cây ăn sâu bọ có cần nắng không? Vẫn cần. Cây nắp ấm tự làm ra đường, bắt sâu bọ chỉ để thêm chất khoáng."
+4-2-ngoai-doi-be,Ông,Cháu nhặt một lá úa và một lá xanh đã rụng.
+4-2-ngoai-doi-lon,Ông,Cháu quan sát một cây trong nhà: lá quay về phía nào? Đoán xem vì sao rồi xem lại sau một tuần.
+4-2-cam-on-be,Ông,Cháu nấu giỏi quá! Cây đủ đường nở hoa rồi. Cảm ơn cháu.
+4-2-cam-on-lon,Ông,Cháu vận hành trơn tru nhà bếp trong lá. Ông cảm ơn cháu.
+4-3-to-mo-1,Đốm,Đêm rồi mà lá cây vẫn bận rộn. Mình soi đèn cho bạn xem!
+4-3-to-mo-2-be,Ông,Cây có mũi đâu mà thở nhỉ? Cháu xem thử nhé!
+4-3-to-mo-2-lon,Ông,"Cây không có mũi, không có phổi. Vậy cây có thở không? Cháu theo dõi một chiếc lá suốt ngày đêm nhé!"
+4-3-doan,Lời dẫn,Cây hô hấp vào lúc nào?. Chỉ ban ngày. Chỉ ban đêm. Cả ngày lẫn đêm
+4-3-vo-le-be,Ông,"Cây hô hấp cả ngày lẫn đêm. Hô hấp lấy ô-xy, thải các-bô-níc. Quang hợp chỉ chạy khi có nắng."
+4-3-vo-le-lon,Ông,"Cây hô hấp suốt ngày đêm: lấy ô-xy vào, thải các-bô-níc ra, để có sức sống và lớn. Khi có ánh sáng, cây làm thêm một việc nữa là quang hợp: lấy các-bô-níc, thả ô-xy. Ban ngày nắng tốt, quang hợp mạnh hơn hô hấp nên cây thả ra nhiều ô-xy hơn."
+4-3-vi-sao-1,Lời dẫn,"Lá ngâm trong nước để ngoài nắng, sao có bọt? Đó là khí thoát ra từ lá, có cả ô-xy. Nước ấm lên cũng thả ra một ít bọt khí nữa."
+4-3-vi-sao-2,Lời dẫn,"Để cây trong phòng ngủ có hết ô-xy không? Vài chậu cây dùng rất ít ô-xy, ít hơn nhiều so với một người. Không cần lo đâu."
+4-3-vi-sao-3,Lời dẫn,"Rễ có hô hấp không? Có. Rễ lấy không khí trong các khe đất. Đất ngập nước lâu, rễ thiếu khí và thối."
+4-3-vi-sao-4,Lời dẫn,"Hoa hướng dương quay theo mặt trời thật à? Khi còn non thì có. Lúc hoa đã nở, phần lớn đứng yên và quay về hướng đông."
+4-3-ngoai-doi-be,Ông,"Đặt tay lên ngực, cháu đếm nhịp thở. Rồi kể người nhà nghe cây thở thế nào."
+4-3-ngoai-doi-lon,Ông,"Cháu thả một chiếc lá tươi vừa rụng vào cốc nước trong, để ra chỗ nắng. Một giờ sau xem trên lá có gì."
+4-3-cam-on-be,Ông,Cháu theo dõi lá cả ngày đêm. Ông cảm ơn cháu.
+4-3-cam-on-lon,Ông,Cháu phân biệt được hai dòng khí của lá. Nhiều người lớn còn nhầm đấy! Ông cảm ơn cháu.
+4-4-to-mo-1-be,Ông,"Mấy chậu đậu ốm rồi. Bác sĩ cây ơi, khám giúp ông!"
+4-4-to-mo-1-lon,Ông,"Mấy chậu đậu của ông ốm, mỗi chậu một kiểu. Mời bác sĩ cây khám kỹ rồi hãy chữa nhé!"
+4-4-to-mo-2,Mầm,"Cây không nói được, nhưng lá thì kể nhiều chuyện lắm!"
+4-4-doan,Lời dẫn,Cây có lá vàng thì nên làm gì?. Bón thật nhiều phân. Tưới thật nhiều nước. Khám xem vì sao đã
+4-4-vo-le-be,Ông,"Đất có chất khoáng cho cây. Phân bón thêm chất khoáng vào đất. Bón vừa đủ, nhiều quá là hại cây."
+4-4-vo-le-lon,Ông,"Cây hút chất khoáng trong đất. Trồng lâu, đất nghèo đi, nên ta bón phân để bù lại. Phân không phải đồ ăn của cây. Cây tự làm ra đường, chất khoáng giúp cây làm việc đó tốt hơn. Bón quá nhiều làm hại rễ. Khám trước, chữa sau."
+4-4-vi-sao-1,Lời dẫn,"Sao cây trong rừng không ai bón mà vẫn xanh? Lá rụng, cây chết mục đi, trả chất khoáng về đất. Nấm và vi khuẩn giúp việc này."
+4-4-vi-sao-2,Lời dẫn,"Phân ủ khác phân mua thế nào? Phân ủ từ lá, rau, cho chất khoáng từ từ và làm đất tơi. Phân mua đậm đặc nên phải đong cẩn thận."
+4-4-vi-sao-3,Lời dẫn,"Lá vàng có luôn là do thiếu phân không? Không. Tưới quá nhiều, thiếu nắng, sâu bệnh hay lá già cũng làm lá vàng."
+4-4-vi-sao-4,Lời dẫn,"Chất khoáng gồm những gì? Nhiều lắm! Ba thứ cây cần nhiều là đạm, lân và ka-li. Trên bao phân thường ghi N, P, K."
+4-4-ngoai-doi-be,Ông,"Cháu khám một cây trong nhà: nhìn lá, sờ đất."
+4-4-ngoai-doi-lon,Ông,"Cháu lập sổ khám cho một cây trong nhà: màu lá, độ ẩm đất, chỗ đặt. Đoán xem cây cần gì."
+4-4-cam-on-be,Ông,Bốn chậu đậu khỏe lại rồi. Ông cảm ơn bác sĩ!
+4-4-cam-on-lon,Ông,"Cháu khám kỹ rồi mới chữa, đúng là bác sĩ giỏi. Từ nay ông không bón phân mỗi ngày nữa. Cảm ơn cháu."
+4-5-to-mo-1,Mầm,Đồng cỏ đông vui ghê! Ai cũng đang tìm bữa trưa.
+4-5-to-mo-2-be,Ông,Bạn này là bữa trưa của bạn kia. Cháu xếp giúp ông nhé!
+4-5-to-mo-2-lon,Ông,"Loài này là bữa ăn của loài kia, nối nhau thành chuỗi. Cháu dựng chuỗi ấy, rồi thử cất đi một mắt xích xem!"
+4-5-doan,Lời dẫn,"Nếu cỏ biến mất, diều hâu có sao không?. Không sao, diều hâu ăn thịt mà. Rồi diều hâu cũng đói. Diều hâu càng dễ săn mồi"
+4-5-vo-le-be,Ông,"Cỏ là mắt xích đầu tiên. Loài này là bữa ăn của loài kia. Mất một loài, các loài khác đổi theo."
+4-5-vo-le-lon,Ông,"Chuỗi thức ăn thường bắt đầu từ cây xanh, vì cây tự làm ra đồ ăn từ ánh nắng. Mũi tên đi từ loài bị ăn tới loài ăn nó. Mất một mắt xích, cả chuỗi thay đổi. Vì thế loài nhỏ bé cũng quan trọng."
+4-5-vi-sao-1,Lời dẫn,"Sao không bắt hết rắn cho an toàn? Rắn ăn chuột. Hết rắn, chuột sinh sôi, phá lúa. Mình chỉ cần tránh xa và báo người lớn."
+4-5-vi-sao-2,Lời dẫn,"Diều hâu chết thì ai ăn? Nấm, vi khuẩn và côn trùng làm xác tan ra. Chất khoáng về đất, nuôi cỏ mới."
+4-5-vi-sao-3,Lời dẫn,Người ở đâu trong chuỗi? Tùy bữa! Ăn rau thì mình đứng ngay sau cây. Ăn cá thì mình đứng xa hơn.
+4-5-vi-sao-4,Lời dẫn,"Sao cỏ nhiều mà diều hâu lại ít? Mỗi lần ăn, chỉ một phần nhỏ năng lượng được chuyển tiếp. Càng về cuối chuỗi càng ít."
+4-5-ngoai-doi-be,Ông,Cháu tìm một chiếc lá bị cắn. Đoán xem ai đã ăn?
+4-5-ngoai-doi-lon,Ông,"Cháu ngồi yên mười phút trong vườn, ghi lại các con vật mình thấy, rồi vẽ một chuỗi thức ăn."
+4-5-cam-on-be,Ông,Cháu dựng lại cả đồng cỏ. Ông cảm ơn cháu.
+4-5-cam-on-lon,Ông,Cháu cho ông thấy ngọn cỏ nhỏ nuôi cả đồng cỏ lớn. Ông cảm ơn cháu.
+5-1-to-mo-1-be,Ông,Nấm không phải là cây đâu. Cháu soi xem vì sao nhé!
+5-1-to-mo-1-lon,Ông,"Ai cũng gọi là cây nấm, vậy mà nấm không phải là cây. Cháu soi kỹ xem khác ở đâu nhé!"
+5-1-to-mo-2,Mầm,Hả? Thế nấm không phải họ hàng của mình à?
+5-1-doan,Lời dẫn,Vì sao nấm không phải là cây?. Vì nấm bé quá. Vì nấm không tự làm ra đồ ăn. Vì nấm không có hoa
+5-1-kham-pha,Mầm,Đây là nấm rơm ông trồng. Bấm vào từng số nhé!
+5-1-vo-le-be,Ông,"Nấm không phải là cây. Nấm không có chất xanh như lá. Nấm lấy đồ ăn từ rơm, gỗ mục."
+5-1-vo-le-lon,Ông,"Nấm không phải thực vật, cũng không phải động vật. Nấm là một nhóm riêng. Nấm không có chất diệp lục nên không tự làm ra đường. Sợi nấm hút chất dinh dưỡng từ rơm, gỗ, lá mục. Nấm rơm có mũ, phiến, cuống và sợi nấm. Nấm sinh sôi bằng bào tử."
+5-1-vi-sao-1,Lời dẫn,"Nấm gần với cây hay gần với con vật hơn? Lạ lắm: khi so kỹ bên trong tế bào, nấm lại gần với động vật hơn là với cây."
+5-1-vi-sao-2,Lời dẫn,"Sao nấm hay mọc sau mưa? Sợi nấm nằm sẵn trong đất. Có nước, chúng hút no rồi đẩy mũ nấm lên rất nhanh."
+5-1-vi-sao-3,Lời dẫn,Phần lớn nhất của nấm ở đâu? Ở dưới đất hay trong gỗ. Cây nấm mình thấy chỉ là phần mọc lên để thả bào tử.
+5-1-vi-sao-4,Lời dẫn,"Nấm có ích gì cho khu vườn? Nấm làm lá rụng, cành khô mục ra, trả chất khoáng về đất cho cây dùng."
+5-1-ngoai-doi-be,Ông,"Cùng người lớn, cháu xem nấm trồng mua về. Tìm mũ, phiến, cuống nhé!"
+5-1-ngoai-doi-lon,Ông,"Cháu nhờ người lớn chẻ đôi một cây nấm trồng mua về, rồi vẽ lại mũ, phiến và cuống."
+5-1-cam-on-be,Ông,Nhờ cháu mà hang nấm sáng lại rồi. Ông cảm ơn cháu.
+5-1-cam-on-lon,Ông,Cháu soi rõ từng bộ phận của nấm. Từ nay ông không gọi nhầm nấm là cây nữa. Cảm ơn cháu.
+5-2-to-mo-1,Đốm,Dừng lại đã! Có nấm lạ mọc kìa.
+5-2-to-mo-2-be,Ông,"Nhìn thôi, đừng chạm nhé. Ông cũng không biết nấm này!"
+5-2-to-mo-2-lon,Ông,"Cháu chỉ nhìn thôi, đừng chạm. Ông sống từng này tuổi mà cũng không dám nói chắc nấm này là nấm gì!"
+5-2-doan,Lời dẫn,"Nhìn bằng mắt có biết nấm nào độc không?. Có, nhìn màu là biết. Có, nếu nhìn thật kỹ. Không, không ai đoán chắc được"
+5-2-kham-pha,Mầm,"Hai cây nấm này, cây nào độc? Bạn đoán thử xem!"
+5-2-vo-le-be,Ông,"Không ai nhìn mà biết nấm độc. Nấm lạ: không chạm, không hái, không ăn. Lỡ ăn rồi thì báo người lớn ngay."
+5-2-vo-le-lon,Ông,"Không có mẹo nào nhìn bằng mắt mà biết chắc nấm độc hay không. Chỉ ăn nấm người lớn mua ở nơi bán tin cậy. Nấm mọc hoang thì không chạm, không hái, không nếm. Nếu ai đã ăn nấm lạ, phải tới bệnh viện ngay, kể cả khi chưa thấy đau."
+5-2-vi-sao-1,Lời dẫn,Sao nấm lại có chất độc? Có thể để động vật bớt ăn nó. Các nhà khoa học vẫn đang tìm hiểu thêm.
+5-2-vi-sao-2,Lời dẫn,"Sao người bán nấm biết nấm nào ăn được? Nơi bán tin cậy bán nấm trồng từ giống đã biết rõ. Nấm hái ngoài rừng thì dù ai cho, ai bán, mình cũng không ăn."
+5-2-vi-sao-3,Lời dẫn,"Dùng ứng dụng chụp ảnh nhận ra nấm được không? Không nên tin. Ảnh không đủ để biết chắc, mà nhầm một lần là rất nguy hiểm."
+5-2-vi-sao-4,Lời dẫn,Sao chưa đau bụng mà vẫn phải đi khám? Có loại nấm độc nhiều giờ sau mới làm người ta đau. Đi sớm thì bác sĩ dễ giúp hơn.
+5-2-ngoai-doi-be,Ông,Cháu kể cho cả nhà nghe: vì sao không ăn nấm lạ.
+5-2-ngoai-doi-lon,Ông,"Cháu làm một tấm biển nhỏ ""Nấm lạ: không chạm, không hái, không ăn"" rồi giải thích cho cả nhà."
+5-2-cam-on-be,Ông,"Cháu biết dừng lại, ông yên tâm lắm. Cảm ơn cháu."
+5-2-cam-on-lon,Ông,Cháu gỡ được bốn lời đồn nguy hiểm. Nhờ cháu mà cả xóm an toàn hơn. Ông cảm ơn cháu.
+5-3-to-mo-1,Mầm,"Lúc nãy cục bột bé tí, giờ phồng to thế này!"
+5-3-to-mo-2-be,Ông,Trong bột có bạn nấm tí hon. Cháu tìm xem bạn ấy thích gì!
+5-3-to-mo-2-lon,Ông,"Trong bột có hàng triệu bạn nấm men, bé tới mức không nhìn thấy. Cháu thử xem các bạn ấy thích điều gì!"
+5-3-doan,Lời dẫn,Men thích nước thế nào nhất?. Nước lạnh như trong tủ lạnh. Nước ấm. Nước gần sôi
+5-3-kham-pha,Mầm,"Lọ này có men, nước và đường. Chọn nhiệt độ rồi chờ một giờ nhé!"
+5-3-vo-le-be,Ông,"Nấm men bé xíu, ăn đường. Men thả khí, làm bột phồng lên. Men thích ấm, sợ nóng quá."
+5-3-vo-le-lon,Ông,"Men làm bánh là nấm có ích, mỗi bạn chỉ là một tế bào. Men ăn đường trong bột, thả ra khí các-bô-níc. Bọt khí bị giữ trong bột nên bánh phồng lên. Ấm thì men làm việc nhanh, lạnh thì chậm lại, nóng quá thì chết."
+5-3-vi-sao-1,Lời dẫn,"Ăn bánh mì là ăn cả men sống à? Không. Lò nướng rất nóng, men đã chết hết từ lâu rồi."
+5-3-vi-sao-2,Lời dẫn,Men sinh ra men con thế nào? Trên mình men mọc ra một chồi nhỏ. Chồi lớn dần rồi tách ra thành bạn men mới.
+5-3-vi-sao-3,Lời dẫn,Có bánh nào phồng mà không cần men không? Có. Nhiều loại bánh dùng bột nở. Bột nở tạo khí mà không cần sinh vật nào.
+5-3-vi-sao-4,Lời dẫn,Nấm men còn giúp làm gì? Người ta dùng men làm bánh bao và nghiên cứu trong phòng thí nghiệm.
+5-3-ngoai-doi-be,Ông,Cháu bẻ một miếng bánh mì. Đếm các lỗ nhỏ bên trong nhé!
+5-3-ngoai-doi-lon,Ông,"Cháu cùng người lớn cho men, đường và nước ấm vào chai, chụp bóng bay lên miệng chai rồi chờ một giờ."
+5-3-cam-on-be,Ông,Ổ bánh phồng to rồi! Ông cảm ơn cháu.
+5-3-cam-on-lon,Ông,Cháu tìm ra điều men thích và điều men sợ. Bánh hôm nay nở rất đẹp. Ông cảm ơn cháu.
+5-4-to-mo-1-be,Ông,Bánh của ông mọc đốm xanh rồi. Ai làm thế nhỉ?
+5-4-to-mo-1-lon,Ông,"Ông để quên lát bánh mì mấy hôm, giờ nó mọc đốm xanh đốm xám. Cháu tìm thủ phạm giúp ông!"
+5-4-to-mo-2,Mầm,"Đốm này có lông nữa! Mình nhìn thôi, đừng ngửi nhé."
+5-4-doan,Lời dẫn,Để lát bánh ở đâu thì mau mốc nhất?. Trong túi kín để ngoài bàn. Trong tủ lạnh. Sấy khô giòn
+5-4-kham-pha,Mầm,"Bốn lát bánh, bốn chỗ để. Kéo cho ngày trôi đi nhé!"
+5-4-vo-le-be,Ông,Nấm mốc làm hỏng bánh mì. Mốc thích nơi ấm và ẩm. Bánh mốc thì bỏ cả gói.
+5-4-vo-le-lon,Ông,"Bào tử nấm mốc bay khắp nơi, rơi vào thức ăn ẩm và ấm thì mọc thành sợi. Làm khô, làm lạnh, ướp muối hoặc đường đều khiến mốc khó mọc. Một lát đã mốc thì bỏ cả gói, vì sợi mốc ăn sâu và có loại tạo ra chất độc."
+5-4-vi-sao-1,Lời dẫn,"Nấm mốc từ đâu tới? Từ bào tử bé xíu bay trong không khí. Chúng có ở khắp nơi, chỉ chờ chỗ ẩm để mọc."
+5-4-vi-sao-2,Lời dẫn,"Nấm mốc có lúc nào giúp mình không? Có. Có loại giúp làm tương, có loại cho ta thuốc kháng sinh. Nhưng mốc lạ trên thức ăn thì không ăn."
+5-4-vi-sao-3,Lời dẫn,"Sao không được ngửi đồ mốc? Bào tử nhẹ như bụi, hít vào có thể làm mình ho hoặc khó thở."
+5-4-vi-sao-4,Lời dẫn,"Nướng lại bánh mốc có ăn được không? Không. Nóng giết được mốc, nhưng chất độc nó để lại có thể vẫn còn."
+5-4-ngoai-doi-be,Ông,Cháu xem ngày hết hạn trên gói bánh cùng người lớn.
+5-4-ngoai-doi-lon,Ông,"Cháu cùng người lớn xem bếp nhà mình: món nào được làm khô, làm lạnh, ướp muối hay đường?"
+5-4-cam-on-be,Ông,Cháu tìm ra thủ phạm rồi! Ông cảm ơn cháu.
+5-4-cam-on-lon,Ông,"Từ nay ông biết cất bánh cho đúng, và không cạo mốc để ăn cố nữa. Ông cảm ơn cháu."
+6-1-to-mo-1-be,Ông,"Hoa đẹp quá! Hoa nở để làm gì, cháu nhỉ?"
+6-1-to-mo-1-lon,Ông,Mùa xuân nào ông cũng ngắm hoa đào. Nhưng cây nở hoa đâu phải để cho ông ngắm! Cháu tìm hiểu giúp ông nhé.
+6-1-to-mo-2,Mầm,Bên trong bông hoa có nhiều lớp lắm. Mình tách ra xem đi!
+6-1-doan,Lời dẫn,Cây nở hoa để làm gì?. Để cho đẹp. Để tạo ra quả và hạt. Để hứng nắng
+6-1-kham-pha,Mầm,Tách từ ngoài vào trong nhé. Lớp nào ở ngoài cùng?
+6-1-vo-le-be,Ông,Hoa giúp cây tạo ra quả và hạt. Nhị có hạt phấn. Nhụy có noãn. Cánh hoa mời ong bướm tới.
+6-1-vo-le-lon,Ông,"Hoa là cơ quan sinh sản của cây có hoa. Nhị là phần đực, tạo ra hạt phấn. Nhụy là phần cái, trong bầu nhụy có noãn. Đài che chở cho nụ, cánh hoa mời gọi ong bướm."
+6-1-vi-sao-1,Lời dẫn,"Cây nào cũng có hoa à? Không. Rêu, dương xỉ, cây thông đều không có hoa. Thông có nón, còn rêu và dương xỉ có bào tử."
+6-1-vi-sao-2,Lời dẫn,"Sao hoa có nhiều màu thế? Mỗi màu mời một loài khách. Ong thích màu xanh dương và vàng, nhưng không nhìn thấy màu đỏ như mình."
+6-1-vi-sao-3,Lời dẫn,Hoa có mùi thơm để làm gì? Mùi thơm cũng là lời mời. Có hoa thơm về đêm để gọi bướm đêm.
+6-1-vi-sao-4,Lời dẫn,Bông cúc có phải là một bông hoa không? Thật ra đó là cả một bó! Rất nhiều hoa nhỏ xếp sát nhau.
+6-1-ngoai-doi-be,Ông,"Cháu nhìn một bông hoa trong vườn. Tìm đài, cánh, nhị, nhụy nhé!"
+6-1-ngoai-doi-lon,Ông,"Cháu nhặt một bông hoa đã rụng, tách từng lớp rồi dán lên giấy và ghi tên."
+6-1-cam-on-be,Ông,Hoa đào nở lại rồi! Ông cảm ơn cháu.
+6-1-cam-on-lon,Ông,"Giờ nhìn bông hoa, ông thấy cả một xưởng nhỏ làm ra hạt. Ông cảm ơn cháu."
+6-2-to-mo-1,Mầm,Giàn mướp nhiều hoa quá! Sao chỉ có mấy quả thôi?
+6-2-to-mo-2-be,Ông,"Có bông nở rồi rụng, không ra quả. Cháu soi thử xem!"
+6-2-to-mo-2-lon,Ông,"Năm nào cũng có nhiều bông mướp nở xong là rụng, chẳng thành quả. Cây không ốm đâu. Cháu soi giữa hoa xem sao!"
+6-2-doan,Lời dẫn,Vì sao có hoa mướp không ra quả?. Vì hoa đó bị ốm. Vì hoa đó không có nhụy. Vì hoa đó nở muộn
+6-2-kham-pha,Mầm,Nhìn vào giữa hoa nhé. Bông mướp này có gì?
+6-2-vo-le-be,Ông,"Hoa đực chỉ có nhị, không ra quả. Hoa cái có nhụy, ra được quả. Có hoa đủ cả nhị và nhụy."
+6-2-vo-le-lon,Ông,"Hoa đơn tính chỉ có nhị hoặc chỉ có nhụy. Mướp, bí đỏ, dưa chuột có hoa như vậy. Hoa lưỡng tính có cả nhị và nhụy, như dâm bụt, bưởi, sen. Hoa đực không ra quả, nhưng thiếu hoa đực thì hoa cái cũng không có phấn."
+6-2-vi-sao-1,Lời dẫn,Sao mướp nở hoa đực trước? Hoa đực thường nở trước hoa cái. Nhờ vậy khi hoa cái nở thì đã có sẵn phấn.
+6-2-vi-sao-2,Lời dẫn,"Ngắt hết hoa đực cho cây đỡ mệt được không? Đừng nên. Hết hoa đực thì không còn phấn, hoa cái cũng khó thành quả."
+6-2-vi-sao-3,Lời dẫn,"Có loài nào cây đực, cây cái riêng không? Có. Đu đủ và chà là có những cây chỉ mang hoa đực và những cây chỉ mang hoa cái."
+6-2-vi-sao-4,Lời dẫn,"Mướp già để làm gì? Quả mướp già khô đi, bên trong thành xơ. Người ta dùng làm miếng cọ rửa."
+6-2-ngoai-doi-be,Ông,Cháu tìm hoa mướp hay hoa bí. Bông nào có quả non bên dưới?
+6-2-ngoai-doi-lon,Ông,"Cháu đếm hoa đực, hoa cái trên giàn mướp hoặc bí trong ba ngày rồi ghi lại."
+6-2-cam-on-be,Ông,Mướp có thêm quả rồi! Ông cảm ơn cháu.
+6-2-cam-on-lon,Ông,Hóa ra mấy bông rụng ấy cũng có công lớn. Từ nay ông không trách hoa đực nữa. Ông cảm ơn cháu.
+6-3-to-mo-1,Đốm,Bạn ong bận rộn quá! Người dính đầy bột vàng.
+6-3-to-mo-2-be,Ông,Ong tới tìm mật. Mà ong còn giúp hoa nữa đấy!
+6-3-to-mo-2-lon,Ông,Ong tới xin mật và phấn về ăn. Nhưng hoa cũng được giúp một việc rất lớn. Cháu thử lái ong xem!
+6-3-doan,Lời dẫn,Ong giúp hoa việc gì?. Mang phấn sang hoa khác. Tưới nước cho hoa. Đuổi sâu cho hoa
+6-3-kham-pha,Mầm,Bấm vào bông hoa để ong bay tới. Mang phấn cho đúng loài nhé!
+6-3-vo-le-be,Ông,Ong mang phấn từ hoa này sang hoa kia. Phấn phải tới đúng loài hoa. Có hoa nhờ gió mang phấn giúp.
+6-3-vo-le-lon,Ông,"Hạt phấn rơi lên đầu nhụy gọi là thụ phấn. Hoa nhờ ong bướm thường có màu, mùi thơm hoặc mật. Phấn phải tới nhụy của hoa cùng loài. Hoa nhờ gió như ngô, lúa thường nhỏ, không rực rỡ, có rất nhiều phấn nhẹ."
+6-3-vi-sao-1,Lời dẫn,"Ngoài ong ra còn ai mang phấn? Nhiều lắm: bướm, ruồi, bọ cánh cứng, chim hút mật, cả dơi nữa."
+6-3-vi-sao-2,Lời dẫn,"Ong có biết mình đang giúp hoa không? Có lẽ không. Ong chỉ lo tìm đồ ăn, còn phấn thì tự dính vào lông."
+6-3-vi-sao-3,Lời dẫn,Không còn ong thì sao? Nhiều loại quả sẽ ít đi hẳn. Vì vậy người ta trồng hoa và hạn chế phun thuốc để giữ ong.
+6-3-vi-sao-4,Lời dẫn,"Sao có người hắt hơi khi hoa nở? Phấn của một số cây nhờ gió bay rất nhiều trong không khí, làm người bị dị ứng khó chịu."
+6-3-ngoai-doi-be,Ông,Cháu đứng xa ngắm một khóm hoa. Đếm xem có mấy vị khách ghé!
+6-3-ngoai-doi-lon,Ông,"Cháu quan sát một khóm hoa trong mười phút, ghi lại loài nào ghé và ghé mấy bông."
+6-3-cam-on-be,Ông,Bí sắp có quả rồi! Ông cảm ơn cháu và bạn ong.
+6-3-cam-on-lon,Ông,"Ong được no bụng, hoa được thụ phấn, ông thì có bí để ăn. Ông cảm ơn cháu."
+6-4-to-mo-1-be,Ông,"Hôm trước là hoa, hôm nay đã là quả! Ai làm phép thế?"
+6-4-to-mo-1-lon,Ông,"Mới hôm nào còn là bông hoa, giờ đã có quả treo đây. Phép lạ xảy ra bên trong, mắt mình không thấy được."
+6-4-to-mo-2,Mầm,"Mình thu nhỏ lại, chui vào trong hoa xem nhé!"
+6-4-doan,Lời dẫn,Phần nào của hoa lớn lên thành quả?. Cánh hoa. Bầu nhụy. Nhị
+6-4-kham-pha,Mầm,Đây là hoa đào bổ dọc. Kéo thanh để thời gian trôi nhé!
+6-4-vo-le-be,Ông,"Hạt phấn gặp noãn, hạt lớn lên. Noãn thành hạt. Bầu nhụy thành quả."
+6-4-vo-le-lon,Ông,"Thụ phấn: hạt phấn rơi lên đầu nhụy. Thụ tinh: ống phấn đưa phần đực tới gặp phần cái trong noãn, tạo thành phôi. Noãn phát triển thành hạt, bầu nhụy phát triển thành quả."
+6-4-vi-sao-1,Lời dẫn,"Mỗi quả có mấy hạt? Tùy số noãn. Đào thường chỉ có một hạt, đu đủ và dưa hấu có rất nhiều hạt."
+6-4-vi-sao-2,Lời dẫn,"Sao chuối ăn không thấy hạt? Chuối ta ăn lớn thành quả mà không cần thụ tinh, nên hạt không phát triển. Người ta trồng bằng cây con."
+6-4-vi-sao-3,Lời dẫn,Quả chín đổi màu để làm gì? Để báo cho chim và thú: ăn được rồi! Chúng ăn quả rồi giúp mang hạt đi xa.
+6-4-vi-sao-4,Lời dẫn,"Hoa có luôn thành quả không? Không. Nhiều hoa không gặp phấn, hoặc cây không đủ sức nuôi hết, nên rụng bớt."
+6-4-ngoai-doi-be,Ông,Cháu tìm một quả còn sót cánh hoa khô ở đầu. Dưa chuột hay có đấy!
+6-4-ngoai-doi-lon,Ông,"Cháu nhờ người lớn bổ một quả cà chua hoặc quả dưa chuột. Vẽ lại và ghi: phần nào từng là bầu nhụy, phần nào từng là noãn?"
+6-4-cam-on-be,Ông,Có quả rồi! Ông cảm ơn cháu đã chờ cùng hoa.
+6-4-cam-on-lon,Ông,Ông trồng cây cả đời mà nay mới thấy chuyện bên trong bông hoa. Ông cảm ơn cháu.
+6-5-to-mo-1,Mầm,Mình là hạt mầm đây! Bạn có biết trong mình có gì không?
+6-5-to-mo-2-be,Ông,Hạt khô mà gieo xuống lại mọc cây. Cháu mở ra xem nhé!
+6-5-to-mo-2-lon,Ông,"Hạt đậu khô để cả năm trong lọ, gieo xuống đất ẩm lại mọc thành cây. Trong đó phải có gì hay lắm!"
+6-5-doan,Lời dẫn,Trong hạt đậu có gì?. Chỉ có bột. Một cây con bé xíu. Nhiều hạt nhỏ hơn
+6-5-kham-pha,Mầm,Hạt này đã ngâm nước cho mềm. Mình bóc ra nhé!
+6-5-vo-le-be,Ông,Trong hạt có cây con bé xíu. Hạt có sẵn đồ ăn cho cây con. Rễ mọc ra trước tiên.
+6-5-vo-le-lon,Ông,"Hạt đậu gồm vỏ hạt, phôi và chất dinh dưỡng dự trữ trong hai lá mầm. Muốn nảy mầm, hạt cần nước, không khí và nhiệt độ hợp. Rễ mầm ra trước, rồi tới thân, lá. Cây lớn ra hoa, kết quả, lại có hạt mới."
+6-5-vi-sao-1,Lời dẫn,"Gieo hạt ngược đầu thì rễ có mọc lên trời không? Không. Rễ biết hướng xuống dưới, nên nó tự quay cong lại."
+6-5-vi-sao-2,Lời dẫn,"Hạt để lâu có còn sống không? Còn, nếu được giữ khô và mát. Nhưng để càng lâu thì càng ít hạt nảy mầm."
+6-5-vi-sao-3,Lời dẫn,Hạt có cần ánh sáng để nảy mầm không? Hạt đậu thì không cần. Vài loại hạt nhỏ xíu thì cần ánh sáng mới chịu thức dậy.
+6-5-vi-sao-4,Lời dẫn,"Sao ngâm lâu quá thì hạt thối? Hạt cần cả không khí nữa. Ngập nước lâu, hạt thiếu không khí nên chết và thối."
+6-5-ngoai-doi-be,Ông,Cháu đặt hạt đậu lên bông ẩm. Mỗi ngày xem một lần nhé!
+6-5-ngoai-doi-lon,Ông,"Cháu ngâm hạt đậu qua đêm, bóc đôi một hạt để soi, gieo vài hạt lên bông ẩm rồi vẽ lại từng ngày."
+6-5-cam-on-be,Ông,Hạt nảy mầm rồi! Ông cảm ơn cháu đã đợi.
+6-5-cam-on-lon,Ông,Trong một hạt đậu có cả một cây và cơm nắm đi đường. Ông cảm ơn cháu đã mở cho ông xem.
+6-6-to-mo-1-be,Ông,Lá này rơi xuống đất mà mọc cây con. Lạ chưa!
+6-6-to-mo-1-lon,Ông,"Chiếc lá bỏng rụng xuống đất ẩm, mấy hôm sau quanh mép lá mọc ra cả đàn cây con!"
+6-6-to-mo-2,Mầm,"Ơ, không cần hạt như mình à? Mình phải xem mới được!"
+6-6-doan,Lời dẫn,"Không có hạt, cây có con được không?. Không, phải có hạt. Được, từ thân, rễ hoặc lá. Chỉ cây lá bỏng mới được"
+6-6-kham-pha,Mầm,Có năm mẩu cây. Đoạn mía này là phần nào của cây?
+6-6-vo-le-be,Ông,"Cây có thể mọc từ thân, rễ, lá. Mía từ thân, lá bỏng từ lá. Cây con giống hệt cây mẹ."
+6-6-vo-le-lon,Ông,"Nhiều cây sinh con mà không cần hạt, từ một phần của cây mẹ. Mía, khoai tây, gừng mọc từ thân. Khoai lang mọc từ rễ. Lá bỏng mọc từ lá. Cây con mọc kiểu này mang đặc điểm giống cây mẹ."
+6-6-vi-sao-1,Lời dẫn,Sao người ta trồng mía bằng thân mà không gieo hạt? Trồng bằng thân thì cây mọc nhanh hơn và giống hệt cây mẹ. Cây mẹ ngọt thì cây con cũng ngọt.
+6-6-vi-sao-2,Lời dẫn,"Cây nào cũng trồng bằng cành được à? Không. Có cây ra rễ rất dễ như rau muống, có cây cắm mãi chẳng ra rễ."
+6-6-vi-sao-3,Lời dẫn,"Ghép cây là gì? Là nối cành của cây này vào gốc của cây khác họ hàng gần, để hai bên cùng lớn như một cây."
+6-6-vi-sao-4,Lời dẫn,"Cây giống hệt nhau thì có gì không tốt? Nếu có bệnh, cả vườn dễ bị cùng lúc. Vì thế thiên nhiên cần cả cây mọc từ hạt."
+6-6-ngoai-doi-be,Ông,"Cùng người lớn, cháu đặt củ khoai lang vào ly nước. Chờ xem nó nảy chồi!"
+6-6-ngoai-doi-lon,Ông,"Cháu cùng người lớn giâm một cành rau muống hoặc đặt khoai lang vào ly nước. Ghi lại ngày ra rễ, ngày ra lá."
+6-6-cam-on-be,Ông,Vườn có thêm bao nhiêu cây con! Ông cảm ơn cháu.
+6-6-cam-on-lon,Ông,"Năm mẩu cây đã thành năm cây mới, chẳng cần hạt nào. Ông cảm ơn cháu."
+7-1-to-mo-1-be,Ông,"Ông trồng cây cả đời nhờ có đất. Trong đất có gì, cháu nhỉ?"
+7-1-to-mo-1-lon,Ông,Một nắm đất trông chỉ là màu nâu. Vậy mà cả khu vườn sống nhờ nó. Cháu xem trong ấy có những gì!
+7-1-to-mo-2,Mầm,Mình ngủ trong đất suốt mà cũng chưa nhìn kỹ bao giờ!
+7-1-doan,Lời dẫn,"Trong một nắm đất có gì?. Chỉ có hạt đất. Hạt đất, nước, không khí và nhiều bạn nhỏ. Chỉ có đất và nước"
+7-1-kham-pha,Mầm,Lọ này có đất vườn và nước. Mình lắc thật mạnh nhé!
+7-1-vo-le-be,Ông,"Đất có cát, sét và mùn. Trong đất có nước, có không khí. Đất là nhà của giun và nấm."
+7-1-vo-le-lon,Ông,"Đất gồm hạt khoáng (cát, bột, sét), mùn, nước, không khí và sinh vật. Mùn đến từ lá, cành và xác sinh vật mục ra. Mùn giữ nước và cho cây chất khoáng. Cây cần đất để bám rễ, lấy nước, chất khoáng và không khí cho rễ."
+7-1-vi-sao-1,Lời dẫn,"Đất từ đâu mà có? Từ đá vỡ vụn rất chậm do nắng, mưa, gió và rễ cây, trộn với lá và sinh vật mục."
+7-1-vi-sao-2,Lời dẫn,"Sao đất chỗ đỏ, chỗ đen? Đất đen thường nhiều mùn. Đất đỏ thường có nhiều chất sắt, giống màu gỉ sắt."
+7-1-vi-sao-3,Lời dẫn,Sao giun chui lên khi mưa to? Các nhà khoa học vẫn chưa chắc. Có thể vì đất ướt giúp giun bò trên mặt đất mà không bị khô.
+7-1-vi-sao-4,Lời dẫn,"Đất tốt nhất là đất nào? Thường là đất có đủ cả cát, bột, sét và nhiều mùn: vừa giữ được nước, vừa thoáng khí."
+7-1-ngoai-doi-be,Ông,"Cùng người lớn, cháu lắc đất với nước trong lọ nhựa. Mai xem nó thành mấy lớp!"
+7-1-ngoai-doi-lon,Ông,"Cháu cùng người lớn lấy đất vườn, cho vào lọ nhựa trong có nước, vặn chặt nắp, lắc rồi để yên. Vẽ lại các lớp sau một phút, một giờ, một ngày."
+7-1-cam-on-be,Ông,Đất đông vui thật! Ông cảm ơn cháu.
+7-1-cam-on-lon,Ông,"Từ nay cuốc đất, ông sẽ nhẹ tay hơn với các bạn nhỏ bên dưới. Ông cảm ơn cháu."
+7-2-to-mo-1,Đốm,Mưa to quá! Nước suối đổi màu nâu rồi kìa.
+7-2-to-mo-2-be,Ông,"Màu nâu ấy là đất đấy. Đất ở đâu trôi xuống, cháu nhỉ?"
+7-2-to-mo-2-lon,Ông,Màu nâu ấy là đất đang trôi đi. Hai ngọn đồi cùng dầm một cơn mưa. Cháu xem đất ở đồi nào trôi nhiều hơn!
+7-2-doan,Lời dẫn,"Mưa rơi xuống đồi trọc thì sao?. Đất uống hết nước mưa. Nước cuốn đất trôi đi. Đất cứng lại, không sao"
+7-2-kham-pha,Mầm,Sắp mưa! Cốc nước chảy ra từ đồi nào sẽ đục hơn?
+7-2-vo-le-be,Ông,"Mưa cuốn đất ở đồi trọc đi. Lá cây che mưa, rễ cây giữ đất. Trồng cây là giữ đất."
+7-2-vo-le-lon,Ông,"Xói mòn là khi nước hoặc gió cuốn lớp đất mặt đi. Lớp ấy nhiều mùn nhất. Tán lá đỡ hạt mưa, lớp lá rụng làm nước chảy chậm, rễ níu đất lại. Trồng cây, phủ đất, làm ruộng bậc thang đều giúp giảm xói mòn."
+7-2-vi-sao-1,Lời dẫn,"Đất trôi rồi đi đâu? Đất theo nước xuống suối, xuống sông, lắng lại ở chỗ nước chảy chậm hoặc trôi ra biển."
+7-2-vi-sao-2,Lời dẫn,"Đất phù sa có phải đất bị trôi không? Đúng rồi. Sông mang đất từ trên cao xuống, bồi thành đồng bằng màu mỡ. Nhưng nơi bị mất đất thì nghèo đi."
+7-2-vi-sao-3,Lời dẫn,"Gió có cuốn đất đi được không? Có. Đất khô, trống trải thì gió thổi bay thành bụi. Hàng cây chắn gió giúp giữ đất lại."
+7-2-vi-sao-4,Lời dẫn,"Trồng một cây thôi có ích không? Có, nhưng nhiều cây, nhiều tầng lá, có cả cỏ bên dưới thì giữ đất tốt hơn nhiều."
+7-2-ngoai-doi-be,Ông,"Mưa tạnh, cháu cùng người lớn xem vũng nước ở sân. Nước trong hay đục?"
+7-2-ngoai-doi-lon,Ông,"Cháu làm hai khay đất nghiêng, một khay phủ lá khô, rồi tưới cùng một lượng nước. So hai cốc nước chảy ra."
+7-2-cam-on-be,Ông,Đồi có cây che rồi. Ông cảm ơn cháu.
+7-2-cam-on-lon,Ông,Ông sẽ rủ cả xóm trồng thêm cây trên đồi. Ông cảm ơn cháu đã chỉ cho ông thấy.
+7-3-to-mo-1,Mầm,Mảnh đất này nứt hết rồi. Cây nào cũng héo!
+7-3-to-mo-2-be,Ông,Đất cũng biết ốm đấy. Cháu chăm giúp ông nhé!
+7-3-to-mo-2-lon,Ông,"Đất ốm vì trồng mãi mà không ai bồi bổ, lại lẫn cả rác. Chăm đất phải kiên nhẫn. Cháu giúp ông bốn mùa nhé!"
+7-3-doan,Lời dẫn,"Muốn đất khỏe lại, nên làm gì?. Trả lá mục, phân ủ cho đất. Đốt sạch cỏ rác trên đất. Đổ thật nhiều phân hóa học"
+7-3-kham-pha,Mầm,Mùa xuân. Đất lẫn nhiều rác. Mình làm gì trước?
+7-3-vo-le-be,Ông,"Rác, thuốc sâu làm đất ốm. Lá mục, phân ủ giúp đất khỏe. Đất cần nhiều thời gian để khỏe lại."
+7-3-vo-le-lon,Ông,"Đất ô nhiễm vì rác, hóa chất, thuốc trừ sâu và phân bón dùng quá nhiều. Phân ủ và lá mục thêm mùn cho đất. Cây họ đậu giúp đất thêm chất đạm. Phục hồi đất rất lâu, nên giữ đất khỏe dễ hơn là chữa đất ốm."
+7-3-vi-sao-1,Lời dẫn,Phân hóa học có xấu không? Dùng đúng lượng thì giúp cây có thêm chất khoáng. Dùng quá nhiều thì hại đất và nước.
+7-3-vi-sao-2,Lời dẫn,"Ủ phân mất bao lâu? Từ vài tuần tới khoảng một năm, tùy nóng, ẩm và cách ủ."
+7-3-vi-sao-3,Lời dẫn,Sao đống ủ lại nóng lên? Vì có vô số vi khuẩn và nấm đang làm việc trong đó. Chúng thở và tỏa nhiệt.
+7-3-vi-sao-4,Lời dẫn,"Cây có tự làm sạch đất được không? Một số cây hút được vài chất bẩn. Người ta có dùng cách đó, nhưng rất chậm."
+7-3-ngoai-doi-be,Ông,Cháu gom lá rụng quanh gốc cây nhà mình. Đắp chăn cho đất nhé!
+7-3-ngoai-doi-lon,Ông,"Cháu cùng người lớn làm một thùng ủ nhỏ: một lớp lá khô, một lớp vỏ rau, giữ ẩm vừa. Mỗi tuần xem một lần."
+7-3-cam-on-be,Ông,Đất khỏe lại rồi. Ông cảm ơn cháu.
+7-3-cam-on-lon,Ông,Bốn mùa cháu đều nghĩ tới đất. Mảnh vườn này lại nuôi được cây. Ông cảm ơn cháu.
+7-4-to-mo-1-be,Ông,Vườn gần hết sương rồi. Cháu giữ vườn cùng ông nhé?
+7-4-to-mo-1-lon,Ông,Sương gần tan hết rồi. Nhưng cây chỉ giữ được màu khi có người để ý tới chúng mỗi ngày. Cháu giữ vườn cùng ông nhé?
+7-4-to-mo-2,Đốm,Mình làm áp phích dán lên tường đi! Ai đi qua cũng thấy.
+7-4-doan,Lời dẫn,"Việc nào giúp cây nhiều nhất?. Một việc thật to, làm một lần. Việc nhỏ, làm đều mỗi ngày. Để người lớn lo"
+7-4-vo-le-be,Ông,"Việc nhỏ mỗi ngày giữ được vườn. Trồng cây, bỏ rác đúng chỗ. Kể cho mọi người cùng làm."
+7-4-vo-le-lon,Ông,"Bảo vệ cây và đất là việc làm đều, không phải làm một lần. Trồng cây, ủ phân, bỏ rác đúng chỗ, không bẻ cành đều là giữ vườn. Rủ thêm người cùng làm thì khu vườn càng được chăm tốt hơn."
+7-4-vi-sao-1,Lời dẫn,"Một đứa trẻ có làm thay đổi được gì không? Có chứ. Một người chăm một cây, rủ thêm hai người bạn, là đã có ba cây được chăm."
+7-4-vi-sao-2,Lời dẫn,"Bẻ một cành thì cây có chết không? Thường là không, nhưng vết thương làm cây tốn sức và dễ bị nấm, sâu tấn công."
+7-4-vi-sao-3,Lời dẫn,"Trồng cây gì cũng tốt à? Nên hỏi người biết. Cây hợp đất, hợp nắng ở nơi mình thì dễ sống; có cây lạ mọc lan lấn át cây khác."
+7-4-vi-sao-4,Lời dẫn,Trồng cây xong là xong việc? Chưa đâu. Cây non cần được tưới và che chở nhiều tháng đầu mới đứng vững.
+7-4-ngoai-doi-be,Ông,Cháu dán áp phích ở nhà. Hôm nay làm lời hứa đầu tiên nhé!
+7-4-ngoai-doi-lon,Ông,"Cháu dán áp phích lên tường, đánh dấu mỗi ngày giữ được lời hứa. Sau một tuần, kể cho cả nhà nghe."
+7-4-cam-on-be,Ông,"Có cháu, ông yên tâm rồi. Ông cảm ơn cháu."
+7-4-cam-on-lon,Ông,Ông trồng khu vườn này cả đời. Giờ ông có người giữ vườn cùng. Ông cảm ơn cháu.
+cay-bang,Lời dẫn,"Bàng. Nơi sống: Sân trường, ven biển. Quả bàng nổi được, theo nước đi xa."
+cay-beo-tay,Lời dẫn,"Bèo tây. Nơi sống: Nổi trên ao, sông nước ngọt. Đám bèo có thể rộng gấp đôi sau một, hai tuần."
+cay-bi-do,Lời dẫn,"Bí đỏ. Nơi sống: Bò trên đất, chỗ nhiều nắng. Hoa đực, hoa cái riêng trên cùng một cây."
+cay-bo-cong-anh,Lời dẫn,"Bồ công anh. Nơi sống: Bãi cỏ, nơi mát. Hạt có dù, gió đưa đi hàng trăm mét."
+cay-bong-nuoc,Lời dẫn,"Bóng nước. Nơi sống: Vườn ẩm, nhiều nắng. Quả chín chạm nhẹ là bung, hạt bắn ra."
+cay-bong-vai,Lời dẫn,"Bông vải. Nơi sống: Vùng ấm, nhiều nắng. Bông trắng là áo khoác của hạt."
+cay-ca-chua,Lời dẫn,"Cây cà chua. Nơi sống: Trên cạn, trong vườn và ruộng rau nhiều nắng. Quê xưa của cà chua ở tận Nam Mỹ."
+cay-ca-rot,Lời dẫn,"Cà rốt. Nơi sống: Đất vườn tơi xốp. Củ cà rốt là rễ. Có giống màu tím, vàng, trắng."
+cay-cai-xanh,Lời dẫn,Cải xanh. Nơi sống: Vườn rau. Hạt cải nghiền ra làm mù tạt.
+cay-cao-su,Lời dẫn,"Cao su. Nơi sống: Vùng nóng ẩm. Quả chín nổ tách, bắn hạt ra xa."
+cay-chuoi,Lời dẫn,"Cây chuối. Nơi sống: Trên cạn, trong vườn, nơi đất ẩm. Thân chuối trên mặt đất là các bẹ lá ôm nhau."
+cay-co-bien,Lời dẫn,"Cỏ biển. Nơi sống: Biển nông, nước trong. Nở hoa ngay dưới nước biển."
+cay-co-ga,Lời dẫn,"Cỏ gà. Nơi sống: Bãi cỏ, bờ ruộng. Thân chạm đất ở đâu, mọc rễ ở đó."
+cay-co-vetiver,Lời dẫn,"Cỏ vetiver. Nơi sống: Đất dốc, bờ kênh. Gốc Ấn Độ. Rễ đâm sâu tới 4 mét, hơn cả chiều cao căn phòng."
+cay-da,Lời dẫn,"Đa. Nơi sống: Chỗ đất rộng, thoáng. Rễ thả từ cành, chạm đất thì to như thân."
+cay-dam-but,Lời dẫn,"Cây dâm bụt. Nơi sống: Trên cạn, hay trồng làm hàng rào. Giữa hoa có một cột dài mang cả nhị và nhụy."
+cay-dau-rai,Lời dẫn,"Dầu rái. Nơi sống: Rừng, ven sông. Quả có hai cánh, xoay tít khi rơi."
+cay-dau-tay,Lời dẫn,"Dâu tây. Nơi sống: Xứ mát, như vùng cao. Bò ra nhánh dài, chạm đất thì mọc cây con."
+cay-dau-xanh,Lời dẫn,"Đậu xanh. Nơi sống: Đồng ruộng, vườn. Rễ có vi khuẩn giúp lấy đạm từ không khí."
+cay-dua,Lời dẫn,Dừa. Nơi sống: Vùng ven biển nóng ấm. Dừa cao tới 30 mét mà không có rễ cọc.
+cay-duoc,Lời dẫn,"Đước. Nơi sống: Bãi bùn mặn, triều lên xuống. Hạt nảy mầm ngay khi còn trên cây mẹ."
+cay-duong-xi,Lời dẫn,"Dương xỉ. Nơi sống: Nơi ẩm, râm mát. Không có hoa, sinh sôi bằng bào tử."
+cay-gung,Lời dẫn,"Gừng. Nơi sống: Đất tơi xốp, ấm và ẩm. Củ gừng là thân, không phải rễ."
+cay-hoa-cuc,Lời dẫn,"Hoa cúc. Nơi sống: Vườn, chậu có nắng. Một bông cúc là rất nhiều hoa nhỏ ghép lại."
+cay-hoa-dao,Lời dẫn,"Đào. Nơi sống: Nơi có mùa đông lạnh. Hoa nở trước, lá mọc sau."
+cay-hoa-hong,Lời dẫn,"Hoa hồng. Nơi sống: Trên cạn, trong vườn, trong chậu. Gai hoa hồng mọc ra từ vỏ thân, không phải từ lá."
+cay-hung-que,Lời dẫn,"Húng quế. Nơi sống: Trên cạn, trong vườn rau hoặc chậu nhỏ. Húng quế là rau thơm, hay có trong đĩa rau ăn phở."
+cay-huong-duong,Lời dẫn,Hướng dương. Nơi sống: Nơi nhiều nắng. Một bông gồm hàng trăm hoa nhỏ ghép lại.
+cay-la-bong,Lời dẫn,"Lá bỏng. Nơi sống: Nơi ấm, đất thoát nước. Mép lá mọc ra cả đàn cây con."
+cay-lac,Lời dẫn,"Lạc. Nơi sống: Đất cát tơi xốp. Hoa nở trên cao, quả lớn dưới đất."
+cay-lua-mi,Lời dẫn,"Lúa mì. Nơi sống: Đồng ruộng xứ mát. Cùng họ với lúa, ngô và tre."
+cay-lua,Lời dẫn,Lúa. Nơi sống: Ruộng có nước nông. Mỗi bông lúa có thể mang tới hàng trăm hạt.
+cay-luoi-ho,Lời dẫn,Lưỡi hổ. Nơi sống: Tây Phi nhiệt đới; trồng làm cảnh. Mở lỗ khí ban đêm để đỡ mất nước.
+cay-moc-nhi,Lời dẫn,"Mộc nhĩ. Nơi sống: Gỗ mục. Nấm mọc hoang thì chỉ nhìn, không hái. Cũng là nấm, không phải cây."
+cay-muop,Lời dẫn,"Mướp. Nơi sống: Leo giàn, chỗ nhiều nắng. Quả già khô thành xơ mướp để cọ rửa."
+cay-nam-rom,Lời dẫn,Nấm rơm. Nơi sống: Trồng trên rơm rạ. Không phải cây! Nấm không có chất xanh.
+cay-ngo,Lời dẫn,"Ngô. Nơi sống: Ruộng, bãi đất nhiều nắng. Mỗi sợi râu ngô nối với một hạt ngô."
+cay-nha-dam,Lời dẫn,"Nha đam. Nơi sống: Nơi khô, nhiều nắng. Lá là bình nước để dành cho ngày hạn."
+cay-phi-lao,Lời dẫn,Phi lao. Nơi sống: Đất cát ven biển. Thứ trông như lá kim thật ra là cành nhỏ.
+cay-phuong,Lời dẫn,"Cây phượng. Nơi sống: Trên cạn, sân trường, ven đường, nhiều nắng. Quê xưa của phượng là đảo Madagascar, tận châu Phi."
+cay-rau-muong-bien,Lời dẫn,"Rau muống biển. Nơi sống: Bãi cát ven biển. Lá có hai thùy, giống dấu móng chân dê."
+cay-rau-muong,Lời dẫn,Rau muống. Nơi sống: Dưới nước hoặc trên đất ẩm. Thân rỗng nên rau muống nổi được trên nước.
+cay-sen,Lời dẫn,"Sen. Nơi sống: Ao hồ nước ngọt, có bùn. Hoa sen tự giữ ấm được khi nở."
+cay-sim,Lời dẫn,"Sim. Nơi sống: Đồi thoáng, nhiều nắng. Một quả sim nhỏ có mấy chục hạt."
+cay-thanh-tra,Lời dẫn,"Cây thanh trà. Nơi sống: Trên cạn, trong vườn. Huế trồng nhiều thanh trà. Thanh trà là một giống bưởi. Bưởi có quả to nhất họ cam chanh."
+cay-thong,Lời dẫn,"Thông hai lá. Nơi sống: Đồi, núi cao thoáng. Lá kim mọc từng cặp hai chiếc một."
+cay-tram,Lời dẫn,Tràm. Nơi sống: Rừng ngập nước gần biển. Vỏ bong từng lớp mỏng như giấy.
+cay-tre,Lời dẫn,"Cây tre. Nơi sống: Trên cạn, quanh làng, bờ ao, triền đê. Tre cùng họ với cỏ và lúa."
+cay-trinh-nu,Lời dẫn,"Trinh nữ. Nơi sống: Bãi cỏ, ven đường. Chạm nhẹ, lá khép lại. Coi chừng gai!"
+cay-truc-dao,Lời dẫn,"Trúc đào. Nơi sống: Trên cạn, ven đường, công viên. Hoa đẹp nhưng cả cây đều độc. Chỉ ngắm từ xa!"
+cay-xoai,Lời dẫn,"Cây xoài. Nơi sống: Trên cạn, trong vườn nhiều nắng. Mỗi quả xoài chỉ có một hạt, dẹt và to."
+cay-xuong-rong,Lời dẫn,"Xương rồng. Nơi sống: Nơi khô, nhiều nắng, đất cát. Gai xương rồng chính là lá biến thành."

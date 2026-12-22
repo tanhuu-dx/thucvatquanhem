@@ -1,13 +1,20 @@
 // Vườn của em: mỗi trạm xong mọc một cây; bé kéo, hoặc dùng phím mũi tên, để đặt chỗ
 import { tao, taiJson, loiThoai } from './chung.js';
 import { lay, sua } from '../loi/luu-tru.js';
+import { ghiViec, daGhi, homNay } from '../loi/huy-hieu.js';
+import { vui } from '../loi/am-thanh.js';
 
 const kep = (so, a, b) => Math.min(b, Math.max(a, so));
 export async function manVuon() {
   const ds = lay().vuon;
+  const chamCay = () => {
+    const xong = () => daGhi('cham', homNay()), bao = tao('p', { role: 'status', class: 'phu' }, xong() ? 'Hôm nay em đã ghi rồi. Mai lại ghé cây nhé.' : '');
+    const nut = tao('button', { class: 'nut chinh', type: 'button', disabled: xong(), onclick: () => { ghiViec('cham', homNay()); vui(); nut.disabled = true; bao.textContent = `Tuyệt quá! Em đã ghi ${lay().thoiQuen.cham.length} ngày chăm cây.`; } }, 'Hôm nay em đã chăm cây thật');
+    return tao('div', { class: 'the cham-cay' }, tao('p', {}, tao('strong', {}, 'Cây ngoài đời của em')), tao('p', {}, 'Tưới khi đất khô, bắt sâu, nhặt lá, hay chỉ ghé thăm cũng tính.'), nut, bao);
+  };
   const trang = tao('div', {}, tao('h1', {}, 'Vườn của em'));
   if (!ds.length) {
-    trang.append(loiThoai('mam', 'Mầm', 'Vườn còn trống. Mỗi trạm làm xong sẽ mọc thêm một cây.'), tao('p', {}, tao('a', { class: 'nut chinh to', href: '#/' }, 'Đi tìm cây')));
+    trang.append(loiThoai('mam', 'Mầm', 'Vườn còn trống. Mỗi trạm làm xong sẽ mọc thêm một cây.'), tao('p', {}, tao('a', { class: 'nut chinh to', href: '#/' }, 'Đi tìm cây')), chamCay());
     return trang;
   }
   const ten = await Promise.all(ds.map(c => taiJson(`noi-dung/cay/${c.cay}.json`).then(x => x.ten, () => 'Cây')));
@@ -19,14 +26,16 @@ export async function manVuon() {
       Object.assign(nut.style, { left: `${c.x}%`, top: `${c.y}%`, zIndex: Math.round(c.y), '--co': 0.55 + (c.y - 50) / 80 });
     };
     dat(c.x, c.y);
-    const luu = () => sua(() => {});
+    const luu = () => { sua(() => {}); ghiViec('xepVuon', c.tram); };
+    let daDoi = false;
     nut.addEventListener('pointerdown', e => { nut.setPointerCapture(e.pointerId); nut.classList.add('dang-doi'); });
     nut.addEventListener('pointermove', e => {
       if (!nut.classList.contains('dang-doi')) return;
+      daDoi = true;
       const o = vuon.getBoundingClientRect();
       dat((e.clientX - o.left) / o.width * 100, (e.clientY - o.top) / o.height * 100 + 6);
     });
-    for (const s of ['pointerup', 'pointercancel']) nut.addEventListener(s, () => { nut.classList.remove('dang-doi'); luu(); });
+    for (const s of ['pointerup', 'pointercancel']) nut.addEventListener(s, () => { nut.classList.remove('dang-doi'); if (daDoi) luu(); daDoi = false; });
     nut.addEventListener('keydown', e => {
       const b = { ArrowLeft: [-3, 0], ArrowRight: [3, 0], ArrowUp: [0, -3], ArrowDown: [0, 3] }[e.key];
       if (!b) return;
@@ -34,6 +43,6 @@ export async function manVuon() {
     });
     vuon.append(nut);
   });
-  trang.append(loiThoai('mam', 'Mầm', 'Vườn của bạn đó! Kéo cây tới chỗ bạn thích nhé.'), vuon);
+  trang.append(loiThoai('mam', 'Mầm', 'Vườn của bạn đó! Kéo cây tới chỗ bạn thích nhé.'), vuon, chamCay());
   return trang;
 }

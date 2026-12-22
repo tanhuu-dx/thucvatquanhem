@@ -1,5 +1,6 @@
 // Âm hiệu bằng Web Audio; đọc to chỉ bằng giọng Việt. Không tự phát khi mới mở trang.
 import { lay, sua } from './luu-tru.js';
+import { ghiThu } from './huy-hieu.js';
 let ngu;
 export const batTieng = () => lay().tieng;
 export function doiTieng() { sua(d => { d.tieng = !d.tieng; }); if (!batTieng()) dung(); }
@@ -32,5 +33,6 @@ export function doc(cau) {
   speechSynthesis.speak(u);
 }
 export const vui = () => [523, 659, 784].forEach((c, i) => setTimeout(() => keng(c, 0.25), i * 110));
-export const ngo = () => { keng(330, 0.12); setTimeout(() => keng(262, 0.18), 120); };
+// Mỗi lần thử chưa đúng đều được tính vào huy hiệu "Dám thử lại"
+export const ngo = () => { ghiThu(); keng(330, 0.12); setTimeout(() => keng(262, 0.18), 120); };
 // TODO: ưu tiên tệp thu âm am-thanh/loi-doc/<ma>.mp3 khi chủ dự án có tệp

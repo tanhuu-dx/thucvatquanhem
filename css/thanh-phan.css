@@ -330,3 +330,6 @@ textarea{width:100%;min-height:90px;font:inherit;border-radius:12px;border:2px s
 @media print{.chi-in{display:block;font-size:1.5rem;padding:14mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}.chi-in h3{font-size:3rem}.chi-in .tranh-ap{height:95mm}.chi-in .tranh-ap img{height:90mm;max-width:none}}
 @media (prefers-reduced-motion:reduce){.phan-bay{opacity:1}.hat-mua{animation:none}}
 .khong-in .the ol,.khong-in .the ol~p,.khong-in .the h2~p{text-align:left}
+/* Huy hiệu thói quen, chăm cây thật */
+.ds-huy{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.ds-huy li{border:2px dashed #a5834f;border-radius:14px;padding:10px 12px;display:grid;gap:2px}.ds-huy .co{border:2px solid var(--la-dam);background:var(--la-nhat)}
+.cham-cay{margin-top:16px;text-align:center}.cham-cay p{margin:6px 0}.nut.gap{font-size:.92rem}.nut.gap[aria-pressed=true]{background:var(--la-dam);color:#fff}.huy-moi{color:var(--la-dam);font-size:1.15rem}

@@ -24,10 +24,11 @@
 
 - Trong lời kể, sương phủ lên cây, không làm ông quên. Mầm và Đốm gọi người chơi là "bạn", ông gọi "cháu", lời trang gọi "em".
 
+- `sw.js` lấy bản mới khi có mạng, bản đã lưu khi mất mạng. Thêm hay bớt tệp thì chạy `python3 cong-cu/danh-sach-tep.py` (bộ kiểm dữ liệu sẽ nhắc).
+- 10 huy hiệu thói quen ở Sổ tay (`js/loi/huy-hieu.js`): không đếm giờ, không cần ngày liền nhau. Lời đọc để thu âm: `docs/LOI_DOC.csv`, sinh bằng `cong-cu/xuat-loi-doc.py`.
+
 ## Lỗi và việc còn tồn
 - Trạm 5.2: các bài báo có nhắc gây nôn hoặc tả hình nấm độc bị loại khỏi nguồn. Ý "mang theo phần nấm còn lại" và số 115 cần người có chuyên môn y tế xác nhận.
 - Chương trình chưa đối chiếu với văn bản chính thức.
-- Chưa có `sw.js`, `manifest.json`, `docs/LOI_DOC.csv`, 10 huy hiệu hành vi. Đã có huy hiệu vùng và giấy khen.
 - Máy kiểm không có giọng Việt nên nút "Nghe" chưa được thử.
-- `dong-vai-be` chưa chơi thử Vùng 1–5.
 - Số ngày sống ở trạm 2.3 và số cây ở 2.4 là số minh họa (đã ghi trong "Đào sâu").

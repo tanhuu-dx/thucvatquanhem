@@ -1,7 +1,7 @@
 // Lưu tiến độ trên máy người dùng (localStorage), có số phiên bản
 const KHOA = 'cay-quanh-em';
 const PHIEN_BAN = 1;
-const macDinh = () => ({ v: PHIEN_BAN, muc: 'be', tieng: true, tram: {}, the: [], vuon: [] });
+const macDinh = () => ({ v: PHIEN_BAN, muc: 'be', tieng: true, tram: {}, the: [], vuon: [], thoiQuen: {} });
 const hopLe = d => d && d.v === PHIEN_BAN && typeof d.tram === 'object' && d.tram && Array.isArray(d.the) && Array.isArray(d.vuon);
 
 let duLieu = macDinh();

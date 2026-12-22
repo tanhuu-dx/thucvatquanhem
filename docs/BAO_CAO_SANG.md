@@ -2,6 +2,10 @@
 
 **Đã chơi được trọn 34 trong 34 trạm**, từ lớp 1 tới lớp 5, có đoạn kết ông trao danh hiệu Người Giữ Vườn. Có 52 thẻ, vườn của em, sổ tay, giấy khen, 4 phiếu in khổ A4 và Góc thầy cô.
 
+**Đã kiểm:** 11 vòng chơi thử và soát nội dung do máy làm; hai vòng cuối không còn lỗi nặng hay vừa. Máy đi trọn 34 trạm trên cỡ điện thoại dọc, điện thoại xoay ngang, máy tính bảng và máy tính, không lỗi. Mất mạng vẫn chơi được nếu đã mở trang một lần.
+
+**Cách xem ngay trên máy tính:** tải nhánh `claude/phat-trien` về, mở cửa sổ lệnh trong thư mục đó, gõ `python3 -m http.server 8000`, rồi mở `http://localhost:8000`. Bấm thẳng vào tệp `index.html` thì trang không chạy.
+
 **Nên xem trước:** 2.1 (đưa cây về nhà, thử đặt nhầm chỗ), 2.4 (cỗ máy thời gian ở bờ phá), 3.2 (bông hoa hai màu), 4.1 (thí nghiệm hai chậu), 5.3 (men thổi bóng bay), 6.3 (lái ong), 7.2 (mưa trên hai ngọn đồi).
 
 ![2.1 Cây có nhà không?](anh-chup/2-1-3c-du-nha.webp)
@@ -19,13 +23,14 @@
 **Còn yếu**
 - Chưa thử được giọng đọc: máy kiểm tra không có giọng tiếng Việt.
 - Toàn bộ là tranh vẽ, chưa có ảnh thật.
-- Chưa có trẻ em thật chơi thử.
+- Chưa có trẻ em thật chơi thử. Chưa thử trên điện thoại thật và trên Safari (iPhone, iPad).
 - Trang chưa đưa lên mạng, vì kho đang riêng tư.
 
 **Đã tự quyết thay chủ dự án:** xem mục "Quyết định" trong `TIEN_DO.md`.
 
 **Cần giáo viên xem lại**
 - Bảng yêu cầu cần đạt (`CHUONG_TRINH.md`) chưa đối chiếu được với văn bản chính thức.
+- Mọi trạm còn ghi `chua-duyet` cho tới khi có giáo viên xem.
 - Trạm 1.5: danh sách cây cần tránh và lời dặn khi chạm hoặc nuốt phải cây lạ.
 - Trạm 2.1: sáu nơi sống được vẽ gọn lại; ngoài đời có loài sống được ở hai nơi.
 - Trạm 2.3, 2.4, 3.1: số ngày, số cây và sức gió là minh họa, không phải số đo.

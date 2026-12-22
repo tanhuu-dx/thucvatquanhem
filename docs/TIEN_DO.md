@@ -1,6 +1,6 @@
 # Tiến độ
 
-Đang làm: thread "Xây web cây cối" trong dự án Claude "Cây cối quanh em" (từ 22:46 ngày 22/12/2026). **Phiên khác không sửa nhánh này** khi dòng này còn ở đây.
+Đã xong cả 6 chặng của `KE_HOACH.md`. Việc còn lại cần người: trẻ chơi thử, giáo viên duyệt, quyết cách đưa lên mạng. Báo cáo: `docs/BAO_CAO_SANG.md`.
 
 | Chặng | Trạng thái |
 |---|---|
@@ -10,7 +10,7 @@
 | 3. Vùng 2, 3 | xong 10 trạm, 21 thẻ (tổng 33), 4 phiếu in, Góc thầy cô; `tham-dinh` đã soi, đã sửa |
 | 4. Vùng 4, 5 | xong 9 trạm, 9 thẻ (tổng 42); `tham-dinh` đã soi, đã sửa |
 | 5. Vùng 6, 7 | xong 10 trạm, 10 thẻ (tổng 52), màn kết `#/ket`; `tham-dinh` đã soi, đã sửa |
-| 6. Mài giũa | vòng 1 xong: sửa 4 lỗi nặng, 7 lỗi vừa, làm lại khám phá 5.1, 5.2, 6.6; đang vòng 2 |
+| 6. Mài giũa | xong: 11 vòng, vòng 10 và 11 liền nhau không còn lỗi nặng hay vừa |
 
 ## Quyết định đã tự đưa ra
 - Danh sách vùng và trạm ở `noi-dung/ban-do.json`; vùng chưa khám phá hiện màu nhạt, đậm dần theo số trạm xong.
@@ -62,3 +62,6 @@
 
 ## Chặng 6, vòng mài giũa 10
 - 0 nặng, 0 vừa ở cả nội dung lẫn chơi thử. Sửa 5 lỗi nhẹ (1.4 đất kiệt nước, 2.4 thả cá, câu chữ 6.1, 6.4, 7.4).
+
+## Chặng 6, vòng mài giũa 11
+- 0 nặng, 0 vừa. Sửa nốt lỗi nhẹ: câu chữ 1.4, 2.1, 2.4; hai nút gió ở 1.2 nằm cạnh nhau trên điện thoại; liên kết ở Góc thầy cô cao 48px.

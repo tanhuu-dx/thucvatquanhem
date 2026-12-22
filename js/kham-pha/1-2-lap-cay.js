@@ -93,7 +93,7 @@ export default async function lapCay(khung, { thamSo: c, xong }) {
         if (daThu.size === 2) { mam.noi(c.gio.ket); xong(); }
       }, 1800);
     };
-    duoi.replaceChildren(tao('div', { class: 'nut-gio' },
+    duoi.replaceChildren(tao('div', { class: 'nut-gio doi-gio' },
       tao('button', { class: 'nut to', type: 'button', onclick: thoi(true) }, c.gio.nutCoRe),
       tao('button', { class: 'nut to', type: 'button', onclick: thoi(false) }, c.gio.nutKhongRe)));
     duoi.querySelector('button').focus({ preventScroll: true });

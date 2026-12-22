@@ -356,3 +356,5 @@ button,.nut,.loi-thoai,.kham-pha,.tro-choi{-webkit-user-select:none;user-select:
 /* Điện thoại xoay ngang: lời của Mầm, Đốm luôn ở trên cùng, cảnh thấp lại */
 @media (max-height:480px){.kham-pha .loi-thoai.gon,.tro-choi .loi-thoai.gon{position:sticky;top:0;z-index:1;margin:0 0 6px}.loi-thoai.gon .the{padding:6px 12px;min-height:0!important}.loi-thoai.gon>img{width:44px}.bo-pha>svg{max-height:52vh}}
 @media (max-height:480px){.o-dao{height:240px}}
+.ngan li a,table td a{display:inline-flex;align-items:center;min-height:48px}
+@media (max-width:640px){.doi-gio{grid-template-columns:1fr 1fr;gap:8px}.doi-gio .nut{padding:6px 10px;font-size:1rem}}

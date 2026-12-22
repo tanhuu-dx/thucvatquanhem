@@ -14,7 +14,7 @@ export default function chamChau(khung, { thamSo: c, xong }) {
   const lich = tao('ol', { class: 'lich', 'aria-label': 'Bảy ngày' });
   const nut = tao('div', { class: 'nut-tuoi' });
   khung.append(mam.el, tao('div', { class: 'ban-lap' }, tao('div', { class: 'khung-chau' }, svg), tao('div', { class: 'duoi-cay' }, nut)), lich);
-  let ngay, am, heo, ung, cao, ky, daSo;
+  let ngay, am, heo, ung, cao, ky, daSo, lan = 0;
 
   // am: độ ẩm đất 0–100; heo: mức héo 0–1; ung: mức úng 0–1; cao: số ngày lớn được
   const tinhTrang = () => ung > 0.45 ? 'ung' : heo > 0.45 ? 'heo' : 'khoe';
@@ -62,7 +62,8 @@ export default function chamChau(khung, { thamSo: c, xong }) {
     const xau = ky.filter(k => k.tt !== 'khoe'), co = tt => xau.some(k => k.tt === tt);
     mam.noi(xau.length === 0 ? c.ket.tot : co('heo') && co('ung') ? c.ket.caHai : co('ung') ? c.ket.ung : c.ket.heo);
     nut.replaceChildren(tao('p', { class: 'giua' }, c.moiThuLai), tao('button', { class: 'nut to', type: 'button', onclick: batDau }, 'Chăm lại cách khác'));
-    xong();
+    // Cây phải khỏe lại ở ngày cuối mới coi là chăm được; thử ba lần thì cho qua để bé khỏi nản
+    if (ky[6].tt === 'khoe' || ++lan >= 3) xong(); else mam.noi(c.ket.conMet);
   }
   function batDau() { ngay = 0; am = 45; heo = 0; ung = 0; cao = 0; ky = []; moNgay(); }
   batDau();

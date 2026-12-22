@@ -39,71 +39,35 @@
  "khamPha": {
   "module": "6-6-trong-cay",
   "thamSo": {
-   "moDau": "Có năm mẩu cây. Đoạn mía này là phần nào của cây?",
-   "phan": [
-    {
-     "id": "than",
-     "ten": "Thân"
-    },
-    {
-     "id": "re",
-     "ten": "Rễ"
-    },
-    {
-     "id": "la",
-     "ten": "Lá"
-    }
-   ],
-   "mau": [
-    {
-     "id": "mia",
-     "ten": "Đoạn mía",
-     "ngan": "Mía",
-     "hoi": "",
-     "phan": "than",
-     "goiY": "Có đốt, có mắt mầm ở mỗi đốt. Phần nào của cây có đốt?",
-     "dung": "Thân! Mỗi đốt mía có một mắt mầm.",
-     "moc": "Mắt mầm mọc lên thành cây mía mới!"
-    },
+   "moDau": "Bốn mẩu thân mía. Chọn hai mẩu trồng cạnh nhau để so nhé!",
+   "mia": {
+    "nut": "Trồng hai mẩu này",
+    "keo": "Kéo từng tuần xem mẩu nào mọc!",
+    "deuMoc": "Cả hai cùng mọc! Vậy nhờ đâu mà mọc nhỉ?",
+    "deuKhong": "Cả hai nằm im. Mẩu khác thì sao nhỉ?",
+    "lai": "Chọn hai mẩu trông khác nhau thì dễ so hơn đấy!",
+    "khac": "Mẩu có chấm đỏ mọc cây! Chấm đó gọi là mắt mầm."
+   },
+   "khoai": {
+    "hoi": "Củ khoai tây đã cắt ba miếng. Trồng miếng nào thì mọc?",
+    "keo": "Kéo từng tuần xem nào!",
+    "khong": "Miếng này nằm im. Mẩu mía mọc được nhờ có gì nhỉ?",
+    "moc": "Mọc rồi! Có mắt mầm nên củ khoai tây cũng là thân đấy."
+   },
+   "trung": "Đúng rồi!",
+   "batNgo": "Bất ngờ chưa, vẫn mọc!",
+   "la": [
     {
      "id": "khoailang",
      "ten": "Củ khoai lang",
-     "ngan": "Khoai lang",
-     "hoi": "Còn củ khoai lang là phần nào?",
-     "phan": "re",
-     "goiY": "Củ này phình to từ phần hút nước dưới đất.",
-     "dung": "Rễ! Khoai lang là rễ phình to để trữ đồ ăn.",
-     "moc": "Củ nảy chồi, chồi thành dây khoai. Người ta cũng hay trồng bằng dây."
+     "hoi": "Củ khoai lang là rễ, không có đốt. Có mọc được không?",
+     "ket": "Rễ củ khoai lang tự nảy ra chồi mới."
     },
     {
      "id": "labong",
      "ten": "Lá bỏng",
-     "ngan": "Lá bỏng",
-     "hoi": "Phần xanh mỏng, có gân này là gì?",
-     "phan": "la",
-     "goiY": "Mỏng, xanh, có gân. Dễ mà!",
-     "dung": "Lá! Mép lá có những chỗ mọc được cây con.",
-     "moc": "Cả đàn cây con mọc quanh mép lá!"
-    },
-    {
-     "id": "khoaitay",
-     "ten": "Củ khoai tây",
-     "ngan": "Khoai tây",
-     "hoi": "Coi chừng nhầm! Củ khoai tây là phần nào?",
-     "phan": "than",
-     "goiY": "Nhìn mấy cái mắt trên củ xem, giống mắt trên đoạn mía đấy.",
-     "dung": "Thân đấy! Thân nằm dưới đất, có mắt mầm như mía.",
-     "moc": "Mắt mầm mọc thành cây khoai tây mới!"
-    },
-    {
-     "id": "gung",
-     "ten": "Củ gừng",
-     "ngan": "Gừng",
-     "hoi": "Củ gừng sần sùi này là phần nào? Đoán xem!",
-     "phan": "than",
-     "goiY": "Tìm đốt và mắt trên củ xem. Giống mẩu nào mình đã trồng?",
-     "dung": "Thân! Gừng là thân mọc ngang dưới đất, gọi là thân rễ.",
-     "moc": "Nhánh gừng đâm chồi lên khỏi mặt đất rồi!"
+     "hoi": "Chỉ có một chiếc lá bỏng. Đặt lên đất, có mọc không?",
+     "ket": "Mép lá mọc ra cả đàn cây con!"
     }
    ]
   }
@@ -174,7 +138,7 @@
       "than"
      ],
      "dung": "Thân trốn dưới đất!",
-     "goiY": "Có mắt mầm như mía đấy."
+     "goiY": "Bạn vừa thấy gì trên miếng khoai mọc được?"
     }
    ]
   },
@@ -255,7 +219,7 @@
  },
  "camOn": {
   "be": "Vườn có thêm bao nhiêu cây con! Ông cảm ơn cháu.",
-  "lon": "Năm mẩu cây đã thành năm cây mới, chẳng cần hạt nào. Ông cảm ơn cháu."
+  "lon": "Một mẩu thân, một củ, một chiếc lá đều thành cây mới, chẳng cần hạt nào. Ông cảm ơn cháu."
  },
  "qua": {
   "theCay": [

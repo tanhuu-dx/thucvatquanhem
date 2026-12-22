@@ -83,14 +83,13 @@ export default async function lapCay(khung, { thamSo: c, xong }) {
     const daThu = new Set();
     let hen;
     const thoi = coRe => () => {
-      clearTimeout(hen);
+      clearTimeout(hen); daThu.add(coRe);
       nhom.re.classList.toggle('an', !coRe);
       goc.classList.remove('dung-gio', 'do'); san.classList.remove('co-gio'); void san.offsetWidth;
       goc.classList.add(coRe ? 'dung-gio' : 'do'); san.classList.add('co-gio');
       keng(coRe ? 440 : 220, 0.4);
       hen = setTimeout(() => {
         mam.noi(coRe ? c.gio.coRe : c.gio.khongRe); san.classList.remove('co-gio');
-        daThu.add(coRe);
         if (daThu.size === 2) { mam.noi(c.gio.ket); xong(); }
       }, 1800);
     };

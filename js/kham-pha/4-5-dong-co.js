@@ -25,11 +25,11 @@ export default function dongCo(khung, { thamSo: c, xong }) {
   function thu() {
     mam.noi(c.moiThu); dem(c.binhThuong);
     nut.replaceChildren(...c.chuoi.map(m => tao('button', { class: 'nut', type: 'button', onclick: e => {
-      clearInterval(hen); let k = 0; ngo(); mam.noi(m.cat.mo); dem(m.cat.so[0]); e.currentTarget.classList.add('da-thu');
+      clearInterval(hen); let k = 0; ngo(); da.add(m.id); mam.noi(m.cat.mo); dem(m.cat.so[0]); e.currentTarget.classList.add('da-thu');
       hen = setInterval(() => {
         if (!khung.isConnected) { clearInterval(hen); return; }
         k++; dem(m.cat.so[k]); keng(420 - k * 50, 0.1);
-        if (k === m.cat.so.length - 1) { clearInterval(hen); mam.noi(m.cat.ket); da.add(m.id); if (da.has(c.chuoi[0].id) && da.size > 1) xong(); }
+        if (k === m.cat.so.length - 1) { clearInterval(hen); const du = da.has(c.chuoi[0].id) && da.size > 1; mam.noi(!du && da.size > 1 ? `${m.cat.ket} ${c.nhacCo}` : m.cat.ket); if (du) xong(); }
       }, 900);
     } }, `Cất ${m.ten.toLowerCase()} đi`)));
   }

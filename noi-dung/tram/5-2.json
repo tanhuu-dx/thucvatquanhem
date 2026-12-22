@@ -39,31 +39,95 @@
  "khamPha": {
   "module": "5-2-nam-la",
   "thamSo": {
-   "moDau": "Hai cây nấm này, cây nào độc? Bạn đoán thử xem!",
-   "doan1": "Bạn dựa vào đâu? Giống hay khác, nhìn cũng không biết được.",
-   "doan2": "Lỡ cả hai cùng độc thì sao? Nghĩ lại nhé.",
-   "dung": "Đúng! Có thể cả hai đều độc. Nhìn thôi thì không ai biết chắc.",
-   "hoiDon": "Mình nghe người ta đồn thế này. Tin được không?",
+   "moDau": "Phòng xét nghiệm gửi phiếu kín. Đoán xem cây nào độc?",
+   "phieu": [
+    {
+     "kq": [
+      true,
+      true
+     ],
+     "trung": "",
+     "truot": "Cả hai đều độc! Nếu tin mắt mình thì nguy rồi."
+    },
+    {
+     "hoi": "Cặp này nữa. Bạn đoán cây nào độc?",
+     "kq": [
+      true,
+      false
+     ],
+     "trung": "Trúng, nhưng do may thôi! Hai cây giống hệt nhau mà.",
+     "truot": "Trật rồi! Hai cây giống hệt nhau, đoán sao được."
+    },
+    {
+     "hoi": "Lần cuối nhé. Cây nào độc?",
+     "kq": [
+      false,
+      true
+     ],
+     "trung": "Trúng, nhưng vẫn là may! Có ai nhìn ra được đâu.",
+     "truot": "Trật rồi! Lần trước là cây số 1, lần này lại khác."
+    }
+   ],
+   "hoi": "Vậy nhìn bằng mắt có biết nấm độc không?",
+   "chon": [
+    {
+     "chu": "Nhìn kỹ là biết",
+     "kq": "Mình vừa nhìn rất kỹ mà vẫn không biết đó. Nghĩ lại nhé!"
+    },
+    {
+     "chu": "Không thể biết chắc",
+     "tot": true,
+     "kq": "Đúng! Phiếu ghi chưa rõ thì cũng không chạm, không hái."
+    }
+   ],
+   "moDon": "Người ta còn đồn nhiều điều sai. Chọn bằng chứng để phá lời đồn!",
+   "hoiDon": "Lời đồn này sai ở đâu? Chọn bằng chứng nhé!",
+   "bangChung": [
+    {
+     "id": "mau",
+     "anh": "x-mau",
+     "chu": "Màu nào cũng có nấm độc"
+    },
+    {
+     "id": "bo",
+     "anh": "x-bo",
+     "chu": "Nấm độc vẫn bị bọ ăn"
+    },
+    {
+     "id": "soi",
+     "anh": "x-soi",
+     "chu": "Đun sôi, chất độc vẫn còn"
+    },
+    {
+     "id": "nem",
+     "anh": "x-nem",
+     "chu": "Có nấm độc mà vị lại ngon"
+    }
+   ],
    "loiDon": [
     {
      "chu": "Nấm màu trắng thì hiền, ăn được.",
-     "tin": "Khoan! Màu nào cũng có thể độc, cả màu trắng.",
-     "that": "Đúng, không tin! Có nấm trắng tinh mà cực kỳ độc."
-    },
-    {
-     "chu": "Sâu bọ ăn được thì mình cũng ăn được.",
-     "tin": "Khoan! Bụng sâu bọ khác bụng mình nhiều lắm.",
-     "that": "Đúng, không tin! Có nấm độc vẫn đầy sâu bọ."
+     "pha": "mau",
+     "goiY": "Lời đồn này nói về màu. Bằng chứng nào nói về màu?",
+     "that": "Phá được rồi! Trắng tinh vẫn có thể cực kỳ độc."
     },
     {
      "chu": "Nấu thật chín là hết độc.",
-     "tin": "Khoan! Có chất độc đun sôi mãi vẫn còn.",
-     "that": "Đúng, không tin! Nấu chín không làm hết độc."
+     "pha": "soi",
+     "goiY": "Lời đồn này nói về nấu. Tìm bằng chứng về chuyện nấu!",
+     "that": "Phá được rồi! Có chất độc đun mãi vẫn còn."
     },
     {
-     "chu": "Nếm thử một tí, thấy ngon là được.",
-     "tin": "Đừng bao giờ thử! Có nấm độc mà vị lại ngon.",
-     "that": "Đúng, không tin! Không bao giờ nếm thử nấm lạ."
+     "chu": "Sâu bọ ăn được thì mình cũng ăn được.",
+     "pha": "bo",
+     "goiY": "Lời đồn này nói về sâu bọ. Bằng chứng nào có bọ?",
+     "that": "Phá được rồi! Bụng sâu bọ khác bụng mình nhiều lắm."
+    },
+    {
+     "chu": "Nếm một tí, thấy ngon là được.",
+     "pha": "nem",
+     "goiY": "Lời đồn này nói về vị. Bằng chứng nào nói về vị?",
+     "that": "Phá được rồi! Không bao giờ nếm thử nấm lạ."
     }
    ]
   }
@@ -206,7 +270,7 @@
  },
  "camOn": {
   "be": "Cháu biết dừng lại, ông yên tâm lắm. Cảm ơn cháu.",
-  "lon": "Cháu gỡ được bốn lời đồn nguy hiểm. Nhờ cháu mà cả xóm an toàn hơn. Ông cảm ơn cháu."
+  "lon": "Cháu phá được bốn lời đồn nguy hiểm. Nhờ cháu mà cả xóm an toàn hơn. Ông cảm ơn cháu."
  },
  "qua": {
   "theCay": [

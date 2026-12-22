@@ -7,7 +7,7 @@ const may = require('./may-chu.js');
   const b = await chromium.launch(); let loi = 0; const bao = (...x) => { loi++; console.log(...x); };
   const choi = async ([w, h, muc]) => {
     const t = await b.newPage({ viewport: { width: w, height: h }, hasTouch: w < 1000 });
-    t.setDefaultTimeout(8000);
+    t.setDefaultTimeout(9000); may.nhip(t);
     t.on('console', c => c.type() === 'error' && bao(w, 'console:', c.text())); t.on('pageerror', e => bao(w, e.message));
     t.on('request', r => r.url().startsWith(m.url) || r.url().startsWith('data:') || bao('ra ngoài', r.url()));
     const chup = async ten => {

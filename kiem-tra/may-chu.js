@@ -11,3 +11,9 @@ module.exports = () => new Promise(xong => {
   });
   may.listen(0, () => xong({ url: `http://localhost:${may.address().port}/`, dong: () => may.close() }));
 });
+
+// Bấm theo nhịp người thật: hai lần bấm cách nhau trên 400 ms (trang bỏ qua cú chạm đúp lên nút vừa đổi)
+module.exports.nhip = t => {
+  const P = Object.getPrototypeOf(t.locator('body')); if (!P.goc) { P.goc = P.click; P.click = async function (o) { const p = this.page(), cho = 420 - (Date.now() - (p.lanCuoi ?? 0)); if (cho > 0) await p.waitForTimeout(cho); await P.goc.call(this, o); p.lanCuoi = Date.now(); }; }
+  t.click = (s, o) => t.locator(s).first().click(o); return t;
+};

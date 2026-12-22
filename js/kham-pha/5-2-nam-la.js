@@ -1,22 +1,32 @@
-// Trạm 5.2: không ai đoán được nấm độc bằng mắt. Mọi lần đoán đều dẫn tới "không biết chắc"; rồi gỡ từng lời đồn.
+// Trạm 5.2: đoán rồi mở phiếu xét nghiệm để thấy nhìn không thể biết; sau đó tìm bằng chứng phá từng lời đồn.
+// Hai cây nấm trong tranh giống hệt nhau, và không phiếu nào ghi "ăn được": không dạy dấu hiệu phân biệt.
 import { tao, bongThoai } from '../man-hinh/chung.js';
-import { keng, ngo } from '../loi/am-thanh.js';
+import { keng, ngo, vui } from '../loi/am-thanh.js';
 
 export default function namLa(khung, { thamSo: c, xong }) {
   const mam = bongThoai('dom', 'Đốm', c.moDau), san = tao('div', { class: 'cap-so' }), nut = tao('div', { class: 'tum' });
   khung.append(mam.el, san, nut);
   const n = (chu, lam, chinh) => tao('button', { class: `nut to ${chinh ? 'chinh' : ''}`, type: 'button', onclick: lam }, chu);
-  san.append(...['m-la1', 'm-la2'].map((a, i) => tao('div', { class: 'the' }, tao('img', { src: `tranh/mon/${a}.svg`, alt: 'Một cây nấm mũ nâu nhạt' }), tao('strong', {}, `Cây số ${i + 1}`))));
-  nut.append(n('Cây số 1 độc', () => { ngo(); mam.noi(c.doan1); }), n('Cây số 2 độc', () => { ngo(); mam.noi(c.doan2); }), n('Không biết chắc', () => {
-    keng(740, 0.25); mam.noi(c.dung); nut.replaceChildren(n('Nghe thử mấy lời đồn', () => don(0), true)); nut.firstChild.focus({ preventScroll: true });
-  }));
-  function don(i) {
-    const d = c.loiDon[i]; mam.noi(c.hoiDon);
-    san.className = 'loi-don'; san.replaceChildren(tao('p', { class: 'the' }, `“${d.chu}”`));
-    nut.replaceChildren(n('Tin được', () => { ngo(); mam.noi(d.tin); }), n('Không tin', () => {
-      keng(740, 0.25); mam.noi(d.that); san.firstChild.classList.add('gach');
-      if (i + 1 === c.loiDon.length) { nut.replaceChildren(); xong(); return; }
-      nut.replaceChildren(n('Lời đồn nữa', () => don(i + 1), true)); nut.firstChild.focus({ preventScroll: true });
-    }));
+  const mot = (chu, viec) => { nut.replaceChildren(n(chu, viec, true)); };
+  function luot(i) {
+    const l = c.phieu[i]; if (i) mam.noi(l.hoi);
+    const o = [0, 1].map(k => tao('div', { class: 'the' }, tao('img', { src: 'tranh/mon/m-la1.svg', alt: 'Một cây nấm lạ' }), tao('strong', {}, `Cây số ${k + 1}`), tao('span', { class: 'phieu-xn' }, 'Phiếu còn dán kín')));
+    san.replaceChildren(...o);
+    const mo = doan => { keng(560, 0.2); o.forEach((x, k) => { const p = x.querySelector('.phieu-xn'); p.textContent = l.kq[k] ? 'Phiếu: RẤT ĐỘC' : 'Phiếu: chưa rõ'; p.classList.add(l.kq[k] ? 'doc' : 'ro'); });
+      mam.noi(l.kq[doan] && !l.kq[1 - doan] ? l.trung : l.truot); mot(i + 1 < c.phieu.length ? 'Cặp nấm khác' : 'Vậy là sao nhỉ?', () => i + 1 < c.phieu.length ? luot(i + 1) : hoi()); };
+    nut.replaceChildren(n('Cây số 1 độc', () => mo(0)), n('Cây số 2 độc', () => mo(1)));
   }
+  function hoi() {
+    mam.noi(c.hoi); nut.replaceChildren(...c.chon.map(x => n(x.chu, () => { mam.noi(x.kq); if (!x.tot) { ngo(); return; } keng(740, 0.25); mot('Đi phá lời đồn', () => don(0)); })));
+  }
+  function don(i) {
+    const d = c.loiDon[i]; mam.noi(i ? c.hoiDon : c.moDon); san.className = 'loi-don'; san.replaceChildren(tao('p', { class: 'the' }, `“${d.chu}”`));
+    nut.replaceChildren(...c.bangChung.map(b => tao('button', { class: 'nut bang-chung', type: 'button', onclick: e => {
+      if (b.id !== d.pha) { ngo(); mam.noi(d.goiY); e.currentTarget.classList.add('da-thu'); return; }
+      keng(740, 0.25); mam.noi(d.that); san.firstChild.classList.add('gach');
+      if (i + 1 === c.loiDon.length) { vui(); nut.replaceChildren(); xong(); return; }
+      mot('Lời đồn nữa', () => don(i + 1));
+    } }, tao('img', { src: `tranh/mon/${b.anh}.svg`, alt: '' }), b.chu)));
+  }
+  luot(0);
 }

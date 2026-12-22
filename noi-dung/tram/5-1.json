@@ -66,36 +66,54 @@
      "noi": "Không phải rễ đâu! Đây là sợi nấm, chuyên đi tìm đồ ăn."
     }
    ],
-   "so": [
-    {
-     "hoi": "Ai có lá xanh để hứng nắng?",
-     "dap": "cay",
-     "goiY": "Nhìn màu xem. Bạn nào có lá xanh?",
-     "dung": "Đúng, nấm không có lá, cũng không có chất xanh."
-    },
-    {
-     "hoi": "Ai tự làm ra đường từ nắng?",
-     "dap": "cay",
-     "goiY": "Phải có chất xanh mới làm được đấy.",
-     "dung": "Chuẩn! Nấm không làm được việc này."
-    },
-    {
-     "hoi": "Ai lấy đồ ăn từ rơm, gỗ mục?",
-     "dap": "nam",
-     "goiY": "Bạn nào mọc trên rơm kia?",
-     "dung": "Đúng! Sợi nấm làm rơm mục ra rồi hút lấy."
-    },
-    {
-     "hoi": "Ai cần nước để sống?",
-     "dap": "ca",
-     "goiY": "Thiếu nước, liệu bạn nào chịu được?",
-     "dung": "Cả hai! Vì thế nấm hay mọc sau mưa."
-    }
-   ],
-   "nutBaoTu": "Xem bào tử bay",
+   "toi": {
+    "nut": "Che tối nấm và cây xanh",
+    "hoi": "Che tối cả hai mười ngày. Bạn nào sẽ yếu đi?",
+    "chon": [
+     {
+      "chu": "Nấm yếu đi",
+      "kq": "Ơ, nấm vẫn lớn!"
+     },
+     {
+      "chu": "Cây đậu yếu đi",
+      "tot": true,
+      "kq": "Bạn đoán trúng!"
+     },
+     {
+      "chu": "Cả hai yếu đi",
+      "kq": "Chỉ một bạn thôi!"
+     }
+    ],
+    "ket": "Cây cần nắng để làm đồ ăn. Nấm thì ăn rơm mục."
+   },
+   "nutBaoTu": "Nấm sinh con thế nào?",
    "baoTu": {
-    "moDau": "Nấm già thả ra bụi mịn. Mỗi hạt bụi là một bào tử.",
-    "ket": "Bào tử rơi vào rơm ẩm rồi mọc thành sợi. Nấm mới ra đời!"
+    "moDau": "Nấm không có hạt. Chạm nhẹ vào mũ nấm xem!",
+    "bay": "Bụi mịn bay ra! Mỗi hạt bụi là một bào tử."
+   },
+   "noi": {
+    "hoi": "Bào tử rơi khắp nơi. Bấm vào từng chỗ để thả xuống!",
+    "ds": [
+     {
+      "id": "soi",
+      "ten": "Sỏi khô"
+     },
+     {
+      "id": "rom",
+      "ten": "Rơm ẩm"
+     },
+     {
+      "id": "gach",
+      "ten": "Gạch nắng"
+     }
+    ],
+    "keo": "Chỗ nào sẽ mọc nấm? Kéo ngày xem nhé!",
+    "moc": [
+     "Chưa thấy gì cả.",
+     "Rơm ẩm có sợi trắng kìa! Sợi nấm đang ăn rơm.",
+     "Nhiều nút nhỏ nhô lên từ đám sợi!",
+     "Nấm mới ra đời! Sỏi và gạch thì không có gì để ăn."
+    ]
    }
   }
  },
@@ -269,7 +287,7 @@
   "Trước đây người ta từng xếp nấm vào giới thực vật. Ngày nay nấm là một giới riêng. Nấm không có lục lạp, không quang hợp; thành tế bào chứa ki-tin, chất cũng có trong vỏ tôm, vỏ côn trùng. So sánh phân tử cho thấy nấm gần động vật hơn thực vật.",
   "Nấm tiêu hóa ở bên ngoài cơ thể: sợi nấm tiết ra chất phân giải rồi hấp thụ những phân tử nhỏ. Mạng sợi ấy gọi là hệ sợi nấm. Phần có mũ mà ta gọi là \"cây nấm\" chỉ là cơ quan sinh bào tử.",
   "Nhiều loài nấm sống bằng chất hữu cơ đã chết, có loài ký sinh, có loài sống chung với rễ cây và trao đổi chất khoáng lấy đường. Bào tử không phải dấu hiệu riêng của nấm: rêu và dương xỉ cũng sinh sản bằng bào tử nhưng vẫn là thực vật.",
-  "Trong tiếng Việt, \"cây nấm\" là cách gọi quen. Trang này vẫn để nấm rơm và mộc nhĩ trong sổ tay cùng các thẻ cây, kèm lời ghi rõ rằng chúng không phải là cây. Nấm rơm ở đây là nấm trồng; hình vẽ không dùng để nhận biết nấm ngoài tự nhiên."
+  "Trong tiếng Việt, \"cây nấm\" là cách gọi quen. Trang này vẫn để nấm rơm và mộc nhĩ trong sổ tay cùng các thẻ cây, kèm lời ghi rõ rằng chúng không phải là cây. Nấm rơm ở đây là nấm trồng; hình vẽ không dùng để nhận biết nấm ngoài tự nhiên. Trong thí nghiệm che tối, nấm vẫn lớn vì không cần nắng để làm đồ ăn; ngoài đời nhiều loài nấm cần một ít ánh sáng để mở mũ."
  ],
  "nguon": [
   {

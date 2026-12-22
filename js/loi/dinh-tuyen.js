@@ -21,6 +21,7 @@ export async function ve(chuyenTieuDiem) {
   const [ten = '', thamSo] = location.hash.replace(/^#\/?/, '').split('/');
   dung();
   document.documentElement.dataset.muc = lay().muc;
+  document.documentElement.dataset.man = ten;
   let noiDung;
   try {
     noiDung = await (Object.hasOwn(MAN, ten) ? MAN[ten] : banDo)(thamSo);
@@ -43,6 +44,14 @@ function veNutTieng() {
   nutTieng.textContent = batTieng() ? 'Tiếng: bật' : 'Tiếng: tắt';
 }
 nutTieng.addEventListener('click', () => { doiTieng(); veNutTieng(); keng(); });
+// Bé hay chạm đúp: bỏ qua cú chạm thứ hai nếu nút dưới ngón tay vừa đổi thành nút khác
+let lucCham = -1e4, choCham = [0, 0], nutCham = null;
+khung.addEventListener('click', e => {
+  if (!e.detail) return; // bấm bằng bàn phím
+  const nut = e.target.closest('button,a,summary');
+  if (e.timeStamp - lucCham < 400 && Math.hypot(e.clientX - choCham[0], e.clientY - choCham[1]) < 40 && nut !== nutCham) { e.preventDefault(); e.stopPropagation(); return; }
+  lucCham = e.timeStamp; choCham = [e.clientX, e.clientY]; nutCham = nut;
+}, true);
 addEventListener('hashchange', () => ve(true));
 addEventListener('ve-lai', () => { veNutTieng(); ve(false); });
 veNutTieng();

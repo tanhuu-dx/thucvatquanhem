@@ -310,7 +310,7 @@
 5-2-to-mo-2-be,Ông,"Nhìn thôi, đừng chạm nhé. Ông cũng không biết nấm này!"
 5-2-to-mo-2-lon,Ông,"Cháu chỉ nhìn thôi, đừng chạm. Ông sống từng này tuổi mà cũng không dám nói chắc nấm này là nấm gì!"
 5-2-doan,Lời dẫn,"Nhìn bằng mắt có biết nấm nào độc không?. Có, nhìn màu là biết. Có, nếu nhìn thật kỹ. Không, không ai đoán chắc được"
-5-2-kham-pha,Mầm,"Hai cây nấm này, cây nào độc? Bạn đoán thử xem!"
+5-2-kham-pha,Mầm,Phòng xét nghiệm gửi phiếu kín. Đoán xem cây nào độc?
 5-2-vo-le-be,Ông,"Không ai nhìn mà biết nấm độc. Nấm lạ: không chạm, không hái, không ăn. Lỡ ăn rồi thì báo người lớn ngay."
 5-2-vo-le-lon,Ông,"Không có mẹo nào nhìn bằng mắt mà biết chắc nấm độc hay không. Chỉ ăn nấm người lớn mua ở nơi bán tin cậy. Nấm mọc hoang thì không chạm, không hái, không nếm. Nếu ai đã ăn nấm lạ, phải tới bệnh viện ngay, kể cả khi chưa thấy đau."
 5-2-vi-sao-1,Lời dẫn,Sao nấm lại có chất độc? Có thể để động vật bớt ăn nó. Các nhà khoa học vẫn đang tìm hiểu thêm.
@@ -320,7 +320,7 @@
 5-2-ngoai-doi-be,Ông,Cháu kể cho cả nhà nghe: vì sao không ăn nấm lạ.
 5-2-ngoai-doi-lon,Ông,"Cháu làm một tấm biển nhỏ ""Nấm lạ: không chạm, không hái, không ăn"" rồi giải thích cho cả nhà."
 5-2-cam-on-be,Ông,"Cháu biết dừng lại, ông yên tâm lắm. Cảm ơn cháu."
-5-2-cam-on-lon,Ông,Cháu gỡ được bốn lời đồn nguy hiểm. Nhờ cháu mà cả xóm an toàn hơn. Ông cảm ơn cháu.
+5-2-cam-on-lon,Ông,Cháu phá được bốn lời đồn nguy hiểm. Nhờ cháu mà cả xóm an toàn hơn. Ông cảm ơn cháu.
 5-3-to-mo-1,Mầm,"Lúc nãy cục bột bé tí, giờ phồng to thế này!"
 5-3-to-mo-2-be,Ông,Trong bột có bạn nấm tí hon. Cháu tìm xem bạn ấy thích gì!
 5-3-to-mo-2-lon,Ông,"Trong bột có hàng triệu bạn nấm men, bé tới mức không nhìn thấy. Cháu thử xem các bạn ấy thích điều gì!"
@@ -430,7 +430,7 @@
 6-6-to-mo-1-lon,Ông,"Chiếc lá bỏng rụng xuống đất ẩm, mấy hôm sau quanh mép lá mọc ra cả đàn cây con!"
 6-6-to-mo-2,Mầm,"Ơ, không cần hạt như mình à? Mình phải xem mới được!"
 6-6-doan,Lời dẫn,"Không có hạt, cây có con được không?. Không, phải có hạt. Được, từ thân, rễ hoặc lá. Chỉ cây lá bỏng mới được"
-6-6-kham-pha,Mầm,Có năm mẩu cây. Đoạn mía này là phần nào của cây?
+6-6-kham-pha,Mầm,Bốn mẩu thân mía. Chọn hai mẩu trồng cạnh nhau để so nhé!
 6-6-vo-le-be,Ông,"Cây có thể mọc từ thân, rễ, lá. Mía từ thân, lá bỏng từ lá. Cây con giống hệt cây mẹ."
 6-6-vo-le-lon,Ông,"Nhiều cây sinh con mà không cần hạt, từ một phần của cây mẹ. Mía, khoai tây, gừng mọc từ thân. Khoai lang mọc từ rễ. Lá bỏng mọc từ lá. Cây con mọc kiểu này mang đặc điểm giống cây mẹ."
 6-6-vi-sao-1,Lời dẫn,Sao người ta trồng mía bằng thân mà không gieo hạt? Trồng bằng thân thì cây mọc nhanh hơn và giống hệt cây mẹ. Cây mẹ ngọt thì cây con cũng ngọt.
@@ -440,7 +440,7 @@
 6-6-ngoai-doi-be,Ông,"Cùng người lớn, cháu đặt củ khoai lang vào ly nước. Chờ xem nó nảy chồi!"
 6-6-ngoai-doi-lon,Ông,"Cháu cùng người lớn giâm một cành rau muống hoặc đặt khoai lang vào ly nước. Ghi lại ngày ra rễ, ngày ra lá."
 6-6-cam-on-be,Ông,Vườn có thêm bao nhiêu cây con! Ông cảm ơn cháu.
-6-6-cam-on-lon,Ông,"Năm mẩu cây đã thành năm cây mới, chẳng cần hạt nào. Ông cảm ơn cháu."
+6-6-cam-on-lon,Ông,"Một mẩu thân, một củ, một chiếc lá đều thành cây mới, chẳng cần hạt nào. Ông cảm ơn cháu."
 7-1-to-mo-1-be,Ông,"Ông trồng cây cả đời nhờ có đất. Trong đất có gì, cháu nhỉ?"
 7-1-to-mo-1-lon,Ông,Một nắm đất trông chỉ là màu nâu. Vậy mà cả khu vườn sống nhờ nó. Cháu xem trong ấy có những gì!
 7-1-to-mo-2,Mầm,Mình ngủ trong đất suốt mà cũng chưa nhìn kỹ bao giờ!

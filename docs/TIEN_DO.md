@@ -10,7 +10,7 @@
 | 3. Vùng 2, 3 | xong 10 trạm, 21 thẻ (tổng 33), 4 phiếu in, Góc thầy cô; `tham-dinh` đã soi, đã sửa |
 | 4. Vùng 4, 5 | xong 9 trạm, 9 thẻ (tổng 42); `tham-dinh` đã soi, đã sửa |
 | 5. Vùng 6, 7 | xong 10 trạm, 10 thẻ (tổng 52), màn kết `#/ket`; `tham-dinh` đã soi, đã sửa |
-| 6. Mài giũa | đang làm: sw.js, manifest, huy hiệu hành vi, `dong-vai-be` vòng 1 |
+| 6. Mài giũa | vòng 1 xong: sửa 4 lỗi nặng, 7 lỗi vừa, làm lại khám phá 5.1, 5.2, 6.6; đang vòng 2 |
 
 ## Quyết định đã tự đưa ra
 - Danh sách vùng và trạm ở `noi-dung/ban-do.json`; vùng chưa khám phá hiện màu nhạt, đậm dần theo số trạm xong.
@@ -26,6 +26,8 @@
 
 - `sw.js` lấy bản mới khi có mạng, bản đã lưu khi mất mạng. Thêm hay bớt tệp thì chạy `python3 cong-cu/danh-sach-tep.py` (bộ kiểm dữ liệu sẽ nhắc).
 - 10 huy hiệu thói quen ở Sổ tay (`js/loi/huy-hieu.js`): không đếm giờ, không cần ngày liền nhau. Lời đọc để thu âm: `docs/LOI_DOC.csv`, sinh bằng `cong-cu/xuat-loi-doc.py`.
+- Chống chạm đúp ở `js/loi/dinh-tuyen.js`: cú chạm thứ hai trong 400 ms bị bỏ qua nếu nút dưới ngón tay đã đổi. Bài kiểm tự động vì thế bấm theo nhịp người (`may.nhip`).
+- Vào lại trạm thì các bước đã qua vẫn mở. Trạm 1.4 chỉ qua khi cây khỏe ở ngày cuối, hoặc sau ba lần chăm.
 
 ## Lỗi và việc còn tồn
 - Trạm 5.2: các bài báo có nhắc gây nôn hoặc tả hình nấm độc bị loại khỏi nguồn. Ý "mang theo phần nấm còn lại" và số 115 cần người có chuyên môn y tế xác nhận.

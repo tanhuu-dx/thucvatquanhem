@@ -5,7 +5,7 @@ import { ghiSao, ghiDoan, trao, saoCuaTram, xongVung } from '../loi/phan-thuong.
 import { lay } from '../loi/luu-tru.js';
 import { ghiViec, huyMoi } from '../loi/huy-hieu.js';
 import { keng, vui, dung } from '../loi/am-thanh.js';
-import { hienDan } from '../loi/hoat-canh.js';
+import { hienDan, itChuyenDong } from '../loi/hoat-canh.js';
 
 const NHIP = ['Tò mò', 'Đoán', 'Khám phá', 'Vỡ lẽ', 'Chơi', 'Ngoài đời', 'Quà'];
 const TEN = { ong: 'Ông', mam: 'Mầm', dom: 'Đốm' };
@@ -31,7 +31,9 @@ export async function manTram(id) {
   const t = await taiJson(`noi-dung/tram/${id}.json`);
   const san = tao('section', { class: 'nhip', tabindex: '-1', 'aria-live': 'off' });
   const thanh = tao('ol', { class: 'thanh-nhip', 'aria-label': 'Các bước của trạm' });
-  let nhip = 0, xaNhat = 0, doan = lay().tram[id]?.doan ?? null, luot = 0;
+  const cu = lay().tram[id] ?? {};
+  // Vào lại trạm thì các bước đã qua vẫn mở, bé bấm số ở thanh trên để tới thẳng
+  let nhip = 0, xaNhat = cu.choi ? 6 : cu.khamPha ? 4 : cu.doan !== undefined ? 2 : 0, doan = cu.doan ?? null, luot = 0;
 
   function veThanh() {
     thanh.replaceChildren(...NHIP.map((ten, i) => tao('li', {},
@@ -49,13 +51,15 @@ export async function manTram(id) {
     hienDan(san);
     if (cuon) { san.focus({ preventScroll: true }); dau.scrollIntoView({ block: 'start' }); }
   }
+  // Nút đi tiếp vừa hiện thì đưa vào tầm mắt
+  const hienNut = cho => setTimeout(() => { if (cho.isConnected) cho.scrollIntoView({ block: 'nearest', behavior: itChuyenDong() ? 'auto' : 'smooth' }); }, 250);
   const tiep = (chu = 'Đi tiếp') => nut(chu, () => { keng(); toi(nhip + 1); });
 
   const VE = [
     () => [
       tao('img', { class: 'canh-tram', src: `tranh/canh/${t.toMo.canh}.svg`, alt: t.toMo.moTa }),
       ...t.toMo.loi.map(thoai),
-      tao('p', { class: 'giua' }, tiep('Mình cùng đoán nào'))],
+      tao('p', { class: 'giua nut-noi' }, tiep('Mình cùng đoán nào'))],
 
     () => [
       tao('h2', {}, t.doan.cauHoi), nutLoa([t.doan.cauHoi, ...t.doan.luaChon].join('. ')),
@@ -70,7 +74,7 @@ export async function manTram(id) {
       await chay(cho2, { thamSo: t.khamPha.thamSo, xong() {
         if (da) return;
         da = true; ghiSao(id, 'khamPha'); vui();
-        cho.append(tao('p', { class: 'giua' }, tiep('Vì sao lại thế nhỉ?')));
+        cho.replaceChildren(tao('p', { class: 'giua' }, tiep('Vì sao lại thế nhỉ?'))); hienNut(cho);
       } });
       return [cho2, cho];
     },
@@ -93,7 +97,7 @@ export async function manTram(id) {
       await chay(san2, { ...t.choi, ...theoMuc({ be: t.choi.deBe, lon: t.choi.deLon ?? t.choi.deBe }), xong() {
         if (da) return;
         da = true; ghiSao(id, 'choi'); vui();
-        cho.append(tao('p', { class: 'giua' }, tiep('Ra ngoài xem cây thật')));
+        cho.replaceChildren(tao('p', { class: 'giua' }, tiep('Ra ngoài xem cây thật'))); hienNut(cho);
       } });
       return [tao('h2', {}, t.choi.ten), san2, cho];
     },

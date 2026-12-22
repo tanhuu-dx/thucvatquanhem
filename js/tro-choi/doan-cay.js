@@ -12,7 +12,7 @@ export default function doanCay(khung, { cay, do: cauDo, xong }) {
     noi();
     them.replaceChildren(g < cauDo[i].goiY.length - 1 ? tao('button', { class: 'nut', type: 'button', onclick: () => { g++; keng(500, 0.1); ve(); } }, 'Thêm gợi ý') : '');
     the.replaceChildren(...cay.map(c => tao('button', { class: 'mon', type: 'button', onclick: e => {
-      const b = e.currentTarget;
+      const b = e.currentTarget; if (b.classList.contains('da-hoi')) return;
       if (c.id !== cauDo[i].dap) { ngo(); ong.noi(`${c.ten} ${c.net} ${cauDo[i].goiY[g]}`); b.classList.remove('lac'); void b.offsetWidth; b.classList.add('lac'); return; }
       keng(740, 0.25); ong.noi(cauDo[i].dung);
       the.querySelectorAll('button').forEach(x => { x.disabled = x !== b; }); b.classList.add('da-hoi');

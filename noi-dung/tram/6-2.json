@@ -70,13 +70,13 @@
      "ta": "Hoa vàng, ở giữa có nhụy xanh ba thùy, dưới hoa có quả non",
      "hoi": "Bông này lạ ghê, dưới hoa có gì phình ra kìa?",
      "loai": "cai",
-     "goiY": "Dưới hoa có quả mướp tí hon. Giữa hoa màu xanh, không có phấn.",
+     "goiY": "Dưới hoa có quả mướp tí hon. Giữa hoa là nhụy chia thùy, không có phấn.",
      "dung": "Chỉ có nhụy: đây là hoa cái! Quả non nằm ngay dưới hoa."
     },
     {
      "anh": "h-bicai",
      "ten": "Hoa bí đỏ",
-     "ta": "Hoa vàng cam, ở giữa có nhụy xanh, dưới hoa có quả bí tròn bé xíu",
+     "ta": "Hoa vàng cam, ở giữa có nhụy vàng cam chia thùy, dưới hoa có quả bí tròn bé xíu",
      "hoi": "Còn bông bí đỏ này là hoa gì?",
      "loai": "cai",
      "goiY": "Dưới hoa có quả bí tròn xíu xiu kìa.",
@@ -92,9 +92,9 @@
      "dung": "Có cả hai: gọi là hoa lưỡng tính! Một bông đủ nhị và nhụy."
     }
    ],
-   "nutMua": "Giúp giàn mướp ngày mưa",
+   "nutMua": "Giúp giàn mướp vắng ong",
    "mua": {
-    "hoi": "Mưa cả ngày, ong không tới. Lấy phấn ở đâu cho hoa cái này?",
+    "hoi": "Mấy hôm nay vắng ong. Lấy phấn ở đâu cho hoa cái này?",
     "chon": [
      {
       "anh": "h-muopcai",
@@ -110,7 +110,7 @@
       "anh": "h-muopduc",
       "chu": "Hoa mướp đực",
       "tot": true,
-      "kq": "Đúng rồi! Lấy bông đực chạm nhẹ vào nhụy. Mấy tuần sau có quả!"
+      "kq": "Đúng rồi! Ông lấy bông đực chạm nhẹ vào nhụy. Mấy tuần sau có quả!"
      }
     ]
    }
@@ -285,7 +285,7 @@
   "Hoa có cả nhị và nhụy gọi là hoa lưỡng tính; hoa chỉ có một trong hai gọi là hoa đơn tính. Mướp, bí, dưa chuột có hoa đực và hoa cái riêng nhưng cùng trên một cây, gọi là đơn tính cùng gốc. Khi hoa đực và hoa cái ở hai cây khác nhau thì gọi là đơn tính khác gốc.",
   "Cách nhận ra hoa cái ở họ bầu bí khá dễ: bầu nhụy nằm dưới cánh hoa và đã có hình quả thu nhỏ. Hoa đực chỉ có cuống mảnh. Hoa cái không được nhận phấn thì quả non vàng rồi rụng.",
   "Khi thiếu ong, người trồng có thể thụ phấn bằng tay: đưa phấn từ hoa đực sang đầu nhụy hoa cái mới nở. Phấn bí không giúp hoa mướp kết quả vì khác loài.",
-  "Hai thùy và ba thùy trong tranh là hình đơn giản hóa. Thầy cô nên dùng hoa thật ở vườn trường, ưu tiên hoa đực đã rụng để học sinh mổ xẻ mà không làm mất quả."
+  "Nhụy trong tranh vẽ gọn thành ba thùy; ngoài đời mỗi thùy còn chia đôi. Thầy cô nên dùng hoa thật ở vườn trường, ưu tiên hoa đực đã rụng để học sinh mổ xẻ mà không làm mất quả."
  ],
  "nguon": [
   {

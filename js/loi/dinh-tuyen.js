@@ -58,7 +58,7 @@ khung.addEventListener('click', e => {
   if (e.detail) return;
   setTimeout(() => {
     if (document.activeElement !== document.body) return;
-    const cac = [...khung.querySelectorAll('.cho-tiep button, .kham-pha .tum button, .kham-pha button, .kham-pha input, .tro-choi button')].filter(b => !b.disabled && b.offsetParent && !b.matches('.loa')), nut = cac.find(b => chuBam && b.textContent === chuBam) ?? cac[0];
+    const cac = [...khung.querySelectorAll('.cho-tiep button, .kham-pha .tum button, .kham-pha button, .kham-pha input, .tro-choi button')].filter(b => !b.disabled && b.offsetParent && !b.matches('.loa')), nut = [...cac, ...khung.querySelectorAll('button')].find(b => chuBam && !b.disabled && b.textContent === chuBam) ?? cac[0];
     nut?.focus({ preventScroll: true }); nut?.scrollIntoView({ block: 'nearest' });
   }, 60);
 });

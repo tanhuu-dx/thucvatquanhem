@@ -14,7 +14,8 @@ function ghi() { try { localStorage.setItem(KHOA, JSON.stringify(duLieu)); } cat
 
 export const lay = () => duLieu;
 export function sua(ham) { ham(duLieu); ghi(); }
-export function xoaHet() { duLieu = macDinh(); ghi(); }
+// Chơi lại từ đầu vẫn giữ mức tuổi và tiếng đã chọn
+export function xoaHet() { const { muc, tieng } = duLieu; duLieu = { ...macDinh(), muc, tieng }; ghi(); }
 export function xuatMa() {
   return btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(duLieu))));
 }

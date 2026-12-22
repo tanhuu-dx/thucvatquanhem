@@ -32,9 +32,11 @@ export async function manTacGia() {
     dong.length ? dong.map(([k, v]) => tao('p', {}, tao('strong', {}, `${k}: `), v)) : 'Thông tin tác giả sẽ được bổ sung.'));
 }
 
+let tin = '';
 export function manCaiDat() {
   const o = tao('textarea', { id: 'ma' });
-  const bao = tao('p', { role: 'status' });
+  const bao = tao('p', { role: 'status' }), cu = tin; tin = '';
+  if (cu) setTimeout(() => { bao.textContent = cu; }, 100);
   const muc = (gia, ten) => tao('button', { class: 'nut', type: 'button', 'aria-pressed': String(lay().muc === gia), onclick: () => { sua(d => { d.muc = gia; }); veLai(); } }, ten);
   return trang('Cài đặt',
     tao('section', { class: 'the' }, tao('h2', {}, 'Em học lớp mấy?'),
@@ -43,7 +45,7 @@ export function manCaiDat() {
       tao('label', { for: 'ma' }, 'Lấy mã ở máy này, dán vào máy khác.'), o,
       tao('div', { class: 'hang' },
         tao('button', { class: 'nut', type: 'button', onclick: () => { o.value = xuatMa(); o.select(); bao.textContent = 'Em chép mã này lại nhé.'; } }, 'Lấy mã'),
-        tao('button', { class: 'nut', type: 'button', onclick: () => { if (nhapMa(o.value)) veLai(); else bao.textContent = 'Mã chưa đúng. Em dán lại nhé.'; } }, 'Nhập mã'),
-        tao('button', { class: 'nut', type: 'button', onclick: () => { if (confirm('Chơi lại từ đầu? Sao và cây sẽ mất hết.')) { xoaHet(); veLai(); } } }, 'Chơi lại từ đầu')),
+        tao('button', { class: 'nut', type: 'button', onclick: () => { if (nhapMa(o.value)) { tin = 'Đã nhập xong. Vườn của em đã về đây rồi!'; veLai(); } else bao.textContent = 'Mã chưa đúng. Em dán lại nhé.'; } }, 'Nhập mã'),
+        tao('button', { class: 'nut', type: 'button', onclick: () => { if (confirm('Chơi lại từ đầu? Sao và cây sẽ mất hết.')) { xoaHet(); tin = 'Đã xóa xong. Em chơi lại từ đầu nhé.'; veLai(); } } }, 'Chơi lại từ đầu')),
       bao));
 }

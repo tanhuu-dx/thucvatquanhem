@@ -1,4 +1,4 @@
-// Trạm 6.2: soi giữa bông hoa xem có nhị hay nhụy, rồi giúp hoa mướp cái có phấn trong ngày mưa.
+// Trạm 6.2: soi giữa bông hoa xem có nhị hay nhụy, rồi giúp hoa mướp cái có phấn khi vắng ong.
 import { tao, bongThoai } from '../man-hinh/chung.js';
 import { keng, ngo, vui } from '../loi/am-thanh.js';
 

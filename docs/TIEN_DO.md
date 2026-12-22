@@ -41,3 +41,6 @@
 
 ## Chặng 6, vòng mài giũa 3
 - 0 nặng, 5 vừa, đã sửa: lời mừng Vùng 5 chọi với trạm 5.2; thí nghiệm chất khoáng 4.1 chỉ khác đúng một thứ; 2.4 nhìn lại khớp với hình; dặn gai trinh nữ ở 3.3; nút đi tiếp thành dải vàng riêng ở đáy, không lẫn với nút của hoạt động.
+
+## Chặng 6, vòng mài giũa 4
+- Đi trọn 34 trạm một mạch tới kết truyện: 0 lỗi. Nội dung: 0 nặng, 2 vừa, đã sửa: nhụy bí đỏ vẽ màu vàng cam; dặn an toàn về bóng bay ở 5.3. Lỗi nhẹ đã sửa hết trừ nút "Chờ ba tuần" ở 4.1 cần cuộn thêm trên điện thoại nhỏ.

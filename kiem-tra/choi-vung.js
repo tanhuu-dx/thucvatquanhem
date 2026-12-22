@@ -163,6 +163,21 @@ const KHAM = {
   async '6-6-trong-cay'(t, c, chup) {
     for (const [i, m] of c.mau.entries()) { const n = p => t.locator('.tum button', { hasText: p.ten }).click(); await n(c.phan.find(p => p.id !== m.phan)); if (!i) await chup('3b-sai'); await n(c.phan.find(p => p.id === m.phan)); await t.click('.tum .chinh'); await t.waitForTimeout(900); await chup(`3c-${m.id}`); if (i < c.mau.length - 1) await t.click('.tum .chinh'); }
   },
+  async '7-1-lac-dat'(t, c, chup) {
+    await t.click('.tum .chinh'); await t.locator('.tum button').nth(1).click(); for (const m of [1, 2, 3, 4]) { await t.fill('.thanh-keo input', String(m)); await chup(`3b-${m}`); }
+    await t.click('.tum .chinh'); await chup('3c-bot'); await t.click('.tum .chinh'); for (const i of c.bay.keys()) await t.locator('.o-dat-soi').nth(i).click(); await chup('3d-soi');
+  },
+  async '7-2-mua-doi'(t, c, chup) {
+    await t.locator('.tum button').nth(2).click(); await chup('3b-mua'); await t.click('.tum .chinh'); for (const x of c.cach) { await t.locator('.tum button', { hasText: x.ten }).click(); await chup(`3c-${x.id}`); }
+  },
+  async '7-3-cuu-dat'(t, c, chup, bao) {
+    for (const tot of [false, true]) { for (const [i, m] of c.mua.entries()) { const x = m.chon.find(x => x.d > 0 === tot); await t.locator('.tum button', { hasText: x.chu }).click(); await chup(`3${tot ? 'c' : 'b'}-${i}`); await t.click('.tum .chinh'); } if (!tot) { if (await t.locator('.cho-tiep .nut').count()) bao('đất yếu mà vẫn xong'); await t.click('.tum .chinh'); } }
+  },
+  async '7-4-loi-hua'(t, c, chup, bao) {
+    const n = x => t.locator('.viec-ap button', { hasText: x }).click(), tiep = () => t.click('.ban-ap .nut.chinh'); if (!await t.locator('.ban-ap .nut.chinh').isDisabled()) bao('chưa chọn đã cho tiếp');
+    await n(c.mau[2].ten); for (const i of [0, 3, 5, 1]) await n(c.tranh[i].ten); await chup('3b-tranh'); await tiep(); await n(c.khau[1]); await t.fill('#khau-rieng', 'Lớp em yêu cây'); await chup('3c-khau'); await tiep(); for (const i of [0, 2, 4]) await n(c.hua[i]); await chup('3d-hua'); await tiep();
+    await t.evaluate(() => { window.print = () => {}; }); await t.click('text=In áp phích'); await t.emulateMedia({ media: 'print' }); await t.screenshot({ path: path.join(__dirname, `anh-tam/7-4-in-${await t.evaluate(() => innerWidth)}.jpg`) }); await t.emulateMedia({ media: 'screen' }); await t.evaluate(() => dispatchEvent(new Event('afterprint')));
+  },
 };
 async function timHet(t, d, chup) {
   await t.locator(`[data-tim="${d.mon.length}"]`).click(); await chup('3b-nham');

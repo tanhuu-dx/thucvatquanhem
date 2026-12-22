@@ -1,0 +1,300 @@
+{
+ "vung": 7,
+ "lop": 5,
+ "id": "7-4",
+ "ten": "Em sẽ giữ vườn thế nào?",
+ "yeuCauCanDat": [
+  "KH5-DAT-03"
+ ],
+ "toMo": {
+  "canh": "7-4",
+  "moTa": "Ông, Mầm và Đốm đứng bên cây đa giữa khu vườn đầy hoa",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Vườn gần hết sương rồi. Cháu giữ vườn cùng ông nhé?",
+     "lon": "Sương gần tan hết rồi. Nhưng cây chỉ giữ được màu khi có người để ý tới chúng mỗi ngày. Cháu giữ vườn cùng ông nhé?"
+    }
+   },
+   {
+    "ai": "dom",
+    "cau": "Mình làm áp phích dán lên tường đi! Ai đi qua cũng thấy."
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Việc nào giúp cây nhiều nhất?",
+  "luaChon": [
+   "Một việc thật to, làm một lần",
+   "Việc nhỏ, làm đều mỗi ngày",
+   "Để người lớn lo"
+  ],
+  "nhinLai": [
+   "Việc to cũng quý. Nhưng cây sống mỗi ngày nên cần được chăm đều.",
+   "Đúng rồi! Tưới một cây mỗi ngày cũng là giữ vườn.",
+   "Người lớn giúp được, nhưng bé cũng làm được nhiều việc nhỏ."
+  ]
+ },
+ "khamPha": {
+  "module": "7-4-loi-hua",
+  "thamSo": {
+   "moDau": "",
+   "buoc": [
+    "Mình làm áp phích nhé! Chọn màu nền và một tới ba bức tranh.",
+    "Giờ chọn một câu khẩu hiệu, hoặc tự viết câu của bạn.",
+    "Chọn ba lời hứa bạn làm được thật nhé!"
+   ],
+   "du": "Đủ {n} rồi! Bỏ bớt một cái thì mới chọn thêm được.",
+   "xong": "Áp phích đẹp quá! Bạn in ra dán ở nhà hay ở lớp nhé.",
+   "mau": [
+    {
+     "ma": "#e3f3d6",
+     "ten": "Xanh lá"
+    },
+    {
+     "ma": "#dff0f8",
+     "ten": "Xanh trời"
+    },
+    {
+     "ma": "#fdf0c4",
+     "ten": "Vàng nắng"
+    },
+    {
+     "ma": "#fbe3e8",
+     "ten": "Hồng đào"
+    }
+   ],
+   "tranh": [
+    {
+     "anh": "mam.svg",
+     "ten": "Mầm"
+    },
+    {
+     "anh": "dom.svg",
+     "ten": "Đốm"
+    },
+    {
+     "anh": "ong.svg",
+     "ten": "Ông"
+    },
+    {
+     "anh": "cay/da.svg#vuon",
+     "ten": "Cây đa"
+    },
+    {
+     "anh": "cay/huong-duong.svg#vuon",
+     "ten": "Hướng dương"
+    },
+    {
+     "anh": "mon/ong-mat.svg",
+     "ten": "Ong"
+    }
+   ],
+   "khau": [
+    "Cây xanh, nhà mát!",
+    "Để ý tới cây mỗi ngày",
+    "Đất khỏe, cây vui",
+    "Mỗi người giữ một cây"
+   ],
+   "hua": [
+    "Tưới một cây mỗi ngày",
+    "Không bẻ cành, ngắt hoa",
+    "Bỏ rác đúng chỗ",
+    "Gom lá rụng ủ phân",
+    "Trồng một cây cùng người lớn",
+    "Không chạm vào nấm lạ",
+    "Kể cho bạn nghe về cây"
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Việc nhỏ mỗi ngày giữ được vườn.",
+   "Trồng cây, bỏ rác đúng chỗ.",
+   "Kể cho mọi người cùng làm."
+  ],
+  "lon": [
+   "Bảo vệ cây và đất là việc làm đều, không phải làm một lần.",
+   "Trồng cây, ủ phân, bỏ rác đúng chỗ, không bẻ cành đều là giữ vườn.",
+   "Rủ thêm người cùng làm thì khu vườn càng được chăm tốt hơn."
+  ]
+ },
+ "choi": {
+  "loai": "tinh-huong",
+  "ten": "Người giữ vườn làm gì?",
+  "deBe": {
+   "canh": [
+    {
+     "anh": "h-khokhat",
+     "ke": "Chậu cây ở lớp héo rũ, đất khô cong.",
+     "chon": [
+      {
+       "chu": "Tưới nước cho cây",
+       "kq": "Cây uống nước rồi sẽ tươi lại. Giỏi quá!",
+       "tot": true
+      },
+      {
+       "chu": "Bỏ cây đi",
+       "kq": "Khoan! Cây chỉ khát thôi. Cứu được đấy."
+      }
+     ]
+    },
+    {
+     "anh": "h-becanh",
+     "ke": "Một bạn định bẻ cành để chơi.",
+     "chon": [
+      {
+       "chu": "Bẻ cùng bạn",
+       "kq": "Vết gãy làm cây dễ bị bệnh. Nghĩ lại nhé."
+      },
+      {
+       "chu": "Rủ bạn nhặt cành rụng",
+       "kq": "Vừa vui, vừa không làm cây bị thương!",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "h-raccay",
+     "ke": "Dưới gốc cây có chai nhựa, túi ni lông.",
+     "chon": [
+      {
+       "chu": "Rủ người lớn cùng dọn",
+       "kq": "Gốc cây sạch rồi! Rễ thở được dễ hơn.",
+       "tot": true
+      },
+      {
+       "chu": "Lấy đất lấp lên",
+       "kq": "Lấp rồi rác vẫn còn dưới đất, em nhớ không?"
+      }
+     ]
+    }
+   ]
+  },
+  "deLon": {
+   "canh": [
+    {
+     "anh": "h-tuoi",
+     "ke": "Trưa nắng gắt, em muốn tưới vườn.",
+     "chon": [
+      {
+       "chu": "Đợi sáng sớm hoặc chiều mát",
+       "kq": "Đúng! Tưới lúc mát thì nước ngấm được nhiều hơn.",
+       "tot": true
+      },
+      {
+       "chu": "Tưới ngay giữa trưa",
+       "kq": "Trưa nắng, nước bay hơi nhanh, tốn mà ngấm ít."
+      }
+     ]
+    },
+    {
+     "anh": "h-becanh",
+     "ke": "Các bạn khắc tên lên thân cây trong trường.",
+     "chon": [
+      {
+       "chu": "Khắc nhỏ thôi thì được",
+       "kq": "Vỏ là áo giáp và đường dẫn đồ ăn của cây. Nghĩ lại nhé."
+      },
+      {
+       "chu": "Rủ các bạn treo biển tên cây",
+       "kq": "Hay quá! Ai cũng biết tên cây mà cây không bị thương.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "h-raccay",
+     "ke": "Sau buổi dã ngoại, quanh gốc cây đầy rác.",
+     "chon": [
+      {
+       "chu": "Gom lại, phân loại rồi mang về",
+       "kq": "Đúng! Khu rừng chỉ nên giữ lại dấu chân.",
+       "tot": true
+      },
+      {
+       "chu": "Đốt cho nhanh",
+       "kq": "Đốt sinh khói độc và dễ gây cháy rừng."
+      }
+     ]
+    },
+    {
+     "anh": "h-khokhat",
+     "ke": "Nghỉ hè một tháng, ai lo vườn trường?",
+     "chon": [
+      {
+       "chu": "Cây tự lo được",
+       "kq": "Cây trong chậu nhỏ sẽ khô mất."
+      },
+      {
+       "chu": "Chia lịch chăm cây cùng người lớn",
+       "kq": "Tuyệt! Mỗi nhóm một tuần, việc nào cũng nhẹ.",
+       "tot": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu dán áp phích ở nhà. Hôm nay làm lời hứa đầu tiên nhé!",
+   "lon": "Cháu dán áp phích lên tường, đánh dấu mỗi ngày giữ được lời hứa. Sau một tuần, kể cho cả nhà nghe."
+  },
+  "anToan": "Tưới cây, trồng cây, dọn rác cùng người lớn. Không trèo cao để dán áp phích. Làm vườn xong thì rửa tay."
+ },
+ "camOn": {
+  "be": "Có cháu, ông yên tâm rồi. Ông cảm ơn cháu.",
+  "lon": "Ông trồng khu vườn này cả đời. Giờ ông có người giữ vườn cùng. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "da"
+  ],
+  "cayVuon": "da"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Một đứa trẻ có làm thay đổi được gì không?",
+   "dap": "Có chứ. Một người tưới một cây, rủ thêm hai người bạn, là đã có ba cây được chăm."
+  },
+  {
+   "hoi": "Bẻ một cành thì cây có chết không?",
+   "dap": "Thường là không, nhưng vết thương làm cây tốn sức và dễ bị nấm, sâu tấn công."
+  },
+  {
+   "hoi": "Trồng cây gì cũng tốt à?",
+   "dap": "Nên hỏi người biết. Cây hợp đất, hợp nắng ở nơi mình thì dễ sống; có cây lạ mọc lan lấn át cây khác."
+  },
+  {
+   "hoi": "Trồng cây xong là xong việc?",
+   "dap": "Chưa đâu. Cây non cần được tưới và che chở nhiều tháng đầu mới đứng vững."
+  }
+ ],
+ "daoSau": [
+  "Trạm cuối không dạy thêm kiến thức mới mà mời các em chọn hành động. Lời hứa nên nhỏ, cụ thể, làm được trong tuần. Các em chọn ba lời hứa và có thể in ra để theo dõi.",
+  "Thầy cô có thể dùng áp phích để mở một buổi trưng bày, rồi lập lịch chăm vườn trường theo nhóm. Hãy khen việc làm đều thay vì so nhóm nào trồng nhiều hơn.",
+  "Câu khẩu hiệu tự viết chỉ hiện trên màn hình và bản in, không được lưu. Ba lời hứa được lưu trên máy của em để in cùng danh hiệu Người Giữ Vườn.",
+  "Cây đa trong thẻ quà là đa Ấn Độ: rễ thả từ cành xuống, chạm đất thì to dần như thân. Chim ăn quả rồi mang hạt đi xa. Một cây có thể tỏa bóng rất rộng, nên trồng nơi thoáng, xa nhà."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Soil erosion (xói mòn đất) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Soil_erosion"
+  },
+  {
+   "ten": "Wikipedia: Soil contamination (ô nhiễm đất) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Soil_contamination"
+  },
+  {
+   "ten": "Wikipedia: Compost (phân ủ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Compost"
+  },
+  {
+   "ten": "Wikipedia: Ficus benghalensis (đa) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Ficus_benghalensis"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

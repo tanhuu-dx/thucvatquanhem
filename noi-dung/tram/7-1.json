@@ -1,0 +1,248 @@
+{
+ "vung": 7,
+ "lop": 5,
+ "id": "7-1",
+ "ten": "Trong một nắm đất có gì?",
+ "yeuCauCanDat": [
+  "KH5-DAT-01"
+ ],
+ "toMo": {
+  "canh": "7-1",
+  "moTa": "Ông đứng cạnh một lọ đất đã lắng thành nhiều lớp và một con giun",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Ông trồng cây cả đời nhờ có đất. Trong đất có gì, cháu nhỉ?",
+     "lon": "Một nắm đất trông chỉ là màu nâu. Vậy mà cả khu vườn sống nhờ nó. Cháu xem trong ấy có những gì!"
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Mình ngủ trong đất suốt mà cũng chưa nhìn kỹ bao giờ!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Trong một nắm đất có gì?",
+  "luaChon": [
+   "Chỉ có hạt đất",
+   "Hạt đất, nước, không khí và nhiều bạn nhỏ",
+   "Chỉ có đất và nước"
+  ],
+  "nhinLai": [
+   "Ngoài hạt đất, còn có nước, không khí, lá mục và nhiều sinh vật nhỏ.",
+   "Đúng rồi! Đất là một ngôi nhà đông vui.",
+   "Có nước thật, nhưng còn không khí, lá mục và nhiều sinh vật nhỏ nữa."
+  ]
+ },
+ "khamPha": {
+  "module": "7-1-lac-dat",
+  "thamSo": {
+   "moDau": "Lọ này có đất vườn và nước. Mình lắc thật mạnh nhé!",
+   "nutLac": "Lắc lọ",
+   "hoi": "Đục ngầu rồi! Để yên thì hạt nào chìm xuống đáy trước?",
+   "chon": [
+    "Hạt cát to",
+    "Hạt sét mịn",
+    "Mẩu lá mục"
+   ],
+   "dung": 0,
+   "trung": "Bạn đoán trúng!",
+   "lech": "Khác bạn đoán rồi!",
+   "choDoi": "Kéo thanh để chờ đất lắng nhé.",
+   "moc": [
+    {
+     "ten": "Vừa lắc xong",
+     "noi": "Nước đục ngầu, chưa thấy gì cả."
+    },
+    {
+     "ten": "Một phút",
+     "noi": "Cát to và nặng nên chìm trước tiên."
+    },
+    {
+     "ten": "Vài giờ",
+     "noi": "Hạt bột nhỏ hơn, lắng thành lớp bên trên cát."
+    },
+    {
+     "ten": "Một ngày",
+     "noi": "Hạt sét nhỏ nhất, giờ mới chịu lắng xuống."
+    },
+    {
+     "ten": "Vài ngày",
+     "noi": "Nước trong rồi. Mẩu lá mục nhẹ quá, vẫn nổi trên mặt!"
+    }
+   ],
+   "nutBot": "Thả cục đất khô vào nước",
+   "bot": "Bọt khí nổi lên kìa! Trong đất có không khí, ở các khe nhỏ.",
+   "nutSoi": "Bới đất tìm bạn nhỏ",
+   "soi": "Bấm vào từng nắm đất xem ai đang trốn nhé!",
+   "bay": [
+    {
+     "anh": "s-giun",
+     "ten": "Giun đất",
+     "noi": "Bạn giun đào hang, làm đất tơi xốp cho rễ thở."
+    },
+    {
+     "anh": "s-sointam",
+     "ten": "Sợi nấm",
+     "noi": "Sợi nấm làm lá rụng mục ra, trả thức ăn cho đất."
+    },
+    {
+     "anh": "s-vk",
+     "ten": "Vi khuẩn",
+     "noi": "Vi khuẩn bé tới mức phải soi kính hiển vi mới thấy!"
+    },
+    {
+     "anh": "s-mun",
+     "ten": "Mùn",
+     "noi": "Đây là mùn, từ lá cây mục ra. Mùn làm đất màu sẫm và giữ nước."
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Đất có cát, sét và mùn.",
+   "Trong đất có nước, có không khí.",
+   "Đất là nhà của giun và nấm."
+  ],
+  "lon": [
+   "Đất gồm hạt khoáng (cát, bột, sét), mùn, nước, không khí và sinh vật.",
+   "Mùn đến từ lá, cành và xác sinh vật mục ra. Mùn giữ nước và nuôi cây.",
+   "Cây cần đất để bám rễ, lấy nước, chất khoáng và không khí cho rễ."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Ai làm gì cho đất?",
+  "loiMo": "Nối mỗi bạn trong đất với việc của mình.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/s-giun.svg",
+      "ten": "Giun đất"
+     },
+     "b": "Đào hang cho đất tơi",
+     "dung": "Hang giun giúp rễ có không khí!",
+     "goiY": "Bạn này suốt ngày chui qua chui lại."
+    },
+    {
+     "a": {
+      "anh": "mon/s-mun.svg",
+      "ten": "Mùn"
+     },
+     "b": "Nuôi cây, giữ nước",
+     "dung": "Mùn từ lá mục, bổ lắm!",
+     "goiY": "Màu sẫm, từ lá cây mục ra."
+    },
+    {
+     "a": {
+      "anh": "mon/s-cat.svg",
+      "ten": "Cát"
+     },
+     "b": "Cho nước chảy qua nhanh",
+     "dung": "Hạt to, khe hở lớn nên nước chảy nhanh.",
+     "goiY": "Hạt to thế này thì khe hở cũng to."
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/s-giun.svg",
+      "ten": "Giun đất"
+     },
+     "b": "Đào hang, làm đất thoáng",
+     "dung": "Phân giun cũng giàu chất khoáng cho cây.",
+     "goiY": "Bạn này chui qua chui lại suốt ngày."
+    },
+    {
+     "a": {
+      "anh": "mon/s-sointam.svg",
+      "ten": "Sợi nấm"
+     },
+     "b": "Phân hủy lá, cành khô",
+     "dung": "Không có nấm thì lá rụng chất thành đống!",
+     "goiY": "Bạn này ăn nhờ lá mục, gỗ mục."
+    },
+    {
+     "a": {
+      "anh": "mon/s-set.svg",
+      "ten": "Sét"
+     },
+     "b": "Hạt rất mịn, giữ nước lâu",
+     "dung": "Hạt mịn xếp sát nhau nên giữ nước tốt.",
+     "goiY": "Nặn được thành hình, dẻo khi ướt."
+    },
+    {
+     "a": {
+      "anh": "mon/s-cat.svg",
+      "ten": "Cát"
+     },
+     "b": "Hạt to, thoát nước nhanh",
+     "dung": "Khe giữa các hạt cát rộng, nước chảy vèo.",
+     "goiY": "Lúc nãy bạn này chìm đầu tiên."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cùng người lớn, cháu lắc một lọ đất với nước. Mai xem nó thành mấy lớp!",
+   "lon": "Cháu cùng người lớn lấy đất vườn, cho vào lọ nước, lắc rồi để yên. Vẽ lại các lớp sau một phút, một giờ, một ngày."
+  },
+  "anToan": "Đeo găng khi bới đất, coi chừng mảnh sắc. Không lấy đất ở chỗ có rác hay thuốc trừ sâu. Không để đất dính vào miệng, mắt. Rửa tay bằng xà phòng."
+ },
+ "camOn": {
+  "be": "Đất đông vui thật! Ông cảm ơn cháu.",
+  "lon": "Từ nay cuốc đất, ông sẽ nhẹ tay hơn với các bạn nhỏ bên dưới. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "gung"
+  ],
+  "cayVuon": "gung"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Đất từ đâu mà có?",
+   "dap": "Từ đá vỡ vụn rất chậm do nắng, mưa, gió và rễ cây, trộn với lá và sinh vật mục."
+  },
+  {
+   "hoi": "Sao đất chỗ đỏ, chỗ đen?",
+   "dap": "Đất đen thường nhiều mùn. Đất đỏ thường có nhiều chất sắt, giống màu gỉ sắt."
+  },
+  {
+   "hoi": "Sao giun chui lên khi mưa to?",
+   "dap": "Các nhà khoa học vẫn chưa chắc. Có thể vì đất ướt giúp giun bò trên mặt đất mà không bị khô."
+  },
+  {
+   "hoi": "Đất tốt nhất là đất nào?",
+   "dap": "Thường là đất có đủ cả cát, bột, sét và nhiều mùn: vừa giữ được nước, vừa thoáng khí."
+  }
+ ],
+ "daoSau": [
+  "Một đất vườn tốt thường có khoảng 40 đến 45 phần trăm thể tích là khoáng, khoảng 5 phần trăm là chất hữu cơ, còn khoảng một nửa là khe hở chứa nước và không khí. Tỉ lệ này đổi theo nơi và theo mùa.",
+  "Hạt cát có cỡ khoảng 0,1 đến 2 mi-li-mét, hạt bột 0,002 đến 0,1, hạt sét nhỏ hơn 0,002. Hạt càng to càng lắng nhanh trong nước nên lọ đất phân lớp: cát ở dưới, rồi bột, rồi sét. Hạt sét mịn có thể lơ lửng nhiều ngày.",
+  "Đất hình thành rất chậm từ đá mẹ, dưới tác động của khí hậu, sinh vật, địa hình và thời gian. Vì thế đất mất đi thì khó lấy lại trong đời người.",
+  "Thời gian lắng trong trò chơi là gần đúng; đất nhiều sét sẽ đục lâu hơn. Nếu nước mãi không trong, thầy cô có thể cho các em so hai lọ đất lấy ở hai nơi khác nhau."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 31.2: Đất (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/31-2-the-soil"
+  },
+  {
+   "ten": "Wikipedia: Earthworm (giun đất) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Earthworm"
+  },
+  {
+   "ten": "Wikipedia: Compost (phân ủ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Compost"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

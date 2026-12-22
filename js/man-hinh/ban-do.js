@@ -7,9 +7,11 @@ const canh = (v, lop = '') => tao('img', { class: `canh ${lop}`, src: `tranh/vun
 
 export async function banDo() {
   const { vung } = await taiBanDo();
+  const het = vung.every(xongVung);
   return tao('div', {},
     tao('h1', {}, 'Khu vườn của Ông'),
-    loiThoai('ong', 'Ông', 'Sương Quên phủ vườn rồi, cháu ơi. Cháu giúp ông nhìn lại cây nhé.'),
+    loiThoai('ong', 'Ông', het ? 'Khu vườn tan hết sương rồi! Ông có quà cho cháu đây.' : 'Sương Quên phủ vườn rồi, cháu ơi. Cháu giúp ông nhìn lại cây nhé.'),
+    het && tao('p', { class: 'giua' }, tao('a', { class: 'nut chinh to', href: '#/ket' }, 'Nhận danh hiệu Người Giữ Vườn')),
     loiThoai('mam', 'Mầm', 'Mình là Mầm. Bạn thích vùng nào thì bấm vào đó.'),
     tao('ol', { class: 'ban-do' }, vung.map(v => tao('li', {},
       tao('a', { class: 'the vung', href: `#/vung/${v.id}` }, canh(v),

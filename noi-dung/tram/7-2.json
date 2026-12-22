@@ -1,0 +1,278 @@
+{
+ "vung": 7,
+ "lop": 5,
+ "id": "7-2",
+ "ten": "Mưa cuốn đất đi đâu?",
+ "yeuCauCanDat": [
+  "KH5-DAT-02"
+ ],
+ "toMo": {
+  "canh": "7-2",
+  "moTa": "Trời mưa trên hai ngọn đồi, một đồi trọc và một đồi nhiều cây",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Mưa to quá! Nước suối đổi màu nâu rồi kìa."
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Màu nâu ấy là đất đấy. Đất ở đâu trôi xuống, cháu nhỉ?",
+     "lon": "Màu nâu ấy là đất đang trôi đi. Hai ngọn đồi cùng dầm một cơn mưa. Cháu xem đất ở đồi nào trôi nhiều hơn!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Mưa rơi xuống đồi trọc thì sao?",
+  "luaChon": [
+   "Đất uống hết nước mưa",
+   "Nước cuốn đất trôi đi",
+   "Đất cứng lại, không sao"
+  ],
+  "nhinLai": [
+   "Đất trọc thấm được ít thôi. Phần còn lại chảy đi, cuốn theo đất.",
+   "Đúng rồi! Không có cây che và rễ giữ, đất trôi theo nước.",
+   "Hạt mưa đập làm đất tơi ra, rồi nước cuốn đi."
+  ]
+ },
+ "khamPha": {
+  "module": "7-2-mua-doi",
+  "thamSo": {
+   "moDau": "Sắp mưa! Cốc nước chảy ra từ đồi nào sẽ đục hơn?",
+   "doan": [
+    "Đồi trọc đục hơn",
+    "Đồi có cây đục hơn",
+    "Đục như nhau"
+   ],
+   "dung": 0,
+   "trung": "Bạn đoán trúng!",
+   "lech": "Khác bạn đoán rồi!",
+   "ketMua": "Đồi trọc mất nhiều đất, nước đục ngầu. Đồi có cây thì nước gần trong.",
+   "nutCuu": "Tìm cách cứu đồi trọc",
+   "cuu": "Thử từng cách dưới cùng một cơn mưa nhé. Cách nào giữ được đất?",
+   "cach": [
+    {
+     "id": "troc",
+     "ten": "Để mặc như cũ",
+     "mat": 0.95,
+     "muc": "mất rất nhiều",
+     "kq": "Nước xẻ thành rãnh, cuốn đất đi. Thử cách khác nhé!"
+    },
+    {
+     "id": "rom",
+     "ten": "Phủ rơm lên đất",
+     "mat": 0.4,
+     "muc": "mất ít",
+     "kq": "Rơm đỡ hạt mưa, đất bớt bị bắn tung lên."
+    },
+    {
+     "id": "co",
+     "ten": "Trồng hàng cỏ rễ sâu",
+     "mat": 0.22,
+     "muc": "mất rất ít",
+     "kq": "Hàng cỏ cản nước chảy, rễ sâu níu lấy đất."
+    },
+    {
+     "id": "bac",
+     "ten": "Làm ruộng bậc thang",
+     "mat": 0.18,
+     "muc": "mất rất ít",
+     "kq": "Nước dừng lại ở từng bậc nên chảy chậm hẳn."
+    }
+   ],
+   "het": "Có nhiều cách giữ đất lắm! Làm cùng lúc thì càng tốt."
+  }
+ },
+ "voLe": {
+  "be": [
+   "Mưa cuốn đất ở đồi trọc đi.",
+   "Lá cây che mưa, rễ cây giữ đất.",
+   "Trồng cây là giữ đất."
+  ],
+  "lon": [
+   "Xói mòn là khi nước hoặc gió cuốn lớp đất mặt đi. Lớp ấy nhiều mùn nhất.",
+   "Tán lá đỡ hạt mưa, lớp lá rụng làm nước chảy chậm, rễ níu đất lại.",
+   "Trồng cây, phủ đất, làm ruộng bậc thang đều giúp giảm xói mòn."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Giữ đất hay mất đất?",
+  "loiMo": "Việc này giữ đất lại hay làm đất trôi đi?",
+  "deBe": {
+   "gio": [
+    {
+     "id": "giu",
+     "ten": "Giữ đất"
+    },
+    {
+     "id": "mat",
+     "ten": "Mất đất"
+    }
+   ],
+   "mon": [
+    {
+     "id": "q-trongcay",
+     "ten": "Trồng cây trên đồi",
+     "gio": [
+      "giu"
+     ],
+     "dung": "Rễ cây níu đất lại!",
+     "goiY": "Rễ cây làm gì dưới đất nhỉ?"
+    },
+    {
+     "id": "q-chattrui",
+     "ten": "Chặt trụi cây",
+     "gio": [
+      "mat"
+     ],
+     "dung": "Không còn ai che mưa cho đất!",
+     "goiY": "Còn lại toàn gốc cây. Mưa xuống thì sao?"
+    },
+    {
+     "id": "q-phurom",
+     "ten": "Phủ rơm",
+     "gio": [
+      "giu"
+     ],
+     "dung": "Rơm như chiếc chăn cho đất!",
+     "goiY": "Hạt mưa sẽ rơi trúng rơm hay trúng đất?"
+    },
+    {
+     "id": "q-dot",
+     "ten": "Đốt đồi",
+     "gio": [
+      "mat"
+     ],
+     "dung": "Cháy hết cây cỏ, đất nằm trơ ra.",
+     "goiY": "Lửa cháy hết cỏ thì ai giữ đất?"
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "giu",
+     "ten": "Giữ đất"
+    },
+    {
+     "id": "mat",
+     "ten": "Mất đất"
+    }
+   ],
+   "mon": [
+    {
+     "id": "q-bacthang",
+     "ten": "Ruộng bậc thang",
+     "gio": [
+      "giu"
+     ],
+     "dung": "Mỗi bậc giữ nước lại một ít.",
+     "goiY": "Nước chảy trên bậc phẳng nhanh hay chậm?"
+    },
+    {
+     "id": "q-chattrui",
+     "ten": "Chặt trụi cây",
+     "gio": [
+      "mat"
+     ],
+     "dung": "Mất cả tán lá lẫn rễ giữ đất.",
+     "goiY": "Nhìn mấy gốc cây trơ trọi kia."
+    },
+    {
+     "id": "q-cochan",
+     "ten": "Trồng cỏ kín đồi",
+     "gio": [
+      "giu"
+     ],
+     "dung": "Cỏ thấp mà rễ dày, giữ đất rất tốt.",
+     "goiY": "Cỏ có rễ chùm, em nhớ không?"
+    },
+    {
+     "id": "q-muatroc",
+     "ten": "Để đồi trọc qua mùa mưa",
+     "gio": [
+      "mat"
+     ],
+     "dung": "Mưa xẻ thành từng rãnh nước.",
+     "goiY": "Thấy mấy vệt nước chảy không?"
+    },
+    {
+     "id": "q-phurom",
+     "ten": "Phủ rơm, lá khô",
+     "gio": [
+      "giu"
+     ],
+     "dung": "Che đất, rồi còn mục thành mùn.",
+     "goiY": "Có lớp che thì hạt mưa có đập vào đất không?"
+    },
+    {
+     "id": "q-dot",
+     "ten": "Đốt đồi",
+     "gio": [
+      "mat"
+     ],
+     "dung": "Mất lớp phủ, lại mất cả mùn.",
+     "goiY": "Sau khi cháy, trên mặt đất còn gì?"
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Mưa xong, cháu cùng người lớn xem nước rãnh màu gì. Vì sao nhỉ?",
+   "lon": "Cháu làm hai khay đất nghiêng, một khay phủ lá khô, rồi tưới cùng một lượng nước. So hai cốc nước chảy ra."
+  },
+  "anToan": "Không ra ngoài khi đang mưa to, có sấm sét. Không lại gần suối, mương, bờ dốc, chỗ đất lở. Đi cùng người lớn."
+ },
+ "camOn": {
+  "be": "Đồi có cây che rồi. Ông cảm ơn cháu.",
+  "lon": "Ông sẽ rủ cả xóm trồng thêm cây trên đồi. Ông cảm ơn cháu đã chỉ cho ông thấy."
+ },
+ "qua": {
+  "theCay": [
+   "co-vetiver"
+  ],
+  "cayVuon": "co-vetiver"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Đất trôi rồi đi đâu?",
+   "dap": "Đất theo nước xuống suối, xuống sông, lắng lại ở chỗ nước chảy chậm hoặc trôi ra biển."
+  },
+  {
+   "hoi": "Đất phù sa có phải đất bị trôi không?",
+   "dap": "Đúng rồi. Sông mang đất từ trên cao xuống, bồi thành đồng bằng màu mỡ. Nhưng nơi bị mất đất thì nghèo đi."
+  },
+  {
+   "hoi": "Gió có cuốn đất đi được không?",
+   "dap": "Có. Đất khô, trống trải thì gió thổi bay thành bụi. Hàng cây chắn gió giúp giữ đất lại."
+  },
+  {
+   "hoi": "Trồng một cây thôi có ích không?",
+   "dap": "Có, nhưng nhiều cây, nhiều tầng lá, có cả cỏ bên dưới thì giữ đất tốt hơn nhiều."
+  }
+ ],
+ "daoSau": [
+  "Xói mòn do nước bắt đầu từ hạt mưa: hạt mưa đập làm hạt đất bắn tung lên, rồi dòng chảy trên mặt cuốn đi. Dòng nước gom lại xẻ thành rãnh nhỏ, rồi thành mương xói. Lớp đất mặt giàu mùn mất trước tiên.",
+  "Lớp phủ thực vật giảm xói mòn theo ba cách: che đất khỏi hạt mưa, làm nước ngấm và chảy chậm, và rễ liên kết hạt đất. Ruộng bậc thang rút ngắn chiều dài dốc; trồng theo đường đồng mức cũng có tác dụng tương tự.",
+  "Cỏ vetiver có rễ mọc thẳng xuống, có thể sâu 2 đến 4 mét, nên được nhiều nơi trồng thành hàng để giữ đất dốc. Cỏ này gốc Ấn Độ.",
+  "Mức đất mất trong trò chơi là minh họa, không phải số đo. Độ dốc, loại đất và lượng mưa quyết định rất nhiều. Khi mưa rất to trên dốc cao, sạt lở có thể xảy ra ngay cả nơi có cây, nên các em không được tới gần."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Soil erosion (xói mòn đất) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Soil_erosion"
+  },
+  {
+   "ten": "Wikipedia: Chrysopogon zizanioides (cỏ vetiver) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Chrysopogon_zizanioides"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 31.2: Đất (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/31-2-the-soil"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

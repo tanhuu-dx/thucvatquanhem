@@ -1,0 +1,326 @@
+{
+ "vung": 7,
+ "lop": 5,
+ "id": "7-3",
+ "ten": "Làm sao cứu đất ốm?",
+ "yeuCauCanDat": [
+  "KH5-DAT-02",
+  "KH5-DAT-03"
+ ],
+ "toMo": {
+  "canh": "7-3",
+  "moTa": "Mầm đứng nhìn mảnh đất bạc màu, nứt nẻ, có một cây héo",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Mảnh đất này nứt hết rồi. Cây nào cũng héo!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Đất cũng biết ốm đấy. Cháu chăm giúp ông nhé!",
+     "lon": "Đất ốm vì trồng mãi mà không ai bồi bổ, lại lẫn cả rác. Chăm đất phải kiên nhẫn. Cháu giúp ông bốn mùa nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Muốn đất khỏe lại, nên làm gì?",
+  "luaChon": [
+   "Trả lá mục, phân ủ cho đất",
+   "Đốt sạch cỏ rác trên đất",
+   "Đổ thật nhiều phân hóa học"
+  ],
+  "nhinLai": [
+   "Đúng rồi! Lá mục, phân ủ thành mùn, nuôi cả đất lẫn cây.",
+   "Đốt thì mất mùn, lại khói bụi. Lá mục, phân ủ mới giúp đất khỏe.",
+   "Dùng quá nhiều sẽ hại đất, hại nước. Lá mục, phân ủ bồi bổ lâu bền."
+  ]
+ },
+ "khamPha": {
+  "module": "7-3-cuu-dat",
+  "thamSo": {
+   "dau": 20,
+   "dich": 85,
+   "moDau": "Mùa xuân. Đất lẫn nhiều rác. Mình làm gì trước?",
+   "mua": [
+    {
+     "ke": "",
+     "chon": [
+      {
+       "chu": "Lấp đất che rác đi",
+       "d": -10,
+       "kq": "Rác vẫn nằm dưới đó. Ni lông rất lâu mới tan!"
+      },
+      {
+       "chu": "Cùng người lớn dọn rác",
+       "d": 20,
+       "kq": "Sạch rồi! Rễ cây hết vướng ni lông."
+      },
+      {
+       "chu": "Đốt rác tại chỗ",
+       "d": -10,
+       "kq": "Khói độc bay lên, tro bẩn ngấm xuống đất."
+      }
+     ]
+    },
+    {
+     "ke": "Mùa hè. Đất cứng và nghèo. Cho đất ăn gì đây?",
+     "chon": [
+      {
+       "chu": "Trộn phân ủ từ lá, vỏ rau",
+       "d": 22,
+       "kq": "Đất sẫm màu hẳn. Giun kéo nhau về kìa!"
+      },
+      {
+       "chu": "Đổ gấp đôi phân hóa học",
+       "d": -10,
+       "kq": "Nhiều quá! Rễ cây bị hại, phần thừa trôi ra ao."
+      },
+      {
+       "chu": "Để đất phơi nắng",
+       "d": -5,
+       "kq": "Đất khô thêm, nứt to hơn rồi."
+      }
+     ]
+    },
+    {
+     "ke": "Mùa thu. Có sâu ăn lá. Làm sao bây giờ?",
+     "chon": [
+      {
+       "chu": "Phun thật nhiều thuốc",
+       "d": -15,
+       "kq": "Sâu chết, nhưng giun và ong cũng bị hại."
+      },
+      {
+       "chu": "Bắt sâu, trồng xen nhiều loại cây",
+       "d": 20,
+       "kq": "Nhiều loại cây thì sâu khó lan. Chim cũng tới bắt sâu giúp!"
+      },
+      {
+       "chu": "Nhổ bỏ hết cây",
+       "d": -10,
+       "kq": "Đất lại trơ ra, chẳng còn gì che."
+      }
+     ]
+    },
+    {
+     "ke": "Mùa đông. Thu hoạch xong, đất trống. Làm gì tiếp?",
+     "chon": [
+      {
+       "chu": "Để đất trống",
+       "d": -5,
+       "kq": "Gió và mưa bắt đầu lấy đất đi."
+      },
+      {
+       "chu": "Gieo cây họ đậu, phủ lá khô",
+       "d": 23,
+       "kq": "Rễ đậu giúp đất thêm chất đạm. Lá khô đắp chăn cho đất!"
+      },
+      {
+       "chu": "Đốt gốc rạ",
+       "d": -15,
+       "kq": "Mùn cháy mất, khói mù mịt cả xóm."
+      }
+     ]
+    }
+   ],
+   "khoe": "Đất sẫm màu, tơi xốp, có giun! Mất cả bốn mùa mới khỏe lại đấy.",
+   "chua": "Đất vẫn còn yếu. Mình nghĩ lại từng mùa rồi làm lại nhé!"
+  }
+ },
+ "voLe": {
+  "be": [
+   "Rác, thuốc sâu làm đất ốm.",
+   "Lá mục, phân ủ giúp đất khỏe.",
+   "Đất cần nhiều thời gian để khỏe lại."
+  ],
+  "lon": [
+   "Đất ô nhiễm vì rác, hóa chất, thuốc trừ sâu và phân bón dùng quá nhiều.",
+   "Phân ủ và lá mục thêm mùn cho đất. Cây họ đậu giúp đất thêm chất đạm.",
+   "Phục hồi đất rất lâu, nên giữ đất khỏe dễ hơn là chữa đất ốm."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Món này đi đâu?",
+  "loiMo": "Món nào ủ thành phân được, món nào không?",
+  "deBe": {
+   "gio": [
+    {
+     "id": "u",
+     "ten": "Ủ thành phân"
+    },
+    {
+     "id": "khong",
+     "ten": "Không bỏ vào đất"
+    }
+   ],
+   "mon": [
+    {
+     "id": "r-vochuoi",
+     "ten": "Vỏ chuối",
+     "gio": [
+      "u"
+     ],
+     "dung": "Vỏ chuối mục ra, nuôi cây!",
+     "goiY": "Món này từ cây mà ra."
+    },
+    {
+     "id": "r-nilong",
+     "ten": "Túi ni lông",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Ni lông nằm trong đất rất lâu!",
+     "goiY": "Món này có tự mục được không?"
+    },
+    {
+     "id": "r-larung",
+     "ten": "Lá rụng",
+     "gio": [
+      "u"
+     ],
+     "dung": "Lá về với đất, thành mùn!",
+     "goiY": "Trong rừng, lá rụng đi đâu?"
+    },
+    {
+     "id": "r-pin",
+     "ten": "Pin",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Pin có chất độc, phải đưa tới nơi thu gom!",
+     "goiY": "Trong pin có chất hại cho đất đấy."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "u",
+     "ten": "Ủ thành phân"
+    },
+    {
+     "id": "tai",
+     "ten": "Tái chế"
+    },
+    {
+     "id": "rieng",
+     "ten": "Thu gom riêng"
+    }
+   ],
+   "mon": [
+    {
+     "id": "r-rau",
+     "ten": "Vỏ rau, cuống rau",
+     "gio": [
+      "u"
+     ],
+     "dung": "Vài tháng sau thành phân ủ.",
+     "goiY": "Món này từ cây, mau mục."
+    },
+    {
+     "id": "r-chai",
+     "ten": "Chai nhựa",
+     "gio": [
+      "tai"
+     ],
+     "dung": "Rửa sạch rồi đưa đi tái chế.",
+     "goiY": "Nhựa không mục, nhưng làm thành đồ mới được."
+    },
+    {
+     "id": "r-pin",
+     "ten": "Pin cũ",
+     "gio": [
+      "rieng"
+     ],
+     "dung": "Pin có kim loại nặng, để riêng cho người lớn mang đi.",
+     "goiY": "Món này lẫn vào đất hay thùng rác đều nguy hiểm."
+    },
+    {
+     "id": "r-trung",
+     "ten": "Vỏ trứng",
+     "gio": [
+      "u"
+     ],
+     "dung": "Vỏ trứng thêm can-xi cho đống ủ.",
+     "goiY": "Đập nhỏ ra là mục dần được."
+    },
+    {
+     "id": "r-giay",
+     "ten": "Giấy sạch",
+     "gio": [
+      "tai"
+     ],
+     "dung": "Giấy cũ làm thành giấy mới.",
+     "goiY": "Món này viết xong còn làm lại được."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu gom lá rụng quanh gốc cây nhà mình. Đắp chăn cho đất nhé!",
+   "lon": "Cháu cùng người lớn làm một thùng ủ nhỏ: một lớp lá khô, một lớp vỏ rau, giữ ẩm vừa. Mỗi tuần xem một lần."
+  },
+  "anToan": "Đeo găng, làm cùng người lớn. Không nhặt pin, kim tiêm, mảnh kính: thấy thì báo người lớn. Không chạm vào thuốc trừ sâu, phân hóa học. Rửa tay kỹ."
+ },
+ "camOn": {
+  "be": "Đất khỏe lại rồi. Ông cảm ơn cháu.",
+  "lon": "Bốn mùa cháu đều nghĩ tới đất. Mảnh vườn này lại nuôi được cây. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "tram"
+  ],
+  "cayVuon": "tram"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Phân hóa học có xấu không?",
+   "dap": "Dùng đúng lượng thì giúp cây có thêm chất khoáng. Dùng quá nhiều thì hại đất và nước."
+  },
+  {
+   "hoi": "Ủ phân mất bao lâu?",
+   "dap": "Từ vài tuần tới khoảng một năm, tùy nóng, ẩm và cách ủ."
+  },
+  {
+   "hoi": "Sao đống ủ lại nóng lên?",
+   "dap": "Vì có vô số vi khuẩn và nấm đang làm việc trong đó. Chúng thở và tỏa nhiệt."
+  },
+  {
+   "hoi": "Cây có tự làm sạch đất được không?",
+   "dap": "Một số cây hút được vài chất bẩn. Người ta có dùng cách đó, nhưng rất chậm."
+  }
+ ],
+ "daoSau": [
+  "Đất bị ô nhiễm khi chất độc hại tích tụ: rác thải, hóa chất, kim loại nặng, dầu, thuốc bảo vệ thực vật, vi nhựa. Các chất này có thể vào cây, vào nước ngầm và vào thức ăn. Làm sạch đất tốn kém và lâu, nên phòng ngừa quan trọng hơn.",
+  "Phân ủ được tạo ra khi vi sinh vật phân hủy chất hữu cơ trong điều kiện có không khí và độ ẩm vừa phải. Phân ủ thêm mùn, giúp đất giữ nước và nuôi sinh vật đất.",
+  "Cây họ đậu như lạc, đậu xanh sống chung với vi khuẩn ở nốt rễ. Vi khuẩn chuyển khí ni-tơ trong không khí thành dạng cây dùng được. Trồng xen hoặc luân phiên cây họ đậu là cách bồi bổ đất lâu đời.",
+  "Trong trò chơi, bốn mùa là đủ để đất khỏe lại; ngoài đời có thể mất nhiều năm. Con số sức khỏe của đất chỉ để minh họa. Tràm trong thẻ quà là cây chịu được đất ngập ven biển, không phải cây chữa đất ô nhiễm."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Soil contamination (ô nhiễm đất) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Soil_contamination"
+  },
+  {
+   "ten": "Wikipedia: Compost (phân ủ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Compost"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 31.2: Đất (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/31-2-the-soil"
+  },
+  {
+   "ten": "Wikipedia: Peanut (lạc) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Peanut"
+  },
+  {
+   "ten": "Wikipedia: Melaleuca cajuputi (tràm) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Melaleuca_cajuputi"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

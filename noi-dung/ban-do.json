@@ -219,26 +219,26 @@
     {
      "id": "7-1",
      "ten": "Trong một nắm đất có gì?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "7-2",
      "ten": "Mưa cuốn đất đi đâu?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "7-3",
      "ten": "Làm sao cứu đất ốm?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "7-4",
      "ten": "Em sẽ giữ vườn thế nào?",
-     "sanSang": false
+     "sanSang": true
     }
    ],
    "huyHieu": "Người giữ đất",
-   "loiMung": "Cháu đã trả lại màu cho cả vùng này. Ông cảm ơn cháu!"
+   "loiMung": "Đất Mẹ ấm lại rồi! Cháu biết giữ đất, chăm đất và rủ mọi người cùng làm."
   }
  ]
 }

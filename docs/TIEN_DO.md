@@ -53,3 +53,6 @@
 
 ## Chặng 6, vòng mài giũa 7
 - 0 nặng, 3 vừa, đã sửa: cây ở 1.1 không đè lên nút đi tiếp; điện thoại xoay ngang luôn thấy lời của Mầm, Đốm (chạy đủ 7 vùng ở 740x360: `NGANG=1 node kiem-tra/choi-vung.js <vùng>`); 4.3 thêm lời dặn khi nhặt lá.
+
+## Chặng 6, vòng mài giũa 8
+- 0 nặng, 2 vừa, đã sửa: 1.5 không còn khen "hỏi trước khi chạm" sau khi bé vừa chạm; xoay ngang điện thoại thì 4.1, 2.3, 7.4 tự về đầu cảnh để thấy kết quả. Sửa thêm: 1.4 ghi đúng ngày khát, ngày úng; 2.4 còn rác thì chưa có cá cua.

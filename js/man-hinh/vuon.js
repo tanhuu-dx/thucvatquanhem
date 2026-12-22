@@ -10,7 +10,7 @@ export async function manVuon() {
   const chamCay = () => {
     const xong = () => daGhi('cham', homNay()), bao = tao('p', { role: 'status', class: 'phu' }, xong() ? 'Hôm nay em đã ghi rồi. Mai lại ghé cây nhé.' : '');
     const nut = tao('button', { class: 'nut chinh', type: 'button', disabled: xong(), onclick: () => { ghiViec('cham', homNay()); vui(); nut.disabled = true; bao.textContent = `Tuyệt quá! Em đã ghi ${lay().thoiQuen.cham.length} ngày chăm cây.`; } }, 'Hôm nay em đã chăm cây thật');
-    return tao('div', { class: 'the cham-cay' }, tao('p', {}, tao('strong', {}, 'Cây ngoài đời của em')), tao('p', {}, 'Tưới khi đất khô, nhặt lá rụng, hay chỉ ghé thăm cũng tính. Thấy sâu thì đừng chạm, gọi người lớn nhé.'), nut, bao);
+    return tao('div', { class: 'the cham-cay' }, tao('p', {}, tao('strong', {}, 'Cây ngoài đời của em')), tao('p', {}, 'Tưới khi đất khô, nhặt lá rụng, hay chỉ ghé thăm cũng tính. Chỉ nhặt lá của cây mà người lớn biết rõ. Thấy sâu thì đừng chạm, gọi người lớn nhé. Xong thì rửa tay.'), nut, bao);
   };
   const trang = tao('div', {}, tao('h1', {}, 'Vườn của em'));
   if (!ds.length) {

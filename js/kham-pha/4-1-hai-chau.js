@@ -26,7 +26,7 @@ export default function haiChau(khung, { thamSo: c, xong }) {
     anhA.src = 'tranh/chau/khoe.svg'; anhA.alt = 'Chậu A: cây xanh tốt';
     anhB.src = `tranh/chau/${!y ? 'khoe' : thieu.length > 1 ? 'yeu' : y.kq}.svg`; anhB.alt = !y ? 'Chậu B: cây xanh tốt' : thieu.length > 1 ? 'Chậu B: cây rất yếu' : `Chậu B: ${y.ta}`;
     san.classList.remove('lon-len'); void san.offsetWidth; san.classList.add('lon-len');
-    if (mam.el.getBoundingClientRect().top < 0) mam.el.scrollIntoView({ block: 'start' });
+    if (khung.getBoundingClientRect().top < 0) khung.scrollIntoView({ block: 'start' });
     if (thieu.length !== 1) { ngo(); mam.noi(y ? c.nhieu.replace('{x}', thieu.map(t => t.ten.toLowerCase()).join(' hay thiếu ')) : c.giong); return; }
     keng(740, 0.25); thay.add(y.id); so.querySelector(`[data-yeu-to="${y.id}"]`).classList.add('co');
     mam.noi(`${y.thay} ${thay.size === 3 ? c.du : thay.size < 3 ? c.nua : ''}`.trim());

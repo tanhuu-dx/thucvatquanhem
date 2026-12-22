@@ -53,7 +53,7 @@ export default function chamChau(khung, { thamSo: c, xong }) {
     ung = kep(ung + (ungNay ? 0.34 : -0.22), 0, 1);
     const tt = tinhTrang();
     if (!khoNay && !ungNay) cao++;
-    ky[ngay] = { gao, tt };
+    ky[ngay] = { gao, tt: tt !== 'khoe' ? tt : khoNay ? 'heo' : ungNay ? 'ung' : 'khoe' };
     gao && tt === 'khoe' ? keng(640, 0.2) : tt === 'khoe' ? keng(560, 0.1) : ngo();
     mam.noi(khoNay ? c.phanUng.kho : ungNay ? c.phanUng.ung : tt !== 'khoe' ? c.phanUng.hoi : daSo ? c.phanUng.khoeSo : c.phanUng.khoe);
     ngay++;
@@ -63,7 +63,7 @@ export default function chamChau(khung, { thamSo: c, xong }) {
     mam.noi(xau.length === 0 ? c.ket.tot : co('heo') && co('ung') ? c.ket.caHai : co('ung') ? c.ket.ung : c.ket.heo);
     nut.replaceChildren(tao('p', { class: 'giua' }, c.moiThuLai), tao('button', { class: 'nut to', type: 'button', onclick: batDau }, 'Chăm lại cách khác'));
     // Cây phải khỏe lại ở ngày cuối mới coi là chăm được; thử ba lần thì cho qua để bé khỏi nản
-    if (ky[6].tt === 'khoe' || ++lan >= 3) xong(); else mam.noi(c.ket.conMet);
+    if (tinhTrang() === 'khoe' || ++lan >= 3) xong(); else mam.noi(c.ket.conMet);
   }
   function batDau() { ngay = 0; am = 45; heo = 0; ung = 0; cao = 0; ky = []; moNgay(); }
   batDau();

@@ -53,7 +53,7 @@ export default function nangLau(khung, { thamSo: c, xong }) {
         <path d="M180 150V104" stroke="#8a7a45" stroke-width="8"/>${goc.map(g => `<path d="${hinhLa}" transform="translate(180 ${la === 'kim' ? 112 : 118}) rotate(${g + Math.sign(g) * gap})" fill="${xanh}" stroke="${ao ? '#f3fbff' : '#3f7a35'}" stroke-width="${ao ? 3.5 : 1.5}"/>`).join('')}`));
     }
     function thu() {
-      lan++; mam.el.scrollIntoView({ block: 'start' });
+      lan++; khung.scrollIntoView({ block: 'start' });
       const song = 3 + Object.values(chon).reduce((s, o) => s + o.ngay, 0), du = song >= 12;
       let n = 0; chay.disabled = true; mam.noi(c.ghep.dang);
       const buoc = () => {

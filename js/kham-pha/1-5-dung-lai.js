@@ -19,7 +19,7 @@ export default function dungLai(khung, { thamSo: c, xong }) {
     gan = 0; ve(); dom.noi(c.gap[i].thay);
     nut.replaceChildren(
       tao('button', { class: 'nut to', type: 'button', onclick: lai }, 'Đưa tay lại gần'),
-      tao('button', { class: 'nut chinh to', type: 'button', onclick: dung }, 'Dừng lại, hỏi ông'));
+      tao('button', { class: 'nut chinh to', type: 'button', onclick: () => dung() }, 'Dừng lại, hỏi ông'));
     nut.querySelector('button').focus({ preventScroll: true });
   }
   function lai() {
@@ -28,11 +28,11 @@ export default function dungLai(khung, { thamSo: c, xong }) {
     if (gan === 1) { keng(420, 0.15); ve(); dom.noi(g.dauHieu); return; }
     ngo(); ve('khoan'); dom.noi(g.cham); ketMotCho(false);
   }
-  function dung() { const g = c.gap[i]; keng(720, 0.2); ve('yen'); dom.noi(`${gan ? c.khenNhin : c.khenDung} ${g.ongNoi}`); ketMotCho(true); }
+  function dung(daCham) { const g = c.gap[i]; keng(720, 0.2); ve('yen'); dom.noi(`${daCham ? c.goiOng : gan ? c.khenNhin : c.khenDung} ${g.ongNoi}`); ketMotCho(true); }
   function ketMotCho(biet) {
     const cuoi = i === c.gap.length - 1;
     const ke = () => { i++; den(); };
-    if (!biet) { nut.replaceChildren(tao('button', { class: 'nut chinh to', type: 'button', onclick: () => { gan = 0; dung(); } }, 'Gọi ông tới')); }
+    if (!biet) { nut.replaceChildren(tao('button', { class: 'nut chinh to', type: 'button', onclick: () => { gan = 0; dung(true); } }, 'Gọi ông tới')); }
     else if (!cuoi) nut.replaceChildren(tao('button', { class: 'nut chinh to', type: 'button', onclick: ke }, 'Đi tiếp trên lối'));
     else { nut.replaceChildren(tao('p', { class: 'the giua' }, c.ket)); duong.querySelectorAll('li').forEach(l => { l.className = 'qua'; }); xong(); }
     nut.querySelector('button')?.focus({ preventScroll: true });

@@ -13,7 +13,7 @@ export default function loiHua(khung, { thamSo: c, xong }) {
       tao('p', {}, tao('strong', {}, 'Em hứa:')), tao('ul', {}, chon.hua.length ? chon.hua.map(h => tao('li', {}, h)) : tao('li', {}, '...')));
   }
   const nutChon = (ds, dangChon, bam, lop = 'nut') => ds.map(x => tao('button', { class: lop, type: 'button', 'aria-pressed': String(dangChon(x)), onclick: () => bam(x) }, x.anh ? tao('img', { src: `tranh/${x.anh}`, alt: '' }) : null, x.ten));
-  const hienLoi = () => mam.el.scrollIntoView({ block: 'nearest' });
+  const hienLoi = () => khung.getBoundingClientRect().top < 0 && khung.scrollIntoView({ block: 'start' });
   const bat = (ds, x, toiDa) => { const i = ds.indexOf(x); if (i >= 0) ds.splice(i, 1); else if (ds.length < toiDa) ds.push(x); else { ngo(); mam.noi(c.du.replace('{n}', toiDa)); setTimeout(hienLoi); return; } keng(560, 0.1); };
   const buoc = [
     { du: () => chon.tranh.length > 0, ve: () => tao('div', {}, tao('div', { class: 'tum' }, nutChon(c.mau, x => chon.mau === x.ma, x => { chon.mau = x.ma; keng(500, 0.1); lai(); })), tao('div', { class: 'tum' }, nutChon(c.tranh, x => chon.tranh.includes(x.anh), x => { bat(chon.tranh, x.anh, 3); lai(); }, 'nut co-anh'))) },

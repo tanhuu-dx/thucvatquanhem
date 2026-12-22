@@ -71,28 +71,28 @@
      "id": "thong",
      "ten": "Thông",
      "nha": "doi",
-     "gioiThieu": "Tớ có lá như kim. Tớ thích đất cao, thoáng nước.",
-     "dung": "Gió đồi mát quá! Rễ tớ được thở rồi.",
+     "gioiThieu": "Mình có lá như kim. Mình thích đất cao, thoáng nước.",
+     "dung": "Gió đồi mát quá! Rễ mình được thở rồi.",
      "sai": {
       "ruong": [
        "ngap",
-       "Chân tớ ngập nước, rễ không thở được!"
+       "Chân mình ngập nước, rễ không thở được!"
       ],
       "ao": [
        "ngap",
-       "Ùm! Tớ chìm mất, tớ có biết bơi đâu!"
+       "Ùm! Mình chìm mất, mình có biết bơi đâu!"
       ],
       "cat": [
        "man",
-       "Gió ở đây mặn quá, lá tớ cháy sém rồi."
+       "Gió ở đây mặn quá, lá mình cháy sém rồi."
       ],
       "pha": [
        "man",
-       "Bùn vừa mặn vừa ngập, rễ tớ ngạt mất!"
+       "Bùn vừa mặn vừa ngập, rễ mình ngạt mất!"
       ],
       "bien": [
        "ngap",
-       "Nước mặn ngập tới ngọn, tớ chịu thua!"
+       "Nước mặn ngập tới ngọn, mình chịu thua!"
       ]
      }
     },
@@ -100,7 +100,7 @@
      "id": "lua",
      "ten": "Lúa nước",
      "nha": "ruong",
-     "gioiThieu": "Tớ thích đứng trong nước nông, dưới nắng.",
+     "gioiThieu": "Mình thích đứng trong nước nông, dưới nắng.",
      "dung": "Mát chân quá! Nước ngập vừa tới gốc.",
      "sai": {
       "doi": [
@@ -109,19 +109,19 @@
       ],
       "ao": [
        "ngap",
-       "Ao sâu quá, nước ngập quá đầu tớ!"
+       "Ao sâu quá, nước ngập quá đầu mình!"
       ],
       "cat": [
        "kho",
-       "Cát không giữ nước, tớ khô queo mất."
+       "Cát không giữ nước, mình khô queo mất."
       ],
       "pha": [
        "man",
-       "Nước mặn quá, lá tớ vàng hết rồi!"
+       "Nước mặn quá, lá mình vàng hết rồi!"
       ],
       "bien": [
        "man",
-       "Vừa mặn vừa sâu, tớ không sống nổi!"
+       "Vừa mặn vừa sâu, mình không sống nổi!"
       ]
      }
     },
@@ -129,28 +129,28 @@
      "id": "sen",
      "ten": "Sen",
      "nha": "ao",
-     "gioiThieu": "Củ tớ nằm trong bùn, lá tớ vươn lên mặt nước.",
-     "dung": "Bùn êm, nước đủ sâu. Đúng nhà tớ đây!",
+     "gioiThieu": "Củ mình nằm trong bùn, lá mình vươn lên mặt nước.",
+     "dung": "Bùn êm, nước đủ sâu. Đúng nhà mình đây!",
      "sai": {
       "doi": [
        "kho",
-       "Không có nước, lá to của tớ rũ xuống rồi."
+       "Không có nước, lá to của mình rũ xuống rồi."
       ],
       "ruong": [
-       "ngap",
-       "Nước ở đây nông quá, tớ thích sâu hơn."
+       "song",
+       "Ruộng cày bừa mỗi vụ, củ mình nằm sao yên!"
       ],
       "cat": [
        "kho",
-       "Cát nóng khô thế này, củ tớ héo mất."
+       "Cát nóng khô thế này, củ mình héo mất."
       ],
       "pha": [
        "man",
-       "Nước mặn quá! Tớ chỉ quen nước ngọt thôi."
+       "Nước mặn quá! Mình chỉ quen nước ngọt thôi."
       ],
       "bien": [
        "song",
-       "Sóng đánh, nước mặn, lá tớ tả tơi rồi!"
+       "Sóng đánh, nước mặn, lá mình tả tơi rồi!"
       ]
      }
     },
@@ -158,28 +158,28 @@
      "id": "rau-muong-bien",
      "ten": "Rau muống biển",
      "nha": "cat",
-     "gioiThieu": "Tớ bò sát cát. Nắng to, gió mặn tớ không sợ.",
-     "dung": "Nắng, cát và gió biển. Nhà tớ đây rồi!",
+     "gioiThieu": "Mình bò sát cát. Nắng to, gió mặn mình không sợ.",
+     "dung": "Nắng, cát và gió biển. Nhà mình đây rồi!",
      "sai": {
       "doi": [
        "kho",
-       "Xa biển quá! Tớ quen bò trên bãi cát cơ."
+       "Xa biển quá! Mình quen bò trên bãi cát cơ."
       ],
       "ruong": [
        "ngap",
-       "Ngập nước mãi, thân bò của tớ thối mất."
+       "Ngập nước mãi, thân bò của mình thối mất."
       ],
       "ao": [
        "ngap",
-       "Tớ bò trên cát, đâu có mọc dưới ao!"
+       "Mình bò trên cát, đâu có mọc dưới ao!"
       ],
       "pha": [
        "ngap",
-       "Bùn ngập lên xuống, tớ không bám được."
+       "Bùn ngập lên xuống, mình không bám được."
       ],
       "bien": [
        "song",
-       "Hạt tớ nổi được, chứ cây tớ thì chìm!"
+       "Hạt mình nổi được, chứ cây mình thì chìm!"
       ]
      }
     },
@@ -187,8 +187,8 @@
      "id": "duoc",
      "ten": "Đước",
      "nha": "pha",
-     "gioiThieu": "Rễ tớ như cái nơm, đứng vững trên bùn.",
-     "dung": "Triều lên triều xuống, tớ vẫn đứng vững!",
+     "gioiThieu": "Rễ mình như cái nơm, đứng vững trên bùn.",
+     "dung": "Triều lên triều xuống, mình vẫn đứng vững!",
      "sai": {
       "doi": [
        "kho",
@@ -196,19 +196,19 @@
       ],
       "ruong": [
        "song",
-       "Ruộng cấy cày mỗi vụ, tớ chưa kịp lớn!"
+       "Ruộng cấy cày mỗi vụ, mình chưa kịp lớn!"
       ],
       "ao": [
        "ngap",
-       "Ao sâu quá, cây con của tớ chìm mất."
+       "Ao sâu quá, cây con của mình chìm mất."
       ],
       "cat": [
        "kho",
-       "Cát khô bỏng, tớ cần bùn ướt cơ."
+       "Cát khô bỏng, mình cần bùn ướt cơ."
       ],
       "bien": [
        "song",
-       "Sóng lớn quá, cây con tớ không bám nổi!"
+       "Sóng lớn quá, cây con mình không bám nổi!"
       ]
      }
     },
@@ -216,28 +216,28 @@
      "id": "co-bien",
      "ten": "Cỏ biển",
      "nha": "bien",
-     "gioiThieu": "Tớ sống hẳn dưới nước mặn, và biết nở hoa đấy.",
+     "gioiThieu": "Mình sống hẳn dưới nước mặn, và biết nở hoa đấy.",
      "dung": "Nước trong, nắng rọi xuống tận nơi. Thích quá!",
      "sai": {
       "doi": [
        "kho",
-       "Ra khỏi nước, lá mềm của tớ khô liền."
+       "Ra khỏi nước, lá mềm của mình khô liền."
       ],
       "ruong": [
-       "ngap",
-       "Nước này ngọt và cạn quá, tớ không quen."
+       "kho",
+       "Nước này ngọt và cạn quá, mình không quen."
       ],
       "ao": [
        "ngap",
-       "Ao nước ngọt, đục nữa. Tớ cần nước mặn."
+       "Ao nước ngọt, đục nữa. Mình cần nước mặn."
       ],
       "cat": [
        "kho",
-       "Nóng quá! Lá tớ khô giòn trên cát rồi."
+       "Nóng quá! Lá mình khô giòn trên cát rồi."
       ],
       "pha": [
        "kho",
-       "Mép bờ cạn quá! Tớ thích chỗ ngập nước cơ."
+       "Mép bờ cạn quá! Mình thích chỗ ngập nước cơ."
       ]
      },
      "caRe": true

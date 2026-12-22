@@ -346,7 +346,7 @@ button,.nut,.loi-thoai,.kham-pha,.tro-choi{-webkit-user-select:none;user-select:
 .phan-bay{opacity:0}.thoi-ngo .phan-bay{opacity:1;left:calc(30% + var(--n)*4%);top:calc(38% + var(--y)*.6%)}.lang .phan-bay{opacity:1;top:88%}}
 
 /* Nút đi tiếp dính đáy màn, không cuộn trang nên lời kết không bị đẩy khuất */
-.cho-tiep{position:sticky;bottom:6px;z-index:2;pointer-events:none}.cho-tiep .nut{pointer-events:auto}.cho-tiep p{margin:8px 0}
+.cho-tiep{position:sticky;bottom:0;z-index:2}.cho-tiep p{margin:0;padding:8px 0;background:var(--nen);border-top:2px dashed var(--nang)}.cho-tiep .nut{background:var(--nang);color:var(--chu)}
 .trong-toi .the{background:#46505e;color:#fff}.trong-toi .the:first-child img{transform:scale(1.12)}
 @media (max-width:640px){.kham-pha .loi-thoai.gon .the{min-height:108px}.nha-bep svg{max-height:31vh}}
 .vuon{--co-nho:.3}@media (max-width:640px){.vuon{--co-nho:.61}.vuon.dong{min-height:480px}}

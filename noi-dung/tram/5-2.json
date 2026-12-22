@@ -8,7 +8,7 @@
  ],
  "toMo": {
   "canh": "5-2",
-  "moTa": "Đốm bay trước một cây nấm lạ mọc ở bìa rừng",
+  "moTa": "Đốm bay trước một chiếc nấm lạ mọc ở bìa rừng",
   "loi": [
    {
     "ai": "dom",
@@ -151,7 +151,7 @@
    "canh": [
     {
      "anh": "m-la1",
-     "ke": "Sau mưa, vườn mọc lên một cây nấm. Bạn làm gì?",
+     "ke": "Sau mưa, vườn mọc lên một chiếc nấm lạ. Bạn làm gì?",
      "chon": [
       {
        "chu": "Hái về khoe ông",

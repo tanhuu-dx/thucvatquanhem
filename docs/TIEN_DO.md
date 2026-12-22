@@ -38,3 +38,6 @@
 ## Chặng 6, vòng mài giũa 2
 - Lỗi vòng 1 kiểm lại đã hết. Vòng 2: 1 nặng, 11 vừa, đã sửa: bỏ nút "Em đã gặp cây này" ở thẻ nấm; phiếu 5.2 "chưa rõ" không còn bị hiểu là an toàn; 5.1 không bảo chạm nấm; bỏ lời khuyên trẻ bắt sâu; xưng hô Mầm, Đốm; chạm đúp nút bật/tắt; nút đi tiếp dính đáy; khung lời giữ chiều cao; cây trong vườn tự nhỏ lại khi đông.
 - Từ vòng này `noi-dung/tram/*.json` là bản gốc duy nhất, sửa thẳng trên JSON.
+
+## Chặng 6, vòng mài giũa 3
+- 0 nặng, 5 vừa, đã sửa: lời mừng Vùng 5 chọi với trạm 5.2; thí nghiệm chất khoáng 4.1 chỉ khác đúng một thứ; 2.4 nhìn lại khớp với hình; dặn gai trinh nữ ở 3.3; nút đi tiếp thành dải vàng riêng ở đáy, không lẫn với nút của hoạt động.

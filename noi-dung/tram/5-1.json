@@ -8,7 +8,7 @@
  ],
  "toMo": {
   "canh": "5-1",
-  "moTa": "Ông đứng trong hang, bên những cây nấm rơm mọc trên rơm",
+  "moTa": "Ông đứng trong hang, bên những chiếc nấm rơm mọc trên rơm",
   "loi": [
    {
     "ai": "ong",
@@ -251,7 +251,7 @@
  "ngoaiDoi": {
   "viec": {
    "be": "Cùng người lớn, cháu xem nấm trồng mua về. Tìm mũ, phiến, cuống nhé!",
-   "lon": "Cháu nhờ người lớn chẻ đôi một cây nấm trồng mua về, rồi vẽ lại mũ, phiến và cuống."
+   "lon": "Cháu nhờ người lớn chẻ đôi một chiếc nấm trồng mua về, rồi vẽ lại mũ, phiến và cuống."
   },
   "anToan": "Chỉ dùng nấm trồng, người lớn mua ở nơi tin cậy. Gặp nấm mọc ngoài vườn, ngoài rừng thì chỉ nhìn, không chạm. Xong nhớ rửa tay."
  },
@@ -276,7 +276,7 @@
   },
   {
    "hoi": "Phần lớn nhất của nấm ở đâu?",
-   "dap": "Ở dưới đất hay trong gỗ. Cây nấm mình thấy chỉ là phần mọc lên để thả bào tử."
+   "dap": "Ở dưới đất hay trong gỗ. Phần nấm mình thấy chỉ là phần mọc lên để thả bào tử."
   },
   {
    "hoi": "Nấm có ích gì cho khu vườn?",

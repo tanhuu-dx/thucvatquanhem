@@ -14,14 +14,14 @@ export default function duaVeNha(khung, { thamSo: c, xong }) {
   khung.append(mam.el, dai, khay);
   const khoc = (k, dich) => {
     const [vi, loi] = k.sai[dich.dataset.dich], cho = dich.querySelector('.cho-cay');
-    ngo(); mam.noi(loi);
+    ngo(); mam.noi(`${k.ten}: ${loi}`);
     cho.querySelector('.thu')?.remove();
     const a = anh(k, `thu bi-${vi}`); cho.classList.add('ban'); cho.append(a);
     setTimeout(() => { a.remove(); cho.classList.remove('ban'); }, 2600);
   };
   keoTha({
     khung,
-    khiChon(v) { keng(500, 0.08); const k = c.cay.find(x => x.id === v.dataset.vat); mam.noi(thu ? `Gửi ${k.ten.toLowerCase()} đi đâu thử nhỉ?` : k.gioiThieu); },
+    khiChon(v) { keng(500, 0.08); const k = c.cay.find(x => x.id === v.dataset.vat); mam.noi(thu ? `Gửi ${k.ten.toLowerCase()} đi đâu thử nhỉ?` : `${k.ten}: ${k.gioiThieu}`); },
     khiTha(v, dich) {
       const k = c.cay.find(x => x.id === v.dataset.vat), d = dich.dataset.dich;
       if (thu) {
@@ -29,7 +29,7 @@ export default function duaVeNha(khung, { thamSo: c, xong }) {
         khoc(k, dich); xong(); return;
       }
       if (d !== k.nha) { khoc(k, dich); v.classList.add('lac'); setTimeout(() => v.classList.remove('lac'), 400); return; }
-      keng(720, 0.2); mam.noi(k.dung);
+      keng(720, 0.2); mam.noi(`${k.ten}: ${k.dung}`);
       dich.querySelector('.cho-cay').append(anh(k, 'moc')); dich.classList.add('co-cay'); dich.setAttribute('aria-label', `${ten(d)}, có ${k.ten.toLowerCase()}`);
       const ke = v.nextElementSibling ?? v.previousElementSibling; v.remove(); ke?.focus({ preventScroll: true });
       if (!--con) { thu = true; khay.append(...c.cay.map(mon)); setTimeout(() => mam.noi(c.doiNha), 1800); }

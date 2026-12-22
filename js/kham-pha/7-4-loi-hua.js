@@ -20,7 +20,7 @@ export default function loiHua(khung, { thamSo: c, xong }) {
     { du: () => chon.hua.length === 3, ve: () => tao('div', { class: 'tum' }, nutChon(c.hua.map(ten => ({ ten })), x => chon.hua.includes(x.ten), x => { bat(chon.hua, x.ten, 3); lai(); })) },
   ];
   let i = 0;
-  const tiep = tao('button', { class: 'nut chinh to', type: 'button', onclick: () => { if (++i < buoc.length) { mam.noi(c.buoc[i]); lai(); } else het(); } });
+  const tiep = tao('button', { class: 'nut chinh to', type: 'button', onclick: () => { if (++i < buoc.length) { mam.noi(c.buoc[i]); lai(); } else het(); mam.el.scrollIntoView({ block: 'nearest' }); } });
   const lui = tao('button', { class: 'nut', type: 'button', onclick: () => { i--; mam.noi(c.buoc[i]); lai(); } }, 'Sửa bước trước');
   function lai() {
     const cu = [...bang.querySelectorAll('button')].indexOf(document.activeElement);

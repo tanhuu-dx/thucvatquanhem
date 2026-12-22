@@ -45,10 +45,11 @@ function veNutTieng() {
 }
 nutTieng.addEventListener('click', () => { doiTieng(); veNutTieng(); keng(); });
 // Bé hay chạm đúp: bỏ qua cú chạm thứ hai nếu nút dưới ngón tay vừa đổi thành nút khác, hoặc là nút bật/tắt
-let lucCham = -1e4, choCham = [0, 0], nutCham = null;
+let lucCham = -1e4, choCham = [0, 0], nutCham = null, chuBam = '';
 khung.addEventListener('click', e => {
-  if (!e.detail) return; // bấm bằng bàn phím
   const nut = e.target.closest('button,a,summary');
+  chuBam = nut?.textContent;
+  if (!e.detail) return; // bấm bằng bàn phím
   if (e.timeStamp - lucCham < 400 && Math.hypot(e.clientX - choCham[0], e.clientY - choCham[1]) < 40 && (nut !== nutCham || nut?.hasAttribute('aria-pressed'))) { e.preventDefault(); e.stopPropagation(); return; }
   lucCham = e.timeStamp; choCham = [e.clientX, e.clientY]; nutCham = nut;
 }, true);
@@ -57,10 +58,12 @@ khung.addEventListener('click', e => {
   if (e.detail) return;
   setTimeout(() => {
     if (document.activeElement !== document.body) return;
-    const nut = [...khung.querySelectorAll('.cho-tiep button, .kham-pha .tum button, .kham-pha button, .kham-pha input, .tro-choi button')].find(b => !b.disabled && b.offsetParent && !b.matches('.loa'));
+    const cac = [...khung.querySelectorAll('.cho-tiep button, .kham-pha .tum button, .kham-pha button, .kham-pha input, .tro-choi button')].filter(b => !b.disabled && b.offsetParent && !b.matches('.loa')), nut = cac.find(b => chuBam && b.textContent === chuBam) ?? cac[0];
     nut?.focus({ preventScroll: true }); nut?.scrollIntoView({ block: 'nearest' });
   }, 60);
 });
+// Giữ phím Enter không làm trang chạy vèo qua các bước
+khung.addEventListener('keydown', e => { if (e.repeat && e.key === 'Enter' && e.target.matches('button,a,summary')) e.preventDefault(); });
 addEventListener('hashchange', () => ve(true));
 addEventListener('ve-lai', () => { veNutTieng(); ve(false); });
 veNutTieng();

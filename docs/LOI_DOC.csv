@@ -105,7 +105,7 @@
 2-2-cam-on-lon,Ông,Cháu thổi thử ba cái cuống và tìm ra đường thở của sen. Ông cảm ơn cháu.
 2-3-to-mo-1,Mầm,"Ôi, cát nóng quá! Ở đây chẳng thấy giọt nước nào."
 2-3-to-mo-2-be,Ông,Thế mà vẫn có cây sống đấy. Cháu tìm mẹo của chúng nhé!
-2-3-to-mo-2-lon,Ông,Mưa xuống cát là trôi tuột đi. Thế mà vẫn có cây sống khỏe. Cháu tìm mẹo của chúng nhé!
+2-3-to-mo-2-lon,Ông,Mưa xuống cát là ngấm tuột xuống sâu. Thế mà vẫn có cây sống khỏe. Cháu tìm mẹo của chúng nhé!
 2-3-doan,Lời dẫn,"Mười bốn ngày không mưa, cây nào còn tươi?. Húng quế lá mỏng. Nha đam lá mập. Cả hai cùng héo như nhau"
 2-3-kham-pha,Mầm,"Hai chậu, không ai tưới. Kéo thanh cho ngày trôi nhé!"
 2-3-vo-le-be,Ông,Lá dày cất nước để dành. Áo sáp giữ nước không bay đi. Rễ lan rộng hoặc đâm sâu tìm nước.
@@ -239,7 +239,7 @@
 4-2-to-mo-2-be,Ông,Trong lá có một nhà bếp. Cháu vào nấu thử nhé!
 4-2-to-mo-2-lon,Ông,Trong mỗi chiếc lá có một nhà bếp tí hon. Cháu thử vận hành xem bếp cần những gì!
 4-2-doan,Lời dẫn,Cây lấy đồ ăn ở đâu ra?. Rễ hút đồ ăn từ đất. Lá tự làm ra đồ ăn. Người bón cho cây ăn
-4-2-vo-le-be,Ông,"Lá tự làm ra đường. Lá cần nắng, nước và các-bô-níc. Làm đường xong, lá thả ra ô-xy."
+4-2-vo-le-be,Ông,"Lá tự làm ra đường. Lá cần nắng, nước và các-bô-níc. Khi làm ra đường, lá thả ra ô-xy."
 4-2-vo-le-lon,Ông,Lá dùng ánh sáng để biến nước và các-bô-níc thành đường. Việc đó gọi là quang hợp. Quang hợp còn thả ra ô-xy cho người và muôn loài thở. Thiếu một nguyên liệu thì cả bếp chậm lại. Trời tối thì bếp nghỉ.
 4-2-vi-sao-1,Lời dẫn,"Lá đỏ, lá tím có làm ra đường không? Có. Trong lá ấy vẫn có chất diệp lục, chỉ bị màu đỏ, tím che mất thôi."
 4-2-vi-sao-2,Lời dẫn,Xương rồng không có lá xanh thì nấu ở đâu? Nấu ở thân. Thân xương rồng xanh vì có chất diệp lục.
@@ -300,10 +300,10 @@
 5-1-vo-le-lon,Ông,"Nấm không phải thực vật, cũng không phải động vật. Nấm là một nhóm riêng. Nấm không có chất diệp lục nên không tự làm ra đường. Sợi nấm hút chất dinh dưỡng từ rơm, gỗ, lá mục. Nấm rơm có mũ, phiến, cuống và sợi nấm. Nấm sinh sôi bằng bào tử."
 5-1-vi-sao-1,Lời dẫn,"Nấm gần với cây hay gần với con vật hơn? Lạ lắm: khi so kỹ bên trong tế bào, nấm lại gần với động vật hơn là với cây."
 5-1-vi-sao-2,Lời dẫn,"Sao nấm hay mọc sau mưa? Sợi nấm nằm sẵn trong đất. Có nước, chúng hút no rồi đẩy mũ nấm lên rất nhanh."
-5-1-vi-sao-3,Lời dẫn,Phần lớn nhất của nấm ở đâu? Ở dưới đất hay trong gỗ. Cây nấm mình thấy chỉ là phần mọc lên để thả bào tử.
+5-1-vi-sao-3,Lời dẫn,Phần lớn nhất của nấm ở đâu? Ở dưới đất hay trong gỗ. Phần nấm mình thấy chỉ là phần mọc lên để thả bào tử.
 5-1-vi-sao-4,Lời dẫn,"Nấm có ích gì cho khu vườn? Nấm làm lá rụng, cành khô mục ra, trả chất khoáng về đất cho cây dùng."
 5-1-ngoai-doi-be,Ông,"Cùng người lớn, cháu xem nấm trồng mua về. Tìm mũ, phiến, cuống nhé!"
-5-1-ngoai-doi-lon,Ông,"Cháu nhờ người lớn chẻ đôi một cây nấm trồng mua về, rồi vẽ lại mũ, phiến và cuống."
+5-1-ngoai-doi-lon,Ông,"Cháu nhờ người lớn chẻ đôi một chiếc nấm trồng mua về, rồi vẽ lại mũ, phiến và cuống."
 5-1-cam-on-be,Ông,Nhờ cháu mà hang nấm sáng lại rồi. Ông cảm ơn cháu.
 5-1-cam-on-lon,Ông,Cháu soi rõ từng bộ phận của nấm. Từ nay ông không gọi nhầm nấm là cây nữa. Cảm ơn cháu.
 5-2-to-mo-1,Đốm,Dừng lại đã! Có nấm lạ mọc kìa.

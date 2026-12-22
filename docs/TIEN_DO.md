@@ -47,3 +47,6 @@
 
 ## Chặng 6, vòng mài giũa 5
 - Chơi thử: 0 nặng, 0 vừa. Tranh: 2 vừa, đã sửa: bí đỏ và húng quế vẽ rễ cọc; thông vẽ lá kim từng cặp. Sửa thêm lá bóng nước mọc so le, lá phượng có gân, ba câu trò chơi dễ có hai đáp án.
+
+## Chặng 6, vòng mài giũa 6
+- 0 nặng, 3 vừa, đã sửa: lời dặn nhặt lá rụng ở 2.3, 3.3, 4.2 và phiếu in nay là "của cây mà người lớn biết rõ" (lá trúc đào khô vẫn độc); vườn tự vào tầm mắt khi mở, cả khi xoay ngang điện thoại. Mở thử 32 trang nguồn: đều có thật và khớp ý đang dùng.

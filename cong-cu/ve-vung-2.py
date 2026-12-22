@@ -14,7 +14,7 @@ for y,w in((330,128),(280,118),(232,102),(186,84),(142,62)):
         for t in(.45,.75,1):b+=g(round(200+k*w*t),round(y+12-26*t),k*22,kim,.85)
         b+=g(round(200+k*w*.6),y+8,0,non,.9) if y in(330,232) else ''
 b+=g(200,98,0,kim,1.15)+g(200,120,-30,kim)+g(200,120,30,kim)
-out('thong',b,reto(),'0 30 400 490')
+out('thong',b,reto(),'0 8 400 512')
 # ĐƯỚC: rễ chống cong như nơm, lá bầu dục, trụ mầm treo
 ladu=lambda c:P('M0 0C-17 -10 -17 -36 0 -50 17 -36 17 -10 0 0z',c)+P('M0 0V-42','none','#b9df8c',2)
 re_=''.join(P(f'M200 {y}Q{200+k*d*.75:.0f} {y+2} {200+k*d} 470','none','#8a5f3e',w) for y,d,w in((300,150,9),(318,112,9),(336,74,10),(352,40,10)) for k in(-1,1))+P('M200 330V470','none','#8a5f3e',12)

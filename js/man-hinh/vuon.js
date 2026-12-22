@@ -46,5 +46,7 @@ export async function manVuon() {
     vuon.append(nut);
   });
   trang.append(loiThoai('mam', 'Mầm', 'Vườn của bạn đó! Kéo cây tới chỗ bạn thích nhé.'), vuon, chamCay());
+  // Màn nhỏ hoặc xoay ngang: đưa khu vườn vào tầm mắt ngay khi mở
+  setTimeout(() => vuon.isConnected && vuon.scrollIntoView({ block: 'nearest' }), 60);
   return trang;
 }

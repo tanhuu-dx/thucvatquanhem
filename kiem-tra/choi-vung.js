@@ -138,6 +138,31 @@ const KHAM = {
     for (const d of [3, 5, 8]) { await t.fill('.thanh-keo input', String(d)); await chup(`3b-ngay-${d}`); } await t.click(`text=${c.nutHoi}`);
     await t.click(`text=${c.chon[0].chu}`); await chup('3c-soi'); await t.click(`text=${c.chon[1].chu}`);
   },
+  async '6-1-tach-hoa'(t, c, chup) {
+    const n = x => t.locator('.tum button', { hasText: x }).click(); await n('Nhụy'); await chup('3b-sai');
+    for (const [i, p] of c.phan.entries()) { await n(p.ten); await t.waitForTimeout(700); if (i !== 2) await chup(`3c-${p.id}`); } await n(c.nutHoi);
+    for (const p of c.phan) { await n(`Bỏ ${p.ten.toLowerCase()}`); if (p.id === 'canh') { await t.waitForTimeout(600); await chup('3d-bo-canh'); } }
+  },
+  async '6-2-soi-hoa'(t, c, chup) {
+    for (const [i, h] of c.hoa.entries()) { const k = c.loai.findIndex(l => l.id === h.loai); await t.locator('.tum button').nth((k + 1) % 3).click(); await chup(`3b-${i}`); await t.locator('.tum button').nth(k).click(); await t.click('.tum .chinh'); }
+    for (const x of c.mua.chon) { await t.locator('.tum button', { hasText: x.chu }).click(); await chup(`3c-${x.anh}`); }
+  },
+  async '6-3-lai-ong'(t, c, chup, bao) {
+    const o = i => t.locator('.bong-hoa').nth(i).click(); await o(3); await o(0); await o(1); await t.waitForTimeout(900); await chup('3b-khac'); await o(0); await o(2); if (await t.locator('.bong-hoa.dau').count() !== 1) bao('đếm hoa đào sai');
+    await o(4); await o(3); await t.waitForTimeout(900); await chup('3c-bi'); await t.click('.tum .chinh'); for (const [i, x] of c.ngo.chon.entries()) { await t.locator('.tum button', { hasText: x.chu }).click(); await t.waitForTimeout(3600); await chup(`3d-ngo-${i}`); }
+  },
+  async '6-4-thanh-qua'(t, c, chup, bao) {
+    const k = async v => { await t.fill('.thanh-keo input', String(v)); await t.waitForTimeout(1200); await chup(`3b-${v}`); };
+    await k(7); if (await t.inputValue('.thanh-keo input') !== '3') bao('không dừng ở câu hỏi'); await k(1); await k(2); await k(3);
+    for (const [i, q] of c.hoi.entries()) { for (const x of [...q.chon].sort((a, b) => !!a.tot - !!b.tot)) await t.locator('.tum button', { hasText: x.chu }).click(); if (!i) { await k(4); await k(5); } } await k(6); await k(7);
+  },
+  async '6-5-tach-hat'(t, c, chup) {
+    await t.click('.tum .chinh'); await t.waitForTimeout(800); await chup('3b-vo'); await t.click('.tum .chinh'); await t.waitForTimeout(800); await chup('3c-mo'); for (const i of c.phan.keys()) await t.locator('.cham-soi').nth(i).click();
+    await t.click('.tum .chinh'); await t.locator('.tum button', { hasText: 'Lá' }).click(); for (const d of [2, 4, 6, 8]) { await t.fill('.thanh-keo input', String(d)); await t.waitForTimeout(800); await chup(`3d-${d}`); }
+  },
+  async '6-6-trong-cay'(t, c, chup) {
+    for (const [i, m] of c.mau.entries()) { const n = p => t.locator('.tum button', { hasText: p.ten }).click(); await n(c.phan.find(p => p.id !== m.phan)); if (!i) await chup('3b-sai'); await n(c.phan.find(p => p.id === m.phan)); await t.click('.tum .chinh'); await t.waitForTimeout(900); await chup(`3c-${m.id}`); if (i < c.mau.length - 1) await t.click('.tum .chinh'); }
+  },
 };
 async function timHet(t, d, chup) {
   await t.locator(`[data-tim="${d.mon.length}"]`).click(); await chup('3b-nham');

@@ -179,36 +179,36 @@
     {
      "id": "6-1",
      "ten": "Hoa nở để làm gì?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "6-2",
      "ten": "Vì sao có hoa mướp không ra quả?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "6-3",
      "ten": "Ong đang giúp ai?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "6-4",
      "ten": "Hoa biến thành quả thế nào?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "6-5",
      "ten": "Trong hạt có gì?",
-     "sanSang": false
+     "sanSang": true
     },
     {
      "id": "6-6",
      "ten": "Không có hạt, cây có con được không?",
-     "sanSang": false
+     "sanSang": true
     }
    ],
    "huyHieu": "Bạn của ong",
-   "loiMung": "Cháu đã trả lại màu cho cả vùng này. Ông cảm ơn cháu!"
+   "loiMung": "Thung lũng rực rỡ hoa rồi! Cháu biết hoa, quả, hạt nối nhau thế nào."
   },
   {
    "id": 7,

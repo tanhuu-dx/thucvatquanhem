@@ -1,0 +1,268 @@
+{
+ "vung": 6,
+ "lop": 5,
+ "id": "6-4",
+ "ten": "Hoa biến thành quả thế nào?",
+ "yeuCauCanDat": [
+  "KH5-SS-03",
+  "KH5-SS-05"
+ ],
+ "toMo": {
+  "canh": "6-4",
+  "moTa": "Ông đứng cạnh hoa và những quả dâu tây chín đỏ",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Hôm trước là hoa, hôm nay đã là quả! Ai làm phép thế?",
+     "lon": "Mới hôm nào còn là bông hoa, giờ đã có quả treo đây. Phép lạ xảy ra bên trong, mắt mình không thấy được."
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Mình thu nhỏ lại, chui vào trong hoa xem nhé!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Phần nào của hoa lớn lên thành quả?",
+  "luaChon": [
+   "Cánh hoa",
+   "Bầu nhụy",
+   "Nhị"
+  ],
+  "nhinLai": [
+   "Cánh hoa héo rồi rụng đi. Bầu nhụy ở giữa mới lớn thành quả.",
+   "Đúng rồi! Bầu nhụy phình to dần thành quả.",
+   "Nhị cho phấn xong thì héo. Bầu nhụy mới lớn thành quả."
+  ]
+ },
+ "khamPha": {
+  "module": "6-4-thanh-qua",
+  "thamSo": {
+   "moDau": "Đây là hoa đào bổ dọc. Kéo thanh để thời gian trôi nhé!",
+   "buoc": [
+    {
+     "ten": "Hoa nở",
+     "noi": "Hoa vừa nở. Nhụy đứng giữa, chờ hạt phấn."
+    },
+    {
+     "ten": "Có phấn",
+     "noi": "Hạt phấn đậu lên đầu nhụy rồi! Đây là thụ phấn."
+    },
+    {
+     "ten": "Mọc ống",
+     "noi": "Hạt phấn mọc ra một cái ống, luồn dần xuống dưới."
+    },
+    {
+     "ten": "Gặp noãn",
+     "noi": "Ống đã chạm tới noãn. Phần đực và phần cái gặp nhau: thụ tinh!"
+    },
+    {
+     "ten": "Hoa tàn",
+     "noi": "Cánh hoa và nhị rụng xuống. Hoa xong việc rồi!"
+    },
+    {
+     "ten": "Hạt lớn",
+     "noi": "Noãn đang thành hạt, có cây con tí hon bên trong."
+    },
+    {
+     "ten": "Quả lớn",
+     "noi": "Quả to lên từng ngày, bọc lấy hạt."
+    },
+    {
+     "ten": "Quả chín",
+     "noi": "Quả đào chín rồi! Hạt nằm an toàn ở giữa."
+    }
+   ],
+   "hoi": [
+    {
+     "tai": 3,
+     "hoi": "Noãn sẽ thành gì?",
+     "chon": [
+      {
+       "chu": "Hạt",
+       "kq": "Đúng! Noãn lớn lên thành hạt. Kéo tiếp xem nào.",
+       "tot": true
+      },
+      {
+       "chu": "Lá",
+       "kq": "Lá mọc từ chồi cơ. Noãn nằm trong bầu, giống thứ gì trong quả?"
+      },
+      {
+       "chu": "Cánh hoa",
+       "kq": "Cánh hoa có sẵn rồi mà. Noãn sẽ thành thứ nằm giữa quả."
+      }
+     ]
+    },
+    {
+     "tai": 5,
+     "hoi": "Còn bầu nhụy bọc bên ngoài sẽ thành gì?",
+     "chon": [
+      {
+       "chu": "Rễ",
+       "kq": "Rễ mọc dưới đất cơ. Nhìn phần xanh đang phình ra kìa."
+      },
+      {
+       "chu": "Quả",
+       "kq": "Đúng! Bầu nhụy lớn lên thành quả, che chở cho hạt.",
+       "tot": true
+      },
+      {
+       "chu": "Bông hoa mới",
+       "kq": "Hoa mới nở từ nụ khác. Phần này đang phình to để bọc hạt."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Hạt phấn gặp noãn, hạt lớn lên.",
+   "Noãn thành hạt.",
+   "Bầu nhụy thành quả."
+  ],
+  "lon": [
+   "Thụ phấn: hạt phấn rơi lên đầu nhụy.",
+   "Thụ tinh: ống phấn đưa phần đực tới gặp phần cái trong noãn, tạo thành phôi.",
+   "Noãn phát triển thành hạt, bầu nhụy phát triển thành quả."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Rồi sẽ thành gì?",
+  "loiMo": "Hoa tàn rồi, mỗi phần đi đâu? Nối thử nhé.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/lh-noan.svg",
+      "ten": "Noãn"
+     },
+     "b": "Thành hạt",
+     "dung": "Noãn bé xíu lớn lên thành hạt!",
+     "goiY": "Bạn này nằm giữa bầu nhụy, giống cái gì nằm giữa quả?"
+    },
+    {
+     "a": {
+      "anh": "mon/lh-bau.svg",
+      "ten": "Bầu nhụy"
+     },
+     "b": "Thành quả",
+     "dung": "Bầu nhụy phình to thành quả!",
+     "goiY": "Bạn này bọc bên ngoài noãn."
+    },
+    {
+     "a": {
+      "anh": "mon/lh-canh.svg",
+      "ten": "Cánh hoa"
+     },
+     "b": "Héo rồi rụng",
+     "dung": "Xong việc mời ong, cánh hoa rụng xuống.",
+     "goiY": "Lúc có quả, còn thấy cánh hoa không?"
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/lh-noan.svg",
+      "ten": "Noãn"
+     },
+     "b": "Phát triển thành hạt",
+     "dung": "Noãn đã thụ tinh thì thành hạt.",
+     "goiY": "Nằm bên trong bầu nhụy, có phần cái bên trong."
+    },
+    {
+     "a": {
+      "anh": "mon/lh-bau.svg",
+      "ten": "Bầu nhụy"
+     },
+     "b": "Phát triển thành quả",
+     "dung": "Bầu nhụy bọc noãn, quả bọc hạt.",
+     "goiY": "Phần này bọc lấy noãn."
+    },
+    {
+     "a": {
+      "anh": "mon/p-ong.svg",
+      "ten": "Hạt phấn"
+     },
+     "b": "Mọc ống tới noãn",
+     "dung": "Ống phấn đưa phần đực xuống gặp phần cái.",
+     "goiY": "Hạt vàng trên đầu nhụy làm gì tiếp nhỉ?"
+    },
+    {
+     "a": {
+      "anh": "mon/lh-canh.svg",
+      "ten": "Cánh hoa"
+     },
+     "b": "Héo rồi rụng xuống",
+     "dung": "Ong đã tới, cánh hoa hết việc.",
+     "goiY": "Khi quả lớn thì phần này không còn nữa."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu tìm một quả còn sót cánh hoa khô ở đầu. Dưa chuột hay có đấy!",
+   "lon": "Cháu nhờ người lớn bổ một quả cà chua hoặc quả táo. Vẽ lại và ghi: phần nào từng là bầu nhụy, phần nào từng là noãn?"
+  },
+  "anToan": "Người lớn cầm dao. Chỉ dùng quả mua hoặc trồng để ăn, rửa sạch trước. Không hái, không nếm quả lạ."
+ },
+ "camOn": {
+  "be": "Có quả rồi! Ông cảm ơn cháu đã chờ cùng hoa.",
+  "lon": "Ông trồng cây cả đời mà nay mới thấy chuyện bên trong bông hoa. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "dau-tay"
+  ],
+  "cayVuon": "dau-tay"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Mỗi quả có mấy hạt?",
+   "dap": "Tùy số noãn. Đào thường chỉ có một hạt, đu đủ và dưa hấu có rất nhiều hạt."
+  },
+  {
+   "hoi": "Sao chuối ăn không thấy hạt?",
+   "dap": "Chuối ta ăn lớn thành quả mà không cần thụ tinh, nên hạt không phát triển. Người ta trồng bằng cây con."
+  },
+  {
+   "hoi": "Quả chín đổi màu để làm gì?",
+   "dap": "Để báo cho chim và thú: ăn được rồi! Chúng ăn quả rồi giúp mang hạt đi xa."
+  },
+  {
+   "hoi": "Hoa có luôn thành quả không?",
+   "dap": "Không. Nhiều hoa không gặp phấn, hoặc cây không đủ sức nuôi hết, nên rụng bớt."
+  }
+ ],
+ "daoSau": [
+  "Khi hạt phấn hợp loài đậu lên đầu nhụy, nó nảy mầm thành ống phấn xuyên qua vòi nhụy xuống bầu. Ống phấn đưa giao tử đực tới noãn. Ở cây có hoa, một giao tử đực kết hợp với trứng tạo hợp tử, rồi thành phôi; một giao tử đực khác góp phần tạo nội nhũ nuôi phôi. Vì vậy gọi là thụ tinh kép.",
+  "Sau thụ tinh, noãn phát triển thành hạt và bầu nhụy phát triển thành quả. Ở quả đào, vỏ, phần thịt và lớp hạch cứng đều từ thành bầu nhụy; hạt thật nằm trong hạch. Tranh trong trạm chỉ vẽ một noãn và gộp lớp hạch với vỏ hạt cho dễ hiểu.",
+  "Dâu tây là trường hợp thú vị: phần đỏ mọng là đế hoa phình to, còn những chấm nhỏ ta quen gọi là \"hạt\" mới là các quả thật, mỗi quả chứa một hạt.",
+  "Thời gian từ hoa đến quả khác nhau nhiều giữa các loài, từ vài tuần tới nhiều tháng. Thanh kéo trong trạm không theo tỉ lệ thời gian thật. Nhân trong hạt đào không dùng để ăn."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 32.2: Thụ phấn và thụ tinh (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 32.1: Cấu tạo và phát triển của hoa (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+  },
+  {
+   "ten": "Wikipedia: Peach (đào) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Peach"
+  },
+  {
+   "ten": "Wikipedia: Strawberry (dâu tây) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Strawberry"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

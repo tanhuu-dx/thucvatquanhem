@@ -1,0 +1,313 @@
+{
+ "vung": 6,
+ "lop": 5,
+ "id": "6-2",
+ "ten": "Vì sao có hoa mướp không ra quả?",
+ "yeuCauCanDat": [
+  "KH5-SS-02"
+ ],
+ "toMo": {
+  "canh": "6-2",
+  "moTa": "Mầm đứng bên giàn mướp có nhiều hoa vàng và vài quả dài",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Giàn mướp nhiều hoa quá! Sao chỉ có mấy quả thôi?"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Có bông nở rồi rụng, không ra quả. Cháu soi thử xem!",
+     "lon": "Năm nào cũng có nhiều bông mướp nở xong là rụng, chẳng thành quả. Cây không ốm đâu. Cháu soi giữa hoa xem sao!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Vì sao có hoa mướp không ra quả?",
+  "luaChon": [
+   "Vì hoa đó bị ốm",
+   "Vì hoa đó không có nhụy",
+   "Vì hoa đó nở muộn"
+  ],
+  "nhinLai": [
+   "Hoa vẫn khỏe. Đó là hoa đực, chỉ có nhị mà không có nhụy.",
+   "Đúng rồi! Hoa đực chỉ có nhị, làm xong việc cho phấn thì rụng.",
+   "Nở sớm hay muộn không quan trọng bằng có nhụy hay không."
+  ]
+ },
+ "khamPha": {
+  "module": "6-2-soi-hoa",
+  "thamSo": {
+   "moDau": "Nhìn vào giữa hoa nhé. Bông mướp này có gì?",
+   "loai": [
+    {
+     "id": "duc",
+     "ten": "Chỉ có nhị"
+    },
+    {
+     "id": "cai",
+     "ten": "Chỉ có nhụy"
+    },
+    {
+     "id": "ca",
+     "ten": "Có cả nhị và nhụy"
+    }
+   ],
+   "hoa": [
+    {
+     "anh": "h-muopduc",
+     "ten": "Hoa mướp số 1",
+     "ta": "Hoa vàng, ở giữa có các túi phấn vàng, dưới hoa chỉ có cuống",
+     "hoi": "",
+     "loai": "duc",
+     "goiY": "Giữa hoa có phấn vàng. Dưới hoa thì chỉ có cuống mảnh.",
+     "dung": "Chỉ có nhị: đây là hoa đực! Hoa đực cho phấn, không ra quả."
+    },
+    {
+     "anh": "h-muopcai",
+     "ten": "Hoa mướp số 2",
+     "ta": "Hoa vàng, ở giữa có nhụy xanh ba thùy, dưới hoa có quả non",
+     "hoi": "Bông này lạ ghê, dưới hoa có gì phình ra kìa?",
+     "loai": "cai",
+     "goiY": "Dưới hoa có quả mướp tí hon. Giữa hoa màu xanh, không có phấn.",
+     "dung": "Chỉ có nhụy: đây là hoa cái! Quả non nằm ngay dưới hoa."
+    },
+    {
+     "anh": "h-bicai",
+     "ten": "Hoa bí đỏ",
+     "ta": "Hoa vàng cam, ở giữa có nhụy xanh, dưới hoa có quả bí tròn bé xíu",
+     "hoi": "Còn bông bí đỏ này là hoa gì?",
+     "loai": "cai",
+     "goiY": "Dưới hoa có quả bí tròn xíu xiu kìa.",
+     "dung": "Hoa cái! Bí đỏ cũng có hoa đực, hoa cái như mướp."
+    },
+    {
+     "anh": "h-dambut",
+     "ten": "Hoa dâm bụt",
+     "ta": "Hoa đỏ, giữa hoa có ống dài mang nhiều hạt phấn vàng, đầu ống có mấy chấm đỏ",
+     "hoi": "Dâm bụt có cái ống dài ở giữa. Nhìn kỹ nhé!",
+     "loai": "ca",
+     "goiY": "Dọc ống có phấn vàng. Đầu ống lại có mấy chấm đỏ là nhụy.",
+     "dung": "Có cả hai: gọi là hoa lưỡng tính! Một bông đủ nhị và nhụy."
+    }
+   ],
+   "nutMua": "Giúp giàn mướp ngày mưa",
+   "mua": {
+    "hoi": "Mưa cả ngày, ong không tới. Lấy phấn ở đâu cho hoa cái này?",
+    "chon": [
+     {
+      "anh": "h-muopcai",
+      "chu": "Hoa mướp cái khác",
+      "kq": "Hoa cái không có phấn. Tìm bông có nhị nhé!"
+     },
+     {
+      "anh": "h-biduc",
+      "chu": "Hoa bí đực",
+      "kq": "Có phấn đấy, nhưng là phấn bí. Mướp cần phấn của mướp!"
+     },
+     {
+      "anh": "h-muopduc",
+      "chu": "Hoa mướp đực",
+      "tot": true,
+      "kq": "Đúng rồi! Lấy bông đực chạm nhẹ vào nhụy. Mấy tuần sau có quả!"
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Hoa đực chỉ có nhị, không ra quả.",
+   "Hoa cái có nhụy, ra được quả.",
+   "Có hoa đủ cả nhị và nhụy."
+  ],
+  "lon": [
+   "Hoa đơn tính chỉ có nhị hoặc chỉ có nhụy. Mướp, bí đỏ, dưa chuột có hoa như vậy.",
+   "Hoa lưỡng tính có cả nhị và nhụy, như dâm bụt, bưởi, sen.",
+   "Hoa đực không ra quả, nhưng thiếu hoa đực thì hoa cái cũng không có phấn."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Hoa nào vào nhà nào?",
+  "loiMo": "Soi giữa hoa và dưới hoa rồi xếp nhé.",
+  "deBe": {
+   "gio": [
+    {
+     "id": "duc",
+     "ten": "Hoa đực"
+    },
+    {
+     "id": "cai",
+     "ten": "Hoa cái"
+    }
+   ],
+   "mon": [
+    {
+     "id": "h-biduc",
+     "ten": "Bông bí A",
+     "gio": [
+      "duc"
+     ],
+     "dung": "Giữa hoa toàn phấn vàng!",
+     "goiY": "Dưới hoa chỉ có cuống mảnh thôi."
+    },
+    {
+     "id": "h-muopcai",
+     "ten": "Bông mướp B",
+     "gio": [
+      "cai"
+     ],
+     "dung": "Có quả non ngay dưới hoa!",
+     "goiY": "Nhìn xuống dưới bông hoa xem."
+    },
+    {
+     "id": "h-muopduc",
+     "ten": "Bông mướp C",
+     "gio": [
+      "duc"
+     ],
+     "dung": "Hoa này cho phấn!",
+     "goiY": "Tìm xem dưới hoa có quả non không?"
+    },
+    {
+     "id": "h-bicai",
+     "ten": "Bông bí D",
+     "gio": [
+      "cai"
+     ],
+     "dung": "Quả bí tí hon kìa!",
+     "goiY": "Dưới hoa có gì tròn tròn?"
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "duc",
+     "ten": "Hoa đực"
+    },
+    {
+     "id": "cai",
+     "ten": "Hoa cái"
+    },
+    {
+     "id": "ca",
+     "ten": "Hoa lưỡng tính"
+    }
+   ],
+   "mon": [
+    {
+     "id": "h-dao",
+     "ten": "Hoa đào",
+     "gio": [
+      "ca"
+     ],
+     "dung": "Nhiều nhị vây quanh một nhụy.",
+     "goiY": "Giữa vòng nhị có một chấm xanh, đó là gì?"
+    },
+    {
+     "id": "h-biduc",
+     "ten": "Bông bí A",
+     "gio": [
+      "duc"
+     ],
+     "dung": "Chỉ có nhị, dưới hoa là cuống.",
+     "goiY": "Dưới hoa không có quả non."
+    },
+    {
+     "id": "h-buoi",
+     "ten": "Hoa bưởi",
+     "gio": [
+      "ca"
+     ],
+     "dung": "Hoa bưởi có cả nhị và nhụy.",
+     "goiY": "Nhị vàng vây quanh, còn giữa thì sao?"
+    },
+    {
+     "id": "h-muopcai",
+     "ten": "Bông mướp B",
+     "gio": [
+      "cai"
+     ],
+     "dung": "Có nhụy và quả non.",
+     "goiY": "Phần phình dưới hoa là bầu nhụy."
+    },
+    {
+     "id": "h-dambut",
+     "ten": "Dâm bụt",
+     "gio": [
+      "ca"
+     ],
+     "dung": "Nhị và nhụy chung một ống dài.",
+     "goiY": "Nhìn dọc cái ống rồi nhìn lên đầu ống."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu tìm hoa mướp hay hoa bí. Bông nào có quả non bên dưới?",
+   "lon": "Cháu đếm hoa đực, hoa cái trên giàn mướp hoặc bí trong ba ngày rồi ghi lại."
+  },
+  "anToan": "Chỉ nhìn, không ngắt hoa. Đi cùng người lớn, không trèo giàn. Có ong đậu thì đứng yên, lùi ra từ từ."
+ },
+ "camOn": {
+  "be": "Mướp có thêm quả rồi! Ông cảm ơn cháu.",
+  "lon": "Hóa ra mấy bông rụng ấy cũng có công lớn. Từ nay ông không trách hoa đực nữa. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "muop"
+  ],
+  "cayVuon": "muop"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao mướp nở hoa đực trước?",
+   "dap": "Hoa đực thường nở trước hoa cái. Nhờ vậy khi hoa cái nở thì đã có sẵn phấn."
+  },
+  {
+   "hoi": "Ngắt hết hoa đực cho cây đỡ mệt được không?",
+   "dap": "Đừng nên. Hết hoa đực thì không còn phấn, hoa cái cũng khó thành quả."
+  },
+  {
+   "hoi": "Có loài nào cây đực, cây cái riêng không?",
+   "dap": "Có. Đu đủ và chà là có những cây chỉ mang hoa đực và những cây chỉ mang hoa cái."
+  },
+  {
+   "hoi": "Mướp già để làm gì?",
+   "dap": "Quả mướp già khô đi, bên trong thành xơ. Người ta dùng làm miếng cọ rửa."
+  }
+ ],
+ "daoSau": [
+  "Hoa có cả nhị và nhụy gọi là hoa lưỡng tính; hoa chỉ có một trong hai gọi là hoa đơn tính. Mướp, bí, dưa chuột có hoa đực và hoa cái riêng nhưng cùng trên một cây, gọi là đơn tính cùng gốc. Khi hoa đực và hoa cái ở hai cây khác nhau thì gọi là đơn tính khác gốc.",
+  "Cách nhận ra hoa cái ở họ bầu bí khá dễ: bầu nhụy nằm dưới cánh hoa và đã có hình quả thu nhỏ. Hoa đực chỉ có cuống mảnh. Hoa cái không được nhận phấn thì quả non vàng rồi rụng.",
+  "Khi thiếu ong, người trồng có thể thụ phấn bằng tay: đưa phấn từ hoa đực sang đầu nhụy hoa cái mới nở. Phấn bí không giúp hoa mướp kết quả vì khác loài.",
+  "Hai thùy và ba thùy trong tranh là hình đơn giản hóa. Thầy cô nên dùng hoa thật ở vườn trường, ưu tiên hoa đực đã rụng để học sinh mổ xẻ mà không làm mất quả."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 32.1: Cấu tạo và phát triển của hoa (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+  },
+  {
+   "ten": "Wikipedia: Cucurbita (chi bí) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Cucurbita"
+  },
+  {
+   "ten": "NParks Singapore: Mướp (tiếng Anh)",
+   "url": "https://gardeningsg.nparks.gov.sg/gardening-resource-library/smooth-loofah/"
+  },
+  {
+   "ten": "Wikipedia: Luffa aegyptiaca (mướp) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Luffa_aegyptiaca"
+  },
+  {
+   "ten": "Wikipedia: Hibiscus rosa-sinensis (dâm bụt) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Hibiscus_rosa-sinensis"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

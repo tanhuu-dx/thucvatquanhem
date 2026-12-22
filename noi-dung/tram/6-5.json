@@ -1,0 +1,258 @@
+{
+ "vung": 6,
+ "lop": 5,
+ "id": "6-5",
+ "ten": "Trong hạt có gì?",
+ "yeuCauCanDat": [
+  "KH5-SS-04",
+  "KH5-SS-05"
+ ],
+ "toMo": {
+  "canh": "6-5",
+  "moTa": "Mầm đứng cạnh ba ô đất: hạt đậu, mầm đậu và cây đậu con",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Mình là hạt mầm đây! Bạn có biết trong mình có gì không?"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Hạt khô mà gieo xuống lại mọc cây. Cháu mở ra xem nhé!",
+     "lon": "Hạt đậu khô để cả năm trong lọ, gieo xuống đất ẩm lại mọc thành cây. Trong đó phải có gì hay lắm!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Trong hạt đậu có gì?",
+  "luaChon": [
+   "Chỉ có bột",
+   "Một cây con bé xíu",
+   "Nhiều hạt nhỏ hơn"
+  ],
+  "nhinLai": [
+   "Có chất bột thật, nhưng đó là đồ ăn để dành cho cây con bên trong.",
+   "Đúng rồi! Cây con nằm ngủ trong hạt, có sẵn đồ ăn.",
+   "Trong mỗi hạt đậu chỉ có một cây con, kèm đồ ăn để dành."
+  ]
+ },
+ "khamPha": {
+  "module": "6-5-tach-hat",
+  "thamSo": {
+   "moDau": "Hạt này đã ngâm nước cho mềm. Mình bóc ra nhé!",
+   "nutVo": "Bóc vỏ hạt",
+   "vo": "Vỏ hạt mỏng mà dai, che chở cho bên trong.",
+   "nutMo": "Mở đôi hạt",
+   "mo": "Ôi, có ai nằm trong này! Bấm vào từng số để soi.",
+   "phan": [
+    {
+     "x": 76,
+     "y": 62,
+     "noi": "Hai nửa mập này là lá mầm, chứa đồ ăn để dành."
+    },
+    {
+     "x": 20,
+     "y": 54,
+     "noi": "Đầu nhọn này là rễ mầm, sau sẽ thành rễ."
+    },
+    {
+     "x": 47,
+     "y": 30,
+     "noi": "Hai lá non bé xíu! Đây là chồi mầm, sau thành thân và lá."
+    }
+   ],
+   "nutGieo": "Gieo một hạt xuống đất ẩm",
+   "hoi": "Phần nào sẽ chui ra khỏi hạt trước tiên?",
+   "chon": [
+    "Lá",
+    "Rễ",
+    "Hoa"
+   ],
+   "dung": 1,
+   "keo": "Bạn đoán {x}. Kéo từng ngày xem nhé!",
+   "trung": "Bạn đoán trúng rồi!",
+   "lech": "Khác bạn đoán rồi, hay nhỉ!",
+   "ngay": [
+    {
+     "tu": 0,
+     "anh": "d-1",
+     "ta": "Hạt đậu nằm trong đất ẩm",
+     "noi": "Hạt uống nước, căng phồng lên."
+    },
+    {
+     "tu": 2,
+     "anh": "d-2",
+     "ta": "Hạt đậu đã nhú rễ trắng",
+     "noi": "Rễ ra trước! {y} Có rễ thì mới hút được nước."
+    },
+    {
+     "tu": 4,
+     "anh": "d-3",
+     "ta": "Mầm đậu cong đội hạt lên khỏi đất",
+     "noi": "Thân mầm cong lưng, đội hai lá mầm lên khỏi đất."
+    },
+    {
+     "tu": 6,
+     "anh": "d-4",
+     "ta": "Cây đậu con có hai lá xanh đầu tiên",
+     "noi": "Lá thật xòe ra, xanh rồi! Cây bắt đầu tự làm đồ ăn."
+    },
+    {
+     "tu": 8,
+     "anh": "d-5",
+     "ta": "Cây đậu con có nhiều lá, rễ dài",
+     "noi": "Lá mầm hết đồ ăn nên héo rụng. Cây con đã tự lo được!"
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Trong hạt có cây con bé xíu.",
+   "Hạt có sẵn đồ ăn cho cây con.",
+   "Rễ mọc ra trước tiên."
+  ],
+  "lon": [
+   "Hạt đậu gồm vỏ hạt, phôi và chất dinh dưỡng dự trữ trong hai lá mầm.",
+   "Muốn nảy mầm, hạt cần nước, không khí và nhiệt độ hợp.",
+   "Rễ mầm ra trước, rồi tới thân, lá. Cây lớn ra hoa, kết quả, lại có hạt mới."
+  ]
+ },
+ "choi": {
+  "loai": "sap-thu-tu",
+  "ten": "Một vòng đời cây đậu",
+  "loiMo": "Xếp cuộc đời cây đậu, bắt đầu từ hạt!",
+  "deBe": {
+   "buoc": [
+    {
+     "id": "d-1",
+     "ten": "Hạt nằm trong đất",
+     "dung": "Bắt đầu từ một hạt đậu!",
+     "quaMuon": "Phải có hạt trước đã.",
+     "quaSom": ""
+    },
+    {
+     "id": "d-2",
+     "ten": "Rễ nhú ra",
+     "dung": "Rễ ra trước tiên!",
+     "quaMuon": "Lá mọc sau, rễ ra trước cơ.",
+     "quaSom": "Hạt phải uống nước đã."
+    },
+    {
+     "id": "d-4",
+     "ten": "Hai lá xanh",
+     "dung": "Lá xanh tự làm đồ ăn!",
+     "quaMuon": "Có lá rồi mới có quả.",
+     "quaSom": "Rễ phải ra trước đã."
+    },
+    {
+     "id": "d-qua",
+     "ten": "Cây có quả đậu",
+     "dung": "Trong quả lại có hạt mới!",
+     "quaMuon": "",
+     "quaSom": "Cây còn bé, chưa có quả đâu."
+    }
+   ]
+  },
+  "deLon": {
+   "buoc": [
+    {
+     "id": "d-1",
+     "ten": "Hạt uống nước",
+     "dung": "Hạt căng phồng, bắt đầu thức dậy.",
+     "quaMuon": "Phải bắt đầu từ hạt.",
+     "quaSom": ""
+    },
+    {
+     "id": "d-2",
+     "ten": "Rễ mầm ra",
+     "dung": "Rễ bám đất và hút nước.",
+     "quaMuon": "Rễ ra trước cả thân và lá.",
+     "quaSom": "Hạt phải hút nước đã."
+    },
+    {
+     "id": "d-3",
+     "ten": "Thân đội hạt lên",
+     "dung": "Thân cong giúp lá non không bị xước.",
+     "quaMuon": "Thân lên rồi lá mới xòe.",
+     "quaSom": "Phải có rễ bám đất trước."
+    },
+    {
+     "id": "d-5",
+     "ten": "Cây con nhiều lá",
+     "dung": "Lá mầm rụng, lá thật nuôi cây.",
+     "quaMuon": "Cây lớn rồi mới có quả.",
+     "quaSom": "Mầm phải trồi khỏi đất đã."
+    },
+    {
+     "id": "d-qua",
+     "ten": "Cây có quả đậu",
+     "dung": "Hạt mới trong quả lại mở ra một vòng đời nữa!",
+     "quaMuon": "",
+     "quaSom": "Cây phải lớn và ra hoa đã."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu đặt hạt đậu lên bông ẩm. Mỗi ngày xem một lần nhé!",
+   "lon": "Cháu ngâm hạt đậu qua đêm, bóc đôi một hạt để soi, gieo vài hạt lên bông ẩm rồi vẽ lại từng ngày."
+  },
+  "anToan": "Dùng hạt đậu để nấu ăn, không dùng hạt giống đã tẩm thuốc. Không ăn hạt sống, không nhét hạt vào mũi, tai. Em bé nhỏ thì đừng cho chơi hạt."
+ },
+ "camOn": {
+  "be": "Hạt nảy mầm rồi! Ông cảm ơn cháu đã đợi.",
+  "lon": "Trong một hạt đậu có cả một cây và cơm nắm đi đường. Ông cảm ơn cháu đã mở cho ông xem."
+ },
+ "qua": {
+  "theCay": [
+   "lac"
+  ],
+  "cayVuon": "lac"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Gieo hạt ngược đầu thì rễ có mọc lên trời không?",
+   "dap": "Không. Rễ biết hướng xuống dưới, nên nó tự quay cong lại."
+  },
+  {
+   "hoi": "Hạt để lâu có còn sống không?",
+   "dap": "Còn, nếu được giữ khô và mát. Nhưng để càng lâu thì càng ít hạt nảy mầm."
+  },
+  {
+   "hoi": "Hạt có cần ánh sáng để nảy mầm không?",
+   "dap": "Hạt đậu thì không cần. Vài loại hạt nhỏ xíu thì cần ánh sáng mới chịu thức dậy."
+  },
+  {
+   "hoi": "Sao ngâm lâu quá thì hạt thối?",
+   "dap": "Hạt cần cả không khí nữa. Ngập nước lâu, hạt thiếu không khí nên chết và thối."
+  }
+ ],
+ "daoSau": [
+  "Hạt gồm vỏ hạt, phôi và chất dinh dưỡng dự trữ. Phôi đã có rễ mầm, thân mầm, chồi mầm và một hoặc hai lá mầm. Hạt đậu có hai lá mầm lớn chứa chất dự trữ; hạt ngô có một lá mầm và chất dự trữ nằm ở nội nhũ.",
+  "Hạt đậu xanh hút nước, vỏ nứt, rễ mầm ra trước. Sau đó thân mầm cong đẩy hai lá mầm lên khỏi mặt đất; khi lá thật quang hợp được thì lá mầm teo dần. Không phải hạt nào cũng đưa lá mầm lên: hạt ngô để lại phần hạt dưới đất.",
+  "Ba điều kiện chính để nảy mầm là nước, ô-xy và nhiệt độ thích hợp. Hạt đang ngủ vẫn hô hấp, chỉ là rất chậm.",
+  "Đậu xanh thường nảy mầm trong vài ngày, nhanh hay chậm tùy nhiệt độ và độ ẩm. Số ngày trong trò chơi là minh họa. Lạc trong thẻ quà có chuyện riêng: hoa nở trên mặt đất, sau đó cuống mang bầu nhụy đâm xuống đất rồi quả mới lớn."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Germination (nảy mầm) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Germination"
+  },
+  {
+   "ten": "Wikipedia: Mung bean (đậu xanh) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mung_bean"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 32.2: Thụ phấn và thụ tinh (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  },
+  {
+   "ten": "Wikipedia: Peanut (lạc) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Peanut"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

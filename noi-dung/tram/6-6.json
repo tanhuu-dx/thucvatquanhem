@@ -1,0 +1,317 @@
+{
+ "vung": 6,
+ "lop": 5,
+ "id": "6-6",
+ "ten": "Không có hạt, cây có con được không?",
+ "yeuCauCanDat": [
+  "KH5-SS-04"
+ ],
+ "toMo": {
+  "canh": "6-6",
+  "moTa": "Ông đứng cạnh cây lá bỏng, có chiếc lá đang mọc cây con ở mép",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Lá này rơi xuống đất mà mọc cây con. Lạ chưa!",
+     "lon": "Chiếc lá bỏng rụng xuống đất ẩm, mấy hôm sau quanh mép lá mọc ra cả đàn cây con!"
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Ơ, không cần hạt như mình à? Mình phải xem mới được!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Không có hạt, cây có con được không?",
+  "luaChon": [
+   "Không, phải có hạt",
+   "Được, từ thân, rễ hoặc lá",
+   "Chỉ cây lá bỏng mới được"
+  ],
+  "nhinLai": [
+   "Nhiều cây không cần hạt vẫn có con: từ thân, rễ hoặc lá.",
+   "Đúng rồi! Mía từ thân, khoai lang từ rễ, lá bỏng từ lá.",
+   "Không chỉ lá bỏng đâu. Mía, khoai lang, khoai tây, gừng cũng làm được."
+  ]
+ },
+ "khamPha": {
+  "module": "6-6-trong-cay",
+  "thamSo": {
+   "moDau": "Có năm mẩu cây. Đoạn mía này là phần nào của cây?",
+   "phan": [
+    {
+     "id": "than",
+     "ten": "Thân"
+    },
+    {
+     "id": "re",
+     "ten": "Rễ"
+    },
+    {
+     "id": "la",
+     "ten": "Lá"
+    }
+   ],
+   "mau": [
+    {
+     "id": "mia",
+     "ten": "Đoạn mía",
+     "ngan": "Mía",
+     "hoi": "",
+     "phan": "than",
+     "goiY": "Có đốt, có mắt mầm ở mỗi đốt. Phần nào của cây có đốt?",
+     "dung": "Thân! Mỗi đốt mía có một mắt mầm.",
+     "moc": "Mắt mầm mọc lên thành cây mía mới!"
+    },
+    {
+     "id": "khoailang",
+     "ten": "Củ khoai lang",
+     "ngan": "Khoai lang",
+     "hoi": "Còn củ khoai lang là phần nào?",
+     "phan": "re",
+     "goiY": "Củ này phình to từ phần hút nước dưới đất.",
+     "dung": "Rễ! Khoai lang là rễ phình to để trữ đồ ăn.",
+     "moc": "Củ nảy chồi, chồi thành dây khoai. Người ta cũng hay trồng bằng dây."
+    },
+    {
+     "id": "labong",
+     "ten": "Lá bỏng",
+     "ngan": "Lá bỏng",
+     "hoi": "Phần xanh mỏng, có gân này là gì?",
+     "phan": "la",
+     "goiY": "Mỏng, xanh, có gân. Dễ mà!",
+     "dung": "Lá! Mép lá có những chỗ mọc được cây con.",
+     "moc": "Cả đàn cây con mọc quanh mép lá!"
+    },
+    {
+     "id": "khoaitay",
+     "ten": "Củ khoai tây",
+     "ngan": "Khoai tây",
+     "hoi": "Coi chừng nhầm! Củ khoai tây là phần nào?",
+     "phan": "than",
+     "goiY": "Nhìn mấy cái mắt trên củ xem, giống mắt trên đoạn mía đấy.",
+     "dung": "Thân đấy! Thân nằm dưới đất, có mắt mầm như mía.",
+     "moc": "Mắt mầm mọc thành cây khoai tây mới!"
+    },
+    {
+     "id": "gung",
+     "ten": "Củ gừng",
+     "ngan": "Gừng",
+     "hoi": "Củ gừng có đốt, có mắt. Đoán xem?",
+     "phan": "than",
+     "goiY": "Có đốt, có mắt mầm như mía. Vậy không phải rễ.",
+     "dung": "Thân! Gừng là thân mọc ngang dưới đất, gọi là thân rễ.",
+     "moc": "Nhánh gừng đâm chồi lên khỏi mặt đất rồi!"
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Cây có thể mọc từ thân, rễ, lá.",
+   "Mía từ thân, lá bỏng từ lá.",
+   "Cây con giống hệt cây mẹ."
+  ],
+  "lon": [
+   "Nhiều cây sinh con mà không cần hạt, từ một phần của cây mẹ.",
+   "Mía, khoai tây, gừng mọc từ thân. Khoai lang mọc từ rễ. Lá bỏng mọc từ lá.",
+   "Cây con mọc kiểu này mang đặc điểm giống cây mẹ."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Cây con mọc từ đâu?",
+  "loiMo": "Xếp mỗi mẩu cây vào đúng nhà.",
+  "deBe": {
+   "gio": [
+    {
+     "id": "than",
+     "ten": "Mọc từ thân"
+    },
+    {
+     "id": "la",
+     "ten": "Mọc từ lá"
+    },
+    {
+     "id": "re",
+     "ten": "Mọc từ rễ"
+    }
+   ],
+   "mon": [
+    {
+     "id": "v-mia",
+     "ten": "Đoạn mía",
+     "gio": [
+      "than"
+     ],
+     "dung": "Mắt mầm trên thân mía!",
+     "goiY": "Mía có đốt, có mắt."
+    },
+    {
+     "id": "v-labong",
+     "ten": "Lá bỏng",
+     "gio": [
+      "la"
+     ],
+     "dung": "Cây con mọc ở mép lá!",
+     "goiY": "Mỏng và có gân mà."
+    },
+    {
+     "id": "v-khoailang",
+     "ten": "Khoai lang",
+     "gio": [
+      "re"
+     ],
+     "dung": "Rễ phình to thành củ!",
+     "goiY": "Củ này là phần hút nước phình to ra."
+    },
+    {
+     "id": "v-khoaitay",
+     "ten": "Khoai tây",
+     "gio": [
+      "than"
+     ],
+     "dung": "Thân trốn dưới đất!",
+     "goiY": "Có mắt mầm như mía đấy."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "hat",
+     "ten": "Từ hạt"
+    },
+    {
+     "id": "than",
+     "ten": "Từ thân"
+    },
+    {
+     "id": "re",
+     "ten": "Từ rễ"
+    },
+    {
+     "id": "la",
+     "ten": "Từ lá"
+    }
+   ],
+   "mon": [
+    {
+     "id": "v-gung",
+     "ten": "Gừng",
+     "gio": [
+      "than"
+     ],
+     "dung": "Thân rễ vẫn là thân, vì có đốt và mắt mầm.",
+     "goiY": "Tìm đốt và mắt mầm xem."
+    },
+    {
+     "id": "v-khoailang",
+     "ten": "Khoai lang",
+     "gio": [
+      "re"
+     ],
+     "dung": "Củ khoai lang là rễ.",
+     "goiY": "Củ này không có đốt như mía."
+    },
+    {
+     "id": "d-hat",
+     "ten": "Đậu xanh",
+     "gio": [
+      "hat"
+     ],
+     "dung": "Trong hạt có sẵn cây con!",
+     "goiY": "Em vừa bóc bạn này ở trạm trước."
+    },
+    {
+     "id": "v-khoaitay",
+     "ten": "Khoai tây",
+     "gio": [
+      "than"
+     ],
+     "dung": "Mỗi mắt là một mầm.",
+     "goiY": "Mấy cái mắt trên củ nói lên điều gì?"
+    },
+    {
+     "id": "v-labong",
+     "ten": "Lá bỏng",
+     "gio": [
+      "la"
+     ],
+     "dung": "Mép lá mọc ra cây con.",
+     "goiY": "Có gân, mỏng và xanh."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cùng người lớn, cháu đặt củ khoai lang vào ly nước. Chờ xem nó nảy chồi!",
+   "lon": "Cháu cùng người lớn giâm một cành rau muống hoặc đặt khoai lang vào ly nước. Ghi lại ngày ra rễ, ngày ra lá."
+  },
+  "anToan": "Người lớn cắt cành, cắt củ. Thay nước hai ngày một lần. Không ăn khoai tây đã mọc mầm hay vỏ xanh. Không cho gà, trâu, bò ăn lá bỏng."
+ },
+ "camOn": {
+  "be": "Vườn có thêm bao nhiêu cây con! Ông cảm ơn cháu.",
+  "lon": "Năm mẩu cây đã thành năm cây mới, chẳng cần hạt nào. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "la-bong"
+  ],
+  "cayVuon": "la-bong"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao người ta trồng mía bằng thân mà không gieo hạt?",
+   "dap": "Trồng bằng thân thì cây mọc nhanh hơn và giống hệt cây mẹ. Cây mẹ ngọt thì cây con cũng ngọt."
+  },
+  {
+   "hoi": "Cây nào cũng trồng bằng cành được à?",
+   "dap": "Không. Có cây ra rễ rất dễ như rau muống, có cây cắm mãi chẳng ra rễ."
+  },
+  {
+   "hoi": "Ghép cây là gì?",
+   "dap": "Là nối cành của cây này vào gốc của cây khác họ hàng gần, để hai bên cùng lớn như một cây."
+  },
+  {
+   "hoi": "Cây giống hệt nhau thì có gì không tốt?",
+   "dap": "Nếu có bệnh, cả vườn dễ bị cùng lúc. Vì thế thiên nhiên cần cả cây mọc từ hạt."
+  }
+ ],
+ "daoSau": [
+  "Sinh sản sinh dưỡng là khi cây mới hình thành từ rễ, thân hoặc lá của cây mẹ, không qua thụ tinh. Cây con mang bộ gen giống cây mẹ. Cây mọc từ hạt thì nhận đặc điểm từ cả hai phía nên đa dạng hơn.",
+  "Khoai tây là thân củ: \"mắt\" trên củ là chồi. Gừng là thân rễ mọc ngang, có đốt. Khoai lang là rễ củ, không có đốt, nhưng vẫn mọc được chồi mới. Mía được trồng bằng hom, tức đoạn thân có mắt mầm. Dâu tây có thân bò, chạm đất thì ra cây con.",
+  "Con người dùng khả năng này để giâm cành, chiết cành, ghép cành và nuôi cấy mô. Trong sản xuất, khoai lang thường trồng bằng đoạn dây, vốn là thân, nên cây khoai lang có thể nhân giống từ cả rễ củ lẫn thân.",
+  "Lá bỏng (còn gọi là trường sinh) gốc Madagascar, nay mọc ở nhiều nơi, có nơi thành cây xâm lấn. Cây có chất gây hại cho gia súc, chỉ nên trồng trong chậu để quan sát."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 32.3: Sinh sản không cần hạt (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction"
+  },
+  {
+   "ten": "Wikipedia: Kalanchoe pinnata (lá bỏng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Kalanchoe_pinnata"
+  },
+  {
+   "ten": "Wikipedia: Potato (khoai tây) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Potato"
+  },
+  {
+   "ten": "Wikipedia: Sweet potato (khoai lang) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Sweet_potato"
+  },
+  {
+   "ten": "Wikipedia: Sugarcane (mía) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Sugarcane"
+  },
+  {
+   "ten": "Wikipedia: Ginger (gừng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Ginger"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

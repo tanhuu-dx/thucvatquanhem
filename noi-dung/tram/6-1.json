@@ -1,0 +1,218 @@
+{
+ "vung": 6,
+ "lop": 5,
+ "id": "6-1",
+ "ten": "Hoa nở để làm gì?",
+ "yeuCauCanDat": [
+  "KH5-SS-01"
+ ],
+ "toMo": {
+  "canh": "6-1",
+  "moTa": "Ông đứng bên một bông hoa đào to, bổ dọc để thấy bên trong",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Hoa đẹp quá! Hoa nở để làm gì, cháu nhỉ?",
+     "lon": "Mùa xuân nào ông cũng ngắm hoa đào. Nhưng cây nở hoa đâu phải để cho ông ngắm! Cháu tìm hiểu giúp ông nhé."
+    }
+   },
+   {
+    "ai": "mam",
+    "cau": "Bên trong bông hoa có nhiều lớp lắm. Mình tách ra xem đi!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Cây nở hoa để làm gì?",
+  "luaChon": [
+   "Để cho đẹp",
+   "Để tạo ra quả và hạt",
+   "Để hứng nắng"
+  ],
+  "nhinLai": [
+   "Hoa đẹp là để mời ong bướm. Việc chính của hoa là tạo quả và hạt.",
+   "Đúng rồi! Có hoa mới có quả, có hạt, có cây con.",
+   "Hứng nắng là việc của lá. Hoa lo tạo quả và hạt."
+  ]
+ },
+ "khamPha": {
+  "module": "6-1-tach-hoa",
+  "thamSo": {
+   "moDau": "Tách từ ngoài vào trong nhé. Lớp nào ở ngoài cùng?",
+   "trong": "Chưa tới lượt {x} đâu, còn lớp khác bọc bên ngoài.",
+   "phan": [
+    {
+     "id": "dai",
+     "ten": "Đài hoa",
+     "noi": "Đài hoa màu xanh! Lúc còn là nụ, đài bọc kín cho hoa.",
+     "thieu": "Nụ mất áo che, nhưng hoa đã nở rồi thì vẫn có thể ra quả."
+    },
+    {
+     "id": "canh",
+     "ten": "Cánh hoa",
+     "noi": "Cánh hoa màu hồng, để ong bướm nhìn thấy từ xa.",
+     "thieu": "Ong khó tìm hơn. Nhưng nếu ong vẫn tới thì vẫn có quả."
+    },
+    {
+     "id": "nhi",
+     "ten": "Nhị",
+     "noi": "Nhị đây! Đầu nhị có túi phấn, chứa đầy hạt phấn vàng.",
+     "thieu": "Bông này hết phấn. Nhưng ong vẫn có thể mang phấn từ hoa khác tới!"
+    },
+    {
+     "id": "nhuy",
+     "ten": "Nhụy",
+     "noi": "Nhụy ở giữa! Phần phình bên dưới là bầu nhụy, giấu noãn bên trong.",
+     "thieu": "Đúng rồi! Quả lớn lên từ bầu nhụy. Mất nhụy thì không còn quả."
+    }
+   ],
+   "nutHoi": "Ghép lại rồi thử nhé",
+   "hoi": "Bỏ phần nào thì chắc chắn không có quả?"
+  }
+ },
+ "voLe": {
+  "be": [
+   "Hoa giúp cây tạo ra quả và hạt.",
+   "Nhị có hạt phấn. Nhụy có noãn.",
+   "Cánh hoa mời ong bướm tới."
+  ],
+  "lon": [
+   "Hoa là cơ quan sinh sản của cây có hoa.",
+   "Nhị là phần đực, tạo ra hạt phấn. Nhụy là phần cái, trong bầu nhụy có noãn.",
+   "Đài che chở cho nụ, cánh hoa mời gọi ong bướm."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Phần nào làm việc gì?",
+  "loiMo": "Nối mỗi phần của hoa với việc của mình.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/lh-dai.svg",
+      "ten": "Đài hoa"
+     },
+     "b": "Che cho nụ",
+     "dung": "Đài như chiếc áo khoác xanh!",
+     "goiY": "Bạn này màu xanh, bọc bên ngoài."
+    },
+    {
+     "a": {
+      "anh": "mon/lh-canh.svg",
+      "ten": "Cánh hoa"
+     },
+     "b": "Mời ong bướm",
+     "dung": "Màu đẹp thế, ong thấy từ xa!",
+     "goiY": "Màu rực rỡ thì để làm gì nhỉ?"
+    },
+    {
+     "a": {
+      "anh": "mon/lh-nhi.svg",
+      "ten": "Nhị"
+     },
+     "b": "Có hạt phấn",
+     "dung": "Phấn vàng nằm ở đầu nhị!",
+     "goiY": "Nhìn đầu bạn ấy xem, có gì vàng vàng?"
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/lh-dai.svg",
+      "ten": "Đài hoa"
+     },
+     "b": "Bọc kín nụ hoa",
+     "dung": "Đài ở ngoài cùng, che cho nụ.",
+     "goiY": "Lớp ngoài cùng, màu xanh."
+    },
+    {
+     "a": {
+      "anh": "mon/lh-canh.svg",
+      "ten": "Cánh hoa"
+     },
+     "b": "Mời gọi ong bướm",
+     "dung": "Màu sắc là lời mời từ xa.",
+     "goiY": "Phần rực rỡ nhất của hoa."
+    },
+    {
+     "a": {
+      "anh": "mon/lh-nhi.svg",
+      "ten": "Nhị"
+     },
+     "b": "Tạo ra hạt phấn",
+     "dung": "Bao phấn ở đầu nhị chứa hạt phấn.",
+     "goiY": "Phần đực của hoa làm ra thứ bột vàng."
+    },
+    {
+     "a": {
+      "anh": "mon/lh-nhuy.svg",
+      "ten": "Nhụy"
+     },
+     "b": "Đón hạt phấn",
+     "dung": "Đầu nhụy đón phấn, bầu nhụy giữ noãn.",
+     "goiY": "Phần này đứng ở chính giữa bông hoa."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu nhìn một bông hoa trong vườn. Tìm đài, cánh, nhị, nhụy nhé!",
+   "lon": "Cháu nhặt một bông hoa đã rụng, tách từng lớp rồi dán lên giấy và ghi tên."
+  },
+  "anToan": "Chỉ nhặt hoa đã rụng của cây mà người lớn biết rõ, không ngắt hoa đang nở. Không đưa hoa lên miệng, không ngửi sát. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Hoa đào nở lại rồi! Ông cảm ơn cháu.",
+  "lon": "Giờ nhìn bông hoa, ông thấy cả một xưởng nhỏ làm ra hạt. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "hoa-dao"
+  ],
+  "cayVuon": "hoa-dao"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Cây nào cũng có hoa à?",
+   "dap": "Không. Rêu, dương xỉ, cây thông đều không có hoa. Thông có nón, còn rêu và dương xỉ có bào tử."
+  },
+  {
+   "hoi": "Sao hoa có nhiều màu thế?",
+   "dap": "Mỗi màu mời một loài khách. Ong thích màu xanh dương và vàng, nhưng không nhìn thấy màu đỏ như mình."
+  },
+  {
+   "hoi": "Hoa có mùi thơm để làm gì?",
+   "dap": "Mùi thơm cũng là lời mời. Có hoa thơm về đêm để gọi bướm đêm."
+  },
+  {
+   "hoi": "Bông cúc có phải là một bông hoa không?",
+   "dap": "Thật ra đó là cả một bó! Rất nhiều hoa nhỏ xếp sát nhau."
+  }
+ ],
+ "daoSau": [
+  "Một bông hoa đầy đủ có bốn vòng: đài, tràng (các cánh hoa), bộ nhị và bộ nhụy. Nhị gồm chỉ nhị và bao phấn. Nhụy gồm đầu nhụy, vòi nhụy và bầu nhụy; trong bầu có một hoặc nhiều noãn. Không phải loài nào cũng đủ bốn vòng.",
+  "Hoa đào thường có 4 đến 5 cánh, 20 đến 30 nhị và một vòi nhụy, nở trước khi lá mọc. Tranh trong trạm vẽ ít nhị hơn thật để dễ nhìn, và bổ dọc nên không thấy đủ các cánh.",
+  "Câu hỏi \"bỏ phần nào thì chắc chắn không có quả\" nói về một bông hoa đã nở, có phấn từ hoa khác mang tới. Nhị của chính bông hoa ấy không bắt buộc, còn bầu nhụy thì bắt buộc vì quả lớn lên từ đó. Ở một số loài, quả còn có phần đóng góp của bộ phận khác, như đế hoa.",
+  "Thầy cô có thể cho học sinh so hoa đào, dâm bụt và hoa cúc. Hoa cúc là cụm nhiều hoa nhỏ nên tách lớp sẽ rối; nên bắt đầu bằng hoa to, đơn giản."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 32.1: Cấu tạo và phát triển của hoa (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+  },
+  {
+   "ten": "OpenStax, Biology 2e, mục 32.2: Thụ phấn và thụ tinh (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  },
+  {
+   "ten": "Wikipedia: Peach (đào) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Peach"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

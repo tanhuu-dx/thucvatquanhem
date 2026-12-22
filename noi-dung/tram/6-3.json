@@ -1,0 +1,310 @@
+{
+ "vung": 6,
+ "lop": 5,
+ "id": "6-3",
+ "ten": "Ong đang giúp ai?",
+ "yeuCauCanDat": [
+  "KH5-SS-03"
+ ],
+ "toMo": {
+  "canh": "6-3",
+  "moTa": "Đốm nhìn một con ong bay giữa cây đào và luống bí đỏ",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Bạn ong bận rộn quá! Người dính đầy bột vàng."
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Ong tới tìm mật. Mà ong còn giúp hoa nữa đấy!",
+     "lon": "Ong tới xin mật và phấn về ăn. Nhưng hoa cũng được giúp một việc rất lớn. Cháu thử lái ong xem!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Ong giúp hoa việc gì?",
+  "luaChon": [
+   "Mang phấn sang hoa khác",
+   "Tưới nước cho hoa",
+   "Đuổi sâu cho hoa"
+  ],
+  "nhinLai": [
+   "Đúng rồi! Phấn dính vào lông ong rồi rơi lên nhụy hoa khác.",
+   "Ong không tưới nước đâu. Ong mang phấn từ hoa này sang hoa khác.",
+   "Ong không lo việc bắt sâu. Ong mang phấn từ hoa này sang hoa khác."
+  ]
+ },
+ "khamPha": {
+  "module": "6-3-lai-ong",
+  "thamSo": {
+   "moDau": "Bấm vào bông hoa để ong bay tới. Mang phấn cho đúng loài nhé!",
+   "loai": {
+    "dao": "hoa đào",
+    "bi": "hoa bí"
+   },
+   "hoa": [
+    {
+     "ten": "Hoa đào 1",
+     "anh": "h-dao",
+     "loai": "dao",
+     "x": 18,
+     "y": 34,
+     "nhi": true,
+     "nhuy": true,
+     "can": true
+    },
+    {
+     "ten": "Hoa bí đực",
+     "anh": "h-biduc",
+     "loai": "bi",
+     "x": 50,
+     "y": 38,
+     "nhi": true,
+     "nhuy": false
+    },
+    {
+     "ten": "Hoa đào 2",
+     "anh": "h-dao",
+     "loai": "dao",
+     "x": 82,
+     "y": 34,
+     "nhi": true,
+     "nhuy": true
+    },
+    {
+     "ten": "Hoa bí cái",
+     "anh": "h-bicai",
+     "loai": "bi",
+     "x": 32,
+     "y": 76,
+     "nhi": false,
+     "nhuy": true,
+     "can": true
+    },
+    {
+     "ten": "Hoa bí đực",
+     "anh": "h-biduc",
+     "loai": "bi",
+     "x": 70,
+     "y": 76,
+     "nhi": true,
+     "nhuy": false
+    }
+   ],
+   "loi": {
+    "dang": "Ong đang ở bông này rồi. Bay sang bông khác đi!",
+    "dao": "Phấn đào rơi lên nhụy hoa đào. Thụ phấn rồi!",
+    "bi": "Phấn bí rơi lên nhụy hoa bí cái. Sắp có quả bí rồi!",
+    "khac": "Nhầm loài rồi! Phấn này không giúp được bông này kết quả.",
+    "duc": "Bông này là hoa đực, không có nhụy để nhận phấn.",
+    "lay": "Ong chui vào hoa, phấn dính đầy lông!",
+    "khong": "Hoa bí cái có mật, nhưng không có phấn để mang đi."
+   },
+   "ngo": {
+    "nut": "Sang ruộng ngô",
+    "hoi": "Hoa ngô không có mật, không có màu rực rỡ. Ai mang phấn giúp ngô?",
+    "chon": [
+     {
+      "chu": "Gọi ong tới",
+      "kq": "Ong có thể ghé xin phấn trên ngọn, nhưng hiếm khi đậu vào râu ngô."
+     },
+     {
+      "chu": "Đợi trời lặng gió",
+      "kieu": "lang",
+      "kq": "Phấn rơi gần như thẳng xuống đất, ít hạt sang được cây bên."
+     },
+     {
+      "chu": "Nhờ gió nhẹ",
+      "kieu": "thoi-ngo",
+      "tot": true,
+      "kq": "Phấn bay sang cây bên, bám vào râu ngô. Gió cũng là bạn của hoa!"
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Ong mang phấn từ hoa này sang hoa kia.",
+   "Phấn phải tới đúng loài hoa.",
+   "Có hoa nhờ gió mang phấn giúp."
+  ],
+  "lon": [
+   "Hạt phấn rơi lên đầu nhụy gọi là thụ phấn.",
+   "Hoa nhờ ong bướm thường có màu, mùi thơm hoặc mật. Phấn phải tới nhụy của hoa cùng loài.",
+   "Hoa nhờ gió như ngô, lúa thường nhỏ, không rực rỡ, có rất nhiều phấn nhẹ."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Nhờ ong hay nhờ gió?",
+  "loiMo": "Mỗi thứ này là của hoa nhờ ong bướm hay hoa nhờ gió?",
+  "deBe": {
+   "gio": [
+    {
+     "id": "ong",
+     "ten": "Nhờ ong bướm"
+    },
+    {
+     "id": "gio",
+     "ten": "Nhờ gió"
+    }
+   ],
+   "mon": [
+    {
+     "id": "h-dao",
+     "ten": "Hoa đào",
+     "gio": [
+      "ong"
+     ],
+     "dung": "Màu hồng mời ong từ xa!",
+     "goiY": "Bông này rực rỡ lắm. Mời ai nhỉ?"
+    },
+    {
+     "id": "g-ngo",
+     "ten": "Hoa ngô",
+     "gio": [
+      "gio"
+     ],
+     "dung": "Phấn ngô bay theo gió!",
+     "goiY": "Không cánh hồng, không mật. Phấn thì nhẹ."
+    },
+    {
+     "id": "h-biduc",
+     "ten": "Hoa bí",
+     "gio": [
+      "ong"
+     ],
+     "dung": "Hoa vàng to, ong chui vào được!",
+     "goiY": "Hoa to và vàng rực kìa."
+    },
+    {
+     "id": "g-lua",
+     "ten": "Hoa lúa",
+     "gio": [
+      "gio"
+     ],
+     "dung": "Hoa lúa bé xíu, không cần khoe màu!",
+     "goiY": "Hoa bé tí, chẳng rực rỡ gì."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "ong",
+     "ten": "Hoa nhờ ong bướm"
+    },
+    {
+     "id": "gio",
+     "ten": "Hoa nhờ gió"
+    }
+   ],
+   "mon": [
+    {
+     "id": "g-matngot",
+     "ten": "Có mật ngọt",
+     "gio": [
+      "ong"
+     ],
+     "dung": "Mật là phần thưởng cho khách tới thăm.",
+     "goiY": "Gió có cần uống mật không?"
+    },
+    {
+     "id": "g-hatnhe",
+     "ten": "Rất nhiều phấn nhẹ",
+     "gio": [
+      "gio"
+     ],
+     "dung": "Gió thổi lung tung nên phải có thật nhiều phấn.",
+     "goiY": "Phấn nhẹ thì đi xa nhờ ai?"
+    },
+    {
+     "id": "g-thom",
+     "ten": "Có hương thơm",
+     "gio": [
+      "ong"
+     ],
+     "dung": "Mùi thơm dẫn đường cho khách.",
+     "goiY": "Ai lần theo mùi để tìm hoa?"
+    },
+    {
+     "id": "g-ngo",
+     "ten": "Hoa ngô",
+     "gio": [
+      "gio"
+     ],
+     "dung": "Cờ ngô trên ngọn thả phấn, râu ngô đón phấn.",
+     "goiY": "Bông cờ đung đưa trên ngọn cây kìa."
+    },
+    {
+     "id": "h-dambut",
+     "ten": "Dâm bụt",
+     "gio": [
+      "ong"
+     ],
+     "dung": "Hoa to, đỏ rực. Ở nhiều nơi chim hút mật cũng ghé!",
+     "goiY": "Hoa to và rực rỡ thế này để mời ai?"
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu đứng xa ngắm một khóm hoa. Đếm xem có mấy vị khách ghé!",
+   "lon": "Cháu quan sát một khóm hoa trong mười phút, ghi lại loài nào ghé và ghé mấy bông."
+  },
+  "anToan": "Đứng xa vài bước, không chạm vào ong, không lại gần tổ ong. Bị đốt thì báo người lớn ngay."
+ },
+ "camOn": {
+  "be": "Bí sắp có quả rồi! Ông cảm ơn cháu và bạn ong.",
+  "lon": "Ong được no bụng, hoa được thụ phấn, ông thì có bí để ăn. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "bi-do"
+  ],
+  "cayVuon": "bi-do"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Ngoài ong ra còn ai mang phấn?",
+   "dap": "Nhiều lắm: bướm, ruồi, bọ cánh cứng, chim hút mật, cả dơi nữa."
+  },
+  {
+   "hoi": "Ong có biết mình đang giúp hoa không?",
+   "dap": "Có lẽ không. Ong chỉ lo tìm đồ ăn, còn phấn thì tự dính vào lông."
+  },
+  {
+   "hoi": "Không còn ong thì sao?",
+   "dap": "Nhiều loại quả sẽ ít đi hẳn. Vì vậy người ta trồng hoa và hạn chế phun thuốc để giữ ong."
+  },
+  {
+   "hoi": "Sao có người hắt hơi khi hoa nở?",
+   "dap": "Phấn của một số cây nhờ gió bay rất nhiều trong không khí, làm người bị dị ứng khó chịu."
+  }
+ ],
+ "daoSau": [
+  "Thụ phấn là việc hạt phấn được chuyển tới đầu nhụy. Khoảng 80 phần trăm loài cây có hoa nhờ động vật giúp việc này. Phấn từ hoa của cây này sang hoa của cây khác cùng loài gọi là thụ phấn chéo, giúp cây con đa dạng hơn.",
+  "Hoa nhờ côn trùng thường có màu, mùi, mật và hạt phấn dính. Ong nhìn tốt màu xanh dương, vàng và tia cực tím, nhưng không thấy màu đỏ như người. Hoa nhờ gió thường nhỏ, không mật, phấn nhẹ và nhiều; đầu nhụy có thể xòe như lông để đón phấn.",
+  "Ngô có hoa đực ở bông cờ trên ngọn và hoa cái ở bắp. Mỗi sợi râu ngô dẫn tới một noãn, nên râu nào không nhận được phấn thì chỗ ấy trên bắp bị khuyết hạt. Lúa phần lớn tự thụ phấn, gió chỉ góp thêm.",
+  "Trong trò lái ong, phấn cũ được thay bằng phấn mới sau mỗi bông để dễ theo dõi. Ngoài đời trên lông ong có thể lẫn phấn của nhiều loài."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax, Biology 2e, mục 32.2: Thụ phấn và thụ tinh (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  },
+  {
+   "ten": "Wikipedia: Pollination (thụ phấn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Pollination"
+  },
+  {
+   "ten": "Wikipedia: Cucurbita (chi bí) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Cucurbita"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

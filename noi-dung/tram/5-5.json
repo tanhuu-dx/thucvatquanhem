@@ -28,8 +28,14 @@
   "cauHoi": "Lá rụng xuống đất rồi đi đâu?",
   "luaChon": [
    "Gió thổi bay hết",
-   "Nấm, vi khuẩn làm mục thành mùn",
+   "Mục dần thành mùn",
    "Lá nằm đó mãi"
+  ],
+  "dung": 1,
+  "dap": [
+   "Gió thổi à? Vậy gió dồn hết lá đi đâu?",
+   "Mục dần à? Vậy ai làm cho lá mục?",
+   "Nằm mãi à? Vậy rừng phải ngập lá mới đúng!"
   ],
   "nhinLai": [
    "Gió chỉ dời lá sang chỗ khác thôi.",

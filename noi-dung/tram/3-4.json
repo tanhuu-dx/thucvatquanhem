@@ -28,7 +28,13 @@
   "luaChon": [
    "Chỉ nhờ gió thổi",
    "Mỗi loài một cách",
-   "Hạt không đi đâu cả"
+   "Hạt nằm yên một chỗ"
+  ],
+  "dung": 1,
+  "dap": [
+   "Nhờ gió à? Có quả to lắm, gió thổi nổi không?",
+   "Mỗi loài một cách à? Mình tìm xem mấy cách!",
+   "Nằm yên à? Vậy sao cây mọc khắp nơi nhỉ?"
   ],
   "nhinLai": [
    "Còn nhờ nước, nhờ con vật và tự bung nữa.",

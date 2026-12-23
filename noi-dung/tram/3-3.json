@@ -24,11 +24,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Sáu chiếc lá, có mấy cách chia nhóm?",
+  "cauHoi": "Sáu chiếc lá này có mấy cách chia nhóm?",
   "luaChon": [
-   "Chỉ một cách đúng",
-   "Nhiều cách, tùy mình nhìn gì",
+   "Chỉ một cách",
+   "Nhiều cách",
    "Không chia được"
+  ],
+  "dung": 1,
+  "dap": [
+   "Một cách à? Cháu chia thử một lần nào!",
+   "Nhiều cách à? Cháu nghĩ ra cách đầu tiên chưa?",
+   "Không chia được à? Cháu nhìn kỹ mép lá xem!"
   ],
   "nhinLai": [
    "Em vừa thử hơn một cách rồi đấy. Cách nào cũng có lý!",

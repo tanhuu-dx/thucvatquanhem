@@ -25,11 +25,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Muốn rừng ven phá mọc lại, chỉ cần trồng cây thôi à?",
+  "cauHoi": "Muốn rừng ven phá mọc lại, phải làm gì?",
   "luaChon": [
-   "Chỉ cần trồng thật nhiều cây",
-   "Cần cả nước triều và nước sạch",
-   "Không làm gì được nữa"
+   "Chỉ cần trồng thật nhiều",
+   "Trồng cây, cần cả nước sạch",
+   "Không cứu được nữa"
+  ],
+  "dung": 1,
+  "dap": [
+   "Trồng thật nhiều à? Cháu thử xem cây sống được không!",
+   "Cần cả nước sạch à? Cháu thử đủ cách nhé!",
+   "Không cứu được à? Khoan, đừng buồn vội!"
   ],
   "nhinLai": [
    "Thiếu nước triều, cây con vàng úa. Nước bẩn thì cá cua chưa về.",

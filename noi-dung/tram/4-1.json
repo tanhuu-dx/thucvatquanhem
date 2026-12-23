@@ -24,11 +24,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Muốn biết cây có cần nắng không, em làm thế nào?",
+  "cauHoi": "Muốn biết cây có cần nắng không, em trồng thế nào?",
   "luaChon": [
-   "Trồng một chậu trong bóng tối",
-   "Trồng hai chậu, chỉ khác nhau chuyện nắng",
-   "Trồng hai chậu, khác nhau thật nhiều thứ"
+   "Một chậu trong tối",
+   "Hai chậu, chỉ khác nắng",
+   "Hai chậu, khác đủ thứ"
+  ],
+  "dung": 1,
+  "dap": [
+   "Một chậu à? Vậy mình so với ai bây giờ?",
+   "Chỉ khác nắng à? Mình làm thật chính xác nhé!",
+   "Khác đủ thứ à? Coi chừng rối đấy!"
   ],
   "nhinLai": [
    "Một chậu thì không có gì để so. Cần thêm một chậu đủ nắng.",

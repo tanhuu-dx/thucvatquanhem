@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Cây lấy đồ ăn ở đâu ra?",
   "luaChon": [
-   "Rễ hút đồ ăn từ đất",
-   "Lá tự làm ra đồ ăn",
-   "Người bón cho cây ăn"
+   "Rễ hút từ đất",
+   "Lá tự làm ra",
+   "Người bón cho"
+  ],
+  "dung": 1,
+  "dap": [
+   "Từ đất à? Cháu xem rễ gửi lên những gì nhé!",
+   "Lá tự làm à? Vậy lá phải biết nấu ăn!",
+   "Người bón à? Thế cây trong rừng thì sao?"
   ],
   "nhinLai": [
    "Rễ hút nước và chất khoáng thôi. Đường là do lá tự làm.",

@@ -25,11 +25,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Chà màu lên giấy, phần nào của lá hiện rõ nhất?",
+  "cauHoi": "Chà màu lên giấy, em sẽ thấy gì của lá?",
   "luaChon": [
    "Màu xanh của lá",
    "Những đường gân",
-   "Không hiện gì cả"
+   "Không thấy gì cả"
+  ],
+  "dung": 1,
+  "dap": [
+   "Màu xanh à? Cháu cầm bút sáp lên thử nào!",
+   "Đường gân à? Cháu chà nhẹ tay mà xem!",
+   "Không thấy gì à? Lá của Mầm trốn kỹ thế sao!"
   ],
   "nhinLai": [
    "Màu xanh không in qua giấy được đâu.",

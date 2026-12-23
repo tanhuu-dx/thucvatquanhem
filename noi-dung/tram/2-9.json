@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Phong lan bám trên cây to để làm gì?",
   "luaChon": [
-   "Để hút nhựa cây to",
-   "Để có chỗ đứng gần nắng",
-   "Để đè cây to đổ"
+   "Để hút nhựa cây",
+   "Để đứng gần nắng",
+   "Để đẩy cây đổ"
+  ],
+  "dung": 1,
+  "dap": [
+   "Hút nhựa à? Mình soi kỹ bộ rễ xem sao!",
+   "Gần nắng à? Vậy là bạn ấy leo lên hóng nắng!",
+   "Đẩy cây đổ à? Bạn ấy bé thế kia mà!"
   ],
   "nhinLai": [
    "Rễ lan chỉ bám ngoài vỏ, không hút nhựa.",

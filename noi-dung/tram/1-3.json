@@ -19,16 +19,22 @@
    },
    {
     "ai": "mam",
-    "cau": "Mỗi bạn cây có một món quà. Có bạn tặng tới hai món!"
+    "cau": "Mỗi bạn cây có quà riêng. Có bạn tặng tới hai món!"
    }
   ]
  },
  "doan": {
   "cauHoi": "Cây xoài tặng ta món quà gì?",
   "luaChon": [
-   "Chỉ có quả để ăn",
-   "Chỉ có bóng mát",
+   "Quả để ăn",
+   "Bóng mát",
    "Cả quả và bóng mát"
+  ],
+  "dung": 2,
+  "dap": [
+   "Quả xoài à? Nghe đã thấy thèm rồi!",
+   "Bóng mát à? Mình cũng thích ngồi dưới gốc cây!",
+   "Cả hai luôn à? Mình xem xoài có hào phóng vậy không!"
   ],
   "nhinLai": [
    "Xoài có quả ngon, và tán xoài rộng còn che nắng nữa.",

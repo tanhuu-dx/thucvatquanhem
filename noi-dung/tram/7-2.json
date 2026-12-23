@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Mưa rơi xuống đồi trọc thì sao?",
   "luaChon": [
-   "Đất uống hết nước mưa",
-   "Nước cuốn đất trôi đi",
+   "Đất uống hết nước",
+   "Nước cuốn đất đi",
    "Đất cứng lại, không sao"
+  ],
+  "dung": 1,
+  "dap": [
+   "Uống hết à? Đất khát dữ vậy sao?",
+   "Cuốn đất đi à? Cháu canh cốc nước dưới chân đồi!",
+   "Không sao à? Cháu nhìn cốc nước dưới chân đồi!"
   ],
   "nhinLai": [
    "Đất trọc thấm được ít thôi. Phần còn lại chảy đi, cuốn theo đất.",

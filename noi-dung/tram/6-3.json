@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Ong giúp hoa việc gì?",
   "luaChon": [
-   "Mang phấn sang hoa khác",
-   "Tưới nước cho hoa",
-   "Đuổi sâu cho hoa"
+   "Mang phấn đi",
+   "Tưới nước",
+   "Đuổi sâu"
+  ],
+  "dung": 0,
+  "dap": [
+   "Mang phấn à? Cháu nhìn chân bạn ong xem!",
+   "Tưới nước à? Cháu tìm xem ong có bình không!",
+   "Đuổi sâu à? Cháu bay theo ong xem nhé!"
   ],
   "nhinLai": [
    "Đúng rồi! Phấn dính vào lông ong rồi rơi lên nhụy hoa khác.",

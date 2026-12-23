@@ -27,8 +27,14 @@
   "cauHoi": "Trong một nắm đất có gì?",
   "luaChon": [
    "Chỉ có hạt đất",
-   "Hạt đất, nước, không khí và nhiều bạn nhỏ",
+   "Có cả nước, khí, bạn nhỏ",
    "Chỉ có đất và nước"
+  ],
+  "dung": 1,
+  "dap": [
+   "Chỉ hạt đất à? Mình lắc cái lọ xem!",
+   "Nhiều thứ thế à? Mình soi từng lớp nhé!",
+   "Đất và nước à? Mình lắc cái lọ xem!"
   ],
   "nhinLai": [
    "Còn có nước, không khí, lá mục. Có cả sinh vật nhỏ nữa.",

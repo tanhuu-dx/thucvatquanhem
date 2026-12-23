@@ -16,10 +16,7 @@
    },
    {
     "ai": "ong",
-    "cau": {
-     "be": "Cây có mũi đâu mà thở nhỉ? Cháu xem thử nhé!",
-     "lon": "Cây không có mũi, không có phổi. Vậy cây có thở không? Cháu theo dõi một chiếc lá suốt ngày đêm nhé!"
-    }
+    "cau": "Cây không có mũi mà vẫn hô hấp. Cháu xem thử nhé!"
    }
   ]
  },
@@ -29,6 +26,12 @@
    "Chỉ ban ngày",
    "Chỉ ban đêm",
    "Cả ngày lẫn đêm"
+  ],
+  "dung": 2,
+  "dap": [
+   "Ban ngày à? Vậy đêm cây nín thở sao?",
+   "Ban đêm à? Vậy ban ngày cây làm gì?",
+   "Cả ngày lẫn đêm à? Cây chăm quá!"
   ],
   "nhinLai": [
    "Ban đêm cây vẫn hô hấp. Chỉ có quang hợp là nghỉ.",

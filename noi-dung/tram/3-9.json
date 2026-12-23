@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Các loài hoa có nở cùng một giờ không?",
   "luaChon": [
-   "Có, sáng ra cùng nở",
-   "Không, mỗi loài một giờ",
-   "Lúc nào hoa cũng nở"
+   "Sáng ra cùng nở",
+   "Mỗi loài một giờ",
+   "Lúc nào cũng nở"
+  ],
+  "dung": 1,
+  "dap": [
+   "Cùng nở à? Vậy sáng ra đông vui lắm!",
+   "Mỗi loài một giờ à? Như ca trực ấy nhỉ!",
+   "Lúc nào cũng nở à? Vậy hoa không ngủ sao?"
   ],
   "nhinLai": [
    "Có loài đợi tới đêm mới nở cơ.",

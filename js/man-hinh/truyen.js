@@ -3,7 +3,7 @@ import { tao, taiJson, loiThoai, nutLoa } from './chung.js';
 import { taiBanDo, tramKe } from './ban-do.js';
 import { xongVung } from '../loi/phan-thuong.js';
 import { lay, sua } from '../loi/luu-tru.js';
-import { keng, dung } from '../loi/am-thanh.js';
+import { dungPhim } from './phim.js';
 
 const TEN = { ong: 'Ông', mam: 'Mầm', dom: 'Đốm' };
 export const taiChuyen = () => taiJson('noi-dung/chuyen.json');
@@ -14,15 +14,17 @@ export const trangSo = (t, ten) => tao('article', { class: 'the trang-so' }, tao
   tao('div', { class: 'mam-noi' }, tao('img', { src: 'tranh/mam.webp', alt: '' }), tao('p', {}, tao('strong', {}, 'Mầm: '), t.noi)));
 
 async function manMo() {
-  const c = await taiChuyen(), { vung } = await taiBanDo(), n = c.mo.length; let i = 0;
-  sua(d => { d.daXemMo = true; });
-  const anh = tao('img', { class: 'canh canh-lon', src: c.mo[0].tranh, alt: '', width: 1280, height: 720 }), loi = tao('div', { class: 'loi-truyen', 'aria-live': 'polite' }), so = tao('p', { class: 'phu giua' });
-  const truoc = tao('button', { class: 'nut', type: 'button', onclick: () => di(-1) }, 'Trang trước'), sau = tao('button', { class: 'nut chinh to', type: 'button', onclick: () => di(1) }, 'Xem tiếp');
-  const vao = tao('a', { class: 'nut chinh to', href: `#/tram/${tramKe(vung)?.id ?? '1-1'}` }, 'Vào vườn thôi');
-  function di(b) { i = Math.min(n - 1, Math.max(0, i + b)); if (b) { dung(); keng(440 + i * 60, 0.12); } anh.src = c.mo[i].tranh; loi.replaceChildren(...veLoi(c.mo[i].loi)); so.textContent = `Trang ${i + 1}/${n}`; truoc.disabled = !i; sau.hidden = i === n - 1; vao.hidden = i < n - 1; if (b && i === n - 1) vao.focus({ preventScroll: true }); }
-  di(0);
-  return tao('div', { class: 'truyen' }, tao('h1', {}, c.ten), anh, loi, so, tao('p', { class: 'hang giua' }, truoc, sau, vao, tao('a', { class: 'nut', href: '#/' }, 'Về bản đồ')));
+  const [c, { vung }] = await Promise.all([taiChuyen(), taiBanDo()]);
+  const phim = dungPhim(c, {
+    luc() { sua(d => { d.daXemMo = true; }); },
+    xong: () => [tao('a', { class: 'nut chinh to', href: `#/tram/${tramKe(vung)?.id ?? '1-1'}` }, 'Vào vườn thôi'), tao('a', { class: 'nut', href: '#/' }, 'Mở bản đồ')],
+  });
+  setTimeout(phim.chay, 60);
+  return tao('div', { class: 'truyen' }, tao('h1', {}, c.ten), phim.el);
 }
+
+// Tấm hình cây của Mầm: càng nhiều trang sổ thì càng rõ
+const hinhBiMat = (so, c) => tao('figure', { class: 'the bi-mat', style: `--ro:${so / 7}` }, tao('img', { src: `tranh/cay/${c.ket.cay}-vuon.webp`, alt: so < 7 ? 'Bóng một cái cây còn mờ trong sương' : 'Cây nhãn' }), tao('figcaption', {}, so < 7 ? 'Mầm lớn lên thành cây gì? Mỗi trang sổ làm hình rõ thêm một chút.' : 'Đây là cây nhãn!'));
 
 export async function manTruyen(muc) {
   if (muc === 'mo') return manMo();
@@ -30,7 +32,7 @@ export async function manTruyen(muc) {
   return tao('div', {}, tao('h1', {}, c.ten),
     loiThoai('mam', 'Mầm', het ? 'Đủ bảy trang rồi! Mình biết mình là ai rồi!' : co.length ? `Mình tìm được ${co.length}/7 trang rồi. Bạn đoán ra mình là hạt gì chưa?` : 'Bảy trang sổ còn nằm trong sương. Bạn đi tìm cùng mình nhé!'),
     tao('p', { class: 'hang giua' }, tao('a', { class: `nut${co.length ? '' : ' chinh'}`, href: '#/truyen/mo' }, 'Xem đoạn mở đầu'), tao('a', { class: 'nut', href: '#/' }, 'Về bản đồ')),
-    het && phanKet(c),
+    het ? phanKet(c) : hinhBiMat(co.length, c),
     tao('ul', { class: 'ds-trang' }, c.trang.map(t => { const v = vung.find(x => x.id === t.vung); return tao('li', {}, co.includes(t) ? trangSo(t, v.ten) : tao('a', { class: 'the trang-suong', href: `#/vung/${v.id}` }, tao('strong', {}, `Trang ${t.vung} còn trong sương`), tao('span', {}, `Tìm ở ${v.ten}, lớp ${v.lop}`))); })));
 }
 

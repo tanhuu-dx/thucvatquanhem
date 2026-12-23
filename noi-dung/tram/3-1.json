@@ -29,7 +29,13 @@
   "luaChon": [
    "Cây cao nhất",
    "Cây bị cụt rễ",
-   "Cây có rễ nhỏ như râu"
+   "Cây rễ nhỏ như râu"
+  ],
+  "dung": 1,
+  "dap": [
+   "Cây cao à? Để xem gió có xô nổi không!",
+   "Cụt rễ à? Vậy phải ngó xuống dưới đất!",
+   "Rễ như râu à? Mình đếm xem có bao nhiêu sợi!"
   ],
   "nhinLai": [
    "Cao cũng dễ lay, nhưng còn rễ tốt thì vẫn đứng được.",

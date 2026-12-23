@@ -305,7 +305,7 @@ const CHOI = {
     for (id of TRAM) try {
       const d = docTram(id);
       await t.goto(`${m.url}#/tram/${id}`); await t.waitForSelector(`.canh-tram[src*="${id}"]`); await t.evaluate(() => document.fonts.ready); await chup('1-to-mo');
-      await t.click('.nhip .nut.chinh'); await t.locator('.o-chon').first().click(); await t.waitForSelector('.kham-pha > *'); await chup('3a-kham-pha');
+      await t.locator('.o-chon').nth(id.length % 3).click(); if (await t.evaluate(() => [...document.querySelectorAll('.ba-hinh img')].some(i => i.complete && !i.naturalWidth))) bao(id, 'hình đoán hỏng'); await t.waitForTimeout(350); await chup('2-doan'); await t.click('text=Mình thử xem!'); await t.waitForSelector('.kham-pha > *'); await chup('3a-kham-pha');
       await KHAM[d.khamPha.module](t, d.khamPha.thamSo, chup, bao);
       await t.waitForSelector('.cho-tiep .nut'); await chup('3z-xong'); await t.click('.cho-tiep .nut'); await t.waitForSelector('.nhin-lai'); await chup('4-vo-le');
       await t.click('.nhip > p .nut.chinh'); await t.waitForSelector('.tro-choi > *'); await chup('5a-choi');

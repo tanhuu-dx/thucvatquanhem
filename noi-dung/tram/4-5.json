@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Nếu cỏ biến mất, diều hâu có sao không?",
   "luaChon": [
-   "Không sao, diều hâu ăn thịt mà",
-   "Rồi diều hâu cũng đói",
-   "Diều hâu càng dễ săn mồi"
+   "Không sao, nó ăn thịt mà",
+   "Rồi nó cũng đói",
+   "Nó săn mồi dễ hơn"
+  ],
+  "dung": 1,
+  "dap": [
+   "Không sao à? Cháu xem mồi của nó ăn gì!",
+   "Cũng đói à? Cỏ với diều hâu xa nhau thế mà!",
+   "Dễ săn hơn à? Để xem được mấy ngày!"
   ],
   "nhinLai": [
    "Diều hâu ăn thịt, nhưng con mồi lại sống nhờ cỏ. Rồi nó cũng đói.",

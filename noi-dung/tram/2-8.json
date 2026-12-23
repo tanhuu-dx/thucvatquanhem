@@ -25,16 +25,22 @@
   ]
  },
  "doan": {
-  "cauHoi": "Cây nào cũng trồng ở chỗ nào cũng được, đúng không?",
+  "cauHoi": "Dương xỉ thích góc nào trong trường?",
   "luaChon": [
-   "Đúng, cây nào cũng dễ",
-   "Không, mỗi cây hợp một chỗ",
-   "Chỉ cần nhiều nắng là được"
+   "Giữa sân nắng gắt",
+   "Bóng râm cạnh lớp",
+   "Dưới ao nhỏ"
+  ],
+  "dung": 1,
+  "dap": [
+   "Giữa sân à? Mình đặt thử xem lá thế nào!",
+   "Bóng râm à? Mình hỏi thử dương xỉ nhé!",
+   "Dưới ao à? Mình thử xem bạn ấy biết bơi không!"
   ],
   "nhinLai": [
-   "Đặt nhầm chỗ là cây héo đấy.",
-   "Đúng rồi! Chọn đúng chỗ thì cây khỏe.",
-   "Dương xỉ gặp nắng gắt là cháy lá ngay."
+   "Dương xỉ gặp nắng gắt là cháy lá ngay.",
+   "Đúng rồi! Dương xỉ thích chỗ râm và ẩm.",
+   "Ngâm dưới ao thì rễ dương xỉ dễ thối."
   ]
  },
  "khamPha": {

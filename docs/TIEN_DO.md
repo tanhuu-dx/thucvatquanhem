@@ -24,6 +24,11 @@
 - Bảng đặc điểm 74 cây (`noi-dung/dac-diem.json`) soạn từ kiến thức phổ thông, chưa có giáo viên duyệt, chưa ghi nguồn riêng từng ô.
 - Chưa thử quét mã QR và in hai mặt bằng máy thật.
 
+## Đợt 7 (23/12/2026): sau khi người dùng mở trên iPhone
+- Phản hồi: đoạn đoán không có gì để nhìn; truyện phải bấm từng câu, chán. Nguyên nhân là thiết kế, có ở cả 51 trạm.
+- Đã làm: gộp Tò mò với Đoán, 153 hình cho các lựa chọn, 153 lời đáp; truyện mở đầu thành phim khoảng 35 giây rồi bé tự xoa sương; hình cây của Mầm rõ dần; Vỡ lẽ đặt hình đã đoán cạnh điều thật; thêm câu đố người nhà; bóng cây trạm 1.1 đậm rõ hơn.
+- Dựa trên nghiên cứu đã công bố (`docs/TAM_LY_TRE.md`), chưa có chuyên gia hay trẻ em nào xem lại. Chưa chạy trên Safari thật.
+
 ## Quyết định đã tự đưa ra
 - Danh sách vùng và trạm ở `noi-dung/ban-do.json`; vùng chưa khám phá hiện màu nhạt, đậm dần theo số trạm xong.
 - Phông lấy từ gói @fontsource (giấy phép OFL, kèm trong `fonts/`).

@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Củ sen dưới bùn lấy không khí từ đâu?",
   "luaChon": [
-   "Củ sen không cần không khí",
-   "Không khí đi theo cuống xuống",
-   "Củ sen ngoi lên mặt nước để thở"
+   "Củ sen không cần khí",
+   "Khí theo cuống xuống",
+   "Củ ngoi lên mà thở"
+  ],
+  "dung": 1,
+  "dap": [
+   "Không cần khí à? Mình cắt cuống ra xem nhé!",
+   "Theo cuống à? Vậy trong cuống phải có gì chứ!",
+   "Ngoi lên à? Mình chưa thấy củ sen nào bơi cả!"
   ],
   "nhinLai": [
    "Củ sen cũng cần không khí. Không khí đi theo ống trong cuống xuống.",

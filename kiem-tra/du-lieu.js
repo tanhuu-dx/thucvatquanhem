@@ -14,6 +14,7 @@ for (const v of doc('noi-dung/ban-do.json').vung) for (const t of v.tram) {
   can(d.id === t.id && d.ten === t.ten, o('mã hoặc tên lệch với bản đồ'));
   d.yeuCauCanDat.forEach(m => can(ma.has(m), o(`mã lạ ${m}`)));
   can(d.doan.luaChon.length === d.doan.nhinLai.length, o('đoán và nhìn lại lệch số'));
+  can(d.doan.luaChon.length === 3 && d.doan.dap?.length === 3 && d.doan.luaChon[d.doan.dung], o('đoán: cần 3 lựa chọn, 3 lời đáp và ý đúng')); d.doan.luaChon.forEach((c, i) => { can(co(`tranh/doan/${t.id}-${i}.webp`), o(`thiếu hình đoán ${i}`)); if (c.length > 28) nhac.push(o(`lựa chọn dài: ${c}`)); });
   can(co(`tranh/canh/${d.toMo.canh}.webp`), o('thiếu cảnh'));
   can(co(`js/kham-pha/${d.khamPha.module}.js`), o('thiếu hoạt động khám phá'));
   can(co(`js/tro-choi/${d.choi.loai}.js`), o('thiếu trò chơi'));
@@ -51,8 +52,8 @@ for (const thu of ['css', 'js', 'fonts', 'noi-dung', 'tranh', 'thu-vien']) for (
 for (const p of dsTep) can(p === './' || co(p), `danh-sach-tep.json thừa ${p}`);
 // Câu chuyện, tuyến Huế, đặc điểm cây, bản đồ, mục lục
 const ch = doc('noi-dung/chuyen.json'), hue = doc('noi-dung/hue.json'), dd = doc('noi-dung/dac-diem.json'), ml = doc('noi-dung/muc-luc.json'), bdc = doc('noi-dung/ban-do-cho.json'), maCay = fs.readdirSync(path.join(goc, 'noi-dung/cay')).map(f => f.slice(0, -5));
-can(ch.trang.map(t => t.vung).join() === '1,2,3,4,5,6,7', 'chuyen.json: cần đủ bảy trang sổ'); ch.mo.forEach(t => can(co(t.tranh), `chuyen.json: thiếu ${t.tranh}`)); can(maCay.includes(ch.ket.cay), 'chuyen.json: thiếu thẻ cây cuối truyện');
-for (const c of [...ch.mo.flatMap(t => t.loi.map(l => l[1])), ...ch.trang.flatMap(t => [t.loi, t.manhMoi, t.noi]), ...ch.ket.loi.map(l => l[1]), ...hue.diem.flatMap(d => [d.loi, ...d.biet, d.doan.giai, d.anToan ?? ''])]) for (const x of c.split(/[.!?:]\s*/)) if (x.trim().split(/\s+/).length > 14) nhac.push(`câu dài cho bé: ${x.trim()}`);
+can(ch.trang.map(t => t.vung).join() === '1,2,3,4,5,6,7', 'chuyen.json: cần đủ bảy trang sổ'); ch.phim.forEach(t => can(t.cau && fs.readFileSync(path.join(goc, 'js/man-hinh/phim.js'), 'utf8').includes(`    ${t.canh}() {`), `chuyen.json: phim.js thiếu cảnh ${t.canh}`)); can(maCay.includes(ch.ket.cay), 'chuyen.json: thiếu thẻ cây cuối truyện');
+for (const c of [...ch.phim.map(t => t.cau), ...Object.values(ch.xua), ...ch.trang.flatMap(t => [t.loi, t.manhMoi, t.noi]), ...ch.ket.loi.map(l => l[1]), ...hue.diem.flatMap(d => [d.loi, ...d.biet, d.doan.giai, d.anToan ?? ''])]) for (const x of c.split(/[.!?:]\s*/)) if (x.trim().split(/\s+/).length > 14) nhac.push(`câu dài cho bé: ${x.trim()}`);
 for (const d of hue.diem) { const o = s => `hue ${d.id}: ${s}`; can(co(d.tranh), o('thiếu tranh')); can(d.nguon.length >= 2, o('cần ít nhất 2 nguồn')); can(d.doan.chon[d.doan.dung] && d.doan.giai && d.ngoaiDoi, o('thiếu câu đoán hoặc việc ngoài đời')); d.cay.forEach(c => can(maCay.includes(c), o(`cây lạ ${c}`))); d.tram.forEach(t => can(co(`noi-dung/tram/${t}.json`), o(`trạm lạ ${t}`))); }
 for (const c of maCay) { const x = dd.cay[c]; can(x && dd.dang[x.dang] && ['re', 'la', 'hoa', 'qua'].every(k => x[k]), `dac-diem.json: thiếu ${c}`); const a = doc(`noi-dung/cay/${c}.json`).anhThat; if (a) can(co(a.tep) && a.nguoiChup, `${c}: ảnh thật thiếu tệp hoặc tên người chụp`); }
 for (const h of ['ngang', 'doc']) { can(co(`tranh/ban-do-${h}.webp`), `thiếu tranh bản đồ ${h}`); for (const k of ['1', '2', '3', '4', '5', '6', '7', 'hue']) can(bdc[h].cho[k], `ban-do-cho.json: thiếu vùng ${k}`); }

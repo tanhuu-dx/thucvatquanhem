@@ -8,7 +8,7 @@ export default function bacSi(khung, { thamSo: c, xong }) {
   let i = 0;
   function kham() {
     const b = c.benh[i], da = new Set();
-    mam.noi(b.moi); anh.src = `tranh/chau/${b.id}.svg`; anh.alt = b.ta; so.replaceChildren();
+    mam.noi(b.moi); anh.src = `tranh/chau/${b.id}.webp`; anh.alt = b.ta; so.replaceChildren();
     const chua = tao('button', { class: 'nut chinh to', type: 'button', disabled: true, onclick: () => chon(b) }, 'Khám xong, chọn cách chữa');
     nut.replaceChildren(...c.cachKham.map(k => tao('button', { class: 'nut', type: 'button', onclick: e => {
       if (da.has(k.id)) return; da.add(k.id); keng(560, 0.12); e.currentTarget.classList.add('da-thu');
@@ -19,7 +19,7 @@ export default function bacSi(khung, { thamSo: c, xong }) {
     mam.noi(b.hoi);
     nut.replaceChildren(...c.cachChua.map(x => tao('button', { class: 'nut to', type: 'button', onclick: () => {
       if (x.id !== b.chua) { ngo(); mam.noi(b.sai[x.id]); return; }
-      keng(740, 0.25); anh.src = 'tranh/chau/khoe.svg'; anh.alt = 'Cây đã khỏe, lá xanh'; anh.classList.remove('hien-ra'); void anh.offsetWidth; anh.classList.add('hien-ra'); mam.noi(b.dung); i++;
+      keng(740, 0.25); anh.src = 'tranh/chau/khoe.webp'; anh.alt = 'Cây đã khỏe, lá xanh'; anh.classList.remove('hien-ra'); void anh.offsetWidth; anh.classList.add('hien-ra'); mam.noi(b.dung); i++;
       if (i === c.benh.length) { nut.replaceChildren(); xong(); return; }
       nut.replaceChildren(tao('button', { class: 'nut chinh to', type: 'button', onclick: kham }, 'Mời cây tiếp theo')); nut.firstChild.focus({ preventScroll: true });
     } }, x.chu)));

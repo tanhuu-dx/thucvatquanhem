@@ -8,7 +8,7 @@ export default function diDao(khung, { thamSo: c, xong }) {
   let n = 0;
   const canh = tao('div', { class: 'vuon vuon-suong', role: 'group', 'aria-label': 'Khu vườn' }, c.cay.map(k =>
     tao('button', { class: 'cay-suong', type: 'button', style: `left:${k.x}%;top:${k.y}%;width:${k.rong}%;z-index:${k.y}`, 'aria-label': 'Một bạn cây trong sương', onclick: e => soi(k, e.currentTarget) },
-      tao('img', { src: `tranh/cay/${k.id}.svg#vuon`, alt: '', draggable: 'false' }))));
+      tao('img', { src: `tranh/cay/${k.id}-vuon.webp`, alt: '', draggable: 'false' }))));
   khung.append(dom.el, canh, dem);
 
   function soi(k, nut) {
@@ -18,8 +18,8 @@ export default function diDao(khung, { thamSo: c, xong }) {
     const buoc = tao('div', { class: 'buoc-ta' });
     const o = tao('div', { class: 'the kinh-lup' },
       tao('div', { class: 'so-chieu-cao', role: 'img', 'aria-label': k.taHinh },
-        tao('img', { class: 'cay-that', src: `tranh/cay/${k.id}.svg#vuon`, alt: '', style: `height:${k.cao / cao * 100}%` }),
-        tao('img', { class: 'ong-do', src: 'tranh/ong.svg', alt: '', style: `height:${1.6 / cao * 100}%` })),
+        tao('img', { class: 'cay-that', src: `tranh/cay/${k.id}-vuon.webp`, alt: '', style: `height:${k.cao / cao * 100}%` }),
+        tao('img', { class: 'ong-do', src: 'tranh/ong-dung.webp', alt: '', style: `height:${1.6 / cao * 100}%` })),
       buoc);
     const hoi = (ds, dung, ke) => buoc.replaceChildren(...ds.map((d, i) => tao('button', { class: 'nut to', type: 'button', onclick: e => {
       if (i === dung) { keng(720, 0.2); ke(); } else { ngo(); dom.noi(d.sai); e.currentTarget.classList.add('lac'); setTimeout(() => e.target.classList.remove('lac'), 400); }

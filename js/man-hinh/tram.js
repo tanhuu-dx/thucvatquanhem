@@ -18,6 +18,14 @@ export const hinhSao = sang => {
   return s;
 };
 
+// Lối từ trạm sang cảnh 3D hoặc chuyến thám hiểm cùng chủ đề (bảng "tram" trong noi-dung/kham-pha/danh-sach.json)
+async function loi3D(id) {
+  const ds = await taiJson('noi-dung/kham-pha/danh-sach.json'), ma = ds.tram[id]; if (!ma) return false;
+  const c = ma.startsWith('chuyen-') ? (await taiJson('noi-dung/kham-pha/tham-hiem.json')).chuyen.find(x => x.id === ma.slice(7)) : ds.canh.find(x => x.id === ma);
+  return tao('a', { class: 'the loi-3d', href: `#/kham-pha/${ma}` }, tao('img', { src: `tranh/kham-pha/${c.anh ?? c.id}.webp`, alt: '', width: 640, height: 440 }),
+    tao('span', {}, tao('small', {}, c.anh ? 'Chuyến thám hiểm 3D' : 'Chui vào xem bằng 3D'), tao('strong', {}, c.ten)));
+}
+
 export async function manTram(id) {
   const { vung } = await taiBanDo();
   const v = vung.find(x => x.tram.some(t => t.id === id));
@@ -55,7 +63,7 @@ export async function manTram(id) {
 
   const VE = [
     () => [
-      tao('img', { class: 'canh-tram', src: `tranh/canh/${t.toMo.canh}.svg`, alt: t.toMo.moTa }),
+      tao('img', { class: 'canh-tram', src: `tranh/canh/${t.toMo.canh}.webp`, alt: t.toMo.moTa }),
       ...t.toMo.loi.map(thoai),
       tao('p', { class: 'giua nut-noi' }, tiep('Mình cùng đoán nào'))],
 
@@ -113,14 +121,16 @@ export async function manTram(id) {
       trao(id, t.qua);
       const the = await Promise.all(t.qua.theCay.map(c => taiJson(`noi-dung/cay/${c}.json`)));
       const n = saoCuaTram(id), moi = huyMoi();
+      const toi3d = await loi3D(id);
       return [
         tao('h2', { class: 'giua' }, 'Góc vườn đã có màu!'),
         tao('p', { class: 'giua cac-sao', role: 'img', 'aria-label': `${n} trên 3 sao` }, [0, 1, 2].map(i => hinhSao(i < n))),
         n < 3 && tao('p', { class: 'giua phu' }, 'Sao còn lại đang chờ em. Lúc nào quay lại cũng được.'),
         loiThoai('ong', 'Ông', theoMuc(t.camOn)),
         tao('div', { class: 'qua-tang' }, the.map(c => tao('div', { class: 'the the-qua' },
-          tao('img', { src: `tranh/cay/${c.id}.svg`, alt: '' }), tao('strong', {}, `Thẻ mới: ${c.ten}`)))),
+          tao('img', { src: `tranh/cay/${c.id}.webp`, alt: '' }), tao('strong', {}, `Thẻ mới: ${c.ten}`)))),
         moi.length > 0 && tao('p', { class: 'giua huy-moi' }, tao('strong', {}, `Huy hiệu mới: ${moi.map(h => h.ten).join(', ')}`)),
+        toi3d,
         tao('p', { class: 'giua hang' },
           tao('a', { class: 'nut chinh to', href: '#/vuon' }, 'Xem vườn của em'),
           tao('a', { class: 'nut', href: '#/so-tay' }, 'Mở sổ tay'),

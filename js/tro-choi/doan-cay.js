@@ -18,7 +18,7 @@ export default function doanCay(khung, { cay, do: cauDo, xong }) {
       the.querySelectorAll('button').forEach(x => { x.disabled = x !== b; }); b.classList.add('da-hoi');
       if (++i === cauDo.length) { them.replaceChildren(); xong(); return; }
       g = 0; them.replaceChildren(tao('button', { class: 'nut chinh', type: 'button', onclick: ve }, 'Câu đố nữa')); them.firstChild.focus({ preventScroll: true });
-    } }, tao('img', { src: `tranh/cay/${c.id}.svg#vuon`, alt: '' }), c.ten)));
+    } }, tao('img', { src: `tranh/cay/${c.id}-vuon.webp`, alt: '' }), c.ten)));
   }
   ve();
 }

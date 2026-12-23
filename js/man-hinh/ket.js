@@ -18,13 +18,13 @@ export async function manKet() {
   } }, tao('img', { src: 'tranh/mon/h-hatgiong.svg', alt: '' }), 'Mở túi hạt giống');
   mo.classList.add('co-anh');
   return tao('div', {},
-    tao('div', { class: 'khong-in' }, tao('img', { class: 'canh canh-lon', src: 'tranh/canh/ket.svg', alt: 'Khu vườn rực rỡ, ông, Mầm và Đốm đứng giữa cây và hoa' }), tao('h1', {}, 'Khu vườn đã tan hết sương!'),
+    tao('div', { class: 'khong-in' }, tao('img', { class: 'canh canh-lon', src: 'tranh/canh/ket.webp', alt: 'Khu vườn rực rỡ, ông, Mầm và Đốm đứng giữa cây và hoa' }), tao('h1', {}, 'Khu vườn đã tan hết sương!'),
       loiThoai('ong', 'Ông', 'Cây nào cũng có màu lại rồi. Sương Quên tan, vì cháu đã để ý tới từng cây một. Từ nay, cháu là Người Giữ Vườn cùng ông.'),
       loiThoai('mam', 'Mầm', 'Mình cũng nảy mầm rồi này! Cảm ơn bạn đã đi cùng mình.'),
       loiThoai('dom', 'Đốm', 'Tối nào mình cũng soi đèn canh vườn. Bạn nhớ ghé chơi nhé!'),
       tao('p', {}, tao('label', { for: 'ten-be' }, 'Tên của em: '), tao('input', { id: 'ten-be', class: 'o-ten', maxlength: '40', autocomplete: 'off', oninput: e => { ten.textContent = e.target.value; } })),
       tao('p', { class: 'phu' }, 'Tên chỉ hiện ở đây, không được lưu hay gửi đi đâu.')),
-    tao('div', { class: 'giay-khen' }, tao('img', { src: 'tranh/ong.svg', alt: '' }), tao('h2', {}, 'Người Giữ Vườn'), tao('p', {}, 'Ông trao danh hiệu này cho'), ten, tao('p', {}, 'vì đã đi hết bảy vùng đất và trả lại màu cho khu vườn.'),
+    tao('div', { class: 'giay-khen' }, tao('img', { src: 'tranh/ong.webp', alt: '' }), tao('h2', {}, 'Người Giữ Vườn'), tao('p', {}, 'Ông trao danh hiệu này cho'), ten, tao('p', {}, 'vì đã đi hết bảy vùng đất và trả lại màu cho khu vườn.'),
       hua.length > 0 && tao('div', { class: 'hua-in' }, tao('strong', {}, 'Lời hứa giữ vườn:'), tao('ul', {}, hua.map(h => tao('li', {}, h))))),
     tao('p', { class: 'giua hang khong-in' }, tao('button', { class: 'nut chinh to', type: 'button', onclick: () => print() }, 'In danh hiệu')),
     tao('div', { class: 'khong-in giua' }, mo, tui),

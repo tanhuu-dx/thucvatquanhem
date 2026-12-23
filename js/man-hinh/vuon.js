@@ -21,7 +21,7 @@ export async function manVuon() {
   const vuon = tao('div', { class: `vuon ${ds.length > 14 ? 'dong' : ''}`, role: 'group', 'aria-label': 'Khu vườn' });
   const nho = Math.min(1, Math.sqrt(8 / ds.length)); // vườn càng đông, cây càng nhỏ lại cho đủ chỗ
   ds.forEach((c, i) => {
-    const nut = tao('button', { class: 'cay-vuon', type: 'button', 'aria-label': `${ten[i]}. Dùng phím mũi tên để dời chỗ` }, tao('img', { src: `tranh/cay/${c.cay}.svg#vuon`, alt: '', draggable: 'false' }));
+    const nut = tao('button', { class: 'cay-vuon', type: 'button', 'aria-label': `${ten[i]}. Dùng phím mũi tên để dời chỗ` }, tao('img', { src: `tranh/cay/${c.cay}-vuon.webp`, alt: '', draggable: 'false' }));
     const dat = (x, y) => {
       c.x = kep(x, 8, 92); c.y = kep(y, 50, 97);
       Object.assign(nut.style, { left: `${c.x}%`, top: `${c.y}%`, zIndex: Math.round(c.y) });

@@ -4,7 +4,7 @@ import { keng, ngo } from '../loi/am-thanh.js';
 
 export default function timTranh(khung, { loiMo, tranh, moTa, mon, nhieu = [], khiThay, xong }) {
   const dom = bongThoai('dom', 'Đốm', `${loiMo} ${mon[0].de}`);
-  const san = tao('div', { class: 'san-tim' }, tao('img', { src: `tranh/${tranh}.svg`, alt: moTa }));
+  const san = tao('div', { class: 'san-tim' }, tao('img', { src: `tranh/${tranh}.webp`, alt: moTa }));
   const ds = tao('ol', { class: 'ds-tim' }, mon.map(m => tao('li', { 'aria-label': 'chưa tìm thấy' }, '?')));
   let i = 0;
   const cham = [...mon, ...nhieu].map((m, k) => ({ ...m, k })).sort((a, b) => a.y - b.y || a.x - b.x).map(m => {

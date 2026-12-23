@@ -6,7 +6,7 @@ import { itChuyenDong } from '../loi/hoat-canh.js';
 export const coWebgl = () => { try { const c = document.createElement('canvas'); return !!c.getContext('webgl2'); } catch { return false; } };
 
 // Phòng ánh sáng mềm để vật liệu bóng có cái mà phản chiếu
-function moiTruong(may) {
+export function moiTruong(may) {
   const s = new T.Scene(), hop = (mau, manh, w, h, x, y, z) => { const k = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ color: new T.Color(mau).multiplyScalar(manh), side: T.DoubleSide })); k.position.set(x, y, z); k.lookAt(0, 0, 0); s.add(k); };
   s.add(new T.Mesh(new T.SphereGeometry(40, 16, 12), new T.MeshBasicMaterial({ color: '#6f8f86', side: T.BackSide })));
   hop('#fff6df', 5, 14, 9, 4, 14, 6); hop('#dff1ff', 2.4, 8, 14, -15, 4, 4); hop('#ffe2b8', 1.8, 8, 12, 15, 2, -3); hop('#3d5a40', 1, 30, 30, 0, -14, 0);

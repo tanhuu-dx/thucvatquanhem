@@ -25,7 +25,7 @@ export async function manSoTay() {
     bang, bao,
     the.length
       ? tao('ul', { class: 'ds-the' }, the.map(c => tao('li', { class: 'the the-cay' },
-        tao('img', { src: `tranh/cay/${c.id}.svg`, alt: c.moTa }),
+        tao('img', { src: `tranh/cay/${c.id}.webp`, alt: c.moTa }),
         tao('h2', {}, c.ten),
         tao('p', {}, tao('strong', {}, 'Nơi sống: '), c.noiSong),
         tao('p', {}, tao('strong', {}, 'Bất ngờ: '), c.batNgo),

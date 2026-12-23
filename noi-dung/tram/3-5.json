@@ -47,7 +47,7 @@
      {
       "ten": "Bàn gỗ",
       "x": 62,
-      "y": 71,
+      "y": 61,
       "de": "Tìm chỗ bạn ngồi học và ăn cơm.",
       "hoi": "Bàn gỗ! Gỗ lấy từ phần nào của cây?",
       "cay": "xoai",
@@ -236,7 +236,7 @@
       "ten": "Áo vải bông"
      },
      "b": {
-      "anh": "cay/bong-vai.svg#vuon",
+      "anh": "cay/bong-vai-vuon.webp",
       "ten": "Bông vải"
      },
      "dung": "Bông trắng kéo thành sợi, dệt thành áo!"
@@ -247,7 +247,7 @@
       "ten": "Dép cao su"
      },
      "b": {
-      "anh": "cay/cao-su.svg#vuon",
+      "anh": "cay/cao-su-vuon.webp",
       "ten": "Cao su"
      },
      "dung": "Mủ cây thành đôi dép êm chân!"
@@ -258,7 +258,7 @@
       "ten": "Rổ đan"
      },
      "b": {
-      "anh": "cay/tre.svg#vuon",
+      "anh": "cay/tre-vuon.webp",
       "ten": "Tre"
      },
      "dung": "Tre chẻ mỏng, đan thành rổ!"
@@ -269,7 +269,7 @@
       "ten": "Bát cơm"
      },
      "b": {
-      "anh": "cay/lua.svg#vuon",
+      "anh": "cay/lua-vuon.webp",
       "ten": "Lúa"
      },
      "dung": "Hạt lúa thành cơm dẻo!"
@@ -284,7 +284,7 @@
       "ten": "Áo vải bông"
      },
      "b": {
-      "anh": "cay/bong-vai.svg#vuon",
+      "anh": "cay/bong-vai-vuon.webp",
       "ten": "Bông vải"
      },
      "dung": "Sợi bông gần như là xen-lu-lô nguyên chất."
@@ -295,7 +295,7 @@
       "ten": "Dép cao su"
      },
      "b": {
-      "anh": "cay/cao-su.svg#vuon",
+      "anh": "cay/cao-su-vuon.webp",
       "ten": "Cao su"
      },
      "dung": "Cây cao su gốc ở rừng A-ma-dôn."
@@ -306,7 +306,7 @@
       "ten": "Rổ đan"
      },
      "b": {
-      "anh": "cay/tre.svg#vuon",
+      "anh": "cay/tre-vuon.webp",
       "ten": "Tre"
      },
      "dung": "Thân tre vừa cứng vừa dẻo, dễ đan."
@@ -317,7 +317,7 @@
       "ten": "Thảm xơ dừa"
      },
      "b": {
-      "anh": "cay/dua.svg#vuon",
+      "anh": "cay/dua-vuon.webp",
       "ten": "Dừa"
      },
      "dung": "Xơ từ vỏ quả dừa bện thành thảm."
@@ -328,7 +328,7 @@
       "ten": "Vở từ gỗ thông"
      },
      "b": {
-      "anh": "cay/thong.svg#vuon",
+      "anh": "cay/thong-vuon.webp",
       "ten": "Thông"
      },
      "dung": "Gỗ thông nghiền ra làm bột giấy."
@@ -339,7 +339,7 @@
       "ten": "Đĩa rau xanh"
      },
      "b": {
-      "anh": "cay/rau-muong.svg#vuon",
+      "anh": "cay/rau-muong-vuon.webp",
       "ten": "Rau muống"
      },
      "dung": "Thân và lá non thành món rau."

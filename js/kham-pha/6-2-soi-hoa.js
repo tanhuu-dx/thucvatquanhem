@@ -20,7 +20,7 @@ export default function soiHoa(khung, { thamSo: c, xong }) {
     so.remove(); mam.noi(c.mua.hoi); san.className = 'cap-so mot'; san.replaceChildren(the('h-muopcai', 'Hoa mướp cái đang chờ phấn', 'Hoa mướp cái, dưới hoa có quả non bé xíu'));
     nut.replaceChildren(...c.mua.chon.map(x => tao('button', { class: 'nut co-anh', type: 'button', onclick: e => {
       mam.noi(x.kq); if (!x.tot) { ngo(); e.currentTarget.classList.add('da-thu'); return; }
-      vui(); san.replaceChildren(tao('div', { class: 'the' }, tao('img', { class: 'hien-ra', src: 'tranh/cay/muop.svg#vuon', alt: 'Giàn mướp có nhiều quả dài' }), tao('strong', {}, 'Mấy tuần sau'))); nut.replaceChildren(); xong();
+      vui(); san.replaceChildren(tao('div', { class: 'the' }, tao('img', { class: 'hien-ra', src: 'tranh/cay/muop-vuon.webp', alt: 'Giàn mướp có nhiều quả dài' }), tao('strong', {}, 'Mấy tuần sau'))); nut.replaceChildren(); xong();
     } }, tao('img', { src: `tranh/mon/${x.anh}.svg`, alt: '' }), x.chu)));
   }
   soi(0);

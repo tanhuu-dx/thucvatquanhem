@@ -26,7 +26,7 @@ export default function laiOng(khung, { thamSo: c, xong }) {
   }
   function ngoGio() {
     phan.remove(); mam.noi(c.ngo.hoi); san.className = 'ruong-ngo';
-    san.replaceChildren(...[0, 1, 2].map(() => tao('img', { src: 'tranh/cay/ngo.svg#vuon', alt: '' })), ...Array.from({ length: 16 }, (_, i) => tao('span', { class: 'phan-bay', style: `--n:${i};--x:${(i * 37) % 34};--y:${(i * 23) % 46}` })));
+    san.replaceChildren(...[0, 1, 2].map(() => tao('img', { src: 'tranh/cay/ngo-vuon.webp', alt: '' })), ...Array.from({ length: 16 }, (_, i) => tao('span', { class: 'phan-bay', style: `--n:${i};--x:${(i * 37) % 34};--y:${(i * 23) % 46}` })));
     nut.replaceChildren(...c.ngo.chon.map(x => tao('button', { class: 'nut to', type: 'button', onclick: e => {
       veCanh(khung); san.classList.remove('thoi-ngo', 'lang'); void san.offsetWidth; if (x.kieu) san.classList.add(x.kieu); mam.noi(x.kq);
       if (!x.tot) { ngo(); e.currentTarget.classList.add('da-thu'); return; }

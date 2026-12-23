@@ -4,7 +4,7 @@
 # Mã gồm cả chỗ nằm lẫn lời gốc: lời trong trang đã đổi sau khi xuất gói thì mã không còn khớp và câu đó bị bỏ qua, không ghi đè nhầm.
 import hashlib, json, os, re, sys
 from loi_chung import GOC, KHONG_NOI, NGUOI_PHAN, NGUOI_TRO, TEN, cac, gon, la, mo, nguoi_hoat_dong
-DAI_GOI = 5500  # số chữ cái mỗi gói, vừa một lượt của ChatGPT miễn phí
+DAI_GOI = 7000  # số chữ cái mỗi gói, vừa một lượt của ChatGPT miễn phí
 BO = re.compile(r'^(daoSau|nguon|yeuCauCanDat|moTa|url|khoaHoc|duyet|luuY|anh|id|canh|tranh)$')
 AN_TOAN = re.compile(r'\b(không|đừng|chưa|chỉ|hỏi|người lớn|rửa tay|độc|cấp cứu|bác sĩ)\b', re.I)
 

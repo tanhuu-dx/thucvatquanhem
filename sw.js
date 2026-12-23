@@ -2,7 +2,7 @@
 // Danh sách tệp ở danh-sach-tep.json, sinh lại bằng: python3 cong-cu/danh-sach-tep.py
 const KHO = 'cay-quanh-em-1';
 // Tranh lớn và hình 3D không tải sẵn cho nhẹ máy: xem tới đâu lưu tới đó, muốn đủ thì bấm Tải hết ở Cài đặt
-const NANG = /^(tranh\/(cay|canh|kham-pha|mon)\/|thu-vien\/|js\/khong-gian\/)/;
+const NANG = /^(tranh\/(cay|canh|doan|kham-pha|mon)\/|thu-vien\/|js\/khong-gian\/)/;
 const luu = async (kho, tep) => { try { const r = await fetch(tep, { cache: 'no-cache' }); if (r.ok) await kho.put(tep, r); } catch { /* lần sau lưu tiếp */ } };
 
 self.addEventListener('install', e => e.waitUntil((async () => {

@@ -24,16 +24,22 @@
   ]
  },
  "doan": {
-  "cauHoi": "Cây nào có thân to nhất, khó ôm nhất?",
+  "cauHoi": "Thân cây nào khó ôm nhất?",
   "luaChon": [
-   "Cây cao nhất thì to nhất",
-   "Cây thấp nhưng thân to",
-   "Cây nào cũng to như nhau"
+   "Cây cau",
+   "Cây chuối",
+   "Cây xà cừ"
+  ],
+  "dung": 2,
+  "dap": [
+   "Cây cau à? Cây ấy cao tít, ông phải ngửa cổ!",
+   "Cây chuối à? Lại gần đo thử mới biết!",
+   "Cây xà cừ à? Để xem mấy bạn ôm mới hết!"
   ],
   "nhinLai": [
-   "Cây cau cao nhất mà thân lại bé tí.",
-   "Đúng rồi! Cao và to là hai chuyện khác nhau.",
-   "Mỗi cây một khác: cau ôm một mình được, xà cừ thì không."
+   "Cau cao nhất mà thân lại bé tí. Xà cừ mới khó ôm nhất.",
+   "Thân chuối to hơn thân cau, mà vẫn thua xà cừ.",
+   "Đúng rồi! Cao và to là hai chuyện khác nhau."
   ]
  },
  "khamPha": {

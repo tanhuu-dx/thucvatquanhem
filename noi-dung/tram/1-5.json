@@ -24,11 +24,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Thấy một cây lạ rất đẹp, em làm gì trước?",
+  "cauHoi": "Gặp một cây lạ rất đẹp, em làm gì trước?",
   "luaChon": [
-   "Sờ thử xem sao",
+   "Sờ thử một cái",
    "Dừng lại, hỏi người lớn",
-   "Hái một bông mang về"
+   "Hái một bông"
+  ],
+  "dung": 1,
+  "dap": [
+   "Cháu muốn sờ à? Khoan đã, đi chậm với ông!",
+   "Cháu dừng lại à? Ông đây, có gì cứ hỏi!",
+   "Cháu muốn hái à? Khoan đã, đi chậm với ông!"
   ],
   "nhinLai": [
    "Cây đẹp vẫn có thể có gai hoặc nhựa độc. Dừng lại hỏi trước nhé!",

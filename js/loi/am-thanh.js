@@ -23,6 +23,7 @@ const giongViet = () => window.speechSynthesis?.getVoices().find(v => v.lang.rep
 const danhDau = () => document.documentElement.toggleAttribute('data-co-giong', !!giongViet());
 danhDau();
 window.speechSynthesis?.addEventListener('voiceschanged', danhDau);
+export const dangDoc = () => !!window.speechSynthesis?.speaking;
 export function dung() { window.speechSynthesis?.cancel(); }
 export function doc(cau) {
   const giong = giongViet();

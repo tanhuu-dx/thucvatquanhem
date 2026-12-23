@@ -16,10 +16,7 @@
    },
    {
     "ai": "ong",
-    "cau": {
-     "be": "Mười năm nữa ruy băng ở đâu, cháu đoán xem!",
-     "lon": "Cây sẽ cao gấp mấy lần. Còn ruy băng thì sao? Cháu đoán rồi xem mười năm trôi nhé!"
-    }
+    "cau": "Mình cho thời gian trôi nhanh mười năm nhé!"
    }
   ]
  },
@@ -29,6 +26,12 @@
    "Phần ngọn",
    "Phần gốc",
    "Cả thân cùng dài"
+  ],
+  "dung": 0,
+  "dap": [
+   "Phần ngọn à? Cháu nhìn dải ruy băng mà xem!",
+   "Phần gốc à? Cháu canh dải ruy băng nhé!",
+   "Cả thân à? Vậy ruy băng có chạy lên không?"
   ],
   "nhinLai": [
    "Đúng rồi! Cây cao lên từ các ngọn.",

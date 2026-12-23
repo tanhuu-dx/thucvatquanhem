@@ -27,8 +27,14 @@
   "cauHoi": "Rễ hút nước vào. Phần lớn nước ấy đi đâu?",
   "luaChon": [
    "Nằm mãi trong cây",
-   "Bay ra ngoài qua lá",
+   "Bay ra qua lá",
    "Chảy ngược về đất"
+  ],
+  "dung": 1,
+  "dap": [
+   "Nằm trong cây à? Vậy cây phồng to lắm!",
+   "Bay ra qua lá à? Mình bắt quả tang nhé!",
+   "Chảy ngược à? Mình canh xem nước đi đâu!"
   ],
   "nhinLai": [
    "Cây chỉ giữ lại một phần rất nhỏ thôi.",

@@ -24,11 +24,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Đem cây lúa nước lên đồi khô thì sao?",
+  "cauHoi": "Đem lúa nước lên đồi khô thì sao?",
   "luaChon": [
-   "Lúa vẫn lớn như ở ruộng",
-   "Lúa khát và héo dần",
-   "Lúa biến thành cây khác"
+   "Lúa vẫn tươi tốt",
+   "Lúa khát rồi héo",
+   "Lúa hóa cây khác"
+  ],
+  "dung": 1,
+  "dap": [
+   "Vẫn tươi à? Mình đưa lúa lên đồi xem thử!",
+   "Lúa khát à? Mình lên đồi xem lá có rũ không!",
+   "Hóa cây khác à? Nghe như phép thuật ấy!"
   ],
   "nhinLai": [
    "Lúa nước quen ruộng có nước. Lên đồi khô, nó thiếu nước ngay.",

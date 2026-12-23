@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Việc nào giúp cây nhiều nhất?",
   "luaChon": [
-   "Một việc thật to, làm một lần",
-   "Việc nhỏ, làm đều mỗi ngày",
+   "Việc to, làm một lần",
+   "Việc nhỏ, làm mỗi ngày",
    "Để người lớn lo"
+  ],
+  "dung": 1,
+  "dap": [
+   "Việc to à? Mình ghi lên áp phích nhé!",
+   "Mỗi ngày à? Mình cũng bay ra vườn mỗi đêm!",
+   "Người lớn à? Mà mình muốn làm cùng cơ!"
   ],
   "nhinLai": [
    "Việc to cũng quý. Nhưng cây sống mỗi ngày nên cần được chăm đều.",

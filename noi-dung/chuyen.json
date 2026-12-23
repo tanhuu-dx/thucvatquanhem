@@ -1,64 +1,44 @@
 {
  "ten": "Cuốn sổ của Ông",
- "mo": [
+ "phim": [
   {
-   "tranh": "tranh/vuon.webp",
-   "loi": [
-    [
-     "",
-     "Ông có một khu vườn rất rộng. Cây nào ông cũng ghi vào một cuốn sổ."
-    ]
-   ]
+   "canh": "vuon",
+   "cau": "Ông có một khu vườn rộng ơi là rộng."
   },
   {
-   "tranh": "tranh/canh/2-1.webp",
-   "loi": [
-    [
-     "",
-     "Một sáng nọ, Sương Quên kéo về. Cây nào lâu rồi không ai để ý, sương phủ lên cây ấy. Cây nhạt màu dần."
-    ],
-    [
-     "ong",
-     "Gió cuốn mất bảy trang sổ của ông rồi. Mỗi trang rơi xuống một vùng đất."
-    ]
-   ]
+   "canh": "so",
+   "cau": "Cây nào ông cũng vẽ vào cuốn sổ này."
   },
   {
-   "tranh": "tranh/canh/1-1.webp",
-   "loi": [
-    [
-     "mam",
-     "Chào bạn, mình là Mầm. Mình là một hạt giống ông nhặt được. Mà mình là hạt của cây gì nhỉ?"
-    ],
-    [
-     "ong",
-     "Ông có ghi trong sổ đấy. Nhưng mỗi trang ghi một ít."
-    ]
-   ]
+   "canh": "suong",
+   "cau": "Một sáng nọ, Sương Quên kéo về. Cây cối nhạt màu dần."
   },
   {
-   "tranh": "tranh/canh/6-7.webp",
-   "loi": [
-    [
-     "dom",
-     "Còn mình là Đốm, đom đóm soi đường. Chỗ nào tối, mình đi trước!"
-    ]
-   ]
+   "canh": "gio",
+   "ai": "ong",
+   "cau": "Ối! Gió cuốn mất bảy trang sổ của ông rồi!"
   },
   {
-   "tranh": "tranh/ban-do-ngang.webp",
-   "loi": [
-    [
-     "ong",
-     "Cháu để ý tới cây nào, sương quanh cây ấy tan. Cháu đi cùng Mầm tìm bảy trang sổ nhé?"
-    ],
-    [
-     "",
-     "Vùng nào em cũng vào được. Em thích đi đâu trước thì đi."
-    ]
-   ]
+   "canh": "mam",
+   "ai": "mam",
+   "cau": "Chào bạn! Mình là Mầm, hạt giống ông nhặt được."
+  },
+  {
+   "canh": "hoi",
+   "ai": "mam",
+   "cau": "Mình sẽ lớn thành cây gì nhỉ? Trong sổ có ghi đấy!"
+  },
+  {
+   "canh": "dom",
+   "ai": "dom",
+   "cau": "Mình là Đốm! Bạn nhìn kỹ cây nào, sương quanh cây ấy tan."
   }
  ],
+ "xua": {
+  "moi": "Bạn thử xem! Lấy tay xoa lên màn sương nào.",
+  "nho": "Nhờ Đốm xua giúp",
+  "xong": "Một trang sổ đây rồi! Cháu tìm nốt với ông nhé?"
+ },
  "trang": [
   {
    "vung": 1,

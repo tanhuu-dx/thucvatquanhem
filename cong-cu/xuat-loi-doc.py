@@ -10,6 +10,7 @@ for p in sorted(glob.glob(os.path.join(goc, 'noi-dung/tram/*.json'))):
     t = json.load(open(p)); i = t['id']
     for k, l in enumerate(t['toMo']['loi'], 1): them(f'{i}-to-mo-{k}', TEN[l['ai']], l['cau'])
     them(f'{i}-doan', 'Lời dẫn', '. '.join([t['doan']['cauHoi']] + t['doan']['luaChon']))
+    for k, c in enumerate(t['doan']['dap'], 1): them(f'{i}-dap-{k}', TEN[t['toMo']['loi'][1]['ai']], c)
     if t['khamPha']['thamSo'].get('moDau'): them(f'{i}-kham-pha', 'Mầm', t['khamPha']['thamSo']['moDau'])
     them(f'{i}-vo-le', 'Ông', t['voLe'])
     for k, q in enumerate(t['viSaoNua'], 1): them(f'{i}-vi-sao-{k}', 'Lời dẫn', q['hoi'] + ' ' + q['dap'])

@@ -24,11 +24,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Trên một cây bàng, em thấy được mấy thứ hay?",
+  "cauHoi": "Cây bàng này giấu mấy điều bí mật?",
   "luaChon": [
-   "Một, hai thứ thôi",
-   "Chừng năm thứ",
-   "Nhiều, càng nhìn càng thấy"
+   "Một điều",
+   "Chừng năm điều",
+   "Càng nhìn càng thấy thêm"
+  ],
+  "dung": 2,
+  "dap": [
+   "Một thôi à? Mình soi đèn tìm thử nhé!",
+   "Năm điều à? Mình đếm cùng bạn!",
+   "Càng nhìn càng thấy à? Mắt bạn tinh ghê!"
   ],
   "nhinLai": [
    "Nhìn kỹ thấy nhiều hơn: lá đỏ, quả, chim, rễ.",

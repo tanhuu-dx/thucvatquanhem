@@ -27,8 +27,14 @@
   "cauHoi": "Rễ nào giúp cây đứng vững trên bùn mềm?",
   "luaChon": [
    "Một rễ thẳng ngắn",
-   "Rễ tỏa rộng như chân chống",
+   "Rễ tỏa như chân chống",
    "Không cần rễ"
+  ],
+  "dung": 1,
+  "dap": [
+   "Một rễ ngắn à? Chờ sóng tới rồi biết!",
+   "Như chân chống à? Để ông gọi sóng thử xem!",
+   "Không cần rễ à? Vậy bám vào đâu nhỉ?"
   ],
   "nhinLai": [
    "Một rễ ngắn thì sóng xô là đổ.",

@@ -27,8 +27,14 @@
   "cauHoi": "Cây nở hoa để làm gì?",
   "luaChon": [
    "Để cho đẹp",
-   "Để tạo ra quả và hạt",
+   "Để tạo quả và hạt",
    "Để hứng nắng"
+  ],
+  "dung": 1,
+  "dap": [
+   "Để đẹp à? Đẹp thì mình công nhận!",
+   "Tạo quả à? Vậy quả nằm ở đâu trong hoa?",
+   "Hứng nắng à? Vậy lá làm việc gì?"
   ],
   "nhinLai": [
    "Hoa đẹp là để mời ong bướm. Việc chính của hoa là tạo quả và hạt.",

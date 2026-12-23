@@ -25,11 +25,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Thùng ủ muốn tốt cần những gì?",
+  "cauHoi": "Thùng ủ cần gì để rác thành đất?",
   "luaChon": [
-   "Càng nhiều rau tươi càng tốt",
-   "Đủ nâu, xanh, nước và không khí",
-   "Đậy thật kín, không mở"
+   "Thật nhiều rau tươi",
+   "Nâu, xanh, nước, không khí",
+   "Đậy thật kín"
+  ],
+  "dung": 1,
+  "dap": [
+   "Toàn rau à? Mình thử xem thùng có bốc mùi không!",
+   "Cả bốn thứ à? Mình trộn thử nhé!",
+   "Đậy kín à? Mình thử xem thùng có thở được không!"
   ],
   "nhinLai": [
    "Toàn rau tươi thì ướt nhẹp và hôi.",

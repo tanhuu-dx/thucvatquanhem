@@ -25,11 +25,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Một cây to có mấy bạn cùng ở?",
+  "cauHoi": "Cây sung to này có ai ở?",
   "luaChon": [
    "Chẳng có ai",
    "Chỉ có chim",
    "Nhiều bạn khác nhau"
+  ],
+  "dung": 2,
+  "dap": [
+   "Chẳng có ai à? Suỵt, mình vừa nghe tiếng động!",
+   "Chỉ có chim à? Vậy ai kêu trong hốc cây thế nhỉ?",
+   "Nhiều bạn à? Mình đếm cùng nhau nhé!"
   ],
   "nhinLai": [
    "Có nhiều bạn lắm, chỉ là các bạn hay trốn.",

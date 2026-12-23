@@ -19,16 +19,22 @@
    },
    {
     "ai": "mam",
-    "cau": "Hả? Thế nấm không phải họ hàng của mình à?"
+    "cau": "Vậy nấm không phải họ hàng của mình à? Soi thử nhé!"
    }
   ]
  },
  "doan": {
   "cauHoi": "Vì sao nấm không phải là cây?",
   "luaChon": [
-   "Vì nấm bé quá",
-   "Vì nấm không tự làm ra đồ ăn",
-   "Vì nấm không có hoa"
+   "Nấm bé quá",
+   "Nấm không tự làm ra đồ ăn",
+   "Nấm không có hoa"
+  ],
+  "dung": 1,
+  "dap": [
+   "Vì bé à? Mình cũng bé mà mình là cây đấy!",
+   "Không tự nấu à? Vậy nấm ăn gì nhỉ?",
+   "Vì không có hoa à? Mình cũng chưa có hoa nè!"
   ],
   "nhinLai": [
    "Có cây bé hơn nấm nhiều, như rêu. Khác nhau ở cách kiếm ăn cơ.",

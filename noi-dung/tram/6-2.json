@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Vì sao có hoa mướp không ra quả?",
   "luaChon": [
-   "Vì hoa đó bị ốm",
-   "Vì hoa đó không có nhụy",
-   "Vì hoa đó nở muộn"
+   "Hoa bị ốm",
+   "Hoa không có nhụy",
+   "Hoa nở muộn"
+  ],
+  "dung": 1,
+  "dap": [
+   "Hoa ốm à? Cháu khám cho nó nhé!",
+   "Không có nhụy à? Cháu nhìn vào giữa hoa xem!",
+   "Nở muộn à? Cháu so mấy bông xem sao!"
   ],
   "nhinLai": [
    "Hoa vẫn khỏe. Đó là hoa đực, chỉ có nhị mà không có nhụy.",

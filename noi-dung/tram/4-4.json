@@ -25,11 +25,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Cây có lá vàng thì nên làm gì?",
+  "cauHoi": "Lá cây bị vàng, em làm gì trước?",
   "luaChon": [
    "Bón thật nhiều phân",
    "Tưới thật nhiều nước",
-   "Khám xem vì sao đã"
+   "Khám xem vì sao"
+  ],
+  "dung": 2,
+  "dap": [
+   "Bón phân à? Mình hỏi bệnh cây trước đã!",
+   "Tưới nước à? Mình sờ đất trước đã!",
+   "Khám à? Bác sĩ cây đã tới!"
   ],
   "nhinLai": [
    "Bón nhiều quá, rễ cây bị hại. Phải tìm nguyên nhân trước.",

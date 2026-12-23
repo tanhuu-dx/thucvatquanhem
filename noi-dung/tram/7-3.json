@@ -27,9 +27,15 @@
  "doan": {
   "cauHoi": "Muốn đất khỏe lại, nên làm gì?",
   "luaChon": [
-   "Trả lá mục, phân ủ cho đất",
-   "Đốt sạch cỏ rác trên đất",
+   "Trả lá mục, phân ủ",
+   "Đốt sạch cỏ rác",
    "Đổ thật nhiều phân hóa học"
+  ],
+  "dung": 0,
+  "dap": [
+   "Lá mục à? Cháu gom lá về đây!",
+   "Đốt à? Ông lo khói lắm, mình xem đất chịu không!",
+   "Thật nhiều à? Cháu xem đất chịu nổi không!"
   ],
   "nhinLai": [
    "Đúng rồi! Lá mục, phân ủ thành mùn, giúp cả đất lẫn cây.",

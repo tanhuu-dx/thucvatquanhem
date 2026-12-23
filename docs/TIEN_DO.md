@@ -18,6 +18,17 @@
 - Quyết định "không 3D, không thư viện ngoài" của `KE_HOACH.md` được thay: dùng three.js đặt sẵn trong repo, chỉ tải khi mở cảnh.
 - Chưa thử trên điện thoại thật. Lời mới chưa có giáo viên duyệt.
 
+## Đợt 6 (23/12/2026)
+- Người dùng bảo làm luôn: bản đồ khu vườn lớn, câu chuyện "Cuốn sổ của Ông", tuyến Huế xanh, thư viện 74 cây, tìm kiếm, so sánh, trình chiếu, bài học 10 phút, in sổ gập đôi, mã QR chuyển máy, chỗ cho ảnh cây thật.
+- Hai thẻ cây mới: nhãn (mở khi đủ bảy trang sổ) và chá (chỉ ở thư viện và tuyến Huế, nhựa độc).
+- Bảng đặc điểm 74 cây (`noi-dung/dac-diem.json`) soạn từ kiến thức phổ thông, chưa có giáo viên duyệt, chưa ghi nguồn riêng từng ô.
+- Chưa thử quét mã QR và in hai mặt bằng máy thật.
+
+## Đợt 7 (23/12/2026): sau khi người dùng mở trên iPhone
+- Phản hồi: đoạn đoán không có gì để nhìn; truyện phải bấm từng câu, chán. Nguyên nhân là thiết kế, có ở cả 51 trạm.
+- Đã làm: gộp Tò mò với Đoán, 153 hình cho các lựa chọn, 153 lời đáp; truyện mở đầu thành phim khoảng 35 giây rồi bé tự xoa sương; hình cây của Mầm rõ dần; Vỡ lẽ đặt hình đã đoán cạnh điều thật; thêm câu đố người nhà; bóng cây trạm 1.1 đậm rõ hơn.
+- Dựa trên nghiên cứu đã công bố (`docs/TAM_LY_TRE.md`), chưa có chuyên gia hay trẻ em nào xem lại. Chưa chạy trên Safari thật.
+
 ## Quyết định đã tự đưa ra
 - Danh sách vùng và trạm ở `noi-dung/ban-do.json`; vùng chưa khám phá hiện màu nhạt, đậm dần theo số trạm xong.
 - Phông lấy từ gói @fontsource (giấy phép OFL, kèm trong `fonts/`).
@@ -91,4 +102,5 @@
 
 ## Đợt giọng đọc (23/12/2026)
 - Trang phát được giọng thu sẵn theo từng câu, câu chưa thu dùng giọng của máy. Cách làm ở `docs/GIONG_DOC.md`. Chưa có tệp giọng nào: đang chờ chủ dự án tạo.
+- Đã gom theo lời truyện mới (phim mở đầu, cuốn sổ, câu đáp ở đoạn đoán, tuyến Huế). `phim.js` chờ giọng thu qua `dangDoc()`.
 - `cong-cu/xuat-loi-doc.py` nay gom cả lời trong hoạt động, trò chơi và phần 3D; `nhan-giong.py` ghép tệp giọng; `goi-loi.py` chia lời thành gói để nhờ sửa câu chữ và nhận về có soát. Kiểm: `node kiem-tra/giong-doc.js`.

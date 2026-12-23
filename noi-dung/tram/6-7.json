@@ -27,8 +27,14 @@
   "cauHoi": "Hoa nhờ gió thụ phấn trông thế nào?",
   "luaChon": [
    "To và sặc sỡ",
-   "Nhỏ, màu nhạt, không thơm",
-   "Đỏ rực và nhiều mật"
+   "Nhỏ, nhạt, không thơm",
+   "Đỏ rực, nhiều mật"
+  ],
+  "dung": 1,
+  "dap": [
+   "Sặc sỡ à? Cháu nghĩ gió có mắt không?",
+   "Nhỏ và nhạt à? Lạ nhỉ, vậy ai mà để ý!",
+   "Nhiều mật à? Cháu nghĩ gió có ăn mật không?"
   ],
   "nhinLai": [
    "Gió đâu có mắt, khoe màu làm gì cho tốn.",

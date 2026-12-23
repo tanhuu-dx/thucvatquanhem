@@ -24,11 +24,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Cắm cúc trắng vào nước màu một ngày, hoa sẽ sao?",
+  "cauHoi": "Cắm cúc trắng vào nước màu, mai hoa ra sao?",
   "luaChon": [
-   "Hoa vẫn trắng tinh",
-   "Cánh hoa ngả theo màu nước",
-   "Hoa héo ngay lập tức"
+   "Vẫn trắng tinh",
+   "Ngả theo màu nước",
+   "Héo ngay"
+  ],
+  "dung": 1,
+  "dap": [
+   "Vẫn trắng à? Mình canh cả ngày xem nhé!",
+   "Đổi màu à? Vậy màu đi lối nào lên hoa?",
+   "Héo ngay à? Mình đứng canh xem sao!"
   ],
   "nhinLai": [
    "Cánh hoa có đổi màu đấy, vì nước leo lên tận nơi.",

@@ -3,6 +3,7 @@ import { T, V, vl, bong, ong, khoi, hopTron, phien, TAU } from '../js/khong-gian
 import { D, G, LA, bi, dat, go, la, mLa, mot, than } from './cay-3d-2.js';
 import { CANH, ban4, cay, chau, chim, coc, da, dauNon, dom, giun, mam, may, nha, ongGia } from './canh-3d.js';
 import { MON } from './mon-3d.js';
+import { thuyen } from './ban-do-3d.js';
 export * from './canh-3d.js';
 
 const mon = (id, x, y, z, s, q = 0) => dat(MON[id](), x, y, z, s, q);
@@ -28,4 +29,12 @@ Object.assign(CANH, {
   '5-5': { troi: 'chieu', dung(g) { g.add(ongGia(-4.0, 1.4, 1.1, 0.45), dom(-1.5, 2.7, 1.8, 0.95, 0.3), cay('nam-so', 2.1, 0.7, 1.35), cay('bang', 6.2, -3.2, 1.3), giun(4.8, 0.05, 2.2, 0.7)); const M = [mLa('#8f4f22', '#c98242', '#f0cf98'), mLa('#a8432a', '#dd7440', '#ffd9a0'), mLa('#b98a24', '#e6bf4a', '#fff0b8')], l = la(0.62, 0.34); for (let i = 0; i < 46; i++) { const a = i * 2.4, r = 1.2 + (i % 9) * 0.48; g.add(mot(l, M[i % 3], 1.8 + Math.cos(a) * r, 0.1, 1.6 + Math.sin(a) * r * 0.42, a, 1.45, 0.8 + (i % 4) * 0.12)); } } },
   '6-7': { troi: 'dem', toi: 1, sao: 1, dung(g) { g.add(ongGia(-4.0, 1.4, 1.1, 0.45), dom(-1.4, 2.9, 1.9, 1.05, 0.35), cay('thanh-long', 1.9, 0.4, 1.25), cay('hoa-quynh', 4.7, 0.6, 0.95)); } },
   '7-5': { dung(g) { may2(g); g.add(ongGia(-4.0, 1.4, 1.1, 0.45), mam(-1.9, 0, 2.0, 0.95, 0.4), cay('ca-tim', 4.6, -0.2, 1.05), cay('cai-xanh', 4.1, 2.2, 0.5)); const m = go('#a9713f', '#8a5a30', '#c99a62'); for (let i = 0; i < 4; i++) g.add(hop(2.7, 0.34, 0.12, m, 1.6, 0.25 + i * 0.45, 1.6, 0.03), hop(0.12, 0.34, 1.6, m, 0.3, 0.25 + i * 0.45, 0.8, 0.03), hop(0.12, 0.34, 1.6, m, 2.9, 0.25 + i * 0.45, 0.8, 0.03)); g.add(hop(2.5, 1.5, 1.5, vl('#4a3020', { roughness: 1 }), 1.6, 0.78, 0.8, 0.1)); const l = la(0.6, 0.34), N = mLa('#8f4f22', '#c98242', '#f0cf98'), X = LA(); for (let i = 0; i < 26; i++) { const a = i * 2.4, r = Math.sqrt(i / 26); g.add(mot(l, i % 3 ? N : X, 1.6 + Math.cos(a) * r * 1.05, 1.62 + (1 - r) * 0.3, 0.8 + Math.sin(a) * r * 0.6, a, 1.2, 0.9)); } g.add(mon('r-vochuoi', 1.2, 1.95, 1.0, 0.32), mon('r-rau', 2.1, 1.9, 1.0, 0.32)); } },
+});
+
+// Bốn điểm của tuyến Huế xanh
+Object.assign(CANH, {
+  'hue-pha': { nen: 'phaXanh', dung(g) { may2(g); g.add(mam(-3.9, 0.12, 2.3, 1.0, 0.5), dat(thuyen(), 0.6, 0.35, 0.9, 1.35, 0.25)); const m = go('#8a6a4c', '#6b5038', '#a98a6a'); for (let i = 0; i < 16; i++) { const x = 2.2 + i * 0.36, z = -1.2 - Math.abs(i - 8) * 0.28; g.add(than([[x, -0.3, z], [x + 0.03, 1.25, z]], 0.05, 0.045, m, 4)); } for (const y of [0.55, 0.95]) g.add(than(Array.from({ length: 9 }, (_, i) => [2.2 + i * 0.7, y, -1.2 - Math.abs(i * 2 - 8) * 0.28]), 0.02, 0.02, m, 30)); g.add(cay('duoc', -4.6, -3.6, 0.75), cay('ban', -2.4, -4.4, 0.7), dom(-2.0, 3.3, 1.6, 0.9, 0.35)); } },
+  'hue-ru-cha': { nen: 'pha', dung(g) { may2(g); const b = khoi(new T.SphereGeometry(1, 56, 28), vl('#7a6250', { roughness: 0.75 }), 2.2, -0.42, 0); b.scale.set(7.6, 0.62, 3.6); g.add(b, ongGia(-4.2, 1.5, 1.05, 0.45), mam(-2.3, 0, 2.1, 0.85, 0.4), cay('cha', 0.7, 0.2, 1.3, 0, 0.14), cay('cha', 3.6, -0.6, 1.45, 2, 0.14), cay('cha', 2.2, -2.6, 1.2, 4, 0.1), cay('duoc', 6.4, -1.6, 1.05, 0, 0.08)); } },
+  'hue-thanh-tra': { nen: 'vuon', dung(g) { may2(g); g.add(ongGia(-4.0, 1.5, 1.1, 0.45, { gio: 1 }), mam(-1.9, 0, 2.1, 0.95, 0.35), cay('thanh-tra', 1.1, 0, 1.25), cay('thanh-tra', 4.4, -0.8, 1.35, 2), cay('thanh-tra', 7.0, -3.4, 1.2, 4), cay('thanh-tra', -0.6, -4.4, 1.1, 1)); } },
+  'hue-ru-cat': { nen: 'cat', dung(g) { may2(g); g.add(dom(-3.6, 2.6, 1.8, 1.05, 0.4), mam(-2.0, 0, 2.0, 1.0, 0.4), cay('tram', 1.0, 0, 1.2), cay('tram', 3.0, -1.2, 1.35, 1), cay('sim', 2.4, 1.6, 0.75), cay('tram', 5.0, -0.8, 1.25, 2), cay('sim', 4.6, 1.5, 0.7, 2), cay('tram', 6.8, -2.8, 1.2, 3), cay('rau-muong-bien', -0.2, 2.7, 0.55), da(5.9, 2.3, 0.4)); } },
 });

@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Vì sao bèo nổi được trên nước?",
   "luaChon": [
-   "Vì bèo nhẹ và có khí bên trong",
-   "Vì rễ bèo chống xuống đáy",
-   "Vì có cá đỡ bên dưới"
+   "Bèo có khí bên trong",
+   "Rễ bèo chống xuống đáy",
+   "Có cá đỡ bên dưới"
+  ],
+  "dung": 0,
+  "dap": [
+   "Có khí à? Cháu ấn xuống xem nó bật lên không!",
+   "Rễ chống đáy à? Cháu soi xem rễ dài tới đâu!",
+   "Cá đỡ à? Cháu nhìn xuống dưới xem có ai!"
   ],
   "nhinLai": [
    "Đúng rồi! Khí trong lá làm bèo nổi như phao.",

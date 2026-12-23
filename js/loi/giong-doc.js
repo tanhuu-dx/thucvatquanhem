@@ -24,17 +24,21 @@ export function tepDoc(ai, cau) {
   return duoc >= cau.length * 0.6 ? ra : [];
 }
 
-let ngu, luot = 0, nguon = [];
-export function dungGiong() { luot++; nguon.forEach(n => { try { n.stop(); } catch { /* đã dừng */ } }); nguon = []; }
+let ngu, luot = 0, nguon = [], den = 0;
+// Đang tải hoặc đang phát. Có giờ hẹn nên mạng treo hay máy chưa cho phát tiếng cũng không làm phim đứng chờ mãi
+export const dangPhat = () => Date.now() < den && ngu?.state === 'running';
+export function dungGiong() { luot++; den = 0; nguon.forEach(n => { try { n.stop(); } catch { /* đã dừng */ } }); nguon = []; }
 // Trả về false khi không tải được tệp nào, để nơi gọi dùng giọng của máy
 export async function phat(tep) {
   dungGiong(); const l = luot;
+  den = Date.now() + 4000;
   try {
     ngu ??= new AudioContext(); ngu.resume(); // phải gọi ngay trong cú chạm thì iPhone mới cho phát
     const am = await Promise.all(tep.map(async t => { const r = await fetch(t); if (!r.ok) throw new Error(t); return ngu.decodeAudioData(await r.arrayBuffer()); }));
     if (l !== luot) return true;
     let luc = ngu.currentTime + 0.03;
     for (const a of am) { const n = ngu.createBufferSource(); n.buffer = a; n.connect(ngu.destination); n.start(luc); luc += a.duration + 0.25; nguon.push(n); }
+    den = Date.now() + (luc - 0.25 - ngu.currentTime) * 1000;
     return true;
-  } catch { return l !== luot; }
+  } catch { if (l !== luot) return true; den = 0; return false; }
 }

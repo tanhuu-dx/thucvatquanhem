@@ -27,9 +27,15 @@
  "doan": {
   "cauHoi": "Bóng của cây có đứng yên cả ngày không?",
   "luaChon": [
-   "Có, đứng yên",
-   "Không, bóng dời đi",
-   "Chỉ có bóng lúc trưa"
+   "Đứng yên một chỗ",
+   "Bóng dời đi",
+   "Chỉ trưa mới có bóng"
+  ],
+  "dung": 1,
+  "dap": [
+   "Đứng yên à? Vậy ông khỏi phải dời ghế!",
+   "Bóng biết đi à? Mình canh xem nó đi đâu!",
+   "Chỉ trưa à? Mình xem cả sáng lẫn chiều nhé!"
   ],
   "nhinLai": [
    "Bóng dời đi đấy, vì Mặt Trời đổi chỗ trên trời.",

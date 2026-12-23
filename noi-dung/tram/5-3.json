@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Men thích nước thế nào nhất?",
   "luaChon": [
-   "Nước lạnh như trong tủ lạnh",
+   "Nước lạnh",
    "Nước ấm",
    "Nước gần sôi"
+  ],
+  "dung": 1,
+  "dap": [
+   "Nước lạnh à? Cháu chờ xem bong bóng phồng không!",
+   "Nước ấm à? Cháu đổ thử rồi canh bong bóng!",
+   "Gần sôi à? Cháu xem bạn ấy chịu nổi không!"
   ],
   "nhinLai": [
    "Lạnh quá, men nằm ngủ, chẳng thổi được mấy.",

@@ -1,7 +1,7 @@
 # Kiến trúc
 
 - `index.html` là khung duy nhất. `js/loi/dinh-tuyen.js` đổi màn theo `#/ten/tham-so`.
-- `js/man-hinh/tram.js` chạy bảy nhịp từ `noi-dung/tram/<id>.json`. Trạm chỉ mở khi `"sanSang": true` trong `noi-dung/ban-do.json`.
+- `js/man-hinh/tram.js` chạy sáu nhịp (Đoán, Khám phá, Vỡ lẽ, Chơi, Ngoài đời, Quà) từ `noi-dung/tram/<id>.json`. Trạm chỉ mở khi `"sanSang": true` trong `noi-dung/ban-do.json`.
 - Nội dung có thể chia theo tuổi bằng `{ "be": …, "lon": … }` (hàm `theoMuc`). Mức `nguoi-lon` dùng phần `lon` và mở sẵn "Đào sâu".
 
 ## Hoạt động khám phá: `js/kham-pha/<module>.js`
@@ -48,3 +48,19 @@ Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi 
 - `js/kham-pha/chung-kp.js`: khung dùng chung cho hoạt động mới (`lam` trả về `noi`, `viec`, `ve`, `keo`, `bay`), cùng `nhomChon`, `thanhKeo`, `hoi`, `chay`. `ngau-nhien.js` cho số ngẫu nhiên lặp lại được.
 - `cong-cu/cay-3d-2.js`, `cong-cu/canh-3d-2.js`: cây và cảnh mở đầu mới; hai tệp này xuất lại mọi thứ của tệp cũ, công cụ chụp chỉ cần trỏ tới đây.
 - `moRong: true` ở `ban-do.json`: trạm mở rộng, không tính vào giấy khen (`theoBai` trong `js/loi/phan-thuong.js`).
+
+## Bản đồ, câu chuyện, Huế và công cụ (đợt 6)
+- Bản đồ: tranh `tranh/ban-do-ngang.webp`, `tranh/ban-do-doc.webp` chụp từ `cong-cu/ban-do-3d.js` bằng `node cong-cu/chup-ban-do.js [ngang|doc]`. Công cụ ghi luôn chỗ đứng từng vùng (phần trăm) vào `noi-dung/ban-do-cho.json`; đừng sửa tay tệp này. Sương mờ dần theo số trạm xong, dấu chân rải tới vùng đang đi.
+- Câu chuyện: `noi-dung/chuyen.json`. Màn `#/truyen/mo` là phim tự chạy (`js/man-hinh/phim.js`: mỗi `canh` trong `phim` ứng với một hàm trong `CANH`), cuối phim bé xoa sương trên canvas. Màn `#/truyen` là cuốn sổ, hình cây của Mầm rõ dần theo số trang. Mỗi vùng xong thì hiện một trang sổ. Mầm là hạt nhãn.
+- Tuyến Huế: `noi-dung/hue.json`, màn `#/hue/<mã>`.
+- Thư viện cây `#/cay/<mã>`, so sánh `#/so-sanh/<mã>~<mã>`, tìm `#/tim/<từ>`: đặc điểm ở `noi-dung/dac-diem.json`; mục lục sinh bằng `python3 cong-cu/muc-luc.py` (chạy lại khi thêm hay đổi tên trạm, cây, cảnh, phiếu).
+- Ảnh cây thật: đặt tệp vào `tranh/anh-that/`, thêm vào thẻ cây `"anhThat": {"tep", "nguoiChup", "giayPhep"}`. Chưa có ảnh nào, chưa mở kênh nhận ảnh.
+- Trên lớp: `#/chieu/<trạm>`, `#/bai-10/<trạm>`; không ghi sao.
+- In sổ: `#/so-tay/in`, xếp sẵn thứ tự để in hai mặt rồi gập đôi.
+- Chuyển máy: `js/loi/ma-gon.js` gói tiến độ thành mã ngắn (5 bit mỗi trạm, tối đa 15 trạm mỗi vùng), `js/loi/ma-qr.js` tự vẽ mã QR, máy kia mở `#/nhap/<mã>`.
+- Kiểm: `node kiem-tra/ban-do-va-cong-cu.js`.
+
+## Nhịp Đoán có hình (đợt 7)
+- `doan` trong mỗi trạm: `cauHoi`, `luaChon` (3 ý ngắn), `dung` (số thứ tự ý đúng), `dap` (lời nhân vật đáp lại từng ý, không lộ đúng sai; người nói là `toMo.loi[1].ai`), `nhinLai`. `toMo.loi[0]` hiện cùng tranh, `toMo.loi[1]` nối sau lời đáp để rủ bé đi thử.
+- Hình từng ý: `tranh/doan/<trạm>-<0..2>.webp`, ghép từ ảnh có sẵn bằng `python3 cong-cu/ghep-doan.py [trạm...]`. Thêm trạm thì phải thêm ba hình; `du-lieu.js` sẽ báo nếu thiếu.
+- Lý do thiết kế và nguồn nghiên cứu: `docs/TAM_LY_TRE.md`.

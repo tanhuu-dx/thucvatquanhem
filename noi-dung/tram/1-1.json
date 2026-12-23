@@ -27,9 +27,15 @@
  "doan": {
   "cauHoi": "Trong vườn ông, bạn cây nào cao nhất?",
   "luaChon": [
-   "Cây dâm bụt hoa đỏ",
+   "Dâm bụt hoa đỏ",
    "Khóm tre",
    "Rau muống"
+  ],
+  "dung": 1,
+  "dap": [
+   "Dâm bụt à? Mình soi bạn hoa đỏ trước nhé!",
+   "Khóm tre à? Để mình bay lên tận ngọn xem!",
+   "Rau muống à? Mình bay lại gần xem sao!"
   ],
   "nhinLai": [
    "Dâm bụt chỉ cao hơn ông một chút. Khóm tre mới cao nhất vườn.",

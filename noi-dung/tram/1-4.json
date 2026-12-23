@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Muốn cây khỏe, em tưới thế nào?",
   "luaChon": [
-   "Tưới thật nhiều, càng nhiều càng tốt",
-   "Sờ đất, thấy khô thì tưới",
-   "Một tuần tưới một lần là đủ"
+   "Tưới thật nhiều",
+   "Sờ đất, khô mới tưới",
+   "Mỗi tuần tưới một lần"
+  ],
+  "dung": 1,
+  "dap": [
+   "Tưới thật nhiều à? Cháu cứ thử, xem cây nói gì!",
+   "Sờ đất à? Vậy tay cháu sẽ phải lấm một chút!",
+   "Một tuần một lần à? Mình thử rồi nhìn lá nhé!"
   ],
   "nhinLai": [
    "Tưới nhiều quá, rễ ngập nước và thiếu không khí. Cây cũng ốm đó!",

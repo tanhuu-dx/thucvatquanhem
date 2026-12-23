@@ -27,8 +27,14 @@
   "cauHoi": "Không có hạt, cây có con được không?",
   "luaChon": [
    "Không, phải có hạt",
-   "Được, từ thân, rễ hoặc lá",
-   "Chỉ cây lá bỏng mới được"
+   "Được, từ thân, rễ, lá",
+   "Chỉ lá bỏng mới được"
+  ],
+  "dung": 1,
+  "dap": [
+   "Phải có hạt à? Mình cũng từng nghĩ vậy!",
+   "Từ thân, rễ, lá à? Mình trồng thử nhé!",
+   "Chỉ lá bỏng à? Mình thử cả cây khác xem!"
   ],
   "nhinLai": [
    "Nhiều cây không cần hạt vẫn có con: từ thân, rễ hoặc lá.",

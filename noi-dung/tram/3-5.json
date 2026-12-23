@@ -26,9 +26,15 @@
  "doan": {
   "cauHoi": "Đôi dép cao su làm từ đâu?",
   "luaChon": [
-   "Từ nhựa trắng của một loài cây",
-   "Từ da con vật",
-   "Từ đá mềm"
+   "Nhựa trắng của cây",
+   "Da con vật",
+   "Đá mềm"
+  ],
+  "dung": 0,
+  "dap": [
+   "Nhựa cây à? Mình lần theo đôi dép xem!",
+   "Da con vật à? Mình soi đôi dép thật kỹ nhé!",
+   "Đá mềm à? Mình bóp thử xem có êm không!"
   ],
   "nhinLai": [
    "Đúng rồi! Cao su tự nhiên làm từ mủ trắng của cây cao su.",

@@ -19,10 +19,18 @@ def cac_cau():
             if not chon and (KHONG_NOI.match(khoa[-1]) and khoa[-1] not in ('viec', 'ta') or not re.search(r'[.!?…:]["”]?$', c)): continue
             muc = next((k for k in reversed(khoa) if k in ('be', 'lon', 'deBe', 'deLon')), '')
             yield goi, ma(tep, d, c), tep, d, nguoi(d), {'be': 'bé', 'deBe': 'bé', 'lon': 'lớn', 'deLon': 'lớn'}.get(muc, ''), c
+    ch = mo('noi-dung/chuyen.json')
+    def ke(d):
+        if d[0] == 'phim': return ch['phim'][d[1]].get('ai', 'dan')
+        if d[0] == 'ket': return ch['ket']['loi'][d[2]][0] or 'dan' if len(d) > 2 else 'dan'
+        return {'moi': 'dom', 'noi': 'mam'}.get(d[-1], 'ong')
+    yield from loc('noi-dung/chuyen.json', 'Cuốn sổ của Ông', ke)
+    yield from loc('noi-dung/hue.json', 'Tuyến Huế xanh', lambda d: 'ong' if d[-1] == 'loi' else 'dan')
     for p in sorted(cac('noi-dung/tram/*.json')):
         t = mo(p); ai = nguoi_hoat_dong(t['khamPha']['module']); mod = t['khamPha']['module']
         def nguoi(d):
             if d[:2] == ('toMo', 'loi'): return t['toMo']['loi'][d[2]]['ai']
+            if d[:2] == ('doan', 'dap'): return t['toMo']['loi'][1]['ai']
             if d[0] in ('voLe', 'camOn') or d[:2] == ('ngoaiDoi', 'viec'): return 'ong'
             if d[0] == 'khamPha': return NGUOI_PHAN.get((mod, d[2]), ai) if len(d) > 2 else ai
             return NGUOI_TRO.get(t['choi']['loai'], 'mam') if d[0] == 'choi' else 'dan'

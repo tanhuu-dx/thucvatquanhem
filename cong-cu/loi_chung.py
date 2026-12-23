@@ -39,12 +39,20 @@ def cau_doc():
         for _, c in muc(cau):
             c = gon(' '.join(c) if isinstance(c, list) else c)
             if c and '{' not in c and (ai, c) not in co: co.add((ai, c)); ds.append((dot, noi, ai, c))
+    ch = mo('noi-dung/chuyen.json'); n = 'Cuốn sổ của Ông'
+    for x in ch['phim']: them(1, n, x.get('ai', 'dan'), x['cau'])
+    them(1, n, 'dom', ch['xua']['moi']); them(1, n, 'ong', ch['xua']['xong'])
+    for x in ch['trang']: them(1, n, 'ong', f"{x['loi']} {x['manhMoi']}")
+    for ai, c in ch['ket']['loi']: them(1, n, ai or 'dan', c)
+    h = mo('noi-dung/hue.json'); them(1, h['ten'], 'ong', h['loi'])
+    for x in h['diem']: them(1, h['ten'], 'ong', x['loi']); them(3, h['ten'], 'dan', x['biet'])
     for v in mo('noi-dung/ban-do.json')['vung']:
         them(1, v['ten'], 'ong', v['loi'])
         if v.get('loiMung'): them(1, v['ten'], 'ong', v['loiMung'])
     for p in cac('noi-dung/tram/*.json'):
         t = mo(p); n = f"Trạm {t['id'].replace('-', '.')}"; kp = t['khamPha']; ch = t['choi']
         for l in t['toMo']['loi']: them(1, n, l['ai'], l['cau'])
+        for c in t['doan']['dap']: them(1, n, t['toMo']['loi'][1]['ai'], c)  # trang nối câu đáp với câu rủ, giọng phát nối hai tệp
         them(1, n, 'ong', t['voLe']); them(1, n, 'ong', t['ngoaiDoi']['viec']); them(1, n, 'ong', t['camOn'])
         ai = nguoi_hoat_dong(kp['module'])
         if kp['thamSo'].get('moDau'): them(1, n, ai, kp['thamSo']['moDau'])
@@ -54,12 +62,12 @@ def cau_doc():
             if la_loi(d, c): them(2, n, NGUOI_TRO.get(ch['loai'], 'mam'), c)
         them(3, n, 'dan', f"{t['doan']['cauHoi']} {'. '.join(t['doan']['luaChon'])}.")
         for q in t['viSaoNua']: them(3, n, 'dan', f"{q['hoi']} {q['dap']}")
-    for p in cac('js/**/*.js') + cac('js/man-hinh/*.js'):  # vài câu viết thẳng trong mã
+    for p in cac('js/tro-choi/*.js') + cac('js/man-hinh/*.js'):  # vài câu viết thẳng trong mã
         for m in re.finditer(r"loiThoai\('(ong|mam|dom)', '[^']+', (.*)", open(os.path.join(GOC, p), encoding='utf-8').read()):
             for c in re.findall(r"'([^'<>]* [^'<>]*[.!?])'", m[2]): them(1, 'Các màn chung', m[1], c)
         for c in re.findall(r"mam\.noi\('([^']+)'\)|\$\{[^}]*ten\}\. ([^`$]+\?)`", open(os.path.join(GOC, p), encoding='utf-8').read()): them(2, 'Các trò chơi', 'mam', c[0] or c[1])
     for p in cac('noi-dung/cay/*.json'):
-        c = mo(p); them(3, 'Thẻ cây', 'dan', f"{c['ten']}. Nơi sống: {c['noiSong']} {c['batNgo']}")
+        c = mo(p); them(3, 'Thẻ cây', 'dan', f"{c['ten']}. Nơi sống: {c['noiSong']}"); them(3, 'Thẻ cây', 'dan', c['batNgo'])
     for p in cac('noi-dung/kham-pha/*.json'):
         d = mo(p); n = f"3D {d.get('ten', '')}"
         if 'diem' not in d: continue

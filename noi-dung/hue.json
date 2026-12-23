@@ -1,0 +1,204 @@
+{
+ "ten": "Tuyến Huế xanh",
+ "loi": "Huế có phá, có rừng ngập mặn, có vườn cây, có đồi cát. Ông dẫn cháu đi một vòng.",
+ "diem": [
+  {
+   "id": "pha",
+   "ten": "Phá Tam Giang",
+   "phu": "Đồng cỏ dưới nước",
+   "tranh": "tranh/canh/hue-pha.webp",
+   "moTa": "Thuyền có mui trên phá Tam Giang, bên những hàng cọc bắt cá",
+   "loi": "Sông chảy ra, biển tràn vào, nước ở đây hơi mặn. Người ta gọi là nước lợ.",
+   "biet": [
+    "Phá Tam Giang nối với đầm Cầu Hai. Đây là vùng đầm phá lớn nhất Đông Nam Á.",
+    "Dưới nước có cả đồng cỏ. Các nhà khoa học đếm được 6 loài cỏ biển ở đây.",
+    "Cỏ biển là cây thật: có rễ, có lá, nở hoa dưới nước.",
+    "Cỏ từng mất nhiều. Từ năm 2009 đến 2017, cỏ đã mọc lại gấp đôi."
+   ],
+   "doan": {
+    "hoi": "Đồng cỏ dưới phá giúp được gì?",
+    "chon": [
+     "Làm chỗ ở cho tôm cá nhỏ",
+     "Làm nước mặn hơn",
+     "Che nắng cho thuyền"
+    ],
+    "dung": 0,
+    "giai": "Tôm cá nhỏ vào đám cỏ để trốn và tìm thức ăn. Giữ cỏ là giữ nhà cho chúng."
+   },
+   "cay": [
+    "co-bien",
+    "duoc",
+    "ban"
+   ],
+   "tram": [
+    "2-1",
+    "2-4"
+   ],
+   "ngoaiDoi": "Đi chơi ven phá cùng người lớn. Đứng trên bờ, em tìm xem có mảnh cỏ nào dạt vào không.",
+   "nguon": [
+    {
+     "ten": "Cao Văn Lương và cộng sự, 2020: Thực vật thủy sinh ở đầm phá Tam Giang - Cầu Hai (tiếng Anh)",
+     "url": "https://doi.org/10.15625/1859-3097/20/2/12965"
+    },
+    {
+     "ten": "Wikipedia: Seagrass (cỏ biển) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Seagrass"
+    }
+   ]
+  },
+  {
+   "id": "ru-cha",
+   "ten": "Rú Chá",
+   "phu": "Khu rừng đổi màu",
+   "tranh": "tranh/canh/hue-ru-cha.webp",
+   "moTa": "Rừng chá mọc trên bùn, có cây lá vàng, lá đỏ",
+   "loi": "“Rú” là rừng, “chá” là tên cây. Rú Chá là rừng cây chá, cháu nhé.",
+   "biet": [
+    "Rừng nằm ven phá Tam Giang, đất bùn, nước lợ.",
+    "Rễ chá bò ngoằn ngoèo trên mặt bùn.",
+    "Khoảng tháng 9, lá chá ngả vàng rồi rụng.",
+    "Các nhà khoa học tìm thấy 27 loài cây ở khu rừng nhỏ này."
+   ],
+   "anToan": "Nhựa trắng của cây chá rất độc, dính vào mắt rất nguy hiểm. Em chỉ ngắm, không bẻ cành, không hái lá.",
+   "doan": {
+    "hoi": "Vì sao rừng ngập mặn quý với người ở ven phá?",
+    "chon": [
+     "Rừng cản bớt sóng gió",
+     "Rừng làm hết mưa",
+     "Rừng đuổi cá đi xa"
+    ],
+    "dung": 0,
+    "giai": "Rễ và thân cây chằng chịt, sóng đi qua yếu bớt. Bùn đất cũng được giữ lại."
+   },
+   "cay": [
+    "cha",
+    "duoc",
+    "ban"
+   ],
+   "tram": [
+    "2-6",
+    "2-4"
+   ],
+   "ngoaiDoi": "Đi cùng người lớn, đi trên đường có sẵn. Em đếm xem thấy mấy màu lá, rồi vẽ lại.",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Rú Chá",
+     "url": "https://vi.wikipedia.org/wiki/R%C3%BA_Ch%C3%A1"
+    },
+    {
+     "ten": "VnExpress: Rú Chá vào thu",
+     "url": "https://vnexpress.net/ru-cha-vao-thu-4162117.html"
+    },
+    {
+     "ten": "Trần Hiếu Quang và cộng sự: Đa dạng thực vật ngập mặn ở Rú Chá",
+     "url": "https://vjfs.vafs.gov.vn/js/article/view/439"
+    },
+    {
+     "ten": "NParks Singapore: Excoecaria agallocha (tiếng Anh)",
+     "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2893"
+    },
+    {
+     "ten": "Wikipedia: Mangrove (cây ngập mặn) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Mangrove"
+    }
+   ]
+  },
+  {
+   "id": "thanh-tra",
+   "ten": "Vườn thanh trà",
+   "phu": "Quả ngọt nhờ phù sa",
+   "tranh": "tranh/canh/hue-thanh-tra.webp",
+   "moTa": "Vườn thanh trà sai quả, ông và Mầm đứng dưới gốc cây",
+   "loi": "Thanh trà là một giống bưởi của Huế. Vườn ở Thủy Biều nằm ngay bên sông Hương.",
+   "biet": [
+    "Nước sông dâng lên, để lại lớp đất mịn. Đất ấy gọi là phù sa.",
+    "Cuống lá thanh trà có hai cánh nhỏ, trông như chiếc lá thắt eo.",
+    "Quả chín rộ vào khoảng tháng 7 đến tháng 9.",
+    "Phù sa giúp cây. Nhưng ngập nhiều ngày thì cây có thể chết."
+   ],
+   "doan": {
+    "hoi": "Vì sao vườn ven sông hay tốt cây?",
+    "chon": [
+     "Phù sa thêm chất khoáng cho đất",
+     "Cây thích nghe tiếng sóng",
+     "Ven sông không có sâu"
+    ],
+    "dung": 0,
+    "giai": "Phù sa mang theo chất khoáng. Rễ hút chất khoáng cùng với nước để cây lớn."
+   },
+   "cay": [
+    "thanh-tra",
+    "nhan",
+    "mit"
+   ],
+   "tram": [
+    "6-4",
+    "7-1"
+   ],
+   "ngoaiDoi": "Tìm một chiếc lá bưởi hoặc lá thanh trà đã rụng. Em xem cuống lá có “eo” không.",
+   "nguon": [
+    {
+     "ten": "VietnamPlus: Xây dựng thương hiệu bưởi thanh trà",
+     "url": "https://www.vietnamplus.vn/xay-dung-thuong-hieu-de-buoi-thanh-tra-vuon-xa-post223557.vnp"
+    },
+    {
+     "ten": "VietnamPlus: Bưởi thanh trà ở thành phố Huế",
+     "url": "https://www.vietnamplus.vn/dac-san-tien-vua-buoi-thanh-tra-o-thanh-pho-hue-duoc-mua-duoc-gia-post1131050.vnp"
+    },
+    {
+     "ten": "Wikipedia: Pomelo (bưởi) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Pomelo"
+    }
+   ]
+  },
+  {
+   "id": "ru-cat",
+   "ten": "Rú cát",
+   "phu": "Khu rừng giữ cát",
+   "tranh": "tranh/canh/hue-ru-cat.webp",
+   "moTa": "Khu rừng nhỏ có tràm và sim mọc trên cát",
+   "loi": "Giữa vùng cát nóng vẫn có những khu rừng nhỏ. Người Huế gọi là rú cát.",
+   "biet": [
+    "Rú cát giúp giữ nước. Vùng cát không có cây thì dễ thiếu nước.",
+    "Chỗ cát trũng, ẩm có cây tràm. Chỗ cát cao, khô có cây bụi và cỏ.",
+    "Cây giữ cát, cát đỡ bay vào ruộng vườn.",
+    "Làng Phò Trạch có lệ làng để giữ rú. Lệ ấy truyền qua nhiều đời."
+   ],
+   "doan": {
+    "hoi": "Nếu chặt hết rú cát thì sao?",
+    "chon": [
+     "Gió đưa cát vào ruộng vườn",
+     "Cát biến thành đất đen",
+     "Trời sẽ mát hơn"
+    ],
+    "dung": 0,
+    "giai": "Rễ cây giữ cát, tán cây cản gió. Không còn cây, cát dễ bay đi xa."
+   },
+   "cay": [
+    "tram",
+    "sim",
+    "phi-lao"
+   ],
+   "tram": [
+    "2-3",
+    "7-2"
+   ],
+   "ngoaiDoi": "Lấy hai khay cát, một khay cắm vài nhánh cây khô. Em quạt nhẹ xem khay nào cát bay ít hơn. Nhớ đeo kính và rửa tay.",
+   "nguon": [
+    {
+     "ten": "Trương Thị Hiếu Thảo và cộng sự, 2015: Các quần xã thực vật vùng cát nội đồng Thừa Thiên Huế",
+     "url": "https://jos.hueuni.edu.vn/index.php/hujos-ard/article/view/2943"
+    },
+    {
+     "ten": "Huế ngày nay: Phục hồi rừng tự nhiên trên cát",
+     "url": "https://huengaynay.vn/kinh-te/nong-nghiep-nong-thon/phuc-hoi-rung-tu-nhien-tren-cat-se-tang-tinh-da-dang-sinh-hoc-94396.html"
+    },
+    {
+     "ten": "Đại học Huế: Quản lý rừng cộng đồng ở làng Phò Trạch",
+     "url": "https://jos.hueuni.edu.vn/index.php/HUJOS-ARD/article/view/3012"
+    }
+   ]
+  }
+ ],
+ "duyet": "chua-duyet"
+}

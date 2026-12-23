@@ -1,4 +1,4 @@
-// Một trạm đi qua bảy nhịp: tò mò, đoán, khám phá, vỡ lẽ, chơi, ra ngoài đời, quà.
+// Một trạm đi qua sáu nhịp: đoán (có tranh, đáp án có hình), khám phá, vỡ lẽ, chơi, ra ngoài đời, quà.
 import { toKhoi } from '../loi/to-khoi.js';
 import { tao, taiJson, loiThoai, nutLoa, theoMuc, laBe } from './chung.js';
 import { taiBanDo, banDo } from './ban-do.js';
@@ -8,8 +8,9 @@ import { ghiViec, huyMoi } from '../loi/huy-hieu.js';
 import { keng, vui, dung } from '../loi/am-thanh.js';
 import { hienDan } from '../loi/hoat-canh.js';
 
-const NHIP = ['Tò mò', 'Đoán', 'Khám phá', 'Vỡ lẽ', 'Chơi', 'Ngoài đời', 'Quà'];
+const NHIP = ['Đoán', 'Khám phá', 'Vỡ lẽ', 'Chơi', 'Ngoài đời', 'Quà'];
 const TEN = { ong: 'Ông', mam: 'Mầm', dom: 'Đốm' };
+export const hinhDoan = (id, i) => `tranh/doan/${id}-${i}.webp`;
 const thoai = l => loiThoai(l.ai, TEN[l.ai], theoMuc(l.cau));
 const nut = (chu, lam, chinh = true) => tao('button', { class: `nut ${chinh ? 'chinh to' : ''}`, type: 'button', onclick: lam }, chu);
 export const hinhSao = sang => {
@@ -42,7 +43,7 @@ export async function manTram(id) {
   const thanh = tao('ol', { class: 'thanh-nhip', 'aria-label': 'Các bước của trạm' });
   const cu = lay().tram[id] ?? {};
   // Vào lại trạm thì các bước đã qua vẫn mở, bé bấm số ở thanh trên để tới thẳng
-  let nhip = 0, xaNhat = cu.choi ? 6 : cu.khamPha ? 4 : cu.doan !== undefined ? 2 : 0, doan = cu.doan ?? null, luot = 0;
+  let nhip = 0, xaNhat = cu.choi ? 5 : cu.khamPha ? 3 : cu.doan !== undefined ? 1 : 0, doan = cu.doan ?? null, luot = 0;
 
   function veThanh() {
     thanh.replaceChildren(...NHIP.map((ten, i) => tao('li', {},
@@ -55,7 +56,7 @@ export async function manTram(id) {
     dung();
     const noi = await VE[i]();
     if (l !== luot) return;
-    veThanh();
+    veThanh(); san.classList.remove('da-doan');
     san.replaceChildren(...noi.flat().filter(Boolean));
     hienDan(san);
     if (cuon) { san.focus({ preventScroll: true }); dau.scrollIntoView({ block: 'start' }); }
@@ -63,15 +64,20 @@ export async function manTram(id) {
   const tiep = (chu = 'Đi tiếp') => nut(chu, () => { keng(); toi(nhip + 1); });
 
   const VE = [
-    () => [
-      tao('img', { class: 'canh-tram', src: `tranh/canh/${t.toMo.canh}.webp`, alt: t.toMo.moTa }),
-      ...t.toMo.loi.map(thoai),
-      tao('p', { class: 'giua nut-noi' }, tiep('Mình cùng đoán nào'))],
-
-    () => [
-      tao('h2', {}, t.doan.cauHoi), nutLoa(`${t.doan.cauHoi} ${t.doan.luaChon.join('. ')}.`),
-      tao('p', { class: 'phu' }, 'Đoán thử thôi, chưa cần đúng.'),
-      tao('div', { class: 'lua-chon' }, t.doan.luaChon.map((c, i) => tao('button', { class: 'the o-chon', type: 'button', 'aria-pressed': String(doan === i), onclick: () => { doan = i; ghiDoan(id, i); keng(); toi(2); } }, c)))],
+    // Nhìn cảnh, chọn một hình, nhân vật đáp lại đúng ý bé chọn rồi rủ đi thử
+    () => {
+      const [mo, ru] = t.toMo.loi, noi = tao('div', { class: 'noi-doan', 'aria-live': 'polite' }, thoai(mo)), di = tao('p', { class: 'giua nut-noi' });
+      const nut3 = t.doan.luaChon.map((c, i) => tao('button', { class: 'the o-chon co-hinh', type: 'button', 'aria-pressed': 'false', onclick: () => chon(i) }, tao('img', { src: hinhDoan(id, i), alt: '', width: 360, height: 270 }), tao('span', {}, c)));
+      function chon(i) {
+        doan = i; ghiDoan(id, i); keng(520 + i * 80); nut3.forEach((b, k) => b.setAttribute('aria-pressed', String(k === i)));
+        san.classList.add('da-doan'); noi.replaceChildren(loiThoai(ru.ai, TEN[ru.ai], `${t.doan.dap[i]} ${theoMuc(ru.cau)}`)); hienDan(noi);
+        if (!di.firstChild) di.append(tiep('Mình thử xem!'));
+      }
+      return [
+        tao('div', { class: 'canh-song' }, tao('img', { class: 'canh-tram', src: `tranh/canh/${t.toMo.canh}.webp`, alt: t.toMo.moTa })), noi,
+        tao('div', { class: 'cau-doan' }, tao('h2', {}, t.doan.cauHoi), nutLoa(`${t.doan.cauHoi} ${t.doan.luaChon.join('. ')}.`)),
+        tao('div', { class: 'lua-chon ba-hinh' }, nut3), di];
+    },
 
     async () => {
       const cho = tao('div', { class: 'cho-tiep', 'aria-live': 'polite' });
@@ -90,8 +96,8 @@ export async function manTram(id) {
       const cau = theoMuc(t.voLe);
       return [
         tao('h2', {}, 'À, ra là thế!'),
+        nhinLai(),
         loiThoai('ong', 'Ông', cau.join(' ')),
-        doan !== null && tao('div', { class: 'the nhin-lai' }, tao('p', {}, tao('strong', {}, 'Lúc đầu em đoán: '), t.doan.luaChon[doan]), tao('p', {}, t.doan.nhinLai[doan])),
         ...ngan(),
         tao('p', { class: 'giua' }, tiep('Chơi với ông nào'))];
     },
@@ -112,10 +118,11 @@ export async function manTram(id) {
     async () => { const phieu = (await taiJson('noi-dung/phieu.json')).find(p => p.tram === id); return [
       tao('h2', {}, 'Ra ngoài đời'),
       loiThoai('ong', 'Ông', theoMuc(t.ngoaiDoi.viec)),
+      tao('p', { class: 'the do-nha' }, tao('strong', {}, 'Đố người nhà: '), `“${t.doan.cauHoi}” Xem ai đoán trúng nhé!`),
       tao('p', { class: 'the an-toan' }, tao('strong', {}, 'Nhớ nhé: '), t.ngoaiDoi.anToan),
       tao('p', { class: 'giua hang' },
-        nut('Em làm rồi', () => { ghiSao(id, 'ngoaiDoi'); vui(); toi(6); }),
-        nut('Để lúc khác', () => toi(6), false),
+        nut('Em làm rồi', () => { ghiSao(id, 'ngoaiDoi'); vui(); toi(5); }),
+        nut('Để lúc khác', () => toi(5), false),
         phieu && tao('a', { class: 'nut', href: `#/phieu/${phieu.id}` }, 'In phiếu này'))]; },
 
     async () => {
@@ -139,6 +146,12 @@ export async function manTram(id) {
           xongVung(v) && tao('a', { class: 'nut chinh', href: `#/mung/${v.id}` }, 'Nhận giấy khen'))];
     },
   ];
+
+  // Đặt hình bé đã đoán cạnh hình của điều vừa thấy
+  function nhinLai() {
+    const d = t.doan, o = (i, nhan) => tao('figure', {}, tao('figcaption', {}, nhan), tao('img', { src: hinhDoan(id, i), alt: '', width: 360, height: 270 }), tao('span', {}, d.luaChon[i]));
+    return tao('div', { class: 'the nhin-lai' }, tao('div', { class: 'hai-hinh' }, doan !== null && doan !== d.dung && o(doan, 'Em đã đoán'), o(d.dung, doan === d.dung ? 'Em đoán trúng!' : 'Thật ra là')), tao('p', {}, d.nhinLai[doan ?? d.dung].replace(doan === null ? /^Đúng[^!]*! / : /^$/, '')));
+  }
 
   function ngan() {
     const moSan = lay().muc === 'nguoi-lon';

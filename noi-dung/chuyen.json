@@ -1,0 +1,118 @@
+{
+ "ten": "Cuốn sổ của Ông",
+ "phim": [
+  {
+   "canh": "vuon",
+   "cau": "Ông có một khu vườn rộng ơi là rộng."
+  },
+  {
+   "canh": "so",
+   "cau": "Cây nào ông cũng vẽ vào cuốn sổ này."
+  },
+  {
+   "canh": "suong",
+   "cau": "Một sáng nọ, Sương Quên kéo về. Cây cối nhạt màu dần."
+  },
+  {
+   "canh": "gio",
+   "ai": "ong",
+   "cau": "Ối! Gió cuốn mất bảy trang sổ của ông rồi!"
+  },
+  {
+   "canh": "mam",
+   "ai": "mam",
+   "cau": "Chào bạn! Mình là Mầm, hạt giống ông nhặt được."
+  },
+  {
+   "canh": "hoi",
+   "ai": "mam",
+   "cau": "Mình sẽ lớn thành cây gì nhỉ? Trong sổ có ghi đấy!"
+  },
+  {
+   "canh": "dom",
+   "ai": "dom",
+   "cau": "Mình là Đốm! Bạn nhìn kỹ cây nào, sương quanh cây ấy tan."
+  }
+ ],
+ "xua": {
+  "moi": "Bạn thử xem! Lấy tay xoa lên màn sương nào.",
+  "nho": "Nhờ Đốm xua giúp",
+  "xong": "Một trang sổ đây rồi! Cháu tìm nốt với ông nhé?"
+ },
+ "trang": [
+  {
+   "vung": 1,
+   "ten": "Trang có dấu bàn tay",
+   "loi": "Hôm nay ông đo cây trong vườn. Cây thấp, cây cao, cây nào cũng có việc của mình.",
+   "manhMoi": "Hạt nhỏ của ông sẽ thành cây thân gỗ, cao hơn mái nhà.",
+   "noi": "Mình mà cao hơn mái nhà á? Giờ mình mới bằng hòn bi!"
+  },
+  {
+   "vung": 2,
+   "ten": "Trang còn dính cát",
+   "loi": "Ông đi từ phá nước lên đồi cát. Mỗi nơi có những cây quen sống ở nơi ấy.",
+   "manhMoi": "Hạt này ưa đất ẩm mà không đọng nước. Đừng trồng dưới ao.",
+   "noi": "Vậy mình không phải họ hàng của sen rồi."
+  },
+  {
+   "vung": 3,
+   "ten": "Trang ép chiếc lá",
+   "loi": "Rễ hút nước, thân đưa nước lên, lá đón nắng. Cả cây cùng làm việc, không ai nghỉ.",
+   "manhMoi": "Lá của cây này gồm nhiều lá nhỏ, xếp hai bên một cuống.",
+   "noi": "Một chiếc lá mà nhiều lá nhỏ. Giống lá phượng ấy nhỉ?"
+  },
+  {
+   "vung": 4,
+   "ten": "Trang ố nắng",
+   "loi": "Lá lấy nắng, nước và khí trời làm ra thức ăn. Bếp của cây không có khói.",
+   "manhMoi": "Cây này lớn lên sẽ có tán tròn, che mát cả góc sân.",
+   "noi": "Mình sẽ thành cái ô cho mọi người ngồi mát!"
+  },
+  {
+   "vung": 5,
+   "ten": "Trang thơm mùi lá mục",
+   "loi": "Lá rụng xuống, nấm và vi khuẩn phân hủy dần. Đất nhờ vậy mà màu mỡ thêm.",
+   "manhMoi": "Hạt này ưa đất nhiều mùn, nơi có nhiều lá mục.",
+   "noi": "Hèn gì ở đây mình thấy dễ chịu ghê!"
+  },
+  {
+   "vung": 6,
+   "ten": "Trang vương phấn hoa",
+   "loi": "Ong ghé hoa lấy mật, phấn theo ong sang hoa khác. Rồi hoa thành quả, trong quả có hạt.",
+   "manhMoi": "Hoa của cây nhỏ xíu, vàng nhạt. Quả tròn, vỏ nâu, mọc thành chùm.",
+   "noi": "Quả tròn, vỏ nâu, thành chùm. Mình đoán ra rồi, bạn thì sao?"
+  },
+  {
+   "vung": 7,
+   "ten": "Trang lấm đất",
+   "loi": "Một nắm đất có biết bao sinh vật đang sống. Giữ đất là giữ nhà cho hạt.",
+   "manhMoi": "Hạt tròn, bóng, có một đốm trắng như con mắt.",
+   "noi": "Đúng là mình rồi! Ông tả mình đấy."
+  }
+ ],
+ "ket": {
+  "ten": "Mầm là hạt nhãn!",
+  "loi": [
+   [
+    "ong",
+    "Đủ bảy trang rồi. Mầm là hạt nhãn, cháu ạ. Ông nhặt được dưới gốc nhãn đầu vườn."
+   ],
+   [
+    "mam",
+    "Mình sẽ thành cây nhãn! Còn lâu mình mới cao, nhưng mình không vội đâu."
+   ],
+   [
+    "ong",
+    "Trồng một cái cây là chờ đợi nhiều năm. Ông cháu mình cùng chờ nhé."
+   ]
+  ],
+  "cay": "nhan"
+ },
+ "nguon": [
+  {
+   "ten": "Wikipedia: Longan (nhãn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Longan"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

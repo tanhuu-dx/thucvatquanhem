@@ -24,11 +24,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Nhìn bằng mắt có biết nấm nào độc không?",
+  "cauHoi": "Nhìn bằng mắt, có biết nấm nào độc không?",
   "luaChon": [
    "Có, nhìn màu là biết",
    "Có, nếu nhìn thật kỹ",
-   "Không, không ai đoán chắc được"
+   "Không ai đoán chắc được"
+  ],
+  "dung": 2,
+  "dap": [
+   "Nhìn màu à? Để xem phòng xét nghiệm nói gì!",
+   "Nhìn thật kỹ à? Để xem phòng xét nghiệm nói gì!",
+   "Không ai chắc à? Để xem phòng xét nghiệm nói gì!"
   ],
   "nhinLai": [
    "Màu nào cũng có thể độc, kể cả màu trắng. Không đoán được đâu.",

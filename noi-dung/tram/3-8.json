@@ -16,10 +16,7 @@
    },
    {
     "ai": "ong",
-    "cau": {
-     "be": "Đúng đấy. Mình làm lại giấy cũ thành giấy mới nhé!",
-     "lon": "Giấy làm từ sợi gỗ, như gỗ cây keo kia. Giấy cũ còn làm lại được nữa. Mình thử nhé!"
-    }
+    "cau": "Mình làm giấy cũ thành giấy mới rồi xem nhé!"
    }
   ]
  },
@@ -29,6 +26,12 @@
    "Lá cây",
    "Gỗ thân cây",
    "Hoa"
+  ],
+  "dung": 1,
+  "dap": [
+   "Lá à? Cháu nghĩ xem lá có dai không!",
+   "Gỗ à? Gỗ cứng thế mà thành giấy mềm sao?",
+   "Hoa à? Vậy giấy phải thơm lắm nhỉ!"
   ],
   "nhinLai": [
    "Lá mềm và ít sợi, khó làm giấy viết.",

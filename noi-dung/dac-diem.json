@@ -1,0 +1,555 @@
+{
+ "dang": {
+  "go": "Cây thân gỗ",
+  "bui": "Cây bụi",
+  "co": "Cây thân cỏ",
+  "leo": "Dây leo, dây bò",
+  "nuoc": "Cây sống dưới nước",
+  "nam": "Nấm (không phải cây)"
+ },
+ "cay": {
+  "ban": {
+   "dang": "go",
+   "re": "Rễ thở nhọn, mọc ngược lên khỏi bùn",
+   "la": "Lá dày, hình bầu dục",
+   "hoa": "Hoa đỏ, nhiều nhị dài, nở đêm",
+   "qua": "Quả tròn dẹt như bánh xe nhỏ, nhiều hạt"
+  },
+  "bang": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá to, đổi đỏ trước khi rụng",
+   "hoa": "Hoa trắng nhỏ, mọc thành dải",
+   "qua": "Quả có một hạt cứng, nổi trên nước"
+  },
+  "beo-cai": {
+   "dang": "nuoc",
+   "re": "Rễ chùm, buông trong nước",
+   "la": "Lá xếp như bông hoa, phủ lông nhỏ",
+   "hoa": "Hoa tí hon, giấu giữa đám lá",
+   "qua": "Quả rất nhỏ. Hay đẻ cây con từ nhánh ngang"
+  },
+  "beo-tay": {
+   "dang": "nuoc",
+   "re": "Rễ chùm, buông trong nước",
+   "la": "Lá tròn, cuống phồng như phao",
+   "hoa": "Hoa tím nhạt, mọc thành cụm",
+   "qua": "Quả nhỏ. Hay đẻ cây con từ nhánh ngang"
+  },
+  "bi-do": {
+   "dang": "leo",
+   "re": "Rễ cọc",
+   "la": "Lá to, có lông, gân tỏa ra như ngón tay",
+   "hoa": "Hoa vàng, hoa đực và hoa cái riêng",
+   "qua": "Quả to, nhiều hạt dẹt"
+  },
+  "bim-bim": {
+   "dang": "leo",
+   "re": "Rễ cọc",
+   "la": "Lá hình trái tim hoặc chia thùy",
+   "hoa": "Hoa hình loa, nở buổi sáng",
+   "qua": "Quả tròn nhỏ, khô thì nứt",
+   "anToan": "Hạt có độc, không cho vào miệng."
+  },
+  "bo-cong-anh": {
+   "dang": "co",
+   "re": "Rễ cọc dài",
+   "la": "Lá mọc sát đất, mép răng cưa",
+   "hoa": "Bông vàng, ghép từ nhiều hoa nhỏ",
+   "qua": "Quả nhỏ có dù, bay theo gió"
+  },
+  "bong-nuoc": {
+   "dang": "co",
+   "re": "Rễ chùm",
+   "la": "Lá dài hẹp, mép răng cưa",
+   "hoa": "Hoa hồng, đỏ, trắng, mọc sát thân",
+   "qua": "Quả chín bung ra, bắn hạt"
+  },
+  "bong-vai": {
+   "dang": "bui",
+   "re": "Rễ cọc",
+   "la": "Lá chia thùy như bàn tay",
+   "hoa": "Hoa vàng nhạt, sau ngả hồng",
+   "qua": "Quả khô nứt ra, hạt bọc sợi bông"
+  },
+  "ca-chua": {
+   "dang": "co",
+   "re": "Rễ cọc",
+   "la": "Lá xẻ thành nhiều mảnh",
+   "hoa": "Hoa vàng",
+   "qua": "Quả mọng, nhiều hạt",
+   "anToan": "Không ăn lá và thân cây."
+  },
+  "ca-rot": {
+   "dang": "co",
+   "re": "Rễ cọc phình to thành củ",
+   "la": "Lá xẻ rất nhỏ",
+   "hoa": "Hoa trắng nhỏ, xòe như chiếc ô",
+   "qua": "Quả khô nhỏ, có gai mềm"
+  },
+  "ca-tim": {
+   "dang": "co",
+   "re": "Rễ cọc",
+   "la": "Lá to, có lông",
+   "hoa": "Hoa tím",
+   "qua": "Quả mọng, nhiều hạt nhỏ",
+   "anToan": "Không ăn lá và hoa của cây."
+  },
+  "cai-xanh": {
+   "dang": "co",
+   "re": "Rễ cọc",
+   "la": "Lá to, mềm, gân hình lông chim",
+   "hoa": "Hoa vàng, bốn cánh",
+   "qua": "Quả dài, khô thì tách đôi"
+  },
+  "cao-su": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá gồm ba lá nhỏ",
+   "hoa": "Hoa vàng nhạt, nhỏ, không có cánh",
+   "qua": "Quả ba ngăn, khô thì nổ, bắn hạt",
+   "anToan": "Hạt có độc, không cho vào miệng."
+  },
+  "cau": {
+   "dang": "go",
+   "re": "Rễ chùm",
+   "la": "Lá dài, xẻ hai bên như lông chim",
+   "hoa": "Hoa trắng ngà, nhỏ, mọc thành buồng",
+   "qua": "Quả hình trứng, một hạt"
+  },
+  "cha": {
+   "dang": "go",
+   "re": "Rễ bò ngoằn ngoèo sát mặt bùn",
+   "la": "Lá nhỏ, già thì ngả đỏ",
+   "hoa": "Hoa vàng xanh, cây đực và cây cái riêng",
+   "qua": "Quả nhỏ ba ngăn, khô thì tách",
+   "anToan": "Nhựa trắng rất độc, nguy hiểm cho mắt. Chỉ ngắm, không chạm."
+  },
+  "chuoi": {
+   "dang": "co",
+   "re": "Rễ chùm",
+   "la": "Lá rất to, gân song song chạy từ giữa ra mép",
+   "hoa": "Hoa nằm trong bắp chuối màu tím đỏ",
+   "qua": "Quả mọng, chuối ăn hầu như không có hạt"
+  },
+  "co-bien": {
+   "dang": "nuoc",
+   "re": "Rễ mọc từ thân ngầm dưới cát",
+   "la": "Lá dài, mềm",
+   "hoa": "Hoa rất nhỏ, nở dưới nước",
+   "qua": "Quả nhỏ, chín dưới nước"
+  },
+  "co-ga": {
+   "dang": "co",
+   "re": "Rễ chùm, mọc cả ở các đốt thân",
+   "la": "Lá nhỏ hẹp, gân song song",
+   "hoa": "Hoa nhỏ, xếp trên bông xòe như ngón tay",
+   "qua": "Quả khô rất nhỏ"
+  },
+  "co-vetiver": {
+   "dang": "co",
+   "re": "Rễ chùm, đâm rất sâu",
+   "la": "Lá dài hẹp, gân song song",
+   "hoa": "Hoa nhỏ, xếp thành bông màu tím nâu",
+   "qua": "Giống trồng giữ đất hiếm khi có hạt. Trồng bằng cách tách bụi"
+  },
+  "da": {
+   "dang": "go",
+   "re": "Rễ cọc, thêm rễ thả từ cành",
+   "la": "Lá dày, bóng",
+   "hoa": "Hoa giấu kín bên trong quả",
+   "qua": "Quả nhỏ, nhiều hạt tí hon",
+   "anToan": "Nhựa trắng có thể làm ngứa da."
+  },
+  "dam-but": {
+   "dang": "bui",
+   "re": "Rễ cọc",
+   "la": "Lá hình trứng, mép răng cưa",
+   "hoa": "Hoa đỏ to, cột nhị dài",
+   "qua": "Hiếm khi có quả. Trồng bằng cành"
+  },
+  "dau-rai": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá to, gân nổi rõ",
+   "hoa": "Hoa trắng hồng",
+   "qua": "Quả có hai cánh đỏ, xoay khi rơi"
+  },
+  "dau-tay": {
+   "dang": "co",
+   "re": "Rễ chùm",
+   "la": "Lá gồm ba lá nhỏ, mép răng cưa",
+   "hoa": "Hoa trắng, năm cánh",
+   "qua": "Phần đỏ là đế hoa phình to. Chấm nhỏ bên ngoài mới là quả"
+  },
+  "dau-xanh": {
+   "dang": "co",
+   "re": "Rễ cọc, có nốt sần",
+   "la": "Lá gồm ba lá nhỏ",
+   "hoa": "Hoa vàng",
+   "qua": "Quả đậu dài, nhiều hạt nhỏ"
+  },
+  "dua": {
+   "dang": "go",
+   "re": "Rễ chùm",
+   "la": "Lá dài, xẻ hai bên như lông chim",
+   "hoa": "Hoa vàng nhạt, nhỏ, mọc thành buồng",
+   "qua": "Quả to, vỏ xơ, nổi trên nước"
+  },
+  "duoc": {
+   "dang": "go",
+   "re": "Rễ chống như cái nơm",
+   "la": "Lá dày, bóng, đầu nhọn",
+   "hoa": "Hoa vàng nhạt, nhỏ",
+   "qua": "Hạt nảy mầm ngay trên cây mẹ"
+  },
+  "duong-xi": {
+   "dang": "co",
+   "re": "Rễ chùm",
+   "la": "Lá xẻ nhỏ, lá non cuộn tròn",
+   "hoa": "Không có hoa",
+   "qua": "Không có quả và hạt. Sinh sôi bằng bào tử"
+  },
+  "gung": {
+   "dang": "co",
+   "re": "Rễ chùm, mọc từ củ là thân ngầm",
+   "la": "Lá dài hẹp, gân song song",
+   "hoa": "Hoa vàng xanh có viền tím, ít gặp",
+   "qua": "Hiếm khi có quả. Trồng bằng củ"
+  },
+  "hoa-cuc": {
+   "dang": "co",
+   "re": "Rễ chùm",
+   "la": "Lá chia thùy, có mùi thơm",
+   "hoa": "Bông ghép từ rất nhiều hoa nhỏ",
+   "qua": "Quả khô rất nhỏ, trông như hạt"
+  },
+  "hoa-dao": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá dài hẹp, mép răng cưa nhỏ",
+   "hoa": "Hoa hồng, nở trước khi ra lá",
+   "qua": "Quả có lông mịn, một hạt cứng",
+   "anToan": "Nhân bên trong hạt có độc, không ăn."
+  },
+  "hoa-giay": {
+   "dang": "leo",
+   "re": "Rễ cọc",
+   "la": "Lá mềm, hình trứng",
+   "hoa": "Hoa thật nhỏ, trắng, giữa ba lá màu",
+   "qua": "Quả khô nhỏ, ít gặp",
+   "anToan": "Thân có gai nhọn."
+  },
+  "hoa-hong": {
+   "dang": "bui",
+   "re": "Rễ cọc",
+   "la": "Lá gồm nhiều lá nhỏ, mép răng cưa",
+   "hoa": "Hoa nhiều cánh, nhiều màu",
+   "qua": "Quả tròn nhỏ, đỏ khi chín",
+   "anToan": "Thân có gai nhọn."
+  },
+  "hoa-phan": {
+   "dang": "co",
+   "re": "Rễ cọc, phình to",
+   "la": "Lá hình trứng, đầu nhọn",
+   "hoa": "Hoa hình loa, nở lúc chiều muộn",
+   "qua": "Quả nhỏ màu đen, trông như hạt tiêu",
+   "anToan": "Hạt và rễ có độc, không cho vào miệng."
+  },
+  "hoa-quynh": {
+   "dang": "bui",
+   "re": "Rễ chùm, mảnh",
+   "la": "Không thấy lá. Thân dẹt làm việc thay lá",
+   "hoa": "Hoa trắng to, nở một đêm",
+   "qua": "Ít khi có quả. Trồng bằng đoạn thân"
+  },
+  "hung-que": {
+   "dang": "co",
+   "re": "Rễ cọc",
+   "la": "Lá hình trứng, rất thơm",
+   "hoa": "Hoa trắng hoặc tím nhạt, nhỏ",
+   "qua": "Quả khô nhỏ, gặp nước phồng chất nhầy"
+  },
+  "huong-duong": {
+   "dang": "co",
+   "re": "Rễ cọc",
+   "la": "Lá to, nhám, hình trái tim",
+   "hoa": "Bông to, ghép từ hàng trăm hoa nhỏ",
+   "qua": "Quả khô vỏ cứng, trong có một hạt"
+  },
+  "keo": {
+   "dang": "go",
+   "re": "Rễ cọc, có nốt sần",
+   "la": "Cuống lá dẹt ra, trông như chiếc lá",
+   "hoa": "Hoa trắng ngà, dài như đuôi sóc",
+   "qua": "Quả đậu xoắn lại, hạt đen"
+  },
+  "khoai-mon": {
+   "dang": "co",
+   "re": "Rễ chùm, mọc từ củ là thân ngầm",
+   "la": "Lá to hình khiên, nước lăn tròn trên lá",
+   "hoa": "Hoa nhỏ, trong một chiếc mo vàng, ít gặp",
+   "qua": "Hiếm khi có quả. Trồng bằng củ",
+   "anToan": "Nhựa làm ngứa da. Không ăn củ, lá còn sống."
+  },
+  "la-bong": {
+   "dang": "co",
+   "re": "Rễ chùm",
+   "la": "Lá dày, mọng nước, mọc cây con ở mép",
+   "hoa": "Hoa hình chuông, treo ngược",
+   "qua": "Quả khô nhỏ, ít gặp",
+   "anToan": "Cây có độc, không cho vào miệng."
+  },
+  "lac": {
+   "dang": "co",
+   "re": "Rễ cọc, có nốt sần",
+   "la": "Lá gồm bốn lá nhỏ",
+   "hoa": "Hoa vàng, nở trên mặt đất",
+   "qua": "Quả chui xuống đất rồi mới lớn"
+  },
+  "lua-mi": {
+   "dang": "co",
+   "re": "Rễ chùm",
+   "la": "Lá dài hẹp, gân song song",
+   "hoa": "Hoa nhỏ, xếp thành bông",
+   "qua": "Quả khô, gọi là hạt lúa mì"
+  },
+  "lua": {
+   "dang": "co",
+   "re": "Rễ chùm",
+   "la": "Lá dài hẹp, gân song song",
+   "hoa": "Hoa nhỏ, xếp thành bông",
+   "qua": "Quả khô, bọc trong vỏ trấu"
+  },
+  "luoi-ho": {
+   "dang": "co",
+   "re": "Rễ chùm, mọc từ thân ngầm",
+   "la": "Lá cứng, dày, đứng thẳng",
+   "hoa": "Hoa trắng xanh, thơm về đêm, ít gặp",
+   "qua": "Quả mọng nhỏ màu cam, ít gặp",
+   "anToan": "Cây có độc nhẹ, không cho vào miệng."
+  },
+  "me": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá gồm nhiều lá nhỏ, xếp hai bên cuống",
+   "hoa": "Hoa vàng có vân đỏ",
+   "qua": "Quả đậu dài, vỏ nâu giòn, ruột chua"
+  },
+  "mit": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá dày, xanh bóng",
+   "hoa": "Hoa rất nhỏ, chen thành cụm",
+   "qua": "Quả rất to, ghép từ nhiều hoa, mọc trên thân"
+  },
+  "moc-nhi": {
+   "dang": "nam",
+   "re": "Không có rễ. Sợi nấm ăn vào gỗ",
+   "la": "Không có lá",
+   "hoa": "Không có hoa",
+   "qua": "Sinh sôi bằng bào tử",
+   "anToan": "Nấm hoang: chỉ nhìn, không chạm, không hái."
+  },
+  "muoi-gio": {
+   "dang": "co",
+   "re": "Rễ cọc, mảnh",
+   "la": "Lá nhỏ, mọng nước",
+   "hoa": "Hoa nhiều màu, mở khi có nắng",
+   "qua": "Quả nhỏ có nắp, hạt li ti"
+  },
+  "muop": {
+   "dang": "leo",
+   "re": "Rễ cọc",
+   "la": "Lá chia thùy, gân tỏa ra như ngón tay",
+   "hoa": "Hoa vàng, hoa đực và hoa cái riêng",
+   "qua": "Quả dài, già thì hóa xơ"
+  },
+  "nam-rom": {
+   "dang": "nam",
+   "re": "Không có rễ. Sợi nấm ăn vào rơm",
+   "la": "Không có lá",
+   "hoa": "Không có hoa",
+   "qua": "Sinh sôi bằng bào tử",
+   "anToan": "Nấm hoang: chỉ nhìn, không chạm, không hái."
+  },
+  "nam-so": {
+   "dang": "nam",
+   "re": "Không có rễ. Sợi nấm ăn vào gỗ",
+   "la": "Không có lá",
+   "hoa": "Không có hoa",
+   "qua": "Sinh sôi bằng bào tử",
+   "anToan": "Nấm hoang: chỉ nhìn, không chạm, không hái."
+  },
+  "ngo": {
+   "dang": "co",
+   "re": "Rễ chùm, thêm rễ chống gần gốc",
+   "la": "Lá dài, gân song song",
+   "hoa": "Cờ là hoa đực, bắp non là hoa cái",
+   "qua": "Mỗi hạt ngô là một quả khô"
+  },
+  "nha-dam": {
+   "dang": "co",
+   "re": "Rễ chùm",
+   "la": "Lá mọng nước, mép có răng cưa",
+   "hoa": "Hoa vàng, mọc trên cọng cao",
+   "qua": "Quả khô, ít gặp",
+   "anToan": "Mép lá nhọn. Nhựa vàng của lá không ăn được."
+  },
+  "nhan": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá gồm nhiều lá nhỏ, xếp hai bên cuống",
+   "hoa": "Hoa vàng nhạt, nhỏ, mọc thành chùm",
+   "qua": "Quả tròn vỏ nâu, một hạt bóng"
+  },
+  "ot": {
+   "dang": "co",
+   "re": "Rễ cọc",
+   "la": "Lá nhỏ, đầu nhọn",
+   "hoa": "Hoa trắng",
+   "qua": "Quả mọng, nhiều hạt dẹt",
+   "anToan": "Chất cay làm rát mắt. Chạm vào ớt thì rửa tay."
+  },
+  "phi-lao": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá là vảy tí hon. Cành nhỏ xanh làm việc thay lá",
+   "hoa": "Hoa rất nhỏ, không có cánh",
+   "qua": "Quả nhỏ có cánh, nằm trong khối như nón thông"
+  },
+  "phong-lan": {
+   "dang": "co",
+   "re": "Rễ mọc trong không khí, bám vào vỏ cây",
+   "la": "Lá dày, gân song song",
+   "hoa": "Hoa có một cánh khác hẳn, gọi là cánh môi",
+   "qua": "Quả khô, hạt nhỏ như bụi"
+  },
+  "phuong": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá gồm rất nhiều lá nhỏ, xếp hai bên cuống",
+   "hoa": "Hoa đỏ to, một cánh có đốm",
+   "qua": "Quả đậu dài, cứng như gỗ"
+  },
+  "rau-muong-bien": {
+   "dang": "leo",
+   "re": "Rễ cọc, thêm rễ ở các đốt",
+   "la": "Lá dày, xẻ đôi ở đầu",
+   "hoa": "Hoa tím hồng, hình loa",
+   "qua": "Quả khô, hạt có lông, nổi trên nước"
+  },
+  "rau-muong": {
+   "dang": "leo",
+   "re": "Rễ mọc ở các đốt thân",
+   "la": "Lá hình mũi tên",
+   "hoa": "Hoa trắng hoặc tím nhạt, hình loa",
+   "qua": "Quả khô, ít hạt"
+  },
+  "sen": {
+   "dang": "nuoc",
+   "re": "Rễ mọc từ củ sen là thân ngầm",
+   "la": "Lá tròn to, nước lăn tròn trên lá",
+   "hoa": "Hoa hồng hoặc trắng, nhiều cánh",
+   "qua": "Hạt nằm trong đài hình tổ ong"
+  },
+  "sim": {
+   "dang": "bui",
+   "re": "Rễ cọc",
+   "la": "Lá dày, mặt dưới có lông",
+   "hoa": "Hoa hồng tím, nhiều nhị",
+   "qua": "Quả mọng tím, nhiều hạt nhỏ"
+  },
+  "sung": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá hình trứng",
+   "hoa": "Hoa giấu kín bên trong quả",
+   "qua": "Quả mọc thành chùm trên thân, nhiều hạt"
+  },
+  "thanh-long": {
+   "dang": "leo",
+   "re": "Rễ chùm, thêm rễ bám trên thân",
+   "la": "Không có lá to. Thân xanh làm việc thay lá",
+   "hoa": "Hoa trắng to, nở một đêm",
+   "qua": "Quả mọng, rất nhiều hạt đen nhỏ",
+   "anToan": "Thân có gai nhỏ."
+  },
+  "thanh-tra": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá dày, cuống lá có hai cánh nhỏ",
+   "hoa": "Hoa trắng, thơm",
+   "qua": "Quả hình quả lê, chia múi",
+   "anToan": "Cành có thể có gai."
+  },
+  "thong": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá hình kim, mọc từng cặp",
+   "hoa": "Không có hoa. Có nón đực, nón cái",
+   "qua": "Không có quả. Hạt có cánh nằm trong nón"
+  },
+  "tram": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá dài hẹp, vò ra có mùi dầu",
+   "hoa": "Hoa trắng, xù như bàn chải",
+   "qua": "Quả khô nhỏ, hạt li ti"
+  },
+  "trau-khong": {
+   "dang": "leo",
+   "re": "Rễ mọc ở đốt để bám",
+   "la": "Lá hình trái tim, gân cong từ cuống lên ngọn",
+   "hoa": "Hoa rất nhỏ, xếp thành đuôi dài",
+   "qua": "Ít khi có quả. Trồng bằng đoạn thân"
+  },
+  "tre": {
+   "dang": "co",
+   "re": "Rễ chùm, mọc từ thân ngầm",
+   "la": "Lá nhỏ hẹp, gân song song",
+   "hoa": "Rất nhiều năm mới nở hoa một lần",
+   "qua": "Quả khô, hiếm gặp. Hay mọc cây con từ măng"
+  },
+  "trinh-nu": {
+   "dang": "co",
+   "re": "Rễ cọc, có nốt sần",
+   "la": "Lá gồm nhiều lá nhỏ, chạm vào thì khép",
+   "hoa": "Hoa hồng, tròn như quả bông",
+   "qua": "Quả đậu nhỏ, có lông cứng",
+   "anToan": "Thân có gai nhọn."
+  },
+  "truc-dao": {
+   "dang": "bui",
+   "re": "Rễ cọc",
+   "la": "Lá dài hẹp, dày",
+   "hoa": "Hoa hồng, đỏ hoặc trắng",
+   "qua": "Quả dài, hạt có lông bay theo gió",
+   "anToan": "Cả cây rất độc. Chỉ ngắm, không chạm."
+  },
+  "xa-cu": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá gồm nhiều lá nhỏ, xếp hai bên cuống",
+   "hoa": "Hoa trắng nhỏ",
+   "qua": "Quả tròn cứng như gỗ, hạt dẹt có cánh"
+  },
+  "xoai": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá dài, dày",
+   "hoa": "Hoa vàng nhạt, nhỏ, mọc thành chùm",
+   "qua": "Quả có một hạt to, dẹt",
+   "anToan": "Nhựa ở cuống quả có thể làm rát da."
+  },
+  "xuong-rong": {
+   "dang": "bui",
+   "re": "Rễ nông, lan rộng",
+   "la": "Lá biến thành gai. Thân xanh làm việc thay lá",
+   "hoa": "Hoa vàng",
+   "qua": "Quả mọng, nhiều hạt",
+   "anToan": "Gai nhọn, gai nhỏ rất khó gỡ. Không chạm."
+  }
+ },
+ "duyet": "chua-duyet"
+}

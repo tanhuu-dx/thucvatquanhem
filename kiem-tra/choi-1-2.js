@@ -18,7 +18,7 @@ const may = require('./may-chu.js');
     const bam = s => t.locator(s).first().click();
     await t.addInitScript(x => { if (!localStorage.getItem('cay-quanh-em')) localStorage.setItem('cay-quanh-em', JSON.stringify({ v: 1, muc: x, tieng: true, tram: {}, the: [], vuon: [] })); }, muc);
     await t.goto(m.url + '#/tram/1-2'); await t.waitForSelector('.canh-tram'); await t.evaluate(() => document.fonts.ready); await t.waitForTimeout(500);
-    await chup('1-to-mo'); await bam('.nut.chinh'); await t.waitForSelector('.o-chon'); await t.waitForTimeout(450); await chup('2-doan'); await bam('.o-chon');
+    await chup('1-to-mo'); await bam('.o-chon'); await t.waitForTimeout(450); await chup('2-doan'); await bam('.nut-noi .nut');
     await t.waitForSelector('.san-cay'); await t.waitForTimeout(450);
     const lap = async (v, d) => { await bam(`[data-vat=${v}]`); await bam(`[data-dich=${d}]`); };
     const keo = async (v, d) => { const p = async s => { const o = await t.locator(s).boundingBox(); return [o.x + o.width / 2, o.y + o.height / 2]; }; const a = await p(`[data-vat=${v}]`), c = await p(`[data-dich=${d}]`); await t.mouse.move(...a); await t.mouse.down(); await t.mouse.move(...c, { steps: 6 }); await t.mouse.up(); };

@@ -1,7 +1,7 @@
 // Âm hiệu bằng Web Audio; đọc to bằng giọng thu sẵn, câu nào chưa thu thì dùng giọng Việt của máy. Không tự phát khi mới mở trang.
 import { lay, sua } from './luu-tru.js';
 import { ghiThu } from './huy-hieu.js';
-import { tepDoc, phat, dungGiong } from './giong-doc.js';
+import { tepDoc, phat, dungGiong, dangPhat } from './giong-doc.js';
 let ngu;
 export const batTieng = () => lay().tieng;
 export function doiTieng() { sua(d => { d.tieng = !d.tieng; }); if (!batTieng()) dung(); }
@@ -24,6 +24,7 @@ const giongViet = () => window.speechSynthesis?.getVoices().find(v => v.lang.rep
 const danhDau = () => document.documentElement.toggleAttribute('data-co-giong', !!giongViet());
 danhDau();
 window.speechSynthesis?.addEventListener('voiceschanged', danhDau);
+export const dangDoc = () => dangPhat() || !!window.speechSynthesis?.speaking;
 export function dung() { dungGiong(); window.speechSynthesis?.cancel(); }
 export async function doc(cau, ai = 'dan') {
   if (!batTieng()) return;

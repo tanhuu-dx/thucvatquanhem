@@ -24,11 +24,17 @@
   ]
  },
  "doan": {
-  "cauHoi": "Để lát bánh ở đâu thì mau mốc nhất?",
+  "cauHoi": "Để bánh ở đâu thì mau mốc nhất?",
   "luaChon": [
-   "Trong túi kín để ngoài bàn",
+   "Túi kín, để ngoài bàn",
    "Trong tủ lạnh",
    "Sấy khô giòn"
+  ],
+  "dung": 0,
+  "dap": [
+   "Trong túi à? Mình canh xem mấy ngày thì có đốm!",
+   "Tủ lạnh à? Trong ấy lạnh cóng luôn!",
+   "Sấy khô à? Mình canh lát bánh giòn ấy nhé!"
   ],
   "nhinLai": [
    "Đúng rồi! Vừa ấm vừa ẩm, nấm mốc thích lắm.",

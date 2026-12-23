@@ -17,6 +17,8 @@ const goc = path.resolve(__dirname, '..');
   await t.click('.loa[data-thu]'); await t.waitForTimeout(300); if (xin.join() !== `${co.find(c => c === `mam-${cau.find(x => x[1] === t1.toMo.loi[0].cau)[2]}`).replace('-', '/')}.mp3`) bao('tải sai tệp', xin);
   const ghep = await t.evaluate(async () => (await import('./js/loi/giong-doc.js')).tepDoc('mam', 'Bèo cái. Bạn đưa vào giỏ nào?').length); if (ghep !== 1) bao('câu ghép không tìm ra mẩu đã thu');
   if (await t.evaluate(async () => (await import('./js/loi/giong-doc.js')).tepDoc('mam', 'Đây là một câu rất dài chưa hề được thu lần nào cả nhé. Bạn đưa vào giỏ nào?').length)) bao('thu thiếu quá nhiều mà vẫn phát');
+  // Phim chờ giọng thu đọc xong mới sang cảnh
+  const noi = await t.evaluate(async () => { const g = await import('./js/loi/giong-doc.js'), a = await import('./js/loi/am-thanh.js'), n = ms => new Promise(r => setTimeout(r, ms)); const p = a.doc('Bạn đưa vào giỏ nào?', 'mam'); await p; const dang = a.dangDoc(); await n(900); const het = a.dangDoc(); a.doc('Bạn đưa vào giỏ nào?', 'mam'); a.dung(); return [dang, het, a.dangDoc(), g.dangPhat()]; }); if (noi.join() !== 'true,false,false,false') bao('dangDoc sai với giọng thu', noi);
   hong = true; await t.click('.loa[data-thu]'); await t.waitForTimeout(300);
   await b.close(); m.dong(); console.log(`${cau.length} câu. Số lỗi: ${loi}`); process.exit(loi ? 1 : 0);
 })();

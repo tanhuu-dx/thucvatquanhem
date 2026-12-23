@@ -1,6 +1,8 @@
 {
  "id": "bi-do",
  "ten": "Bí đỏ",
+ "khoaHoc": "Cucurbita",
+ "nhieuLoai": true,
  "moTa": "Dây bí đỏ bò trên đất, có hoa vàng và quả cam",
  "noiSong": "Bò trên đất, chỗ nhiều nắng.",
  "batNgo": "Hoa đực, hoa cái riêng trên cùng một cây.",

@@ -1,6 +1,8 @@
 {
  "id": "phong-lan",
  "ten": "Phong lan",
+ "khoaHoc": "Dendrobium",
+ "nhieuLoai": true,
  "moTa": "Cây phong lan bám trên thân cây to, rễ trắng, hoa tím",
  "noiSong": "Trên thân và cành cây trong rừng ẩm.",
  "batNgo": "Phong lan ở nhờ trên cây khác mà không lấy thức ăn của cây chủ.",

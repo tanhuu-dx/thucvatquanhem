@@ -375,3 +375,7 @@ button,.nut,.loi-thoai,.kham-pha,.tro-choi{-webkit-user-select:none;user-select:
 @media (max-width:640px){.ban-do>li{flex-basis:100%}.canh-tram{max-height:21vh}.cho-keo .hang,.cho-keo .tum.tren{flex-wrap:nowrap}.cho-keo .hang>strong{flex:none;width:58px;font-size:.88rem;text-align:left}.cho-keo :is(.hang,.tum.tren) .nut{flex:1 1 auto;min-width:48px;padding:4px 5px;font-size:.9rem;line-height:1.15}}
 @media (min-width:641px) and (max-height:820px){.canh-tram{max-height:33vh}}
 .the+section.the{margin-top:14px}
+/* Nhật ký cây thật */
+.nhat-ky .the{margin-bottom:14px}.nhat-ky .o-ten{width:100%;max-width:420px;min-height:48px}.hinh-lon svg{display:block;width:100%;max-width:640px;margin:0 auto 8px;border-radius:14px}.hinh-lon text{text-anchor:middle;font:700 19px var(--chu-than);fill:#234d1c}.hinh-lon .ngay{fill:#4a2f14}
+.hai-so{display:flex;flex-wrap:wrap;gap:14px 28px}.cot-so .hang{gap:8px;flex-wrap:nowrap}.o-so{width:96px;min-height:48px;text-align:center;font:700 1.15rem var(--chu-than);border:2px solid var(--la-dam);border-radius:12px;background:var(--giay);color:var(--chu)}.nhat-ky .nut[aria-pressed=true]{background:var(--la-dam);color:#fff}
+.ghi-moi summary{min-height:48px;display:flex;align-items:center;font-weight:700;color:var(--la-dam);cursor:pointer}.ghi-moi label{display:block;margin:10px 0 4px}.cac-lan{margin:4px 0 8px;padding-left:20px}.ten-kh{margin:0}.ds-the h2{margin-bottom:2px}

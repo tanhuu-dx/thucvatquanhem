@@ -27,6 +27,7 @@ export async function manSoTay() {
       ? tao('ul', { class: 'ds-the' }, the.map(c => tao('li', { class: 'the the-cay' },
         tao('img', { src: `tranh/cay/${c.id}.webp`, alt: c.moTa }),
         tao('h2', {}, c.ten),
+        c.khoaHoc && tao('p', { class: 'phu ten-kh' }, 'Tên khoa học: ', tao('em', { lang: 'la' }, c.khoaHoc), c.nhieuLoai && ' (có nhiều loài)'),
         tao('p', {}, tao('strong', {}, 'Nơi sống: '), c.noiSong),
         tao('p', {}, tao('strong', {}, 'Bất ngờ: '), c.batNgo),
         nutLoa(`${c.ten}. Nơi sống: ${c.noiSong} ${c.batNgo}`), !NAM.includes(c.id) && nutGap(c, capNhat))))

@@ -1,6 +1,8 @@
 {
  "id": "bong-vai",
  "ten": "Bông vải",
+ "khoaHoc": "Gossypium",
+ "nhieuLoai": true,
  "moTa": "Cây bông vải quả nở bông trắng",
  "noiSong": "Vùng ấm, nhiều nắng.",
  "batNgo": "Bông trắng là áo khoác của hạt.",

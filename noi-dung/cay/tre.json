@@ -1,6 +1,8 @@
 {
  "id": "tre",
  "ten": "Cây tre",
+ "khoaHoc": "Bambusoideae",
+ "nhieuLoai": true,
  "moTa": "Khóm tre xanh, thân chia đốt, lá nhỏ hẹp",
  "noiSong": "Trên cạn, quanh làng, bờ ao, triền đê.",
  "batNgo": "Tre cùng họ với cỏ và lúa.",

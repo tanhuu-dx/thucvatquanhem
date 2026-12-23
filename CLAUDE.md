@@ -5,7 +5,7 @@ Trạng thái và việc kế tiếp: `docs/TIEN_DO.md` (đọc trước, cập 
 
 ## Quy tắc cốt lõi
 - Ưu tiên khi phân vân: (1) đúng khoa học và an toàn, (2) bé tự tay khám phá, (3) đẹp và vui.
-- HTML + CSS + JS thuần (ES modules), không bước build, không thư viện ngoài, không gửi yêu cầu nào ra ngoài.
+- HTML + CSS + JS thuần (ES modules), không bước build, không gửi yêu cầu nào ra ngoài. Thư viện duy nhất: three.js đặt sẵn trong `thu-vien/`, chỉ tải khi mở cảnh 3D.
 - Đường dẫn tương đối; tên file không dấu, chữ thường.
 - Nội dung nằm trong `noi-dung/` (JSON), tách khỏi mã.
 - Vùng bấm từ 48px, tương phản WCAG AA, dùng được bằng bàn phím, tôn trọng "giảm chuyển động".
@@ -16,4 +16,5 @@ Trạng thái và việc kế tiếp: `docs/TIEN_DO.md` (đọc trước, cập 
 
 ## Cách làm
 - Nhánh `claude/phat-trien`, không đẩy `main`. Commit tiếng Việt, push sau mỗi phần chạy được.
+- Chế độ khám phá 3D: cảnh ở `js/khong-gian/canh/`, lời ở `noi-dung/kham-pha/`, kiểm bằng `node kiem-tra/kham-pha.js [cảnh]`. Đổi hình thì chụp lại ảnh bìa: `node cong-cu/chup-tranh.js [mã]`.
 - Chạy thử: `python3 -m http.server 8000`; chụp ảnh: `node kiem-tra/chup.js`.

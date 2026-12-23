@@ -1,0 +1,109 @@
+{
+ "id": "re",
+ "ten": "Đầu rễ",
+ "nen": [
+  "#8a6644",
+  "#2e1f15"
+ ],
+ "mo": {
+  "be": "Ta đang ở dưới đất, bên cạnh đầu một chiếc rễ non. Ở đây tối nên phải soi đèn nhé!",
+  "lon": "Khoảng một xăng-ti-mét cuối cùng của chiếc rễ non, xẻ ra một góc. Các viên nâu là hạt đất, lớp xanh mỏng quanh chúng là nước."
+ },
+ "diem": [
+  {
+   "id": "long-hut",
+   "ten": "Lông hút",
+   "be": "Những sợi lông tí xíu uống nước cho cả cây.",
+   "lon": "Mỗi sợi là phần kéo dài của một tế bào ngoài cùng. Rất nhiều lông hút làm bề mặt rễ rộng ra, nhờ đó hút được nhiều nước và chất khoáng."
+  },
+  {
+   "id": "chop",
+   "ten": "Chóp rễ",
+   "be": "Chiếc mũ bảo hiểm khi rễ chui vào đất cứng.",
+   "lon": "Che chở phần non bên trong. Lớp ngoài bị đất cọ xát bong ra liên tục, và cây luôn làm ra lớp mới thay thế."
+  },
+  {
+   "id": "vung-chia",
+   "ten": "Vùng phân chia",
+   "be": "Nơi tế bào mới sinh ra, còn bé tí.",
+   "lon": "Các tế bào nhỏ, liên tục nhân đôi để tạo tế bào mới cho rễ."
+  },
+  {
+   "id": "vung-dai",
+   "ten": "Vùng dài ra",
+   "be": "Tế bào kéo dài ra, đẩy đầu rễ chui sâu xuống.",
+   "lon": "Tế bào mới sinh dài dần ra. Chính sự kéo dài này đẩy đầu rễ xuyên qua đất."
+  },
+  {
+   "id": "mach",
+   "ten": "Trụ giữa",
+   "be": "Đường ống ở giữa rễ, đưa nước lên thân.",
+   "lon": "Mạch gỗ (xanh dương) đưa nước lên, mạch rây (cam) mang đường xuống nuôi rễ.",
+   "toi": "than-go",
+   "chuToi": "Theo nước lên thân"
+  },
+  {
+   "id": "chinh",
+   "ten": "Vùng trưởng thành",
+   "be": "Phần rễ đã lớn, mỗi tế bào có việc riêng.",
+   "lon": "Ở đây tế bào đã phân công: tế bào ngoài mọc lông hút, tế bào giữa thành ống dẫn. Trước khi vào ống, nước phải qua một lớp tế bào kiểm soát, giữ lại nhiều chất có hại."
+  }
+ ],
+ "s": {
+  "nuoc": 1,
+  "long": 1
+ },
+ "loiThu": {
+  "be": "Thử giấu lông hút đi xem nước vào nhiều hay ít.",
+  "lon": "Đổi từng thứ một rồi so số viên nước đi vào trụ giữa."
+ },
+ "dieuKhien": [
+  {
+   "id": "long",
+   "loai": "bat",
+   "ten": "Lông hút",
+   "chon": [
+    "Không có",
+    "Có"
+   ]
+  },
+  {
+   "id": "nuoc",
+   "loai": "bat",
+   "ten": "Đất",
+   "chon": [
+    "Khô",
+    "Ẩm"
+   ]
+  }
+ ],
+ "tin": {
+  "du": {
+   "be": "Nước bám quanh hạt đất, chui vào lông hút rồi đi lên.",
+   "lon": "Nước từ màng mỏng quanh hạt đất đi vào lông hút, qua các lớp tế bào tới trụ giữa rồi lên thân."
+  },
+  "khong-long": {
+   "be": "Không có lông hút, rễ uống được rất ít.",
+   "lon": "Bề mặt tiếp xúc với đất nhỏ đi nhiều, nên nước vào ít hẳn dù đất vẫn ẩm."
+  },
+  "kho": {
+   "be": "Đất khô, chẳng có gì để uống. Cây khát rồi!",
+   "lon": "Quanh hạt đất không còn màng nước, rễ gần như không hút được gì."
+  }
+ },
+ "daoSau": [
+  "Khi nhổ cây con để trồng lại, nhiều lông hút bị đứt dù rễ trông còn nguyên. Vì vậy cây mới trồng hay bị héo mấy ngày đầu. Bứng cây kèm cả bầu đất sẽ giữ được nhiều lông hút hơn.",
+  "Rễ cũng hô hấp nên cần ô-xi nằm trong các khe đất. Đất ngập lâu ngày thì các khe chứa toàn nước, rễ thiếu ô-xi và cây có thể chết dù quanh nó đầy nước."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 30.3 Roots",
+   "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+   "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

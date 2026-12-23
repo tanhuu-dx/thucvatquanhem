@@ -1,0 +1,115 @@
+{
+ "id": "te-bao",
+ "ten": "Tế bào lá",
+ "nen": [
+  "#3f7f8c",
+  "#12333d"
+ ],
+ "mo": {
+  "be": "Cả cái cây xây từ những viên gạch sống bé xíu gọi là tế bào. Ta bổ đôi một viên xem nhé!",
+  "lon": "Một tế bào ở lớp mô giậu của lá, bổ đôi. Ngoài đời nó nhỏ tới mức phải dùng kính hiển vi mới thấy."
+ },
+ "diem": [
+  {
+   "id": "vach",
+   "ten": "Vách tế bào",
+   "be": "Bức tường cứng giúp cây đứng thẳng mà không cần xương.",
+   "lon": "Lớp vỏ cứng bên ngoài, chủ yếu làm từ xen-lu-lô. Vách giữ hình dạng và nâng đỡ tế bào. Tế bào của người và động vật không có vách này."
+  },
+  {
+   "id": "mang",
+   "ten": "Màng tế bào",
+   "be": "Người gác cổng: cho thứ này vào, giữ thứ kia lại.",
+   "lon": "Lớp mỏng nằm sát trong vách, kiểm soát nước, khí và các chất đi vào, đi ra."
+  },
+  {
+   "id": "khong-bao",
+   "ten": "Không bào",
+   "be": "Túi nước khổng lồ. Túi căng thì lá tươi.",
+   "lon": "Túi chứa nước chiếm gần hết chỗ trong tế bào. Khi đầy, nó ép vào vách làm tế bào căng cứng, lá xòe thẳng."
+  },
+  {
+   "id": "luc-lap",
+   "ten": "Lục lạp",
+   "be": "Những hạt xanh nấu ăn bằng nắng. Lá xanh là nhờ chúng.",
+   "lon": "Nơi quang hợp diễn ra. Trong lục lạp có chất diệp lục màu xanh, chất bắt lấy ánh sáng.",
+   "toi": "luc-lap",
+   "chuToi": "Chui vào lục lạp"
+  },
+  {
+   "id": "nhan",
+   "ten": "Nhân",
+   "be": "Phòng chỉ huy, cất bản hướng dẫn để làm ra cây.",
+   "lon": "Nơi chứa ADN, tức bộ chỉ dẫn di truyền. Nhân điều khiển việc tế bào làm ra các chất cần cho sự sống."
+  },
+  {
+   "id": "ti-the",
+   "ten": "Ti thể",
+   "be": "Nhà máy điện tí hon. Em cũng có, ở khắp cơ thể!",
+   "lon": "Nơi hô hấp: dùng ô-xi để lấy năng lượng từ đường và thải ra các-bô-níc. Ti thể làm việc cả ngày lẫn đêm."
+  },
+  {
+   "id": "cau-noi",
+   "ten": "Cầu nối",
+   "be": "Những lối đi nhỏ để tế bào chuyền đồ cho nhau.",
+   "lon": "Các lỗ rất nhỏ xuyên qua vách, gọi là cầu sinh chất. Qua đó hai tế bào cạnh nhau thông với nhau."
+  }
+ ],
+ "s": {
+  "nuoc": 1
+ },
+ "loiThu": {
+  "be": "Rút bớt nước xem túi nước ra sao.",
+  "lon": "Kéo thanh để rút nước ra khỏi tế bào."
+ },
+ "dieuKhien": [
+  {
+   "id": "nuoc",
+   "loai": "thanh",
+   "ten": "Nước trong tế bào",
+   "moc": [
+    [
+     0,
+     "Rất ít"
+    ],
+    [
+     0.3,
+     "Hơi thiếu"
+    ],
+    [
+     0.7,
+     "Đầy đủ"
+    ]
+   ]
+  }
+ ],
+ "tin": {
+  "cang": {
+   "be": "Túi nước căng, tế bào cứng cáp. Lá tươi roi rói!",
+   "lon": "Không bào ép vào vách, tế bào căng. Hàng triệu tế bào căng như thế giữ cho lá xòe thẳng."
+  },
+  "vua": {
+   "be": "Nước vơi rồi, tế bào mềm đi.",
+   "lon": "Sức ép lên vách giảm, lá bắt đầu mềm."
+  },
+  "heo": {
+   "be": "Túi nước xẹp, lá héo. Tưới nước là lá tươi lại!",
+   "lon": "Không bào co nhỏ, màng rời khỏi vách, lá héo rũ. Nếu được tưới kịp, tế bào sẽ căng trở lại."
+  }
+ },
+ "daoSau": [
+  "Tế bào thực vật khác tế bào động vật ở ba điểm dễ thấy: có vách cứng, có lục lạp (ở những phần xanh) và có một không bào lớn ở giữa. Hai loại tế bào cũng có nhiều điểm chung: đều có màng, nhân và ti thể.",
+  "Khi đất khô, nước rời khỏi không bào. Không bào nhỏ lại, không còn ép vào vách nữa nên cả lá rũ xuống. Tưới kịp thì nước trở lại, tế bào căng ra và lá lại xòe. Đó là lý do cây héo thường tươi lại sau khi được tưới."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 4.3 Eukaryotic Cells",
+   "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Plant cell",
+   "url": "https://en.wikipedia.org/wiki/Plant_cell"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

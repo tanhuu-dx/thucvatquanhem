@@ -1,0 +1,341 @@
+{
+ "id": "than-go",
+ "ten": "Thân gỗ",
+ "nen": [
+  "#8fc3b4",
+  "#2f6a5c"
+ ],
+ "mo": {
+  "be": "Thân cây có nhiều lớp như củ hành. Mỗi lớp làm một việc.",
+  "lon": "Một khúc thân được xẻ dần từng lớp, từ vỏ vào tới lõi. Lớp xanh rất mỏng ngoài đời, ở đây vẽ dày lên cho dễ thấy."
+ },
+ "diem": [
+  {
+   "id": "vo",
+   "ten": "Vỏ ngoài",
+   "be": "Áo giáp của cây, che mưa nắng và chặn côn trùng.",
+   "lon": "Lớp bần gồm các tế bào tẩm chất không thấm nước. Vỏ là hàng phòng thủ đầu tiên của cây trước con vật ăn cây."
+  },
+  {
+   "id": "mach-ray",
+   "ten": "Mạch rây",
+   "be": "Đường ống chở đường ngọt đi khắp cây. Nó nằm ngay trong vỏ.",
+   "lon": "Lớp mỏng sát mặt trong của vỏ, chở đường từ lá đi nuôi cây. Vì vậy bóc một vòng vỏ quanh thân có thể làm cây chết: rễ không còn nhận được đường."
+  },
+  {
+   "id": "tang-sinh",
+   "ten": "Tầng sinh gỗ",
+   "be": "Lớp mỏng tang làm cho thân to ra mỗi năm.",
+   "lon": "Lớp tế bào sống luôn phân chia: đẩy tế bào vào trong thì thành gỗ, đẩy ra ngoài thì thành mạch rây. Thân cây to ra là nhờ lớp này."
+  },
+  {
+   "id": "go-giac",
+   "ten": "Gỗ giác",
+   "be": "Phần gỗ sáng màu, đang chở nước từ rễ lên.",
+   "lon": "Gỗ trẻ ở phía ngoài. Gỗ chính là mạch gỗ: các ống rỗng của những tế bào đã chết, xếp sát nhau. Nước đi lên qua đây."
+  },
+  {
+   "id": "go-loi",
+   "ten": "Gỗ lõi",
+   "be": "Phần gỗ già ở giữa, sẫm màu. Nó không chở nước nữa.",
+   "lon": "Gỗ già tích các chất làm nó khó mục hơn và thường sẫm màu hơn. Nó không dẫn nước nữa nhưng góp phần chống đỡ. Có loài không tạo gỗ lõi rõ rệt.",
+   "luc": {
+    "tuoi": 0.65
+   }
+  },
+  {
+   "id": "vong",
+   "ten": "Vòng gỗ",
+   "be": "Đếm các vòng là đoán được tuổi cây!",
+   "lon": "Đầu mùa sinh trưởng cây tạo tế bào to, vách mỏng; cuối mùa tạo tế bào vách dày, sẫm hơn. Hai dải nối nhau thành một vòng. Nơi các mùa khác nhau rõ thì vòng rõ; ở vùng nóng ẩm quanh năm, vòng có thể mờ hoặc không có."
+  }
+ ],
+ "s": {
+  "tuoi": 0.65
+ },
+ "loiThu": {
+  "be": "Kéo cho cây lớn lên và đếm vòng nhé.",
+  "lon": "Kéo tuổi cây để thấy gỗ dày thêm và gỗ lõi hình thành dần."
+ },
+ "dieuKhien": [
+  {
+   "id": "tuoi",
+   "loai": "thanh",
+   "ten": "Tuổi của cây",
+   "tuChay": 9,
+   "moc": [
+    [
+     0.0,
+     "3 năm"
+    ],
+    [
+     0.017543859649122806,
+     "4 năm"
+    ],
+    [
+     0.03508771929824561,
+     "5 năm"
+    ],
+    [
+     0.05263157894736842,
+     "6 năm"
+    ],
+    [
+     0.07017543859649122,
+     "7 năm"
+    ],
+    [
+     0.08771929824561403,
+     "8 năm"
+    ],
+    [
+     0.10526315789473684,
+     "9 năm"
+    ],
+    [
+     0.12280701754385964,
+     "10 năm"
+    ],
+    [
+     0.14035087719298245,
+     "11 năm"
+    ],
+    [
+     0.15789473684210525,
+     "12 năm"
+    ],
+    [
+     0.17543859649122806,
+     "13 năm"
+    ],
+    [
+     0.19298245614035087,
+     "14 năm"
+    ],
+    [
+     0.21052631578947367,
+     "15 năm"
+    ],
+    [
+     0.22807017543859648,
+     "16 năm"
+    ],
+    [
+     0.24561403508771928,
+     "17 năm"
+    ],
+    [
+     0.2631578947368421,
+     "18 năm"
+    ],
+    [
+     0.2807017543859649,
+     "19 năm"
+    ],
+    [
+     0.2982456140350877,
+     "20 năm"
+    ],
+    [
+     0.3157894736842105,
+     "21 năm"
+    ],
+    [
+     0.3333333333333333,
+     "22 năm"
+    ],
+    [
+     0.3508771929824561,
+     "23 năm"
+    ],
+    [
+     0.3684210526315789,
+     "24 năm"
+    ],
+    [
+     0.38596491228070173,
+     "25 năm"
+    ],
+    [
+     0.40350877192982454,
+     "26 năm"
+    ],
+    [
+     0.42105263157894735,
+     "27 năm"
+    ],
+    [
+     0.43859649122807015,
+     "28 năm"
+    ],
+    [
+     0.45614035087719296,
+     "29 năm"
+    ],
+    [
+     0.47368421052631576,
+     "30 năm"
+    ],
+    [
+     0.49122807017543857,
+     "31 năm"
+    ],
+    [
+     0.5087719298245614,
+     "32 năm"
+    ],
+    [
+     0.5263157894736842,
+     "33 năm"
+    ],
+    [
+     0.543859649122807,
+     "34 năm"
+    ],
+    [
+     0.5614035087719298,
+     "35 năm"
+    ],
+    [
+     0.5789473684210527,
+     "36 năm"
+    ],
+    [
+     0.5964912280701754,
+     "37 năm"
+    ],
+    [
+     0.6140350877192983,
+     "38 năm"
+    ],
+    [
+     0.631578947368421,
+     "39 năm"
+    ],
+    [
+     0.6491228070175439,
+     "40 năm"
+    ],
+    [
+     0.6666666666666666,
+     "41 năm"
+    ],
+    [
+     0.6842105263157895,
+     "42 năm"
+    ],
+    [
+     0.7017543859649122,
+     "43 năm"
+    ],
+    [
+     0.7192982456140351,
+     "44 năm"
+    ],
+    [
+     0.7368421052631579,
+     "45 năm"
+    ],
+    [
+     0.7543859649122807,
+     "46 năm"
+    ],
+    [
+     0.7719298245614035,
+     "47 năm"
+    ],
+    [
+     0.7894736842105263,
+     "48 năm"
+    ],
+    [
+     0.8070175438596491,
+     "49 năm"
+    ],
+    [
+     0.8245614035087719,
+     "50 năm"
+    ],
+    [
+     0.8421052631578947,
+     "51 năm"
+    ],
+    [
+     0.8596491228070176,
+     "52 năm"
+    ],
+    [
+     0.8771929824561403,
+     "53 năm"
+    ],
+    [
+     0.8947368421052632,
+     "54 năm"
+    ],
+    [
+     0.9122807017543859,
+     "55 năm"
+    ],
+    [
+     0.9298245614035088,
+     "56 năm"
+    ],
+    [
+     0.9473684210526315,
+     "57 năm"
+    ],
+    [
+     0.9649122807017544,
+     "58 năm"
+    ],
+    [
+     0.9824561403508771,
+     "59 năm"
+    ],
+    [
+     1.0,
+     "60 năm"
+    ]
+   ]
+  }
+ ],
+ "tin": {
+  "non": {
+   "be": "Cây còn non, thân mảnh, chưa có lõi sẫm.",
+   "lon": "Cây non: gần như toàn bộ gỗ đều còn dẫn nước."
+  },
+  "lon": {
+   "be": "Mỗi năm cây khoác thêm một vòng gỗ mới.",
+   "lon": "Vòng mới luôn nằm ngoài cùng, sát dưới vỏ. Vòng già nhất nằm ở giữa. Gỗ ở giữa bắt đầu sẫm lại."
+  },
+  "gia": {
+   "be": "Cây đã già. Phần lõi sẫm rất to, giúp cây đứng vững.",
+   "lon": "Cây lớn: chỉ dải gỗ sáng phía ngoài còn dẫn nước, phần lõi chủ yếu để chống đỡ."
+  }
+ },
+ "luuY": "Mô hình vẽ minh họa: tuổi bắt đầu có gỗ lõi và tốc độ to ra khác nhau tùy loài.",
+ "daoSau": [
+  "Gỗ từ đâu mà có? Phần lớn chất gỗ không lấy từ đất. Cây dùng khí các-bô-níc và nước làm ra đường, rồi nối các phân tử đường thành xen-lu-lô để xây vách tế bào, thêm chất gỗ (lignin) cho cứng. Nói vui thì cái bàn gỗ được làm từ không khí, nước và nắng.",
+  "Tre, dừa, cau không có tầng sinh gỗ như thế này, nên thân của chúng không có vòng gỗ và không to dần ra theo năm như cây gỗ.",
+  "Số vòng và độ dày mỏng của vòng còn kể lại thời tiết ngày trước. Muốn xem mà không chặt cây, các nhà khoa học khoan một lõi gỗ nhỏ như chiếc đũa."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 30.2 Stems",
+   "url": "https://openstax.org/books/biology-2e/pages/30-2-stems"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Wood",
+   "url": "https://en.wikipedia.org/wiki/Heartwood"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Dendrochronology",
+   "url": "https://en.wikipedia.org/wiki/Growth_ring"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 30.6 Plant Sensory Systems and Responses",
+   "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

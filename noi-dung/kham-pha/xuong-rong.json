@@ -1,0 +1,139 @@
+{
+ "id": "xuong-rong",
+ "ten": "Xương rồng",
+ "nen": [
+  "#ffd9a0",
+  "#c9814f"
+ ],
+ "mo": {
+  "be": "Xương rồng không phải không có lá. Lá của nó hóa thành gai! Ta xẻ thân ra xem nhé.",
+  "lon": "Cây xương rồng cột xẻ một góc. Lá đã biến thành gai, còn việc quang hợp thì thân làm thay."
+ },
+ "diem": [
+  {
+   "id": "gai",
+   "ten": "Gai",
+   "be": "Gai chính là lá biến thành! Gai cản con vật đến ăn và che bớt nắng.",
+   "lon": "Gai là lá biến đổi. Gai xua con vật ăn cây, tạo bóng râm và giữ một lớp không khí ẩm quanh thân. Ở nơi có sương, nước còn đọng trên gai rồi nhỏ xuống gốc."
+  },
+  {
+   "id": "num",
+   "ten": "Núm gai",
+   "be": "Cái gối bông nhỏ. Gai và hoa đều mọc từ đây.",
+   "lon": "Gọi là quầng gai (areole), thực chất là một cành cực ngắn. Chỉ họ Xương rồng mới có, nên đây là dấu hiệu nhận ra xương rồng thật."
+  },
+  {
+   "id": "khia",
+   "ten": "Các khía",
+   "be": "Như chiếc đàn xếp: uống nước thì phồng, khát thì xẹp.",
+   "lon": "Thân có nhiều khía nên phồng ra, co lại được mà không rách vỏ."
+  },
+  {
+   "id": "vo-xanh",
+   "ten": "Lớp vỏ xanh",
+   "be": "Lá thành gai mất rồi, nên thân lo việc nấu ăn.",
+   "lon": "Lớp mô xanh ngay dưới vỏ chứa lục lạp. Ở xương rồng không có lá, thân làm toàn bộ việc quang hợp."
+  },
+  {
+   "id": "bung-nuoc",
+   "ten": "Mô chứa nước",
+   "be": "Kho nước dự trữ cho những ngày không mưa.",
+   "lon": "Phần thịt dày gồm các tế bào lớn trữ nước. Nhờ kho nước này cây chịu được nhiều tháng khô hạn."
+  },
+  {
+   "id": "loi",
+   "ten": "Trụ mạch dẫn",
+   "be": "Bộ khung ở giữa, có ống đưa nước lên.",
+   "lon": "Vòng mạch dẫn ở giữa thân đưa nước từ rễ lên và chuyển đường đi nuôi cây."
+  },
+  {
+   "id": "re",
+   "ten": "Rễ nông",
+   "be": "Rễ nằm gần mặt đất, tỏa rộng để hứng mưa thật nhanh.",
+   "lon": "Phần lớn xương rồng có rễ nông và lan rộng, hút nhanh nước mưa trước khi nước bốc hơi. Một số loài có rễ cái to."
+  }
+ ],
+ "s": {
+  "nuoc": 1,
+  "dem": 0
+ },
+ "anToan": "Gai xương rồng rất nhọn, có loại gai li ti khó nhổ. Em chỉ ngắm, không sờ.",
+ "loiThu": {
+  "be": "Cho trời hạn, rồi đổi sang ban đêm xem.",
+  "lon": "Đổi nước và ngày đêm, để ý bề dày thân và các viên khí."
+ },
+ "dieuKhien": [
+  {
+   "id": "nuoc",
+   "loai": "thanh",
+   "ten": "Nước trong thân",
+   "moc": [
+    [
+     0,
+     "Hạn lâu ngày"
+    ],
+    [
+     0.35,
+     "Vơi dần"
+    ],
+    [
+     0.75,
+     "Vừa mưa xong"
+    ]
+   ]
+  },
+  {
+   "id": "dem",
+   "loai": "bat",
+   "ten": "Thời điểm",
+   "chon": [
+    "Ban ngày",
+    "Ban đêm"
+   ]
+  }
+ ],
+ "mem": {
+  "nuoc": 1.6
+ },
+ "tin": {
+  "ngay": {
+   "be": "Ban ngày nóng, xương rồng ngậm miệng lại để giữ nước.",
+   "lon": "Khí khổng khép, nước không thoát ra. Cây quang hợp bằng các-bô-níc đã cất từ đêm qua."
+  },
+  "dem": {
+   "be": "Đêm mát rồi! Xương rồng mở miệng lấy khí các-bô-níc để dành.",
+   "lon": "Đêm mát, khí khổng mở: các-bô-níc vào và được cất lại, nước mất rất ít."
+  },
+  "han": {
+   "be": "Hạn lâu, thân gầy đi, các khía hằn sâu.",
+   "lon": "Cây dùng dần nước dự trữ, thân co lại, khía sâu thêm."
+  },
+  "han-dem": {
+   "be": "Đang khát nên đêm nay nó chỉ mở miệng hé thôi.",
+   "lon": "Khi hạn nặng, cây hạn chế mở khí khổng cả ban đêm để giữ nước."
+  }
+ },
+ "daoSau": [
+  "Phần lớn cây mở khí khổng ban ngày. Xương rồng làm ngược lại: ban đêm mát mới mở, lấy các-bô-níc rồi cất dưới dạng một loại a-xít trong tế bào. Ban ngày nó khép kín, dùng phần các-bô-níc đã cất để quang hợp với ánh nắng. Kiểu này gọi là CAM. Dứa và nhiều loài lan cũng làm như vậy.",
+  "Gai có ba kiểu khác nhau. Gai xương rồng là lá biến thành. Gai cây chanh, cây bưởi là cành biến thành. Gai hoa hồng chỉ là phần lồi ra của lớp vỏ ngoài, nên bẻ ra khá dễ."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia tiếng Anh, Cactus",
+   "url": "https://en.wikipedia.org/wiki/Cactus"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Crassulacean acid metabolism",
+   "url": "https://en.wikipedia.org/wiki/Crassulacean_acid_metabolism"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Thorns, spines, and prickles",
+   "url": "https://en.wikipedia.org/wiki/Thorns,_spines,_and_prickles"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 30.4 Leaves",
+   "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

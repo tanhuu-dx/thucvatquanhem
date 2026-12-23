@@ -1,5 +1,6 @@
 // Chuyển màn theo #/duong-dan
 import { banDo, manVung } from '../man-hinh/ban-do.js';
+import { manKhamPha } from '../man-hinh/kham-pha.js';
 import { manMung } from '../man-hinh/mung.js';
 import { manKet } from '../man-hinh/ket.js';
 import { manPhieu } from '../man-hinh/phieu.js';
@@ -11,7 +12,7 @@ import { batTieng, doiTieng, keng, dung } from './am-thanh.js';
 import { hienDan } from './hoat-canh.js';
 import { lay } from './luu-tru.js';
 
-const MAN = { '': banDo, vung: manVung, tram: manTram, mung: manMung, ket: manKet, phieu: manPhieu, vuon: manVuon, 'so-tay': manSoTay, 'goc-thay-co': manGocThayCo, 'tac-gia': manTacGia, 'cai-dat': manCaiDat };
+const MAN = { '': banDo, vung: manVung, tram: manTram, 'kham-pha': manKhamPha, mung: manMung, ket: manKet, phieu: manPhieu, vuon: manVuon, 'so-tay': manSoTay, 'goc-thay-co': manGocThayCo, 'tac-gia': manTacGia, 'cai-dat': manCaiDat };
 const khung = document.getElementById('man-hinh');
 const nutTieng = document.getElementById('nut-tieng');
 let lanVe = 0;
@@ -22,6 +23,7 @@ export async function ve(chuyenTieuDiem) {
   dung();
   document.documentElement.dataset.muc = lay().muc;
   document.documentElement.dataset.man = ten;
+  document.documentElement.dataset.sau = thamSo ?? '';
   let noiDung;
   try {
     noiDung = await (Object.hasOwn(MAN, ten) ? MAN[ten] : banDo)(thamSo);
@@ -67,6 +69,8 @@ khung.addEventListener('keydown', e => { if (e.repeat && e.key === 'Enter' && e.
 addEventListener('hashchange', () => ve(true));
 addEventListener('ve-lai', () => { veNutTieng(); ve(false); });
 veNutTieng();
+const dau = document.querySelector('.dau');
+new ResizeObserver(() => document.documentElement.style.setProperty('--cao-dau', `${dau.offsetHeight}px`)).observe(dau);
 ve(false);
 // Lưu cả trang vào máy để mất mạng vẫn chơi được
 if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));

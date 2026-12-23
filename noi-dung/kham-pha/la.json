@@ -1,0 +1,36 @@
+{
+ "id": "la", "ten": "Bên trong chiếc lá", "nen": ["#3c8a6a", "#123b34"],
+ "mo": { "be": "Ta cắt một mẩu lá rồi phóng thật to. Em xoay thử, chạm vào từng chấm nhé!", "lon": "Đây là một mẩu lá mỏng hơn tờ bìa, cắt ra và phóng to rất nhiều lần. Xoay mô hình rồi chạm từng chấm để xem mỗi lớp làm việc gì." },
+ "diem": [
+  { "id": "sap", "ten": "Lớp sáp", "be": "Áo mưa trong suốt của lá. Nó giữ nước không bay mất.", "lon": "Lớp sáp mỏng, trong suốt phủ ngoài mặt lá, gọi là cu-tin. Ánh sáng xuyên qua được, còn nước thì khó thoát ra. Nhờ nó mà nhiều loại lá trông bóng." },
+  { "id": "bieu-bi", "ten": "Biểu bì", "be": "Lớp da của lá. Nó trong veo để nắng lọt vào.", "lon": "Lớp tế bào ngoài cùng, thường chỉ dày một tế bào, xếp khít như lát gạch để che chở bên trong. Phần lớn tế bào ở đây không có lục lạp nên ánh sáng đi thẳng qua." },
+  { "id": "mo-giau", "ten": "Mô giậu", "be": "Hàng tế bào đứng sát nhau như bờ giậu. Chúng hứng nắng nhiều nhất.", "lon": "Các tế bào hình cột đứng sát nhau ngay dưới mặt lá, nơi nắng mạnh nhất. Mỗi tế bào chứa rất nhiều lục lạp màu xanh. Phần lớn việc quang hợp diễn ra ở đây.", "toi": "te-bao", "chuToi": "Chui vào một tế bào" },
+  { "id": "mo-xop", "ten": "Mô xốp", "be": "Các tế bào nằm thưa, có nhiều chỗ trống cho khí đi lại.", "lon": "Tế bào tròn, xếp lỏng lẻo, chừa ra những khoang rỗng. Khí các-bô-níc và ô-xi đi lại trong các khoang này để tới từng tế bào." },
+  { "id": "mach-go", "ten": "Mạch gỗ", "be": "Đường ống đưa nước từ rễ lên lá.", "lon": "Những ống màu xanh dương ở nửa trên của gân lá. Chúng đưa nước và chất khoáng từ rễ lên. Khi làm việc, tế bào mạch gỗ đã chết và rỗng ruột, nên nước chảy qua dễ dàng.", "toi": "than-go", "chuToi": "Theo dòng nước xuống thân" },
+  { "id": "mach-ray", "ten": "Mạch rây", "be": "Đường ống chở đường ngọt từ lá đi nuôi cả cây.", "lon": "Những ống màu vàng ở nửa dưới của gân lá. Chúng chở đường mà lá vừa làm ra tới rễ, hoa, quả và ngọn non." },
+  { "id": "khi-khong", "ten": "Khí khổng", "be": "Cái miệng bé xíu của lá. Nó mở ra đón khí, khép lại để giữ nước.", "lon": "Khe nhỏ nằm giữa hai tế bào hình hạt đậu, thường có nhiều ở mặt dưới lá. Hai tế bào này no nước thì cong ra, khe mở; thiếu nước thì xẹp lại, khe khép." }
+ ],
+ "s": { "nang": 0.9, "nuoc": 1 },
+ "loiThu": { "be": "Kéo mặt trời, rồi nhìn các viên khí đổi chiều.", "lon": "Viên đen đỏ là các-bô-níc, cặp đỏ là ô-xi, viên xanh dương là nước, viên vàng là đường." },
+ "dieuKhien": [
+  { "id": "nang", "loai": "thanh", "ten": "Ánh sáng", "moc": [[0, "Đêm"], [0.2, "Rạng sáng"], [0.45, "Buổi sáng"], [0.75, "Giữa trưa"]] },
+  { "id": "nuoc", "loai": "bat", "ten": "Nước trong đất", "chon": ["Khô hạn", "Đủ nước"] }
+ ],
+ "tin": {
+  "ngay": { "be": "Lá đang nấu ăn! Nó nhận các-bô-níc, làm ra đường và nhả ô-xi.", "lon": "Quang hợp chạy mạnh: các-bô-níc vào, ô-xi ra, đường theo mạch rây đi khắp cây. Lá vẫn hô hấp, nhưng lượng ô-xi làm ra nhiều hơn lượng dùng." },
+  "vua": { "be": "Nắng vừa thôi, lá làm việc chậm hơn.", "lon": "Nắng ít hơn thì quang hợp chậm hơn, khí khổng cũng mở hẹp hơn." },
+  "dem": { "be": "Trời tối, lá ngừng quang hợp. Nhưng lá vẫn thở như em.", "lon": "Không có ánh sáng nên không quang hợp. Lá vẫn hô hấp suốt ngày đêm: lấy vào một ít ô-xi, thải ra một ít các-bô-níc. Khí khổng của phần lớn cây khép lại." },
+  "kho": { "be": "Thiếu nước, lá khép miệng lại. Lá giữ được nước nhưng làm ít đường hơn.", "lon": "Thiếu nước, khí khổng khép để giữ nước. Cái giá phải trả là các-bô-níc khó vào, nên quang hợp chậm lại dù nắng vẫn to." }
+ },
+ "daoSau": [
+  "Quang hợp dùng năng lượng ánh sáng để biến khí các-bô-níc và nước thành đường, đồng thời thải ra ô-xi. Ô-xi ấy đến từ nước, không phải từ khí các-bô-níc.",
+  "Lá luôn đứng trước một bài toán: mở khí khổng thì có các-bô-níc nhưng mất nước, khép lại thì giữ nước nhưng thiếu các-bô-níc. Có tới khoảng 90 phần trăm lượng nước rễ hút lên có thể bay hơi qua lá. Chính sự bay hơi đó tạo sức kéo đưa nước từ rễ lên ngọn.",
+  "Mô hình này là lá của một cây hai lá mầm điển hình. Lá lúa, lá thông hay lá sen có cách sắp xếp khác; lá sen nổi có khí khổng ở mặt trên."
+ ],
+ "nguon": [
+  { "ten": "OpenStax Biology 2e, 30.4 Leaves", "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves" },
+  { "ten": "OpenStax Biology 2e, 8.1 Overview of Photosynthesis", "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis" },
+  { "ten": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants", "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants" }
+ ],
+ "duyet": "chua-duyet"
+}

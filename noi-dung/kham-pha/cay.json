@@ -1,0 +1,111 @@
+{
+ "id": "cay",
+ "ten": "Cả cây",
+ "nen": [
+  "#a9dcef",
+  "#4f9fb5"
+ ],
+ "mo": {
+  "be": "Đây là một cây bưởi. Em xoay cây, rồi chạm vào chỗ em muốn chui vào xem.",
+  "lon": "Một cây bưởi đang có cả hoa lẫn quả, đất xẻ ra để thấy rễ. Chạm một phần rồi đi sâu vào bên trong phần đó."
+ },
+ "diem": [
+  {
+   "id": "la",
+   "ten": "Lá",
+   "be": "Bếp nấu ăn của cây. Bếp chạy bằng nắng!",
+   "lon": "Nơi cây dùng ánh sáng, nước và khí các-bô-níc để tự làm ra đường.",
+   "toi": "la",
+   "chuToi": "Chui vào chiếc lá"
+  },
+  {
+   "id": "hoa",
+   "ten": "Hoa",
+   "be": "Hoa giúp cây có hạt, có cây con.",
+   "lon": "Cơ quan sinh sản của cây. Sau khi thụ phấn và thụ tinh, hoa cho hạt và quả.",
+   "toi": "hoa",
+   "chuToi": "Xem hoa thành quả"
+  },
+  {
+   "id": "than",
+   "ten": "Thân",
+   "be": "Thân đỡ cả cây và là đường cho nước đi.",
+   "lon": "Thân nâng tán lá lên chỗ có nắng, đồng thời là đường vận chuyển hai chiều giữa rễ và lá.",
+   "toi": "than-go",
+   "chuToi": "Xẻ thân gỗ ra xem"
+  },
+  {
+   "id": "re",
+   "ten": "Rễ",
+   "be": "Rễ giữ cây đứng vững và uống nước trong đất.",
+   "lon": "Rễ bám đất, hút nước và chất khoáng. Phần hút nhiều nhất là những sợi lông hút li ti gần đầu rễ.",
+   "toi": "re",
+   "chuToi": "Chui xuống đầu rễ"
+  },
+  {
+   "id": "qua",
+   "ten": "Quả",
+   "be": "Quả ôm lấy hạt và giúp hạt đi xa.",
+   "lon": "Quả lớn lên từ bầu của hoa, che chở hạt bên trong và giúp hạt phát tán.",
+   "toi": "vong-doi",
+   "chuToi": "Xem vòng đời của cây"
+  },
+  {
+   "id": "ngon",
+   "ten": "Ngọn cây",
+   "be": "Chỗ này luôn mọc dài thêm, vươn lên đón nắng.",
+   "lon": "Đầu cành có nhóm tế bào liên tục phân chia, nhờ đó cành dài ra. Thân to ra lại nhờ một lớp khác, nằm ngay dưới vỏ."
+  }
+ ],
+ "s": {
+  "dong": 0
+ },
+ "loiThu": {
+  "be": "Nhìn xuyên qua vỏ cây xem nào!",
+  "lon": "Bật từng dòng để nhìn xuyên qua vỏ và tán lá."
+ },
+ "dieuKhien": [
+  {
+   "id": "dong",
+   "loai": "bat",
+   "ten": "Nhìn xuyên vào cây",
+   "chon": [
+    "Bên ngoài",
+    "Nước đi lên",
+    "Đường đi xuống"
+   ]
+  }
+ ],
+ "mem": {
+  "dong": 1000
+ },
+ "tin": {
+  "nuoc": {
+   "be": "Nước đi từ rễ, qua thân, lên tận lá.",
+   "lon": "Nước và chất khoáng theo mạch gỗ đi từ rễ lên lá. Phần lớn nước sau đó bay hơi qua lá."
+  },
+  "duong": {
+   "be": "Lá nấu xong, gửi đường ngọt đi nuôi thân và rễ.",
+   "lon": "Đường làm ra ở lá theo mạch rây đi nuôi những phần không tự làm được, như rễ nằm trong bóng tối."
+  }
+ },
+ "daoSau": [
+  "Nước lên cao mà cây không cần bơm. Khi nước bay hơi qua lá, nó kéo cột nước phía sau lên theo, vì các phân tử nước bám chặt vào nhau. Việc này không tốn năng lượng của cây.",
+  "Đường thì đi trong mạch rây, từ nơi làm ra hoặc dự trữ đến nơi đang cần: rễ, hoa, quả, chồi non. Vì vậy đường có thể đi xuống rễ, cũng có thể đi lên quả và ngọn. Mô hình chỉ vẽ dòng đi xuống cho dễ nhìn."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+   "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 30.2 Stems",
+   "url": "https://openstax.org/books/biology-2e/pages/30-2-stems"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 30.3 Roots",
+   "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

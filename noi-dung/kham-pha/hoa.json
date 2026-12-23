@@ -1,0 +1,167 @@
+{
+ "id": "hoa",
+ "ten": "Từ hoa đến quả",
+ "nen": [
+  "#7fb7a0",
+  "#23584a"
+ ],
+ "mo": {
+  "be": "Đây là hoa bưởi. Em kéo thanh thời gian để xem từ nụ tới quả nhé!",
+  "lon": "Hoa bưởi có cả nhị lẫn nhụy trong một bông. Bầu được khoét một góc để thấy bên trong."
+ },
+ "diem": [
+  {
+   "id": "canh",
+   "ten": "Cánh hoa",
+   "be": "Biển mời khách: ong ơi, ghé vào đây!",
+   "lon": "Cánh hoa màu sắc và có hương để gọi con vật tới. Hoa nhờ gió đưa phấn thì thường nhỏ, xanh nhạt và không có hương.",
+   "luc": {
+    "tg": 0.26
+   }
+  },
+  {
+   "id": "nhi",
+   "ten": "Nhị",
+   "be": "Phần mang hạt phấn, thứ bột vàng dính vào mình ong.",
+   "lon": "Bộ phận đực của hoa: một sợi chỉ nhị dài, đầu mang bao phấn. Hạt phấn được tạo ra trong bao phấn.",
+   "luc": {
+    "tg": 0.26
+   }
+  },
+  {
+   "id": "dau-nhuy",
+   "ten": "Đầu nhụy",
+   "be": "Chỗ đón hạt phấn. Nó hơi dính để phấn bám lại.",
+   "lon": "Phần trên cùng của nhụy. Hạt phấn rơi đúng chỗ này mới nảy mầm được.",
+   "luc": {
+    "tg": 0.38
+   }
+  },
+  {
+   "id": "voi",
+   "ten": "Vòi nhụy",
+   "be": "Đường hầm nối đầu nhụy với bầu.",
+   "lon": "Hạt phấn mọc ra một cái ống dài, chui xuống qua vòi nhụy, mang tế bào đực tới noãn.",
+   "luc": {
+    "tg": 0.53
+   }
+  },
+  {
+   "id": "bau",
+   "ten": "Bầu nhụy",
+   "be": "Phần phình ở dưới. Sau này nó lớn lên thành quả!",
+   "lon": "Bầu chứa noãn. Sau khi thụ tinh, bầu lớn lên thành quả, còn noãn thành hạt."
+  },
+  {
+   "id": "noan",
+   "ten": "Noãn, rồi thành hạt",
+   "be": "Những viên bé xíu trong bầu. Sau này là hạt.",
+   "lon": "Khi tế bào đực trong ống phấn gặp tế bào trứng trong noãn, đó là thụ tinh. Noãn thụ tinh lớn lên thành hạt, trong hạt có một cây con đang ngủ."
+  },
+  {
+   "id": "mat",
+   "ten": "Chỗ tiết mật",
+   "be": "Nước ngọt ở đáy hoa, quà cảm ơn khách ghé thăm.",
+   "lon": "Mật là phần thưởng để con vật ghé hoa. Ong tới lấy mật, vô tình mang phấn từ hoa này sang hoa khác.",
+   "luc": {
+    "tg": 0.26
+   }
+  }
+ ],
+ "s": {
+  "tg": 0.26
+ },
+ "loiThu": {
+  "be": "Kéo chậm để thấy ong tới và ống phấn mọc xuống.",
+  "lon": "Kéo thanh hoặc bấm Tự chạy. Chỗ ống phấn mọc, phóng gần vòi nhụy sẽ rõ hơn."
+ },
+ "dieuKhien": [
+  {
+   "id": "tg",
+   "loai": "thanh",
+   "ten": "Thời gian",
+   "tuChay": 26,
+   "moc": [
+    [
+     0,
+     "Nụ hoa"
+    ],
+    [
+     0.12,
+     "Hoa nở"
+    ],
+    [
+     0.28,
+     "Ong ghé thăm"
+    ],
+    [
+     0.42,
+     "Ống phấn mọc"
+    ],
+    [
+     0.56,
+     "Cánh hoa rụng"
+    ],
+    [
+     0.7,
+     "Quả non"
+    ],
+    [
+     0.9,
+     "Quả chín"
+    ]
+   ]
+  }
+ ],
+ "tin": {
+  "nu": {
+   "be": "Cánh hoa còn khép, che chở bên trong.",
+   "lon": "Nụ hoa: cánh hoa và lá đài che chở nhị, nhụy."
+  },
+  "no": {
+   "be": "Hoa nở rồi! Hoa bày phấn và mật ra mời khách.",
+   "lon": "Hoa nở, bao phấn chín, mật tiết ra ở đáy hoa."
+  },
+  "ong": {
+   "be": "Ong tìm mật, bụi phấn dính vào mình ong rồi rơi lên đầu nhụy.",
+   "lon": "Thụ phấn: hạt phấn từ bao phấn tới đầu nhụy. Phấn có thể tới từ một bông khác do ong mang sang."
+  },
+  "ong-phan": {
+   "be": "Hạt phấn mọc ống dài xuống tận bầu. Noãn sáng lên rồi!",
+   "lon": "Ống phấn mọc xuyên vòi nhụy xuống bầu và chui vào noãn. Tế bào đực gặp tế bào trứng: thụ tinh."
+  },
+  "rung": {
+   "be": "Hoa xong việc nên rụng cánh. Cây không buồn đâu!",
+   "lon": "Cánh, nhị và vòi nhụy héo rụng. Cây dồn thức ăn cho bầu."
+  },
+  "qua-non": {
+   "be": "Bầu phình to thành quả non. Cành trĩu xuống.",
+   "lon": "Bầu lớn lên thành quả, noãn đã thụ tinh thành hạt."
+  },
+  "chin": {
+   "be": "Quả bưởi chín! Trong mỗi hạt có một cây bưởi con.",
+   "lon": "Quả chín. Hạt đã sẵn sàng để bắt đầu một vòng đời mới."
+  }
+ },
+ "luuY": "Mô hình lược bớt cho dễ nhìn: hoa bưởi thật có nhiều múi và noãn hơn, thời gian từ hoa đến quả chín kéo dài nhiều tháng.",
+ "daoSau": [
+  "Thụ phấn và thụ tinh là hai việc khác nhau. Thụ phấn là hạt phấn tới được đầu nhụy. Thụ tinh xảy ra sau đó, khi tế bào đực gặp tế bào trứng ở trong noãn.",
+  "Ở thực vật có hoa có một điều lạ gọi là thụ tinh kép: ống phấn mang hai tế bào đực. Một tế bào gặp trứng để thành cây con, tế bào kia góp phần tạo ra phần dự trữ thức ăn nuôi cây con.",
+  "Với nhà khoa học, quả là bầu nhụy đã chín. Vì thế cà chua, dưa chuột, bí đỏ đều là quả, dù ta hay gọi là rau. Một số giống bưởi có rất ít hoặc không có hạt."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 32.1 Reproductive Development and Structure",
+   "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 32.2 Pollination and Fertilization",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Pomelo",
+   "url": "https://en.wikipedia.org/wiki/Pomelo"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

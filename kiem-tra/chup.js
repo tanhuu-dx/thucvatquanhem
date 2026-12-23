@@ -19,7 +19,7 @@ may.listen(0, async () => {
     t.on('console', m => { if (m.type() === 'error') { loi++; console.log(w, 'console:', m.text()); } });
     t.on('pageerror', e => { loi++; console.log(w, e.message); });
     t.on('request', r => { if (!r.url().startsWith(url)) { loi++; console.log('ra ngoài:', r.url()); } });
-    for (const d of ['', 'vung/1', 'tram/1-2', 'vuon', 'so-tay', 'goc-thay-co', 'tac-gia', 'cai-dat']) {
+    for (const d of ['', 'vung/1', 'kham-pha', 'tram/1-2', 'vuon', 'so-tay', 'goc-thay-co', 'tac-gia', 'cai-dat']) {
       await t.goto(url + '#/' + d); await t.waitForSelector('#man-hinh h1'); await t.waitForLoadState('networkidle');
       await t.evaluate(() => document.fonts.ready); await t.waitForTimeout(450);
       const tran = await t.evaluate(() => document.documentElement.scrollWidth - innerWidth);

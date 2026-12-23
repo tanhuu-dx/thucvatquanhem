@@ -33,8 +33,16 @@ for (const v of doc('noi-dung/ban-do.json').vung) for (const t of v.tram) {
   for (const c of be.split(/[.!?:]\s*/)) if (c.trim().split(/\s+/).length > 12) nhac.push(o(`câu dài cho bé: ${c.trim()}`));
 }
 for (const f of fs.readdirSync(path.join(goc, 'noi-dung/cay'))) { const c = doc(`noi-dung/cay/${f}`); for (const k of ['id', 'ten', 'moTa', 'noiSong', 'batNgo', 'nguon']) can(c[k], `${f}: thiếu ${k}`); }
+const kp = doc('noi-dung/kham-pha/danh-sach.json');
+for (const c of kp.canh) {
+  const p = `noi-dung/kham-pha/${c.id}.json`, o = s => `khám phá ${c.id}: ${s}`; if (!co(p)) { loi.push(`thiếu ${p}`); continue; } const d = doc(p);
+  can(co(`js/khong-gian/canh/${c.id}.js`), o('thiếu cảnh 3D')); can(co(`tranh/kham-pha/${c.id}.webp`), o('thiếu ảnh bìa, chạy node cong-cu/chup-tranh.js')); can(kp.nhom.some(n => n.canh.includes(c.id)), o('chưa xếp vào nhóm nào'));
+  can(d.ten === c.ten && d.diem.map(x => x.id).join() === c.diem.join(), o('tên hoặc các phần lệch với danh-sach.json')); can(d.nguon.length >= 2, o('cần ít nhất 2 nguồn')); can(d.duyet, o('thiếu trường duyet'));
+  for (const x of d.diem) { can((x.be && x.lon) || x.tung?.every(t => t.be && t.lon), o(`phần ${x.id} thiếu lời`)); can(!x.toi || kp.canh.some(k => k.id === x.toi), o(`lối đi lạ ${x.toi}`)); for (const t of x.tung ?? [x]) for (const cau of t.be.split(/[.!?:]\s*/)) if (cau.trim().split(/\s+/).length > 14) nhac.push(o(`câu dài cho bé: ${cau.trim()}`)); }
+  for (const x of d.ds?.cay ?? []) can(co(`tranh/${x.tranh}.svg`), o(`thiếu tranh ${x.tranh}`));
+}
 const dsTep = new Set(doc('danh-sach-tep.json'));
-for (const thu of ['css', 'js', 'fonts', 'noi-dung', 'tranh']) for (const f of fs.readdirSync(path.join(goc, thu), { recursive: true })) { const p = `${thu}/${f}`; if (/\.(css|js|json|svg|woff2|webp|png|mp3)$/.test(p)) { can(dsTep.has(p), `danh-sach-tep.json thiếu ${p}: chạy python3 cong-cu/danh-sach-tep.py`); dsTep.delete(p); } }
+for (const thu of ['css', 'js', 'fonts', 'noi-dung', 'tranh', 'thu-vien']) for (const f of fs.readdirSync(path.join(goc, thu), { recursive: true })) { const p = `${thu}/${f}`; if (/\.(css|js|json|svg|woff2|webp|png|mp3)$/.test(p)) { can(dsTep.has(p), `danh-sach-tep.json thiếu ${p}: chạy python3 cong-cu/danh-sach-tep.py`); dsTep.delete(p); } }
 for (const p of dsTep) can(p === './' || co(p), `danh-sach-tep.json thừa ${p}`);
 nhac.forEach(n => console.log('nhắc:', n)); loi.forEach(l => console.log('LỖI:', l));
 console.log(`Số lỗi: ${loi.length}, nhắc: ${nhac.length}`); process.exit(loi.length ? 1 : 0);

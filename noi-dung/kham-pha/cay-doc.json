@@ -1,0 +1,121 @@
+{
+ "id": "cay-doc",
+ "ten": "Vì sao cây có độc?",
+ "nen": [
+  "#6f9c52",
+  "#23401f"
+ ],
+ "mo": {
+  "be": "Cây không chạy trốn được. Vì thế có cây giấu kim tí hon trong lá! Ta soi thử nhé.",
+  "lon": "Đây là lá cây môn trường sinh (có nơi gọi là vạn niên thanh), loại cây cảnh hay đặt trong nhà. Trong lá có những tế bào chứa đầy kim."
+ },
+ "diem": [
+  {
+   "id": "te-bao-kim",
+   "ten": "Tế bào chứa kim",
+   "be": "Một chiếc túi đặc biệt, bên trong toàn kim.",
+   "lon": "Tế bào chuyên biệt, khác hẳn các tế bào xanh xung quanh, làm nhiệm vụ chứa tinh thể."
+  },
+  {
+   "id": "bo-kim",
+   "ten": "Bó kim",
+   "be": "Kim nhỏ tới mức mắt không thấy, nhưng chạm miệng thì rát lắm.",
+   "lon": "Tinh thể can-xi ô-xa-lát hình kim, nhọn đầu. Khi lá bị nhai, kim đâm vào miệng gây đau rát và sưng."
+  },
+  {
+   "id": "te-bao-thuong",
+   "ten": "Tế bào xanh",
+   "be": "Tế bào bình thường, lo việc quang hợp.",
+   "lon": "Các tế bào này có lục lạp và lo việc quang hợp như ở mọi chiếc lá.",
+   "toi": "te-bao",
+   "chuToi": "Xem kỹ tế bào xanh"
+  },
+  {
+   "id": "mat-la",
+   "ten": "Mặt lá",
+   "be": "Nhìn bên ngoài lá rất đẹp, chẳng có dấu hiệu gì là độc.",
+   "lon": "Lớp ngoài trông như mọi chiếc lá khác. Không thể nhìn lá mà biết cây có độc hay không."
+  }
+ ],
+ "s": {},
+ "anToan": "Không ai nhìn bằng mắt mà biết chắc cây có độc hay không. Em không nếm, không bẻ lá, quả lạ. Lỡ chạm nhựa cây thì rửa tay; lỡ cho vào miệng thì báo người lớn ngay để gọi 115 hoặc đến cơ sở y tế.",
+ "loiThu": {
+  "be": "Chú sâu đói bụng quá. Nó sắp cắn thử!",
+  "lon": "Bấm nút để xem điều gì xảy ra khi có con vật cắn lá."
+ },
+ "dieuKhien": [
+  {
+   "id": "can",
+   "loai": "lam",
+   "ten": "Cho sâu cắn thử"
+  }
+ ],
+ "tin": {
+  "can": {
+   "be": "Kim bắn ra! Chú sâu giật mình lùi lại. Từ nay nó chừa.",
+   "lon": "Vết cắn làm vỡ tế bào, bó kim phóng ra. Con vật bị rát nên bỏ đi. Cảnh này vẽ vui để dễ hình dung."
+  }
+ },
+ "ds": {
+  "ten": "Mỗi cây một cách tự vệ",
+  "cay": [
+   {
+    "tranh": "cay/truc-dao",
+    "ten": "Trúc đào: độc cả cây",
+    "be": "Hoa đẹp nhưng lá, hoa, cành, nhựa đều độc. Khô rồi vẫn độc. Em chỉ ngắm từ xa.",
+    "lon": "Mọi phần đều độc, cả khi tươi lẫn khi khô, khói đốt cũng có hại. Chỉ ngắm, không bẻ cành, không đốt."
+   },
+   {
+    "tranh": "kham-pha/mon-truong-sinh",
+    "ten": "Môn trường sinh: kim trong lá",
+    "be": "Lá có đốm trắng đẹp mắt. Đừng cắn, đừng bẻ.",
+    "lon": "Nhai lá gây rát và sưng miệng. Nhà có em nhỏ hoặc thú nuôi nên đặt chậu ở chỗ cao."
+   },
+   {
+    "tranh": "cay/cao-su",
+    "ten": "Cao su: nhựa dính",
+    "be": "Vỏ bị xước thì nhựa trắng chảy ra, dính chặt miệng côn trùng.",
+    "lon": "Nhựa mủ chảy tới chỗ bị thương, đông lại, dính côn trùng và chứa chất chống lại chúng. Người ta lấy nhựa này làm cao su."
+   },
+   {
+    "tranh": "cay/hoa-hong",
+    "ten": "Hoa hồng: gai ngoài vỏ",
+    "be": "Không có độc, nhưng có gai nhọn. Ai định bẻ cũng phải nghĩ lại.",
+    "lon": "Gai hồng là phần lồi ra của lớp vỏ ngoài, khác với gai xương rồng vốn là lá biến thành."
+   }
+  ]
+ },
+ "luuY": "Mô hình phóng to rất nhiều lần, số kim vẽ ít hơn thật.",
+ "daoSau": [
+  "Chất độc trong cây là cách cây tự bảo vệ. Vỏ dày, lớp sáp và gai là hàng rào đầu tiên. Khi con vật vượt qua được, nhiều loài dùng tới chất hóa học có vị đắng, mùi khó chịu hoặc gây hại.",
+  "Một cây có thể độc với loài này mà không hại loài khác. Có những con sâu ăn được loại lá mà con vật khác phải tránh. Vì vậy thấy chim hay sâu ăn một loại quả, lá không có nghĩa là người ăn được.",
+  "Cây có độc vẫn có ích: chúng làm cảnh, cho bóng mát, nuôi côn trùng. Ta không cần chặt bỏ, chỉ cần biết tên, đặt xa tầm tay em nhỏ và không cho vào miệng. Các nhà khoa học còn bàn luận thêm về những vai trò khác của tinh thể hình kim, như giúp cây điều hòa can-xi."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia tiếng Anh, Raphide",
+   "url": "https://en.wikipedia.org/wiki/Raphide"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Dieffenbachia",
+   "url": "https://en.wikipedia.org/wiki/Dieffenbachia"
+  },
+  {
+   "ten": "NC State Extension, Nerium oleander",
+   "url": "https://plants.ces.ncsu.edu/plants/nerium-oleander/"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Latex",
+   "url": "https://en.wikipedia.org/wiki/Latex"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 30.6 Plant Sensory Systems and Responses",
+   "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Thorns, spines, and prickles",
+   "url": "https://en.wikipedia.org/wiki/Thorns,_spines,_and_prickles"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

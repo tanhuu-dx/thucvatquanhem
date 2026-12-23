@@ -31,3 +31,10 @@ Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi 
 - `node kiem-tra/du-lieu.js`: đủ trường, đủ tệp. `node kiem-tra/chup.js`: mọi màn, 3 cỡ.
 - `node kiem-tra/choi-1-2.js`: chơi trọn trạm 1.2 ở 3 cỡ, ảnh ở `kiem-tra/anh-tam/`.
 - `node kiem-tra/choi-vung.js <vùng> [trạm...]`: chơi trọn các trạm của một vùng ở 3 cỡ.
+
+## Khám phá 3D: `#/kham-pha` và `#/kham-pha/<mã>`
+- `js/man-hinh/kham-pha.js`: màn chọn và bảng lời. `js/khong-gian/may-dung.js`: vòng vẽ, xoay, phóng, chốt, tự giảm chất lượng. `do-nghe.js`, `cay-coi.js`: hình dùng lại.
+- `js/khong-gian/canh/<mã>.js` xuất một hàm nhận ngữ cảnh, trả về `goc` (khung nhìn đầu), `diem` (vị trí từng chốt, `an()` khi chưa có), `capNhat(t, dt, s)`, `tin(s)` (mã câu kết quả), `lam` (việc của nút bấm).
+- `noi-dung/kham-pha/<mã>.json`: `diem` (be/lon, hoặc `tung` theo lựa chọn, `luc` là thời điểm thấy được, `toi` là cảnh đi tiếp), `dieuKhien` (`thanh`, `bat`, `lam`), `tin`, `daoSau`, `nguon`. Thêm cảnh thì ghi vào `danh-sach.json`.
+- Máy không có WebGL2 thì hiện ảnh bìa, lời vẫn đọc được. Bật "giảm chuyển động" thì cảnh đứng yên cho tới khi bấm nút chạy.
+- `tranh/vung-<số>.webp` chụp từ `cong-cu/vung-3d.js`.

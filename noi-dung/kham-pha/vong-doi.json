@@ -1,0 +1,338 @@
+{
+ "id": "vong-doi",
+ "ten": "Vòng đời của cây",
+ "nen": [
+  "#a9dcef",
+  "#58a08c"
+ ],
+ "mo": {
+  "be": "Chọn một cây, rồi kéo thời gian từ lúc bé tới lúc già.",
+  "lon": "Ba cây, ba kiểu sống: đậu xanh vội vã, dừa bền bỉ, tre lặng lẽ lớn rồi ra hoa một lần."
+ },
+ "diem": [
+  {
+   "id": "re",
+   "ten": "Rễ",
+   "tung": [
+    {
+     "be": "Rễ chui ra khỏi hạt trước tiên.",
+     "lon": "Rễ mầm là phần ra khỏi hạt trước tiên, bám đất và hút nước. Đậu xanh có rễ cọc với nhiều rễ con."
+    },
+    {
+     "be": "Dừa có rất nhiều rễ nhỏ cỡ nhau, bám cát rất chắc.",
+     "lon": "Dừa có rễ chùm: nhiều rễ cỡ gần bằng nhau mọc ra từ gốc, giữ cây đứng vững trên cát."
+    },
+    {
+     "be": "Tre có thân chạy ngầm dưới đất. Măng mọc lên từ đó.",
+     "lon": "Phần nằm ngang dưới đất là thân ngầm, không phải rễ. Rễ mọc ra từ thân ngầm, măng cũng vậy. Nhờ nó, một cây thành cả bụi."
+    }
+   ],
+   "luc": [
+    {
+     "tg": 0.5
+    },
+    {
+     "tg": 0.5
+    },
+    {
+     "tg": 0.5
+    }
+   ]
+  },
+  {
+   "id": "la",
+   "ten": "Lá",
+   "tung": [
+    {
+     "be": "Lá đậu mọc thành chùm ba lá nhỏ.",
+     "lon": "Hai lá mầm nuôi cây con mấy ngày đầu rồi rụng. Sau đó cây mọc lá thật, mỗi lá gồm ba lá chét."
+    },
+    {
+     "be": "Lá dừa to như cái lược khổng lồ, gió lùa qua được.",
+     "lon": "Mỗi tàu lá có hai hàng lá chét, gió dễ lùa qua. Lá già rụng để lại vết sẹo trên thân."
+    },
+    {
+     "be": "Lá tre mảnh, mọc khi thân đã cao gần hết cỡ.",
+     "lon": "Măng vươn gần đủ cao rồi mới ra cành, ra lá."
+    }
+   ],
+   "luc": [
+    {
+     "tg": 0.5
+    },
+    {
+     "tg": 0.7
+    },
+    {
+     "tg": 0.7
+    }
+   ]
+  },
+  {
+   "id": "hoa",
+   "ten": "Hoa",
+   "tung": [
+    {
+     "be": "Hoa đậu xanh màu vàng.",
+     "lon": "Hoa vàng mọc thành chùm ở nách lá. Đậu xanh tự thụ phấn được trong cùng một hoa."
+    },
+    {
+     "be": "Hoa dừa nhỏ, màu vàng nhạt. Hoa đực và hoa cái ở chung một chùm.",
+     "lon": "Hoa đực và hoa cái riêng nhau nhưng nằm trên cùng một cây, cùng một chùm. Dừa cao ra quả đầu tiên khi khoảng 6 tới 10 tuổi."
+    },
+    {
+     "be": "Tre rất hiếm khi ra hoa. Nhiều người cả đời chưa thấy!",
+     "lon": "Nhiều loài tre chờ hàng chục năm, có loài tới khoảng 120 năm mới ra hoa. Ra hoa xong, cây thường yếu đi rồi chết."
+    }
+   ],
+   "luc": [
+    {
+     "tg": 0.63
+    },
+    {
+     "tg": 0.67
+    },
+    {
+     "tg": 0.88
+    }
+   ]
+  },
+  {
+   "id": "qua",
+   "ten": "Quả và hạt",
+   "tung": [
+    {
+     "be": "Quả đậu dài, chín thì khô đen và nứt ra.",
+     "lon": "Mỗi quả có khoảng 10 tới 15 hạt. Quả chín khô lại, tách vỏ và rơi hạt."
+    },
+    {
+     "be": "Quả dừa có vỏ xơ dày, nổi được trên biển.",
+     "lon": "Vỏ xơ nhẹ giúp quả nổi và trôi theo nước. Cùi và nước dừa nuôi cây con khi nảy mầm."
+    },
+    {
+     "be": "Hạt tre nhỏ như hạt thóc, vì tre là họ hàng của lúa.",
+     "lon": "Tre thuộc họ Hòa thảo, cùng họ với lúa và ngô. Hạt nhỏ, nảy mầm thành cây con mảnh như cỏ."
+    }
+   ],
+   "luc": [
+    {
+     "tg": 0.84
+    },
+    {
+     "tg": 0.82
+    },
+    {
+     "tg": 0.06
+    }
+   ]
+  }
+ ],
+ "s": {
+  "cay": 0,
+  "tg": 0.62
+ },
+ "tungTheo": "cay",
+ "mem": {
+  "cay": 1000,
+  "tg": 7
+ },
+ "loiThu": {
+  "be": "Mỗi cây có đồng hồ riêng đấy!",
+  "lon": "Thanh thời gian co giãn theo từng cây: hết thanh là vài tháng với đậu xanh, nhưng là cả đời người với dừa."
+ },
+ "dieuKhien": [
+  {
+   "id": "cay",
+   "loai": "bat",
+   "ten": "Chọn cây",
+   "chon": [
+    "Đậu xanh",
+    "Dừa",
+    "Tre"
+   ],
+   "veDau": true
+  },
+  {
+   "id": "tg",
+   "loai": "thanh",
+   "ten": "Thời gian",
+   "tuChay": 24,
+   "theo": "cay",
+   "mocTheo": [
+    [
+     [
+      0,
+      "Hạt trong đất"
+     ],
+     [
+      0.1,
+      "Nảy mầm, vài ngày"
+     ],
+     [
+      0.24,
+      "Cây con"
+     ],
+     [
+      0.52,
+      "Ra hoa, trên một tháng"
+     ],
+     [
+      0.68,
+      "Kết quả"
+     ],
+     [
+      0.86,
+      "Khô héo, khoảng ba tháng"
+     ]
+    ],
+    [
+     [
+      0,
+      "Quả dừa rụng"
+     ],
+     [
+      0.05,
+      "Nảy mầm"
+     ],
+     [
+      0.2,
+      "Cây non"
+     ],
+     [
+      0.58,
+      "Ra hoa, khoảng 6–10 tuổi"
+     ],
+     [
+      0.68,
+      "Ra quả nhiều năm liền"
+     ],
+     [
+      0.88,
+      "Già, khoảng 60–100 tuổi"
+     ]
+    ],
+    [
+     [
+      0,
+      "Hạt trong đất"
+     ],
+     [
+      0.12,
+      "Lứa măng đầu"
+     ],
+     [
+      0.3,
+      "Mọc thành bụi"
+     ],
+     [
+      0.8,
+      "Ra hoa, sau hàng chục năm"
+     ],
+     [
+      0.9,
+      "Tàn, hạt mọc cây mới"
+     ]
+    ]
+   ]
+  }
+ ],
+ "tin": {
+  "dau-0": {
+   "be": "Hạt ngủ trong đất, uống nước rồi phồng lên.",
+   "lon": "Hạt hút nước, phồng lên và thức dậy."
+  },
+  "dau-1": {
+   "be": "Rễ ra trước. Rồi thân đội hai lá mầm lên khỏi đất!",
+   "lon": "Rễ mầm mọc xuống, thân mầm vươn lên kéo theo hai lá mầm."
+  },
+  "dau-2": {
+   "be": "Cây lớn nhanh, mỗi đốt thêm một lá.",
+   "lon": "Lá mầm rụng đi, lá thật bắt đầu quang hợp nuôi cây."
+  },
+  "dau-3": {
+   "be": "Hoa vàng nở rồi.",
+   "lon": "Hoa vàng nở ở nách lá. Nhiều giống đậu xanh ra hoa sau khoảng một tháng rưỡi."
+  },
+  "dau-4": {
+   "be": "Hoa thành quả đậu xanh dài.",
+   "lon": "Bầu của hoa lớn lên thành quả, trong quả là hạt."
+  },
+  "dau-5": {
+   "be": "Cây khô đi, nhưng hạt đã rơi xuống. Vòng đời lại bắt đầu!",
+   "lon": "Cây khép lại vòng đời sau một mùa, để lại hạt cho mùa sau."
+  },
+  "dua-0": {
+   "be": "Quả dừa rụng xuống cát, có khi trôi trên biển.",
+   "lon": "Quả rụng hoặc trôi theo nước tới một bãi cát."
+  },
+  "dua-1": {
+   "be": "Mầm chui ra từ một con mắt của gáo dừa.",
+   "lon": "Gáo dừa có ba lỗ, mầm chui ra qua một lỗ. Cây con ăn cùi dừa bên trong."
+  },
+  "dua-2": {
+   "be": "Dừa vươn cao dần, lá già rụng để lại sẹo.",
+   "lon": "Thân dài thêm từ ngọn. Thân dừa không có vòng gỗ như cây gỗ."
+  },
+  "dua-3": {
+   "be": "Dừa ra hoa lần đầu, lúc bằng tuổi học sinh tiểu học!",
+   "lon": "Giống dừa cao ra quả đầu tiên khi khoảng 6 tới 10 tuổi; giống dừa lùn sớm hơn."
+  },
+  "dua-4": {
+   "be": "Năm nào dừa cũng cho quả.",
+   "lon": "Dừa ra hoa, kết quả nhiều lần trong đời, khác với đậu xanh và tre."
+  },
+  "dua-5": {
+   "be": "Dừa già, có cây sống lâu bằng một cụ ông, cụ bà.",
+   "lon": "Giống dừa cao có thể sống khoảng 60 tới 100 năm. Lá thưa dần, quả ít dần."
+  },
+  "tre-0": {
+   "be": "Hạt tre bé như hạt thóc.",
+   "lon": "Hạt nảy mầm thành cây con mảnh như cỏ."
+  },
+  "tre-1": {
+   "be": "Măng vươn lên, đội chiếc mũ nhọn màu nâu.",
+   "lon": "Măng mọc lên đã to gần bằng thân lúc lớn, và cao hết cỡ chỉ trong khoảng ba, bốn tháng."
+  },
+  "tre-2": {
+   "be": "Thân ngầm bò đi, măng mới mọc quanh. Thành cả bụi rồi!",
+   "lon": "Thân ngầm lan ra, măng mới nối tiếp mọc lên quanh cây đầu tiên."
+  },
+  "tre-3": {
+   "be": "Chờ rất lâu, tre mới ra hoa. Có khi cả bụi cùng nở!",
+   "lon": "Nhiều loài cùng ra hoa một đợt sau hàng chục năm."
+  },
+  "tre-4": {
+   "be": "Bụi tre tàn. Hạt rơi xuống, tre con lại mọc.",
+   "lon": "Ra hoa kết hạt xong, cả bụi thường yếu đi rồi chết, nhường chỗ cho lứa cây con."
+  }
+ },
+ "luuY": "Mô hình rút gọn. Các mốc tuổi thay đổi theo giống cây, đất và thời tiết.",
+ "daoSau": [
+  "Cây sống bao lâu tùy từng loài. Cây một năm như đậu xanh xong vòng đời trong một mùa. Cà rốt cần hai mùa: mùa đầu để dành thức ăn trong rễ, mùa sau mới ra hoa. Cây lâu năm sống nhiều năm; có cây thông được ghi nhận khoảng 4.500 tuổi.",
+  "Tre thuộc nhóm chỉ ra hoa một lần trong đời. Trước đó nó sinh sôi bằng măng mọc từ thân ngầm. Mỗi thân tre chỉ sống vài năm tới khoảng chục năm, nhưng cả bụi sống lâu hơn nhiều vì luôn có măng mới.",
+  "Vòng đời khép lại không phải là hết. Cây chết đi được nấm và vi khuẩn phân hủy, trả chất khoáng về cho đất, nuôi những cây sau."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 32.3 Asexual Reproduction",
+   "url": "https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Mung bean",
+   "url": "https://en.wikipedia.org/wiki/Mung_bean"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Coconut",
+   "url": "https://en.wikipedia.org/wiki/Coconut"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Bamboo",
+   "url": "https://en.wikipedia.org/wiki/Bamboo"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 32.2 Pollination and Fertilization",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

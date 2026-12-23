@@ -12,6 +12,11 @@
 | 5. Vùng 6, 7 | xong 10 trạm, 10 thẻ (tổng 52), màn kết `#/ket`; `tham-dinh` đã soi, đã sửa |
 | 6. Mài giũa | xong: 11 vòng, vòng 10 và 11 liền nhau không còn lỗi nặng hay vừa |
 
+## Khám phá 3D (23/12/2026)
+- Người dùng yêu cầu nâng mạnh đồ họa và thêm chế độ khám phá ngoài bản đồ. Xong 10 cảnh: cả cây, lá, tế bào, lục lạp, thân gỗ, đầu rễ, hoa thành quả, vòng đời (đậu xanh, dừa, tre), xương rồng, cây có độc. Bảy tranh vùng trên bản đồ chụp lại từ hình 3D.
+- Quyết định "không 3D, không thư viện ngoài" của `KE_HOACH.md` được thay: dùng three.js đặt sẵn trong repo, chỉ tải khi mở cảnh.
+- Chưa làm: tranh bên trong 34 trạm vẫn là tranh phẳng cũ. Chưa thử trên điện thoại thật. Lời mới chưa có giáo viên duyệt.
+
 ## Quyết định đã tự đưa ra
 - Danh sách vùng và trạm ở `noi-dung/ban-do.json`; vùng chưa khám phá hiện màu nhạt, đậm dần theo số trạm xong.
 - Phông lấy từ gói @fontsource (giấy phép OFL, kèm trong `fonts/`).

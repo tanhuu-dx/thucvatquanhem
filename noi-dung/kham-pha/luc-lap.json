@@ -1,0 +1,105 @@
+{
+ "id": "luc-lap",
+ "ten": "Lục lạp và chất diệp lục",
+ "nen": [
+  "#2f6f63",
+  "#0c2a2a"
+ ],
+ "mo": {
+  "be": "Ta đang ở trong một hạt xanh của lá. Nhìn các viên ánh sáng rơi xuống nhé!",
+  "lon": "Một hạt lục lạp bổ đôi. Các viên màu là ánh sáng. Ánh sáng trắng của mặt trời gồm nhiều màu trộn lại."
+ },
+ "diem": [
+  {
+   "id": "vo",
+   "ten": "Lớp vỏ kép",
+   "be": "Hai lớp áo mỏng bọc lấy hạt xanh.",
+   "lon": "Lục lạp được bọc bởi hai lớp màng, ngoài và trong."
+  },
+  {
+   "id": "chong",
+   "ten": "Chồng đĩa",
+   "be": "Như những chồng đồng xu xanh. Càng nhiều đĩa càng hứng được nhiều nắng.",
+   "lon": "Các túi dẹt gọi là thylakoid, xếp chồng thành từng cột gọi là grana. Đây là nơi hứng ánh sáng và nhả ra ô-xi."
+  },
+  {
+   "id": "diep-luc",
+   "ten": "Chất diệp lục",
+   "be": "Chất màu xanh biết bắt nắng. Nó giữ màu đỏ, màu lam và để màu lục dội lại mắt em.",
+   "lon": "Sắc tố nằm trên màng của các đĩa. Nó hấp thụ mạnh ánh sáng đỏ và xanh lam, còn ánh sáng xanh lục được hấp thụ ít nhất nên dội lại hoặc xuyên qua. Vì thế ta thấy lá màu xanh."
+  },
+  {
+   "id": "chat-nen",
+   "ten": "Chất nền",
+   "be": "Khoảng trống quanh các đĩa. Đường được làm ra ở đây.",
+   "lon": "Phần lỏng bao quanh các chồng đĩa. Ở đây cây ghép khí các-bô-níc thành đường, nhờ năng lượng lấy từ ánh sáng."
+  },
+  {
+   "id": "anh-sang",
+   "ten": "Các viên ánh sáng",
+   "be": "Nắng trông trắng, nhưng bên trong có đủ màu cầu vồng.",
+   "lon": "Mô hình chỉ vẽ ba màu đỏ, lục, lam. Ánh sáng thật có rất nhiều màu nằm giữa các màu này."
+  }
+ ],
+ "s": {
+  "mau": 0
+ },
+ "loiThu": {
+  "be": "Chiếu đèn màu vào lá, xem lá thích màu nào.",
+  "lon": "Chọn màu đèn rồi đếm xem ô-xi (cặp đỏ) và đường (viên vàng) nhiều hay ít."
+ },
+ "dieuKhien": [
+  {
+   "id": "mau",
+   "loai": "bat",
+   "ten": "Chiếu ánh sáng",
+   "chon": [
+    "Nắng trắng",
+    "Đỏ",
+    "Xanh lam",
+    "Xanh lục"
+   ]
+  }
+ ],
+ "mem": {
+  "mau": 1000
+ },
+ "tin": {
+  "trang": {
+   "be": "Màu đỏ và màu lam bị giữ lại. Màu lục dội vào mắt em, nên lá màu xanh!",
+   "lon": "Đỏ và lam bị hấp thụ, phần lớn lục dội ra. Màu của lá là phần ánh sáng mà lá ít dùng."
+  },
+  "do": {
+   "be": "Lá thích màu đỏ. Bếp chạy tốt!",
+   "lon": "Diệp lục hấp thụ mạnh ánh sáng đỏ, quang hợp vẫn chạy tốt."
+  },
+  "lam": {
+   "be": "Lá cũng thích màu lam. Bếp chạy tốt!",
+   "lon": "Diệp lục hấp thụ mạnh ánh sáng xanh lam, quang hợp vẫn chạy tốt."
+  },
+  "luc": {
+   "be": "Màu lục bị đẩy ra gần hết. Bếp chạy chậm hẳn.",
+   "lon": "Ánh sáng lục phần lớn dội ra hoặc xuyên qua, nên ở đây quang hợp chậm hẳn. Lá thật vẫn dùng được một phần ánh sáng lục."
+  }
+ },
+ "daoSau": [
+  "Khi diệp lục nhận ánh sáng, năng lượng ấy được dùng để tách nước. Ô-xi sinh ra từ nước, một phần nhỏ được chính lá dùng lại, phần lớn bay ra không khí cho người và động vật thở.",
+  "Lá còn có sắc tố vàng, cam gọi là ca-rô-tê-nô-ít. Chúng giúp lá chịu được nắng gắt bằng cách biến phần năng lượng thừa thành nhiệt. Bình thường màu xanh của diệp lục che lấp chúng.",
+  "Phương trình chung của quang hợp: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂, nhờ năng lượng ánh sáng."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 8.2 The Light-Dependent Reactions",
+   "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 8.1 Overview of Photosynthesis",
+   "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 4.3 Eukaryotic Cells",
+   "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

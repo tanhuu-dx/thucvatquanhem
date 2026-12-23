@@ -1,6 +1,7 @@
-// Âm hiệu bằng Web Audio; đọc to chỉ bằng giọng Việt. Không tự phát khi mới mở trang.
+// Âm hiệu bằng Web Audio; đọc to bằng giọng thu sẵn, câu nào chưa thu thì dùng giọng Việt của máy. Không tự phát khi mới mở trang.
 import { lay, sua } from './luu-tru.js';
 import { ghiThu } from './huy-hieu.js';
+import { tepDoc, phat, dungGiong } from './giong-doc.js';
 let ngu;
 export const batTieng = () => lay().tieng;
 export function doiTieng() { sua(d => { d.tieng = !d.tieng; }); if (!batTieng()) dung(); }
@@ -23,11 +24,12 @@ const giongViet = () => window.speechSynthesis?.getVoices().find(v => v.lang.rep
 const danhDau = () => document.documentElement.toggleAttribute('data-co-giong', !!giongViet());
 danhDau();
 window.speechSynthesis?.addEventListener('voiceschanged', danhDau);
-export function dung() { window.speechSynthesis?.cancel(); }
-export function doc(cau) {
-  const giong = giongViet();
-  if (!giong || !batTieng()) return;
+export function dung() { dungGiong(); window.speechSynthesis?.cancel(); }
+export async function doc(cau, ai = 'dan') {
+  if (!batTieng()) return;
   dung();
+  const tep = tepDoc(ai, cau); if (tep.length && await phat(tep)) return;
+  const giong = giongViet(); if (!giong) return;
   const u = new SpeechSynthesisUtterance(cau);
   u.voice = giong; u.lang = giong.lang; u.rate = 0.9;
   speechSynthesis.speak(u);
@@ -36,4 +38,3 @@ export function doc(cau) {
 let chua = 0;
 export const vui = () => { if (chua) ghiThu(Math.min(2, chua)); chua = 0; [523, 659, 784].forEach((c, i) => setTimeout(() => keng(c, 0.25), i * 110)); };
 export const ngo = () => { chua++; keng(330, 0.12); setTimeout(() => keng(262, 0.18), 120); };
-// TODO: ưu tiên tệp thu âm am-thanh/loi-doc/<ma>.mp3 khi chủ dự án có tệp

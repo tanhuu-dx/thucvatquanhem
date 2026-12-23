@@ -21,7 +21,7 @@ Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi 
 ## Đồ dùng chung
 - `js/loi/keo-tha.js`: vật có `data-vat`, đích có `data-dich`. Tự có cách chạm chọn rồi chạm đích, và phím Enter.
 - `js/man-hinh/chung.js`: `tao`, `loiThoai`, `bongThoai` (đổi được câu, đọc cho trình đọc màn hình), `nutLoa`, `taiTranh` (nhúng SVG để cử động).
-- `js/loi/am-thanh.js`: `keng`, `vui`, `ngo`, `doc`. Nút loa tự ẩn khi máy không có giọng Việt.
+- `js/loi/am-thanh.js`: `keng`, `vui`, `ngo`, `doc(cau, ai)`. Giọng thu sẵn ở `js/loi/giong-doc.js`, xem `docs/GIONG_DOC.md`. Nút loa tự ẩn khi câu chưa thu và máy không có giọng Việt.
 
 ## Tranh
 - `tranh/cay/<id>.webp` (cả rễ) và `<id>-vuon.webp` (trên mặt đất): ảnh chụp từ hình 3D trong `cong-cu/cay-3d.js`, tạo bằng `node cong-cu/chup-cay.js <id>`. Tranh mở đầu trạm và nhân vật: `cong-cu/canh-3d.js`, tạo bằng `node cong-cu/chup-canh.js <mã>`. Tệp trong `cong-cu/` không được trang tải.

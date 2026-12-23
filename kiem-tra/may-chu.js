@@ -1,7 +1,7 @@
 // Máy chủ tĩnh nhỏ dùng chung cho các bài kiểm
 const http = require('http'), fs = require('fs'), path = require('path');
 const goc = path.resolve(__dirname, '..');
-const KIEU = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.webp': 'image/webp' };
+const KIEU = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.webp': 'image/webp', '.mp3': 'audio/mpeg' };
 module.exports = () => new Promise(xong => {
   const may = http.createServer((q, r) => {
     const p = path.join(goc, decodeURIComponent(q.url.split('?')[0]).replace(/\/$/, '/index.html'));

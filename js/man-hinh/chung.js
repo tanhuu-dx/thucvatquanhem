@@ -1,5 +1,6 @@
 // Hàm dựng phần tử dùng chung cho các màn hình
 import { doc } from '../loi/am-thanh.js';
+import { tepDoc, sanSang } from '../loi/giong-doc.js';
 import { lay } from '../loi/luu-tru.js';
 
 export function tao(the, thuocTinh = {}, ...con) {
@@ -12,8 +13,13 @@ export function tao(the, thuocTinh = {}, ...con) {
   return el;
 }
 
-// Nút loa chỉ hiện khi máy có giọng tiếng Việt (CSS: [data-co-giong]). cau: chuỗi hoặc hàm trả chuỗi
-export const nutLoa = cau => tao('button', { class: 'nut loa', type: 'button', onclick: () => doc(typeof cau === 'function' ? cau() : cau) }, 'Nghe');
+// Nút loa chỉ hiện khi câu đã có giọng thu (data-thu) hoặc máy có giọng tiếng Việt (CSS: [data-co-giong]).
+// cau: chuỗi hoặc hàm trả chuỗi (đổi câu thì gọi xet()); ai: người nói, 'dan' là lời dẫn
+export function nutLoa(cau, ai = 'dan') {
+  const lay = () => (typeof cau === 'function' ? cau() : cau), n = tao('button', { class: 'nut loa', type: 'button', onclick: () => doc(lay(), ai) }, 'Nghe');
+  n.xet = () => sanSang.then(() => n.toggleAttribute('data-thu', tepDoc(ai, lay()).length > 0)); n.xet();
+  return n;
+}
 
 export const laBe = () => lay().muc === 'be';
 // Chọn phần nội dung theo mức tuổi: { be, lon } hoặc dùng chung
@@ -21,11 +27,11 @@ export const theoMuc = o => (o && typeof o === 'object' && !Array.isArray(o) && 
 
 // Khung lời thoại đổi được câu, có đọc cho trình đọc màn hình
 export function bongThoai(anh, ten, cau) {
-  const p = tao('span', {}, cau);
+  const p = tao('span', {}, cau), loa = nutLoa(() => p.textContent, anh);
   const el = tao('div', { class: 'loi-thoai gon' },
     tao('img', { src: `tranh/${anh}.webp`, alt: '' }),
-    tao('div', { class: 'the', 'aria-live': 'polite' }, tao('p', {}, tao('strong', {}, `${ten}: `), p), nutLoa(() => p.textContent)));
-  return { el, noi(c) { p.textContent = c; el.classList.remove('nay'); void el.offsetWidth; el.classList.add('nay'); } };
+    tao('div', { class: 'the', 'aria-live': 'polite' }, tao('p', {}, tao('strong', {}, `${ten}: `), p), loa));
+  return { el, noi(c) { p.textContent = c; loa.xet(); el.classList.remove('nay'); void el.offsetWidth; el.classList.add('nay'); } };
 }
 
 // Điện thoại xoay ngang: vừa bấm một nút làm cảnh đổi thì đưa cảnh trở lại tầm mắt
@@ -33,7 +39,7 @@ export const veCanh = khung => { if (innerHeight < 480 && khung.getBoundingClien
 
 export const loiThoai = (anh, ten, cau) => tao('div', { class: 'loi-thoai' },
   tao('img', { src: `tranh/${anh}.webp`, alt: ten }),
-  tao('div', { class: 'the' }, tao('p', {}, tao('strong', {}, `${ten}: `), cau), nutLoa(cau)));
+  tao('div', { class: 'the' }, tao('p', {}, tao('strong', {}, `${ten}: `), cau), nutLoa(cau, anh)));
 
 const kho = {};
 export async function taiJson(duong) {

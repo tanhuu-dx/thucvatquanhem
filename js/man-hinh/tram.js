@@ -69,7 +69,7 @@ export async function manTram(id) {
       tao('p', { class: 'giua nut-noi' }, tiep('Mình cùng đoán nào'))],
 
     () => [
-      tao('h2', {}, t.doan.cauHoi), nutLoa([t.doan.cauHoi, ...t.doan.luaChon].join('. ')),
+      tao('h2', {}, t.doan.cauHoi), nutLoa(`${t.doan.cauHoi} ${t.doan.luaChon.join('. ')}.`),
       tao('p', { class: 'phu' }, 'Đoán thử thôi, chưa cần đúng.'),
       tao('div', { class: 'lua-chon' }, t.doan.luaChon.map((c, i) => tao('button', { class: 'the o-chon', type: 'button', 'aria-pressed': String(doan === i), onclick: () => { doan = i; ghiDoan(id, i); keng(); toi(2); } }, c)))],
 

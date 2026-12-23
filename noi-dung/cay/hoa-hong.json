@@ -1,6 +1,8 @@
 {
  "id": "hoa-hong",
  "ten": "Hoa hồng",
+ "khoaHoc": "Rosa",
+ "nhieuLoai": true,
  "moTa": "Cây hoa hồng nhiều lớp cánh, thân có gai",
  "noiSong": "Trên cạn, trong vườn, trong chậu.",
  "batNgo": "Gai hoa hồng mọc ra từ vỏ thân, không phải từ lá.",

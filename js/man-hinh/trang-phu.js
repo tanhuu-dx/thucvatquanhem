@@ -36,6 +36,23 @@ export async function manTacGia() {
       tao('p', {}, 'Trang không cần tài khoản, không có quảng cáo và không thu thập dữ liệu. Sao, cây và sổ tay chỉ lưu trên máy của em.'))));
 }
 
+// Tải mọi tranh và hình 3D về máy, để dùng ở nơi không có mạng
+function taiHet() {
+  if (!('caches' in window) || !navigator.serviceWorker?.controller) return tao('p', { class: 'phu' }, 'Trình duyệt này chưa lưu trang được. Em mở lại trang một lần rồi thử nhé.');
+  const bao = tao('p', { role: 'status' }), nut = tao('button', { class: 'nut', type: 'button', onclick: async () => {
+    nut.disabled = true;
+    try {
+      const kho = await caches.open('cay-quanh-em-1'), ds = await (await fetch('danh-sach-tep.json')).json(); let xong = 0, hong = 0;
+      for (let i = 0; i < ds.length; i += 8) {
+        await Promise.all(ds.slice(i, i + 8).map(async t => { try { if (!await kho.match(t)) { const r = await fetch(t); if (!r.ok) throw new Error(t); await kho.put(t, r); } } catch { hong++; } xong++; }));
+        bao.textContent = `Đang tải: ${Math.round(xong / ds.length * 100)}%`;
+      }
+      bao.textContent = hong ? `Còn ${hong} tệp chưa tải được. Em bấm lại nhé.` : 'Đã tải đủ. Mất mạng vẫn chơi được hết.'; nut.disabled = !hong;
+    } catch { bao.textContent = 'Chưa tải được. Em kiểm tra mạng rồi bấm lại nhé.'; nut.disabled = false; }
+  } }, 'Tải hết về máy');
+  return tao('div', {}, nut, bao);
+}
+
 let tin = '';
 export function manCaiDat() {
   const o = tao('textarea', { id: 'ma' });
@@ -45,6 +62,7 @@ export function manCaiDat() {
   return trang('Cài đặt',
     tao('section', { class: 'the' }, tao('h2', {}, 'Em học lớp mấy?'),
       tao('div', { class: 'hang' }, muc('be', 'Lớp 1–2'), muc('lon', 'Lớp 3–5'), muc('nguoi-lon', 'Người lớn'))),
+    tao('section', { class: 'the' }, tao('h2', {}, 'Dùng khi không có mạng'), tao('p', {}, 'Trang tự nhớ những trạm em đã mở. Muốn có đủ thì tải hết, khoảng 10 MB, nên dùng Wi-Fi.'), taiHet()),
     tao('section', { class: 'the' }, tao('h2', {}, 'Mã tiến độ'),
       tao('label', { for: 'ma' }, 'Lấy mã ở máy này, dán vào máy khác.'), o,
       tao('div', { class: 'hang' },

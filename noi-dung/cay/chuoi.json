@@ -1,6 +1,8 @@
 {
  "id": "chuoi",
  "ten": "Cây chuối",
+ "khoaHoc": "Musa",
+ "nhieuLoai": true,
  "moTa": "Cây chuối lá to, có buồng quả và bắp chuối",
  "noiSong": "Trên cạn, trong vườn, nơi đất ẩm.",
  "batNgo": "Thân chuối trên mặt đất là các bẹ lá ôm nhau.",

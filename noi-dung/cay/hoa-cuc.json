@@ -1,6 +1,8 @@
 {
  "id": "hoa-cuc",
  "ten": "Hoa cúc",
+ "khoaHoc": "Chrysanthemum",
+ "nhieuLoai": true,
  "moTa": "Khóm cúc trắng, giữa vàng",
  "noiSong": "Vườn, chậu có nắng.",
  "batNgo": "Một bông cúc là rất nhiều hoa nhỏ ghép lại.",

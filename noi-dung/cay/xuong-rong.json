@@ -1,6 +1,8 @@
 {
  "id": "xuong-rong",
  "ten": "Xương rồng",
+ "khoaHoc": "Opuntia",
+ "nhieuLoai": true,
  "moTa": "Cây xương rồng bản dẹt, gai trắng, hoa vàng",
  "noiSong": "Nơi khô, nhiều nắng, đất cát.",
  "batNgo": "Gai xương rồng chính là lá biến thành.",

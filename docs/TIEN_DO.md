@@ -85,4 +85,6 @@
 - Trang chủ có nút chọn lớp, lưu ở `lop` trong máy và đổi luôn mức lời kể.
 - Sửa theo góp ý: nút nổi không đè lời thoại, hàng cuối của lưới nằm giữa, chuyển màn nhanh hơn, ẩn phần Thử xem khi máy không có 3D, trang Tác giả có phần giới thiệu, bỏ nguồn không khớp ở thẻ sen.
 - Kiểm: chơi trọn 51 trạm ở 3 cỡ màn hình, 17 trạm mới ở cỡ xoay ngang, mất mạng: 0 lỗi. Chưa thử trên điện thoại thật.
-- Việc kế tiếp: tên khoa học cho thẻ cây, nhật ký cây thật, tải sẵn nhẹ hơn.
+- Nhật ký cây thật ở `#/nhat-ky` (`js/man-hinh/nhat-ky.js`): cao, số lá, điều thấy, hình lớn dần theo số đo, in được, chỉ lưu trong `nhatKy` trên máy. Kiểm: `node kiem-tra/nhat-ky.js`.
+- 70 trong 72 thẻ có tên khoa học (`khoaHoc`, `nhieuLoai` khi là cả nhóm); dương xỉ và cỏ biển để trống vì là nhóm rất rộng.
+- `sw.js` chỉ tải sẵn khoảng 1,7 MB; tranh lớn và hình 3D xem tới đâu lưu tới đó, hoặc bấm "Tải hết về máy" ở Cài đặt.

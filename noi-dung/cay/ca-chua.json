@@ -1,8 +1,14 @@
 {
  "id": "ca-chua",
  "ten": "Cây cà chua",
+ "khoaHoc": "Solanum lycopersicum",
  "moTa": "Cây cà chua có đủ rễ, thân, lá, hoa vàng và quả đỏ",
  "noiSong": "Trên cạn, trong vườn và ruộng rau nhiều nắng.",
  "batNgo": "Quê xưa của cà chua ở tận Nam Mỹ.",
- "nguon": [{ "ten": "NC State Extension: Solanum lycopersicum", "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/" }]
+ "nguon": [
+  {
+   "ten": "NC State Extension: Solanum lycopersicum",
+   "url": "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/"
+  }
+ ]
 }

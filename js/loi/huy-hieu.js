@@ -10,7 +10,7 @@ export function ghiViec(ten, gia) { if (!daGhi(ten, gia)) sua(d => { d.thoiQuen 
 export const boViec = (ten, gia) => sua(d => { d.thoiQuen = { ...d.thoiQuen, [ten]: ds(ten).filter(x => x !== gia) }; });
 export const ghiThu = them => { const n = lay().thoiQuen?.thuLai ?? 0; if (n < 10) sua(d => { d.thoiQuen = { ...d.thoiQuen, thuLai: Math.min(10, n + them) }; }); };
 
-export const NAM = ['nam-rom', 'moc-nhi', 'nam-so', 'truc-dao']; // nấm và cây độc: không mời trẻ đi tìm
+export const NAM = ['nam-rom', 'moc-nhi', 'nam-so', 'truc-dao', 'cha']; // nấm và cây độc: không mời trẻ đi tìm
 export const HUY = [
   { id: 'thu-lai', ten: 'Dám thử lại', cach: 'Thử chưa được mà vẫn làm cho tới khi xong, 10 lần', can: 10, co: () => lay().thoiQuen?.thuLai ?? 0 },
   { id: 'doan', ten: 'Nhà tiên đoán', cach: 'Đoán trước khi khám phá ở 5 trạm', can: 5, co: () => tram('doan') },

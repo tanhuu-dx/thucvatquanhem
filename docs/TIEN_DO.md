@@ -18,6 +18,12 @@
 - Quyết định "không 3D, không thư viện ngoài" của `KE_HOACH.md` được thay: dùng three.js đặt sẵn trong repo, chỉ tải khi mở cảnh.
 - Chưa thử trên điện thoại thật. Lời mới chưa có giáo viên duyệt.
 
+## Đợt 6 (23/12/2026)
+- Người dùng bảo làm luôn: bản đồ khu vườn lớn, câu chuyện "Cuốn sổ của Ông", tuyến Huế xanh, thư viện 74 cây, tìm kiếm, so sánh, trình chiếu, bài học 10 phút, in sổ gập đôi, mã QR chuyển máy, chỗ cho ảnh cây thật.
+- Hai thẻ cây mới: nhãn (mở khi đủ bảy trang sổ) và chá (chỉ ở thư viện và tuyến Huế, nhựa độc).
+- Bảng đặc điểm 74 cây (`noi-dung/dac-diem.json`) soạn từ kiến thức phổ thông, chưa có giáo viên duyệt, chưa ghi nguồn riêng từng ô.
+- Chưa thử quét mã QR và in hai mặt bằng máy thật.
+
 ## Quyết định đã tự đưa ra
 - Danh sách vùng và trạm ở `noi-dung/ban-do.json`; vùng chưa khám phá hiện màu nhạt, đậm dần theo số trạm xong.
 - Phông lấy từ gói @fontsource (giấy phép OFL, kèm trong `fonts/`).

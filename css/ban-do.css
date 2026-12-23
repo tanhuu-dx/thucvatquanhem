@@ -1,0 +1,49 @@
+/* Bản đồ khu vườn, câu chuyện, tuyến Huế */
+.khu-vuon{position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--bong);margin:8px 0 24px;isolation:isolate}
+.nen-bd{display:block;width:100%;height:auto}
+.ban-do{list-style:none;margin:0;padding:0;position:absolute;inset:0}
+.cho-vung{position:absolute;left:var(--xn);top:var(--yn);width:var(--rn);aspect-ratio:1;transform:translate(-50%,-50%)}
+.khu-vuon .vung{position:absolute;inset:0;border-radius:50%;text-decoration:none;color:var(--chu);display:block}
+.suong{position:absolute;inset:-14%;border-radius:50%;pointer-events:none;opacity:var(--suong);transition:opacity 1s;background:radial-gradient(closest-side,rgb(240 245 250/.52) 55%,rgb(240 245 250/.34) 78%,transparent);backdrop-filter:saturate(.3);-webkit-mask:radial-gradient(closest-side,#000 80%,transparent);mask:radial-gradient(closest-side,#000 80%,transparent)}
+.bien{position:absolute;left:50%;top:88%;transform:translate(-50%,-50%);width:max-content;max-width:176px;min-height:var(--cham);display:flex;flex-direction:column;justify-content:center;background:var(--giay);border:2px solid var(--la-dam);border-radius:16px;padding:4px 12px;text-align:center;line-height:1.25;box-shadow:0 3px 8px rgb(60 50 20/.25);transition:transform .2s}
+.bien strong{font:700 1.02rem/1.2 var(--chu-tieu-de);color:var(--la-dam)}
+.bien span{font-size:.84rem;color:var(--chu-nhat)}
+.khu-vuon .vung:hover .bien,.khu-vuon .vung:focus-visible .bien{transform:translate(-50%,-50%) scale(1.07);background:var(--la-nhat)}
+.khu-vuon .vung:focus-visible{outline:4px solid var(--hoa);outline-offset:2px}
+.cho-vung.mo .bien{opacity:.82;border-color:transparent;box-shadow:none}
+.cho-vung.mo .suong{opacity:max(.75,var(--suong))}
+.mam-dung{position:absolute;left:50%;top:26%;width:46%;max-width:84px;height:auto;transform:translate(-50%,-50%);pointer-events:none;filter:drop-shadow(0 4px 4px rgb(0 0 0/.3));animation:mam-nhun 1.6s ease-in-out infinite}
+@keyframes mam-nhun{50%{transform:translate(-50%,-62%)}}
+.dau-chan{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.dau-chan polyline{fill:none;stroke:#8a4b12;stroke-width:6;stroke-linecap:round;stroke-dasharray:.1 15;vector-effect:non-scaling-stroke}
+.dau-chan.doc{display:none}
+@media (max-width:760px){
+ .khu-vuon{max-width:520px;margin-inline:auto}
+ .cho-vung{left:var(--xd);top:var(--yd);width:var(--rd)}
+ .dau-chan.ngang{display:none}.dau-chan.doc{display:block}
+ .bien{top:104%;max-width:136px;padding:2px 8px}
+ .bien strong{font-size:.88rem;text-wrap:balance}.bien span{font-size:.78rem}
+}
+.cho-vung:last-child .bien{top:72%}
+@media (min-width:761px) and (max-width:1000px){.bien{max-width:126px;padding:2px 8px}.bien strong{font-size:.86rem}.bien span{font-size:.76rem}}
+@media (prefers-reduced-motion:reduce){.mam-dung{animation:none}.suong{transition:none}}
+.ds-moi,.ds-hue,.ds-trang{list-style:none;padding:0;margin:20px 0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.moi-nho{display:block;padding:0;overflow:hidden;text-decoration:none;color:var(--chu);height:100%}
+.moi-nho.the{margin:0}
+.moi-nho img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.moi-nho>div{padding:12px 16px 16px}
+.moi-nho h2,.moi-nho h3{margin:0}
+.moi-nho p{margin:4px 0 10px}
+.loi-ke{display:flex;gap:12px;align-items:center;justify-content:center;margin:12px auto;max-width:640px}
+.loi-ke p{margin:0;font-size:1.12em}
+.loi-truyen{min-height:190px;max-width:720px;margin-inline:auto}
+.trang-so{background:#fff8e1;border-left:8px solid #d9b56a;height:100%}
+.trang-so h3{margin:6px 0}
+.chu-tay{font-style:italic}
+.mam-noi{display:flex;gap:8px;align-items:center;margin-top:10px}
+.mam-noi img{width:44px;height:auto;flex:none}.mam-noi p{margin:0}
+.trang-suong{display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:130px;height:100%;text-decoration:none;color:var(--chu);background:linear-gradient(160deg,#eef2f5,#dfe6ea);text-align:center}
+.ds-trang .the{margin:0}
+.ket-truyen{text-align:center}.ket-truyen>img{display:block;margin:0 auto;width:min(230px,60%);height:auto}.ket-truyen .loi-thoai{text-align:left}
+.nhac-an-toan{background:#fff0d6;border:2px solid #b5521b}
+.ds-cay-nho{list-style:none;padding:0}.ds-cay-nho .nut{white-space:nowrap}.ds-cay-nho img{width:36px;height:36px;object-fit:contain}

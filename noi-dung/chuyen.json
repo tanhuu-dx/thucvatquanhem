@@ -1,0 +1,138 @@
+{
+ "ten": "Cuốn sổ của Ông",
+ "mo": [
+  {
+   "tranh": "tranh/vuon.webp",
+   "loi": [
+    [
+     "",
+     "Ông có một khu vườn rất rộng. Cây nào ông cũng ghi vào một cuốn sổ."
+    ]
+   ]
+  },
+  {
+   "tranh": "tranh/canh/2-1.webp",
+   "loi": [
+    [
+     "",
+     "Một sáng nọ, Sương Quên kéo về. Cây nào lâu rồi không ai để ý, sương phủ lên cây ấy. Cây nhạt màu dần."
+    ],
+    [
+     "ong",
+     "Gió cuốn mất bảy trang sổ của ông rồi. Mỗi trang rơi xuống một vùng đất."
+    ]
+   ]
+  },
+  {
+   "tranh": "tranh/canh/1-1.webp",
+   "loi": [
+    [
+     "mam",
+     "Chào bạn, mình là Mầm. Mình là một hạt giống ông nhặt được. Mà mình là hạt của cây gì nhỉ?"
+    ],
+    [
+     "ong",
+     "Ông có ghi trong sổ đấy. Nhưng mỗi trang ghi một ít."
+    ]
+   ]
+  },
+  {
+   "tranh": "tranh/canh/6-7.webp",
+   "loi": [
+    [
+     "dom",
+     "Còn mình là Đốm, đom đóm soi đường. Chỗ nào tối, mình đi trước!"
+    ]
+   ]
+  },
+  {
+   "tranh": "tranh/ban-do-ngang.webp",
+   "loi": [
+    [
+     "ong",
+     "Cháu để ý tới cây nào, sương quanh cây ấy tan. Cháu đi cùng Mầm tìm bảy trang sổ nhé?"
+    ],
+    [
+     "",
+     "Vùng nào em cũng vào được. Em thích đi đâu trước thì đi."
+    ]
+   ]
+  }
+ ],
+ "trang": [
+  {
+   "vung": 1,
+   "ten": "Trang có dấu bàn tay",
+   "loi": "Hôm nay ông đo cây trong vườn. Cây thấp, cây cao, cây nào cũng có việc của mình.",
+   "manhMoi": "Hạt nhỏ của ông sẽ thành cây thân gỗ, cao hơn mái nhà.",
+   "noi": "Mình mà cao hơn mái nhà á? Giờ mình mới bằng hòn bi!"
+  },
+  {
+   "vung": 2,
+   "ten": "Trang còn dính cát",
+   "loi": "Ông đi từ phá nước lên đồi cát. Mỗi nơi có những cây quen sống ở nơi ấy.",
+   "manhMoi": "Hạt này ưa đất ẩm mà không đọng nước. Đừng trồng dưới ao.",
+   "noi": "Vậy mình không phải họ hàng của sen rồi."
+  },
+  {
+   "vung": 3,
+   "ten": "Trang ép chiếc lá",
+   "loi": "Rễ hút nước, thân đưa nước lên, lá đón nắng. Cả cây cùng làm việc, không ai nghỉ.",
+   "manhMoi": "Lá của cây này gồm nhiều lá nhỏ, xếp hai bên một cuống.",
+   "noi": "Một chiếc lá mà nhiều lá nhỏ. Giống lá phượng ấy nhỉ?"
+  },
+  {
+   "vung": 4,
+   "ten": "Trang ố nắng",
+   "loi": "Lá lấy nắng, nước và khí trời làm ra thức ăn. Bếp của cây không có khói.",
+   "manhMoi": "Cây này lớn lên sẽ có tán tròn, che mát cả góc sân.",
+   "noi": "Mình sẽ thành cái ô cho mọi người ngồi mát!"
+  },
+  {
+   "vung": 5,
+   "ten": "Trang thơm mùi lá mục",
+   "loi": "Lá rụng xuống, nấm và vi khuẩn phân hủy dần. Đất nhờ vậy mà màu mỡ thêm.",
+   "manhMoi": "Hạt này ưa đất nhiều mùn, nơi có nhiều lá mục.",
+   "noi": "Hèn gì ở đây mình thấy dễ chịu ghê!"
+  },
+  {
+   "vung": 6,
+   "ten": "Trang vương phấn hoa",
+   "loi": "Ong ghé hoa lấy mật, phấn theo ong sang hoa khác. Rồi hoa thành quả, trong quả có hạt.",
+   "manhMoi": "Hoa của cây nhỏ xíu, vàng nhạt. Quả tròn, vỏ nâu, mọc thành chùm.",
+   "noi": "Quả tròn, vỏ nâu, thành chùm. Mình đoán ra rồi, bạn thì sao?"
+  },
+  {
+   "vung": 7,
+   "ten": "Trang lấm đất",
+   "loi": "Một nắm đất có biết bao sinh vật đang sống. Giữ đất là giữ nhà cho hạt.",
+   "manhMoi": "Hạt tròn, bóng, có một đốm trắng như con mắt.",
+   "noi": "Đúng là mình rồi! Ông tả mình đấy."
+  }
+ ],
+ "ket": {
+  "ten": "Mầm là hạt nhãn!",
+  "loi": [
+   [
+    "ong",
+    "Đủ bảy trang rồi. Mầm là hạt nhãn, cháu ạ. Ông nhặt được dưới gốc nhãn đầu vườn."
+   ],
+   [
+    "mam",
+    "Mình sẽ thành cây nhãn! Còn lâu mình mới cao, nhưng mình không vội đâu."
+   ],
+   [
+    "ong",
+    "Trồng một cái cây là chờ đợi nhiều năm. Ông cháu mình cùng chờ nhé."
+   ]
+  ],
+  "cay": "nhan"
+ },
+ "nguon": [
+  {
+   "ten": "Wikipedia: Longan (nhãn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Longan"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

@@ -14,13 +14,15 @@
    "id": "te-bao-kim",
    "ten": "Tế bào chứa kim",
    "be": "Một chiếc túi đặc biệt, bên trong toàn kim.",
-   "lon": "Tế bào chuyên biệt, khác hẳn các tế bào xanh xung quanh, làm nhiệm vụ chứa tinh thể."
+   "lon": "Tế bào chuyên biệt, khác hẳn các tế bào xanh xung quanh, làm nhiệm vụ chứa tinh thể.",
+   "vi": "Giống ống đựng đầy tăm nhọn."
   },
   {
    "id": "bo-kim",
    "ten": "Bó kim",
    "be": "Kim nhỏ tới mức mắt không thấy, nhưng chạm miệng thì rát lắm.",
-   "lon": "Tinh thể can-xi ô-xa-lát hình kim, nhọn đầu. Khi lá bị nhai, kim đâm vào miệng gây đau rát và sưng."
+   "lon": "Tinh thể can-xi ô-xa-lát hình kim, nhọn đầu. Khi lá bị nhai, kim đâm vào miệng gây đau rát và sưng.",
+   "vi": "Giống nắm kim khâu bé xíu."
   },
   {
    "id": "te-bao-thuong",
@@ -28,13 +30,15 @@
    "be": "Tế bào bình thường, lo việc quang hợp.",
    "lon": "Các tế bào này có lục lạp và lo việc quang hợp như ở mọi chiếc lá.",
    "toi": "te-bao",
-   "chuToi": "Xem kỹ tế bào xanh"
+   "chuToi": "Xem kỹ tế bào xanh",
+   "vi": "Giống những bạn hàng xóm hiền lành."
   },
   {
    "id": "mat-la",
    "ten": "Mặt lá",
    "be": "Nhìn bên ngoài lá rất đẹp, chẳng có dấu hiệu gì là độc.",
-   "lon": "Lớp ngoài trông như mọi chiếc lá khác. Không thể nhìn lá mà biết cây có độc hay không."
+   "lon": "Lớp ngoài trông như mọi chiếc lá khác. Không thể nhìn lá mà biết cây có độc hay không.",
+   "vi": "Giống chiếc hộp đẹp mà không ghi bên trong có gì."
   }
  ],
  "s": {},
@@ -117,5 +121,27 @@
    "url": "https://en.wikipedia.org/wiki/Thorns,_spines,_and_prickles"
   }
  ],
- "duyet": "chua-duyet"
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Nhìn lá có biết cây độc hay không?",
+   "chon": [
+    "Nhìn là biết ngay",
+    "Không, nhìn không biết được"
+   ],
+   "dung": 1,
+   "giai": "Chất độc nằm bên trong, mắt không thấy. Vì thế em không nếm cây nào khi người lớn chưa cho phép.",
+   "xem": "mat-la"
+  },
+  {
+   "hoi": "Cây làm ra chất độc để làm gì?",
+   "chon": [
+    "Để bắt nạt",
+    "Để khỏi bị ăn"
+   ],
+   "dung": 1,
+   "giai": "Cây không chạy được nên tự vệ bằng cách này.",
+   "xem": "bo-kim"
+  }
+ ]
 }

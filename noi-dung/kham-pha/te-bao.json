@@ -14,19 +14,22 @@
    "id": "vach",
    "ten": "Vách tế bào",
    "be": "Bức tường cứng giúp cây đứng thẳng mà không cần xương.",
-   "lon": "Lớp vỏ cứng bên ngoài, chủ yếu làm từ xen-lu-lô. Vách giữ hình dạng và nâng đỡ tế bào. Tế bào của người và động vật không có vách này."
+   "lon": "Lớp vỏ cứng bên ngoài, chủ yếu làm từ xen-lu-lô. Vách giữ hình dạng và nâng đỡ tế bào. Tế bào của người và động vật không có vách này.",
+   "vi": "Giống chiếc hộp gỗ cứng bao quanh một quả bóng nước."
   },
   {
    "id": "mang",
    "ten": "Màng tế bào",
    "be": "Người gác cổng: cho thứ này vào, giữ thứ kia lại.",
-   "lon": "Lớp mỏng nằm sát trong vách, kiểm soát nước, khí và các chất đi vào, đi ra."
+   "lon": "Lớp mỏng nằm sát trong vách, kiểm soát nước, khí và các chất đi vào, đi ra.",
+   "vi": "Giống bác bảo vệ ở cổng trường."
   },
   {
    "id": "khong-bao",
    "ten": "Không bào",
    "be": "Túi nước khổng lồ. Túi căng thì lá tươi.",
-   "lon": "Túi chứa nước chiếm gần hết chỗ trong tế bào. Khi đầy, nó ép vào vách làm tế bào căng cứng, lá xòe thẳng."
+   "lon": "Túi chứa nước chiếm gần hết chỗ trong tế bào. Khi đầy, nó ép vào vách làm tế bào căng cứng, lá xòe thẳng.",
+   "vi": "Giống quả bóng bơm đầy nước."
   },
   {
    "id": "luc-lap",
@@ -34,25 +37,29 @@
    "be": "Những hạt xanh nấu ăn bằng nắng. Lá xanh là nhờ chúng.",
    "lon": "Nơi quang hợp diễn ra. Trong lục lạp có chất diệp lục màu xanh, chất bắt lấy ánh sáng.",
    "toi": "luc-lap",
-   "chuToi": "Chui vào lục lạp"
+   "chuToi": "Chui vào lục lạp",
+   "vi": "Giống những căn bếp chạy bằng nắng."
   },
   {
    "id": "nhan",
    "ten": "Nhân",
    "be": "Phòng chỉ huy, cất bản hướng dẫn để làm ra cây.",
-   "lon": "Nơi chứa ADN, tức bộ chỉ dẫn di truyền. Nhân điều khiển việc tế bào làm ra các chất cần cho sự sống."
+   "lon": "Nơi chứa ADN, tức bộ chỉ dẫn di truyền. Nhân điều khiển việc tế bào làm ra các chất cần cho sự sống.",
+   "vi": "Giống thư viện cất sách hướng dẫn."
   },
   {
    "id": "ti-the",
    "ten": "Ti thể",
    "be": "Nhà máy điện tí hon. Em cũng có, ở khắp cơ thể!",
-   "lon": "Nơi hô hấp: dùng ô-xi để lấy năng lượng từ đường và thải ra các-bô-níc. Ti thể làm việc cả ngày lẫn đêm."
+   "lon": "Nơi hô hấp: dùng ô-xi để lấy năng lượng từ đường và thải ra các-bô-níc. Ti thể làm việc cả ngày lẫn đêm.",
+   "vi": "Giống chiếc pin trong đồ chơi."
   },
   {
    "id": "cau-noi",
    "ten": "Cầu nối",
    "be": "Những lối đi nhỏ để tế bào chuyền đồ cho nhau.",
-   "lon": "Các lỗ rất nhỏ xuyên qua vách, gọi là cầu sinh chất. Qua đó hai tế bào cạnh nhau thông với nhau."
+   "lon": "Các lỗ rất nhỏ xuyên qua vách, gọi là cầu sinh chất. Qua đó hai tế bào cạnh nhau thông với nhau.",
+   "vi": "Giống ô cửa nhỏ giữa hai lớp học."
   }
  ],
  "s": {
@@ -111,5 +118,31 @@
    "url": "https://en.wikipedia.org/wiki/Plant_cell"
   }
  ],
- "duyet": "chua-duyet"
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Vì sao rau để lâu bị héo?",
+   "chon": [
+    "Tế bào bị mất nước",
+    "Tế bào chạy đi mất",
+    "Rau hết màu xanh"
+   ],
+   "dung": 0,
+   "giai": "Túi nước xẹp xuống, tế bào mềm ra nên lá rũ.",
+   "dat": {
+    "nuoc": 0
+   }
+  },
+  {
+   "hoi": "Phần nào chiếm nhiều chỗ nhất trong tế bào lá trưởng thành?",
+   "chon": [
+    "Nhân",
+    "Không bào",
+    "Ti thể"
+   ],
+   "dung": 1,
+   "giai": "Không bào, chiếc túi nước, chiếm gần hết tế bào.",
+   "xem": "khong-bao"
+  }
+ ]
 }

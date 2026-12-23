@@ -2,19 +2,201 @@
  "mo": "Không theo bài, không chấm điểm. Em thích phần nào thì mở phần đó, xoay, phóng to và chạm thử.",
  "ghiChu": "Phần này có nhiều điều vượt ra ngoài chương trình tiểu học. Nội dung đang chờ thầy cô góp ý.",
  "nhom": [
-  { "ten": "Chui vào trong cây", "canh": ["cay", "la", "te-bao", "luc-lap", "than-go", "re"] },
-  { "ten": "Cây sống thế nào", "canh": ["hoa", "vong-doi", "xuong-rong", "cay-doc"] }
+  {
+   "ten": "Chui vào trong cây",
+   "canh": [
+    "cay",
+    "la",
+    "te-bao",
+    "luc-lap",
+    "than-go",
+    "re"
+   ]
+  },
+  {
+   "ten": "Cây sống thế nào",
+   "canh": [
+    "hoa",
+    "vong-doi",
+    "xuong-rong",
+    "cay-doc"
+   ]
+  },
+  {
+   "ten": "Những cây có tài lạ",
+   "canh": [
+    "nap-am",
+    "trinh-nu",
+    "hat-di"
+   ]
+  }
  ],
  "canh": [
-  { "id": "cay", "ten": "Cả cây", "hoi": "Trong một cái cây đang có những việc gì?", "diem": ["la", "hoa", "than", "re", "qua", "ngon"] },
-  { "id": "la", "ten": "Bên trong chiếc lá", "hoi": "Lá mỏng thế mà có mấy lớp?", "diem": ["sap", "bieu-bi", "mo-giau", "mo-xop", "mach-go", "mach-ray", "khi-khong"] },
-  { "id": "te-bao", "ten": "Tế bào lá", "hoi": "Viên gạch xây nên cái cây trông ra sao?", "diem": ["vach", "mang", "khong-bao", "luc-lap", "nhan", "ti-the", "cau-noi"] },
-  { "id": "luc-lap", "ten": "Lục lạp và chất diệp lục", "hoi": "Vì sao lá có màu xanh?", "diem": ["vo", "chong", "diep-luc", "chat-nen", "anh-sang"] },
-  { "id": "than-go", "ten": "Thân gỗ", "hoi": "Gỗ từ đâu mà có?", "diem": ["vo", "mach-ray", "tang-sinh", "go-giac", "go-loi", "vong"] },
-  { "id": "re", "ten": "Đầu rễ", "hoi": "Rễ uống nước bằng cách nào?", "diem": ["long-hut", "chop", "vung-chia", "vung-dai", "mach", "chinh"] },
-  { "id": "hoa", "ten": "Từ hoa đến quả", "hoi": "Cây nở hoa để làm gì?", "diem": ["canh", "nhi", "dau-nhuy", "voi", "bau", "noan", "mat"] },
-  { "id": "vong-doi", "ten": "Vòng đời của cây", "hoi": "Cây sống bao lâu?", "diem": ["re", "la", "hoa", "qua"] },
-  { "id": "xuong-rong", "ten": "Xương rồng", "hoi": "Lá của xương rồng biến đi đâu?", "diem": ["gai", "num", "khia", "vo-xanh", "bung-nuoc", "loi", "re"] },
-  { "id": "cay-doc", "ten": "Vì sao cây có độc?", "hoi": "Cây không chạy được, nó tự vệ ra sao?", "diem": ["te-bao-kim", "bo-kim", "te-bao-thuong", "mat-la"] }
+  {
+   "id": "cay",
+   "ten": "Cả cây",
+   "hoi": "Trong một cái cây đang có những việc gì?",
+   "diem": [
+    "la",
+    "hoa",
+    "than",
+    "re",
+    "qua",
+    "ngon"
+   ]
+  },
+  {
+   "id": "la",
+   "ten": "Bên trong chiếc lá",
+   "hoi": "Lá mỏng thế mà có mấy lớp?",
+   "diem": [
+    "sap",
+    "bieu-bi",
+    "mo-giau",
+    "mo-xop",
+    "mach-go",
+    "mach-ray",
+    "khi-khong"
+   ]
+  },
+  {
+   "id": "te-bao",
+   "ten": "Tế bào lá",
+   "hoi": "Viên gạch xây nên cái cây trông ra sao?",
+   "diem": [
+    "vach",
+    "mang",
+    "khong-bao",
+    "luc-lap",
+    "nhan",
+    "ti-the",
+    "cau-noi"
+   ]
+  },
+  {
+   "id": "luc-lap",
+   "ten": "Lục lạp và chất diệp lục",
+   "hoi": "Vì sao lá có màu xanh?",
+   "diem": [
+    "vo",
+    "chong",
+    "diep-luc",
+    "chat-nen",
+    "anh-sang"
+   ]
+  },
+  {
+   "id": "than-go",
+   "ten": "Thân gỗ",
+   "hoi": "Gỗ từ đâu mà có?",
+   "diem": [
+    "vo",
+    "mach-ray",
+    "tang-sinh",
+    "go-giac",
+    "go-loi",
+    "vong"
+   ]
+  },
+  {
+   "id": "re",
+   "ten": "Đầu rễ",
+   "hoi": "Rễ uống nước bằng cách nào?",
+   "diem": [
+    "long-hut",
+    "chop",
+    "vung-chia",
+    "vung-dai",
+    "mach",
+    "chinh"
+   ]
+  },
+  {
+   "id": "hoa",
+   "ten": "Từ hoa đến quả",
+   "hoi": "Cây nở hoa để làm gì?",
+   "diem": [
+    "canh",
+    "nhi",
+    "dau-nhuy",
+    "voi",
+    "bau",
+    "noan",
+    "mat"
+   ]
+  },
+  {
+   "id": "vong-doi",
+   "ten": "Vòng đời của cây",
+   "hoi": "Cây sống bao lâu?",
+   "diem": [
+    "re",
+    "la",
+    "hoa",
+    "qua"
+   ]
+  },
+  {
+   "id": "xuong-rong",
+   "ten": "Xương rồng",
+   "hoi": "Lá của xương rồng biến đi đâu?",
+   "diem": [
+    "gai",
+    "num",
+    "khia",
+    "vo-xanh",
+    "bung-nuoc",
+    "loi",
+    "re"
+   ]
+  },
+  {
+   "id": "cay-doc",
+   "ten": "Vì sao cây có độc?",
+   "hoi": "Cây không chạy được, nó tự vệ ra sao?",
+   "diem": [
+    "te-bao-kim",
+    "bo-kim",
+    "te-bao-thuong",
+    "mat-la"
+   ]
+  },
+  {
+   "id": "nap-am",
+   "ten": "Cây nắp ấm bắt mồi",
+   "hoi": "Cây không có răng, bắt mồi kiểu gì?",
+   "diem": [
+    "la-that",
+    "tua",
+    "nap",
+    "vanh",
+    "sap",
+    "dich",
+    "tuyen"
+   ]
+  },
+  {
+   "id": "trinh-nu",
+   "ten": "Trinh nữ cụp lá",
+   "hoi": "Không có cơ bắp, sao lá biết cụp?",
+   "diem": [
+    "la-chet",
+    "goi-la",
+    "te-bao",
+    "gai",
+    "hoa"
+   ]
+  },
+  {
+   "id": "hat-di",
+   "ten": "Hạt đi du lịch",
+   "hoi": "Cây không có chân, sao đi khắp nơi được?",
+   "diem": [
+    "du",
+    "canh",
+    "xo",
+    "vo-no"
+   ]
+  }
  ]
 }

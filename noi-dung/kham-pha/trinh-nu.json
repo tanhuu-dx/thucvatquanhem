@@ -1,0 +1,133 @@
+{
+ "id": "trinh-nu",
+ "ten": "Trinh nữ cụp lá",
+ "nen": [
+  "#d6efc2",
+  "#5b9f6a"
+ ],
+ "mo": {
+  "be": "Cây xấu hổ đây! Em chạm thẳng vào lá trên hình xem nó làm gì.",
+  "lon": "Cây trinh nữ còn gọi là cây xấu hổ, cây mắc cỡ. Chạm vào lá trên hình để xem tín hiệu chạy đi."
+ },
+ "diem": [
+  {
+   "id": "la-chet",
+   "ten": "Lá chét",
+   "be": "Nhiều lá tí hon xếp hai hàng. Bị chạm là úp vào nhau.",
+   "lon": "Một chiếc lá gồm nhiều lá chét nhỏ. Khi bị chạm, từng đôi khép lại lần lượt chứ không cùng một lúc.",
+   "vi": "Giống hàng quân cờ đô-mi-nô đổ lần lượt."
+  },
+  {
+   "id": "goi-la",
+   "ten": "Gối lá",
+   "be": "Cái khớp phồng ở gốc cuống, giống như khuỷu tay của em.",
+   "lon": "Chỗ phồng ở gốc cuống lá. Lá gập lại hay mở ra là ở chỗ này.",
+   "vi": "Giống bản lề của cánh cửa."
+  },
+  {
+   "id": "te-bao",
+   "ten": "Bên trong gối lá",
+   "be": "Nửa dưới mất nước nên xẹp, thế là lá gập xuống.",
+   "lon": "Khi có tín hiệu, tế bào ở một phía mất nước và mềm đi, phía kia vẫn căng. Hai phía lệch nhau nên lá gập.",
+   "vi": "Giống hai quả bóng kê dưới tấm ván: một quả xì hơi thì ván nghiêng."
+  },
+  {
+   "id": "gai",
+   "ten": "Gai nhỏ",
+   "be": "Thân có gai nhỏ và nhọn. Em đừng nắm vào thân nhé.",
+   "lon": "Thân và cuống có gai nhỏ. Lá cụp lại thì gai càng lộ ra.",
+   "vi": "Giống móng con mèo con."
+  },
+  {
+   "id": "hoa",
+   "ten": "Hoa",
+   "be": "Quả cầu hồng này là rất nhiều bông hoa bé xíu đứng cạnh nhau.",
+   "lon": "Quả cầu hồng là một cụm gồm nhiều hoa nhỏ. Các sợi hồng là nhị của chúng.",
+   "vi": "Giống một quả pháo hoa nhỏ."
+  }
+ ],
+ "s": {
+  "toi": 0
+ },
+ "loiThu": {
+  "be": "Chạm nhẹ, chạm mạnh, rồi cho trời tối.",
+  "lon": "So chạm nhẹ với chạm mạnh. Sau đó cho trời tối để xem lá có cụp khi không ai chạm không."
+ },
+ "dieuKhien": [
+  {
+   "id": "nhe",
+   "loai": "lam",
+   "ten": "Chạm nhẹ một nhánh"
+  },
+  {
+   "id": "manh",
+   "loai": "lam",
+   "ten": "Chạm mạnh"
+  },
+  {
+   "id": "toi",
+   "loai": "bat",
+   "ten": "Thời điểm",
+   "chon": [
+    "Ban ngày",
+    "Ban đêm"
+   ]
+  }
+ ],
+ "tin": {
+  "nhe": {
+   "be": "Chỉ một nhánh cụp thôi. Chờ một lúc là lá lại mở ra.",
+   "lon": "Chạm nhẹ thì chỉ nhánh bị chạm khép lại. Để yên vài phút, lá mở ra."
+  },
+  "manh": {
+   "be": "Cả chiếc lá cụp rồi gập xuống!",
+   "lon": "Tín hiệu lan khắp lá, tới gối lá ở gốc cuống. Nửa dưới gối lá mất nước nên cả lá gập xuống."
+  },
+  "toi": {
+   "be": "Trời tối, lá tự khép lại. Cây đi ngủ!",
+   "lon": "Ban đêm lá khép lại dù không ai chạm. Sáng ra lá lại mở."
+  }
+ },
+ "anToan": "Thân cây có gai. Em chỉ chạm nhẹ vào lá khi có người lớn, và để cây nghỉ, đừng chạm đi chạm lại.",
+ "daoSau": [
+  "Chạm vào lá tạo ra tín hiệu điện chạy dọc lá. Cây không có thần kinh như người, nhưng tế bào của cây vẫn truyền được tín hiệu.",
+  "Các nhà khoa học thả rơi chậu trinh nữ nhiều lần từ độ cao thấp, an toàn. Dần dần cây thôi không cụp lá nữa, và gần một tháng sau vẫn như vậy. Người ta còn đang tranh luận xem gọi đó là 'học' có đúng không.",
+  "Vì sao trinh nữ cụp lá? Nhiều khả năng là để tránh bị ăn, nhưng chưa ai chắc chắn hoàn toàn."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia tiếng Anh, Mimosa pudica",
+   "url": "https://en.wikipedia.org/wiki/Mimosa_pudica"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 30.4 Leaves",
+   "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+  }
+ ],
+ "luuY": "Trong mô hình lá mở lại sau vài giây. Cây thật cần vài phút. Tế bào trong kính được phóng rất to.",
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Không ai chạm, lá trinh nữ có tự cụp không?",
+   "chon": [
+    "Không bao giờ",
+    "Có, khi trời tối"
+   ],
+   "dung": 1,
+   "giai": "Đêm đến lá tự khép, sáng ra lại mở.",
+   "dat": {
+    "toi": 1
+   }
+  },
+  {
+   "hoi": "Lá trinh nữ gập lại nhờ cái gì?",
+   "chon": [
+    "Cơ bắp như tay em",
+    "Nước chạy ra khỏi tế bào"
+   ],
+   "dung": 1,
+   "giai": "Cây không có cơ bắp. Tế bào ở một phía gối lá mất nước, mềm đi, thế là lá gập.",
+   "xem": "te-bao"
+  }
+ ]
+}

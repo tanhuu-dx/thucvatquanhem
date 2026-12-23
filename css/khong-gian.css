@@ -96,3 +96,68 @@
 .muc-bd{font-size:1.6rem}
 @media (max-width:620px){.moi-kp{min-height:400px;align-items:end}.moi-kp>img{object-position:50% 20%;height:72%}.moi-kp .chu{max-width:none;height:auto;padding:90px 20px 20px;background:linear-gradient(transparent,rgb(10 44 38/.95) 42%)}}
 .vung .canh,.canh-lon{height:auto}
+
+/* Đố em, lời ví von */
+.vi3d{padding:8px 12px 8px 14px;border-radius:14px;background:#e6f4da;font-weight:600}
+.cac-do{margin:18px 0;padding:14px 16px 16px;border-radius:var(--bo);background:#e3f0fb}
+.cac-do h2{margin:0}
+.do-em+.do-em{margin-top:14px;padding-top:12px;border-top:2px solid #bcd9ef}
+.do-em p{margin:.4em 0}
+.nut.dung,.nut.dung:disabled{background:#cdeab8;border-color:var(--la-dam);color:var(--chu);opacity:1}
+.nut.chua{background:#ffe6d6;border-color:#c9743f;color:var(--chu)}
+/* Lặn sang cảnh khác */
+.lan3d{position:fixed;inset:0;z-index:50;pointer-events:none;background:radial-gradient(circle at 50% 42%,color-mix(in srgb,var(--lan) 70%,#fff),var(--lan) 60%);animation:lan-vao .52s cubic-bezier(.6,0,.7,1) both}
+.lan3d.mo{animation:lan-ra .6s ease-out both}
+@keyframes lan-vao{from{clip-path:circle(0 at 50% 42%)}to{clip-path:circle(120vmax at 50% 42%)}}
+@keyframes lan-ra{from{opacity:1;transform:none}to{opacity:0;transform:scale(1.25)}}
+/* Chuyến thám hiểm */
+.ds-chuyen{list-style:none;padding:0;margin:0 0 34px;display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.the-chuyen{position:relative;display:grid;align-items:end;min-height:320px;height:100%;border-radius:26px;overflow:hidden;color:#fff;text-decoration:none;background:#123f36;box-shadow:var(--bong);transition:transform .2s}
+.the-chuyen:hover{transform:translateY(-4px)}
+.the-chuyen img{position:absolute;inset:0;width:100%;height:70%;object-fit:cover;transition:transform .5s}
+.the-chuyen:hover img{transform:scale(1.05)}
+.the-chuyen .noi{position:relative;padding:44px 18px 16px;background:linear-gradient(transparent,rgb(12 48 40/.95) 40px,#0c3028)}
+.the-chuyen h3{margin:0;color:#fff;font-size:1.35rem}
+.the-chuyen p{margin:.1em 0 .6em}
+.the-chuyen .nhan{background:var(--nang);color:var(--chu)}
+.muc-kp{margin-top:0}
+.ten-nhom{font-size:1.35rem;margin:20px 0 10px}
+.the-kp h4{margin:0;font:700 1.25rem/1.3 var(--chu-tieu-de)}
+.dau-chang{display:grid;gap:6px;margin-bottom:10px}
+.dau-chang h1{margin:0;font-size:1.45rem}
+.cham-chang{list-style:none;margin:0;padding:0;display:flex;gap:6px}
+.cham-chang li{flex:1;height:9px;border-radius:9px;background:#e4d8ba}
+.cham-chang .qua{background:var(--la-dam)}
+.cham-chang .dang{background:var(--nang);box-shadow:0 0 0 2px #b98a12}
+.thoai3d{display:flex;gap:10px;align-items:center}
+.thoai3d img{width:64px;height:64px;object-fit:contain;flex:none}
+.thoai3d p{margin:0;padding:10px 14px;border-radius:6px 20px 20px;background:#fff;box-shadow:0 2px 8px rgb(60 40 10/.12)}
+.viec3d{margin:14px 0 8px;padding:12px 16px;border-radius:18px;background:#123f36;color:#fff;font:700 1.15rem/1.4 var(--chu-tieu-de)}
+.nhac3d{min-height:1.5em;margin:6px 0;font-weight:600;color:var(--hoa)}
+.chon-doan{display:grid;gap:10px}
+.doan-to{justify-content:center;text-align:center;min-height:56px;font-size:1.05rem}
+.duoc3d{margin:8px 0 14px;padding:14px 16px;border-radius:18px;background:#dff2cc;font-weight:600;font-size:1.1rem}
+.the-chang{padding-bottom:14px;margin-bottom:12px;border-bottom:2px dashed #d9c9a0}
+.the-chang.nay>:not(.dau-chang){animation:chang-vao .45s cubic-bezier(.2,1.3,.5,1) both}
+@keyframes chang-vao{from{opacity:0;transform:translateY(14px)}}
+.the-chang .dk3d{margin:10px 0;padding:10px 14px;border-radius:18px;background:#fdf1cf}
+.con-dau{position:relative;width:170px;height:170px;margin:6px auto 12px;border-radius:50%;border:6px double var(--hoa);padding:6px;rotate:-7deg}
+.con-dau img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.con-dau span{position:absolute;left:50%;bottom:-4px;translate:-50% 0;white-space:nowrap;padding:2px 14px;border-radius:99px;background:var(--hoa);color:#fff;font-weight:700}
+.ve-nha h2{margin:0;font-size:1.2rem}
+.ve-nha p{margin:.3em 0 0}
+.ve-nha{margin-bottom:14px}
+.phao3d{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:40}
+.phao3d i{position:absolute;top:-20px;width:11px;height:17px;border-radius:3px;animation:phao3d 3.2s ease-in both}
+@keyframes phao3d{to{transform:translate(var(--x),108vh) rotate(var(--q))}}
+@media (prefers-reduced-motion:reduce){.the-chang.nay>*,.lan3d{animation:none!important}}
+@media (max-width:860px) and (orientation:portrait){
+ .chuyen3d .khung3d{height:46dvh;min-height:270px}
+ .chuyen3d .dau-chang{grid-template-columns:1fr;gap:4px;margin-bottom:8px}
+ .chuyen3d .dau-chang h1{font-size:1.1rem}
+ .chuyen3d .thoai3d img{width:46px;height:46px}
+ .chuyen3d .thoai3d p{padding:7px 12px}
+ .chuyen3d .viec3d{margin:8px 0;padding:9px 14px;font-size:1.05rem}
+ .chuyen3d .bang3d{padding-top:8px}
+ .con-dau{width:130px;height:130px}
+}

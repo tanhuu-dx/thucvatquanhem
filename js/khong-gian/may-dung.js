@@ -1,5 +1,6 @@
 // Máy dựng cảnh 3D dùng chung: khung nhìn, ánh sáng, xoay và phóng, chốt đánh dấu, tự giảm chất lượng khi máy chậm.
 import { T, V, kep, tron, buoc, ngau, xoaKhoi } from './do-nghe.js';
+import { dungDom, dungBui } from './dom-dom.js';
 import { itChuyenDong } from '../loi/hoat-canh.js';
 
 export const coWebgl = () => { try { const c = document.createElement('canvas'); return !!c.getContext('webgl2'); } catch { return false; } };
@@ -12,7 +13,7 @@ function moiTruong(may) {
   const p = new T.PMREMGenerator(may), e = p.fromScene(s, 0.03).texture; p.dispose(); xoaKhoi(s); return e;
 }
 
-export function dungMay(cho, moDul, { tt, khiChon, khiDung }) {
+export function dungMay(cho, moDul, { tt, khiChon, khiDung, khiLam }) {
   const may = new T.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
   may.toneMapping = T.NeutralToneMapping; may.toneMappingExposure = 1.05;
   may.shadowMap.enabled = true; may.shadowMap.type = T.PCFShadowMap;
@@ -51,6 +52,10 @@ export function dungMay(cho, moDul, { tt, khiChon, khiDung }) {
   dk.addEventListener('start', () => { bay = null; tuXoay = false; });
   dk.addEventListener('change', () => veTiep());
 
+  // Đom đóm Đốm bay quanh phần đang xem, cùng bụi sáng lơ lửng cho cảnh có chiều sâu
+  const domDom = tt.tinh ? null : dungDom(c.goc.r), bui = tt.tinh ? null : dungBui(c.goc.r, layO(c.goc.nhin), nguCanh.mayTinh ? 90 : 45); let domToi = null;
+  if (domDom) canh.add(domDom.nhom, bui.nhom);
+
   // Chốt đánh dấu
   const chot = Object.entries(c.diem ?? {}).map(([id, d], i) => {
     const b = document.createElement('button'), ten = tt.diem.find(x => x.id === id)?.ten ?? id;
@@ -77,6 +82,16 @@ export function dungMay(cho, moDul, { tt, khiChon, khiDung }) {
     }
   }
 
+  // Chạm thẳng lên hình: cảnh có phản ứng riêng thì theo cảnh, không thì chọn chốt gần ngón tay nhất
+  let nhan = null; const tia = new T.Raycaster();
+  vai.addEventListener('pointerdown', e => { nhan = e.isPrimary ? [e.clientX, e.clientY] : null; });
+  vai.addEventListener('pointerup', e => {
+    if (!nhan || Math.hypot(e.clientX - nhan[0], e.clientY - nhan[1]) > 7) return; nhan = null;
+    const k = vai.getBoundingClientRect(), x = e.clientX - k.left, y = e.clientY - k.top;
+    if (c.cham) { tia.setFromCamera(new T.Vector2(x / k.width * 2 - 1, 1 - y / k.height * 2), mat); const ten = c.cham(tia); if (ten) { khiLam?.(ten); veTiep(); return; } }
+    const gan = chot.filter(q => !q.b.classList.contains('mat')).map(q => [Math.hypot(q.px - x, q.py - y), q.id]).sort((a, b) => a[0] - b[0])[0]; if (gan && gan[0] < 64) khiChon(gan[1]);
+  });
+
   // Vòng vẽ
   let chay = !it, t = 0, truoc = 0, hen = 0, conVe = 0, tiLe = Math.min(devicePixelRatio, 2), cham = 0, dem = 0, song = true, thay = true, veHinh = true, w0 = 0, h0 = 0;
   const mucTieu = { ...tt.s }, s = { ...tt.s };
@@ -94,6 +109,7 @@ export function dungMay(cho, moDul, { tt, khiChon, khiDung }) {
     if (bay) { bay.k = Math.min(1, bay.k + dt / 1.1); const k = buoc(0, 1, bay.k), dich = layO(bay.g.nhin ?? bay.g.o).clone(); dk.target.lerpVectors(bay.t0, dich, k); mat.position.lerpVectors(bay.p0, dich.addScaledVector(bay.h, bay.xa), k); if (bay.k === 1) bay = null; }
     else if (tuXoay && chay && !dangChon && !c.dungYen) { const p = mat.position.clone().sub(dk.target); p.applyAxisAngle(V(0, 1, 0), Math.cos(t * 0.35) * dt * 0.07); mat.position.copy(dk.target).add(p); }
     dk.update(); c.capNhat?.(t, chay ? dt : 0, s, mucTieu); mat.updateMatrixWorld(); datChot();
+    if (domDom) { const d = c.diem?.[domToi ?? dangChon]; domDom.capNhat(t, dt, d && !d.an?.() ? layO(d.o) : null, layO(c.goc.nhin), mat, dk.target); bui.capNhat(t); }
     if (veHinh) may.render(canh, mat);
     if (++dem === 1) khiDung?.();
     // Máy chậm: hạ độ nét rồi tắt bóng đổ
@@ -109,6 +125,8 @@ export function dungMay(cho, moDul, { tt, khiChon, khiDung }) {
   return {
     chon(id) { dangChon = id; chot.forEach(x => x.b.classList.toggle('chon', x.id === id)); const d = c.diem[id]; toi(d ? { nhin: d.nhin ?? d.o, huong: d.huong, r: d.r ?? c.goc.r * 0.55 } : c.goc); },
     dat(k, v) { mucTieu[k] = v; veTiep(); },
+    dom(id) { domToi = id; veTiep(); },
+    lanVao(id) { const d = c.diem[id]; dangChon = id; toi({ nhin: d?.o ?? c.goc.nhin, r: (d?.r ?? c.goc.r) * 0.3 }); dk.minDistance = 0.1; },
     thay: id => !c.diem[id]?.an?.(),
     lam(ten) { const r = c.lam?.[ten]?.(s); veTiep(); return r; },
     tin: () => c.tin?.(mucTieu, s),
@@ -117,7 +135,7 @@ export function dungMay(cho, moDul, { tt, khiChon, khiDung }) {
     veLai() { dangChon = null; chot.forEach(x => x.b.classList.remove('chon')); toi(c.goc); },
     chay(b) { chay = b; truoc = 0; veTiep(); }, dangChay: () => chay,
     // Dành cho bài kiểm và chụp ảnh: đặt thẳng trạng thái rồi vẽ một khung
-    chup(tt2 = {}, giay = 3, g) { Object.assign(mucTieu, tt2); Object.assign(s, tt2); chay = false; tuXoay = false; toi(g ?? c.goc, true); for (let i = 0; i < giay * 20; i++) c.capNhat?.(t += 0.05, 0.05, s, mucTieu); dk.update(); mat.updateMatrixWorld(); datChot(); may.render(canh, mat); },
+    chup(tt2 = {}, giay = 3, g) { Object.assign(mucTieu, tt2); Object.assign(s, tt2); chay = false; tuXoay = false; toi(g ?? c.goc, true); for (let i = 0; i < giay * 20; i++) c.capNhat?.(t += 0.05, 0.05, s, mucTieu); dk.update(); mat.updateMatrixWorld(); datChot(); if (domDom) { const d = c.diem?.[domToi ?? dangChon]; for (let i = 0; i < 60; i++) domDom.capNhat(t + i * 0.05, 0.05, d ? layO(d.o) : null, layO(c.goc.nhin), mat, dk.target); bui.capNhat(t); } may.render(canh, mat); },
     // Cũng cho bài kiểm: tính ngay một khung mà không vẽ, để kiểm nhanh trên máy không có card đồ họa
     tinhNgay() { veHinh = false; Object.assign(s, mucTieu); canh.updateMatrixWorld(); c.capNhat?.(t, 0, s, mucTieu); canh.updateMatrixWorld(); if (nhin && dangChon) toi(nhin, true); dk.update(); mat.updateMatrixWorld(); datChot(); },
     huy() { song = false; cancelAnimationFrame(hen); quanSat.disconnect(); document.removeEventListener('visibilitychange', anHien); dk.dispose(); xoaKhoi(canh); canh.environment?.dispose(); may.dispose(); may.forceContextLoss(); cho.replaceChildren(); },

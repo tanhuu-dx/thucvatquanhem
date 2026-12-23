@@ -37,7 +37,8 @@
     {
      "tg": 0.5
     }
-   ]
+   ],
+   "vi": "Giống bàn chân đặt xuống đất trước khi đứng dậy."
   },
   {
    "id": "la",
@@ -66,7 +67,8 @@
     {
      "tg": 0.7
     }
-   ]
+   ],
+   "vi": "Giống những bàn tay xòe ra đón nắng."
   },
   {
    "id": "hoa",
@@ -95,7 +97,8 @@
     {
      "tg": 0.88
     }
-   ]
+   ],
+   "vi": "Giống lời mời mở đầu cho lứa cây mới."
   },
   {
    "id": "qua",
@@ -124,7 +127,8 @@
     {
      "tg": 0.06
     }
-   ]
+   ],
+   "vi": "Giống chiếc va li đựng hạt."
   }
  ],
  "s": {
@@ -334,5 +338,34 @@
    "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
   }
  ],
- "duyet": "chua-duyet"
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Cây dừa ra hoa mấy lần trong đời?",
+   "chon": [
+    "Một lần rồi chết",
+    "Rất nhiều lần"
+   ],
+   "dung": 1,
+   "giai": "Dừa ra hoa, ra quả nhiều năm liền. Cây đậu xanh thì chỉ một mùa.",
+   "dat": {
+    "cay": 1,
+    "tg": 0.8
+   }
+  },
+  {
+   "hoi": "Khi hạt nảy mầm, phần nào chui ra trước?",
+   "chon": [
+    "Rễ",
+    "Lá",
+    "Hoa"
+   ],
+   "dung": 0,
+   "giai": "Rễ ra trước để bám đất và uống nước.",
+   "dat": {
+    "cay": 0,
+    "tg": 0.12
+   }
+  }
+ ]
 }

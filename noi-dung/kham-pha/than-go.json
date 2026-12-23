@@ -14,25 +14,29 @@
    "id": "vo",
    "ten": "Vỏ ngoài",
    "be": "Áo giáp của cây, che mưa nắng và chặn côn trùng.",
-   "lon": "Lớp bần gồm các tế bào tẩm chất không thấm nước. Vỏ là hàng phòng thủ đầu tiên của cây trước con vật ăn cây."
+   "lon": "Lớp bần gồm các tế bào tẩm chất không thấm nước. Vỏ là hàng phòng thủ đầu tiên của cây trước con vật ăn cây.",
+   "vi": "Giống chiếc áo khoác dày."
   },
   {
    "id": "mach-ray",
    "ten": "Mạch rây",
    "be": "Đường ống chở đường ngọt đi khắp cây. Nó nằm ngay trong vỏ.",
-   "lon": "Lớp mỏng sát mặt trong của vỏ, chở đường từ lá đi nuôi cây. Vì vậy bóc một vòng vỏ quanh thân có thể làm cây chết: rễ không còn nhận được đường."
+   "lon": "Lớp mỏng sát mặt trong của vỏ, chở đường từ lá đi nuôi cây. Vì vậy bóc một vòng vỏ quanh thân có thể làm cây chết: rễ không còn nhận được đường.",
+   "vi": "Giống đường ống dẫn nước đường."
   },
   {
    "id": "tang-sinh",
    "ten": "Tầng sinh gỗ",
    "be": "Lớp mỏng tang làm cho thân to ra mỗi năm.",
-   "lon": "Lớp tế bào sống luôn phân chia: đẩy tế bào vào trong thì thành gỗ, đẩy ra ngoài thì thành mạch rây. Thân cây to ra là nhờ lớp này."
+   "lon": "Lớp tế bào sống luôn phân chia: đẩy tế bào vào trong thì thành gỗ, đẩy ra ngoài thì thành mạch rây. Thân cây to ra là nhờ lớp này.",
+   "vi": "Giống người thợ xây, mỗi năm xây thêm một vòng tường."
   },
   {
    "id": "go-giac",
    "ten": "Gỗ giác",
    "be": "Phần gỗ sáng màu, đang chở nước từ rễ lên.",
-   "lon": "Gỗ trẻ ở phía ngoài. Gỗ chính là mạch gỗ: các ống rỗng của những tế bào đã chết, xếp sát nhau. Nước đi lên qua đây."
+   "lon": "Gỗ trẻ ở phía ngoài. Gỗ chính là mạch gỗ: các ống rỗng của những tế bào đã chết, xếp sát nhau. Nước đi lên qua đây.",
+   "vi": "Giống bó ống hút đang có nước chạy bên trong."
   },
   {
    "id": "go-loi",
@@ -41,13 +45,15 @@
    "lon": "Gỗ già tích các chất làm nó khó mục hơn và thường sẫm màu hơn. Nó không dẫn nước nữa nhưng góp phần chống đỡ. Có loài không tạo gỗ lõi rõ rệt.",
    "luc": {
     "tuoi": 0.65
-   }
+   },
+   "vi": "Giống chiếc cột nhà đã khô và chắc."
   },
   {
    "id": "vong",
    "ten": "Vòng gỗ",
    "be": "Đếm các vòng là đoán được tuổi cây!",
-   "lon": "Đầu mùa sinh trưởng cây tạo tế bào to, vách mỏng; cuối mùa tạo tế bào vách dày, sẫm hơn. Hai dải nối nhau thành một vòng. Nơi các mùa khác nhau rõ thì vòng rõ; ở vùng nóng ẩm quanh năm, vòng có thể mờ hoặc không có."
+   "lon": "Đầu mùa sinh trưởng cây tạo tế bào to, vách mỏng; cuối mùa tạo tế bào vách dày, sẫm hơn. Hai dải nối nhau thành một vòng. Nơi các mùa khác nhau rõ thì vòng rõ; ở vùng nóng ẩm quanh năm, vòng có thể mờ hoặc không có.",
+   "vi": "Giống cuốn nhật ký, mỗi năm viết một trang."
   }
  ],
  "s": {
@@ -337,5 +343,30 @@
    "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses"
   }
  ],
- "duyet": "chua-duyet"
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Thân cây to ra nhờ lớp nào?",
+   "chon": [
+    "Gỗ lõi ở giữa",
+    "Tầng sinh gỗ gần vỏ",
+    "Vỏ ngoài"
+   ],
+   "dung": 1,
+   "giai": "Tầng sinh gỗ rất mỏng, nằm ngay dưới vỏ. Vì thế cây lớn thêm từ phía ngoài.",
+   "xem": "tang-sinh"
+  },
+  {
+   "hoi": "Đóng một cái đinh vào thân cây. Mười năm sau, cái đinh ở đâu?",
+   "chon": [
+    "Lên cao hơn",
+    "Vẫn ở độ cao cũ"
+   ],
+   "dung": 1,
+   "giai": "Cây cao lên ở ngọn, còn thân chỉ to ra. Đinh ở nguyên độ cao, có khi bị gỗ bọc kín. Mình chỉ tưởng tượng thôi, đừng đóng đinh vào cây nhé.",
+   "dat": {
+    "tuoi": 1
+   }
+  }
+ ]
 }

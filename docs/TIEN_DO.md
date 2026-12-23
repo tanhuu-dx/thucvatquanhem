@@ -14,6 +14,7 @@
 
 ## Khám phá 3D (23/12/2026)
 - Người dùng yêu cầu nâng mạnh đồ họa và thêm chế độ khám phá ngoài bản đồ. Xong 10 cảnh: cả cây, lá, tế bào, lục lạp, thân gỗ, đầu rễ, hoa thành quả, vòng đời (đậu xanh, dừa, tre), xương rồng, cây có độc. Bảy tranh vùng trên bản đồ chụp lại từ hình 3D.
+- Đợt 2: thêm 3 cảnh (cây nắp ấm, trinh nữ, hạt đi du lịch), 11 chuyến thám hiểm có nhiệm vụ, câu Đố em, lời ví von cho từng phần, Đốm bay dẫn đường, hiệu ứng lặn giữa các cảnh.
 - Quyết định "không 3D, không thư viện ngoài" của `KE_HOACH.md` được thay: dùng three.js đặt sẵn trong repo, chỉ tải khi mở cảnh.
 - Chưa làm: tranh bên trong 34 trạm vẫn là tranh phẳng cũ. Chưa thử trên điện thoại thật. Lời mới chưa có giáo viên duyệt.
 

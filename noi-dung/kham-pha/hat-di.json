@@ -1,0 +1,167 @@
+{
+ "id": "hat-di",
+ "ten": "Hạt đi du lịch",
+ "nen": [
+  "#cdefff",
+  "#7cc7e6"
+ ],
+ "mo": {
+  "be": "Cây không có chân, vậy hạt đi xa bằng cách nào? Chọn một loại rồi bấm Thả hạt.",
+  "lon": "Cây đứng yên một chỗ nhưng hạt thì đi khắp nơi. Chọn từng cách đi rồi thả hạt để so sánh."
+ },
+ "diem": [
+  {
+   "id": "du",
+   "ten": "Chiếc dù bồ công anh",
+   "be": "Mỗi hạt có một chiếc dù bông. Gió thổi là bay!",
+   "lon": "Chùm lông mảnh giữ hạt rơi thật chậm, nên một cơn gió có thể đưa hạt đi xa.",
+   "luc": {
+    "cach": 0
+   },
+   "vi": "Giống người nhảy dù."
+  },
+  {
+   "id": "canh",
+   "ten": "Quả hai cánh",
+   "be": "Hai chiếc cánh làm quả xoay tít như chong chóng.",
+   "lon": "Nhiều cây họ Dầu có quả mang hai cánh. Quả vừa rơi vừa xoay nên rơi chậm và dạt theo gió.",
+   "luc": {
+    "cach": 1
+   },
+   "vi": "Giống chong chóng giấy của em."
+  },
+  {
+   "id": "xo",
+   "ten": "Vỏ xơ dừa",
+   "be": "Vỏ dừa nhẹ như chiếc phao. Quả dừa trôi trên biển!",
+   "lon": "Lớp xơ dày giúp quả nổi trên nước mặn. Dạt vào bãi cát, quả có thể nảy mầm.",
+   "luc": {
+    "cach": 2
+   },
+   "vi": "Giống chiếc áo phao."
+  },
+  {
+   "id": "vo-no",
+   "ten": "Quả bóng nước",
+   "be": "Quả chín căng phồng, chạm nhẹ là nổ tách, hạt bắn ra!",
+   "lon": "Khi quả chín, vỏ căng như lò xo. Có chạm nhẹ, các mảnh vỏ cuộn lại thật nhanh và bắn hạt đi.",
+   "luc": {
+    "cach": 3
+   },
+   "vi": "Giống lò xo nén chặt rồi bung ra."
+  }
+ ],
+ "s": {
+  "cach": 0,
+  "gio": 0.6
+ },
+ "loiThu": {
+  "be": "Đổi loại hạt, đổi sức gió, rồi thả!",
+  "lon": "Trước khi thả, em đoán xem hạt tới được lá cờ nào."
+ },
+ "dieuKhien": [
+  {
+   "id": "cach",
+   "loai": "bat",
+   "ten": "Chọn hạt",
+   "chon": [
+    "Bồ công anh",
+    "Quả hai cánh",
+    "Dừa",
+    "Bóng nước"
+   ]
+  },
+  {
+   "id": "gio",
+   "loai": "thanh",
+   "ten": "Sức gió",
+   "moc": [
+    [
+     0,
+     "Lặng gió"
+    ],
+    [
+     0.25,
+     "Gió nhẹ"
+    ],
+    [
+     0.55,
+     "Gió vừa"
+    ],
+    [
+     0.85,
+     "Gió mạnh"
+    ]
+   ]
+  },
+  {
+   "id": "tha",
+   "loai": "lam",
+   "ten": "Thả hạt"
+  }
+ ],
+ "tin": {
+  "bay": {
+   "be": "Dù càng nhẹ, hạt bay càng xa. Thử lặng gió xem sao.",
+   "lon": "Gió mạnh thì nhiều hạt rời bông và bay xa. Lặng gió, hạt rơi ngay dưới gốc."
+  },
+  "xoay": {
+   "be": "Quả xoay tít nên rơi rất chậm.",
+   "lon": "Nhờ xoay, quả rơi chậm lại, gió có thêm thời gian đẩy nó đi."
+  },
+  "troi": {
+   "be": "Dừa rơi xuống nước rồi trôi tới bãi cát mới.",
+   "lon": "Dừa trôi theo nước. Tới bờ cát, mầm chui ra."
+  },
+  "ban": {
+   "be": "Không cần gió! Quả tự bắn hạt.",
+   "lon": "Cách này không cần gió, nhưng hạt chỉ đi được một đoạn ngắn."
+  },
+  "tha": {
+   "be": "Hạt lên đường! Em nhìn theo xem nó tới lá cờ nào.",
+   "lon": "Hạt lên đường. Thử lại với sức gió khác để so sánh."
+  }
+ },
+ "anToan": "Không nếm quả hay hạt lạ. Nhặt hạt để xem thì nhớ rửa tay sau đó.",
+ "daoSau": [
+  "Vì sao hạt phải đi xa? Nếu rơi ngay dưới gốc cây mẹ, cây con phải tranh nắng, tranh nước với mẹ và với anh em. Đi xa thì có thêm cơ hội tìm được chỗ tốt.",
+  "Còn nhiều cách khác: hạt có móc bám vào lông thú, hạt nằm trong quả được chim ăn rồi thải ra nơi khác, hạt được kiến tha về tổ.",
+  "Tên khoa học của họ Dầu, Dipterocarpaceae, có nghĩa là 'quả hai cánh'."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia tiếng Anh, Seed dispersal",
+   "url": "https://en.wikipedia.org/wiki/Seed_dispersal"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Dipterocarpaceae",
+   "url": "https://en.wikipedia.org/wiki/Dipterocarpaceae"
+  }
+ ],
+ "luuY": "Khoảng cách trong mô hình đã thu ngắn. Các lá cờ chỉ để so sánh, không phải số mét thật.",
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Trời lặng gió, hạt nào vẫn tự đi xa được?",
+   "chon": [
+    "Bồ công anh",
+    "Bóng nước"
+   ],
+   "dung": 1,
+   "giai": "Quả bóng nước tự bắn hạt, không cần gió.",
+   "dat": {
+    "cach": 3,
+    "gio": 0
+   }
+  },
+  {
+   "hoi": "Vì sao hạt nên rời xa cây mẹ?",
+   "chon": [
+    "Để có đủ nắng và nước",
+    "Vì cây mẹ đuổi đi"
+   ],
+   "dung": 0,
+   "giai": "Mọc sát gốc thì phải tranh nắng, tranh nước với cây mẹ."
+  }
+ ]
+}

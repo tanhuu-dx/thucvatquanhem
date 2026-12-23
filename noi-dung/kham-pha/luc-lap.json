@@ -14,31 +14,36 @@
    "id": "vo",
    "ten": "Lớp vỏ kép",
    "be": "Hai lớp áo mỏng bọc lấy hạt xanh.",
-   "lon": "Lục lạp được bọc bởi hai lớp màng, ngoài và trong."
+   "lon": "Lục lạp được bọc bởi hai lớp màng, ngoài và trong.",
+   "vi": "Giống lúc em mặc hai lớp áo mỏng."
   },
   {
    "id": "chong",
    "ten": "Chồng đĩa",
    "be": "Như những chồng đồng xu xanh. Càng nhiều đĩa càng hứng được nhiều nắng.",
-   "lon": "Các túi dẹt gọi là thylakoid, xếp chồng thành từng cột gọi là grana. Đây là nơi hứng ánh sáng và nhả ra ô-xi."
+   "lon": "Các túi dẹt gọi là thylakoid, xếp chồng thành từng cột gọi là grana. Đây là nơi hứng ánh sáng và nhả ra ô-xi.",
+   "vi": "Giống chồng bánh rán xếp cao."
   },
   {
    "id": "diep-luc",
    "ten": "Chất diệp lục",
    "be": "Chất màu xanh biết bắt nắng. Nó giữ màu đỏ, màu lam và để màu lục dội lại mắt em.",
-   "lon": "Sắc tố nằm trên màng của các đĩa. Nó hấp thụ mạnh ánh sáng đỏ và xanh lam, còn ánh sáng xanh lục được hấp thụ ít nhất nên dội lại hoặc xuyên qua. Vì thế ta thấy lá màu xanh."
+   "lon": "Sắc tố nằm trên màng của các đĩa. Nó hấp thụ mạnh ánh sáng đỏ và xanh lam, còn ánh sáng xanh lục được hấp thụ ít nhất nên dội lại hoặc xuyên qua. Vì thế ta thấy lá màu xanh.",
+   "vi": "Giống chiếc ăng-ten bắt nắng."
   },
   {
    "id": "chat-nen",
    "ten": "Chất nền",
    "be": "Khoảng trống quanh các đĩa. Đường được làm ra ở đây.",
-   "lon": "Phần lỏng bao quanh các chồng đĩa. Ở đây cây ghép khí các-bô-níc thành đường, nhờ năng lượng lấy từ ánh sáng."
+   "lon": "Phần lỏng bao quanh các chồng đĩa. Ở đây cây ghép khí các-bô-níc thành đường, nhờ năng lượng lấy từ ánh sáng.",
+   "vi": "Giống gian bếp, nơi món ăn được nấu xong."
   },
   {
    "id": "anh-sang",
    "ten": "Các viên ánh sáng",
    "be": "Nắng trông trắng, nhưng bên trong có đủ màu cầu vồng.",
-   "lon": "Mô hình chỉ vẽ ba màu đỏ, lục, lam. Ánh sáng thật có rất nhiều màu nằm giữa các màu này."
+   "lon": "Mô hình chỉ vẽ ba màu đỏ, lục, lam. Ánh sáng thật có rất nhiều màu nằm giữa các màu này.",
+   "vi": "Giống hộp bút màu trộn hết vào nhau thành màu trắng."
   }
  ],
  "s": {
@@ -101,5 +106,32 @@
    "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
   }
  ],
- "duyet": "chua-duyet"
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Chiếu ánh sáng xanh lục, cây dùng được nhiều hay ít?",
+   "chon": [
+    "Rất nhiều",
+    "Ít hơn đỏ và lam"
+   ],
+   "dung": 1,
+   "giai": "Chất diệp lục hấp thụ ánh sáng lục kém hơn hẳn đỏ và lam, nên phần lục dội lại mắt ta.",
+   "dat": {
+    "mau": 3
+   }
+  },
+  {
+   "hoi": "Trong ánh nắng trắng có những màu nào?",
+   "chon": [
+    "Chỉ màu trắng",
+    "Đủ màu cầu vồng"
+   ],
+   "dung": 1,
+   "giai": "Nhiều màu trộn lại trông thành trắng. Cầu vồng là lúc các màu tách ra.",
+   "dat": {
+    "mau": 0
+   },
+   "xem": "anh-sang"
+  }
+ ]
 }

@@ -14,25 +14,29 @@
    "id": "long-hut",
    "ten": "Lông hút",
    "be": "Những sợi lông tí xíu uống nước cho cả cây.",
-   "lon": "Mỗi sợi là phần kéo dài của một tế bào ngoài cùng. Rất nhiều lông hút làm bề mặt rễ rộng ra, nhờ đó hút được nhiều nước và chất khoáng."
+   "lon": "Mỗi sợi là phần kéo dài của một tế bào ngoài cùng. Rất nhiều lông hút làm bề mặt rễ rộng ra, nhờ đó hút được nhiều nước và chất khoáng.",
+   "vi": "Giống hàng nghìn chiếc ống hút tí hon."
   },
   {
    "id": "chop",
    "ten": "Chóp rễ",
    "be": "Chiếc mũ bảo hiểm khi rễ chui vào đất cứng.",
-   "lon": "Che chở phần non bên trong. Lớp ngoài bị đất cọ xát bong ra liên tục, và cây luôn làm ra lớp mới thay thế."
+   "lon": "Che chở phần non bên trong. Lớp ngoài bị đất cọ xát bong ra liên tục, và cây luôn làm ra lớp mới thay thế.",
+   "vi": "Giống mũ bảo hiểm của chú thợ mỏ."
   },
   {
    "id": "vung-chia",
    "ten": "Vùng phân chia",
    "be": "Nơi tế bào mới sinh ra, còn bé tí.",
-   "lon": "Các tế bào nhỏ, liên tục nhân đôi để tạo tế bào mới cho rễ."
+   "lon": "Các tế bào nhỏ, liên tục nhân đôi để tạo tế bào mới cho rễ.",
+   "vi": "Giống nhà hộ sinh của các tế bào."
   },
   {
    "id": "vung-dai",
    "ten": "Vùng dài ra",
    "be": "Tế bào kéo dài ra, đẩy đầu rễ chui sâu xuống.",
-   "lon": "Tế bào mới sinh dài dần ra. Chính sự kéo dài này đẩy đầu rễ xuyên qua đất."
+   "lon": "Tế bào mới sinh dài dần ra. Chính sự kéo dài này đẩy đầu rễ xuyên qua đất.",
+   "vi": "Giống chiếc lò xo đang giãn ra."
   },
   {
    "id": "mach",
@@ -40,13 +44,15 @@
    "be": "Đường ống ở giữa rễ, đưa nước lên thân.",
    "lon": "Mạch gỗ (xanh dương) đưa nước lên, mạch rây (cam) mang đường xuống nuôi rễ.",
    "toi": "than-go",
-   "chuToi": "Theo nước lên thân"
+   "chuToi": "Theo nước lên thân",
+   "vi": "Giống lõi dây điện nằm giữa lớp vỏ bọc."
   },
   {
    "id": "chinh",
    "ten": "Vùng trưởng thành",
    "be": "Phần rễ đã lớn, mỗi tế bào có việc riêng.",
-   "lon": "Ở đây tế bào đã phân công: tế bào ngoài mọc lông hút, tế bào giữa thành ống dẫn. Trước khi vào ống, nước phải qua một lớp tế bào kiểm soát, giữ lại nhiều chất có hại."
+   "lon": "Ở đây tế bào đã phân công: tế bào ngoài mọc lông hút, tế bào giữa thành ống dẫn. Trước khi vào ống, nước phải qua một lớp tế bào kiểm soát, giữ lại nhiều chất có hại.",
+   "vi": "Giống một lớp học đã phân công việc cho từng bạn."
   }
  ],
  "s": {
@@ -105,5 +111,30 @@
    "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
   }
  ],
- "duyet": "chua-duyet"
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Cắt hết lông hút thì cây uống nước thế nào?",
+   "chon": [
+    "Vẫn như cũ",
+    "Uống được ít hơn nhiều"
+   ],
+   "dung": 1,
+   "giai": "Lông hút làm chỗ tiếp xúc với đất rộng lên rất nhiều. Mất lông hút, rễ hút nước chậm hẳn.",
+   "dat": {
+    "long": 0
+   }
+  },
+  {
+   "hoi": "Vì sao đầu rễ cần đội mũ?",
+   "chon": [
+    "Để cho đẹp",
+    "Để khỏi bị đất cọ xước",
+    "Để giữ ấm"
+   ],
+   "dung": 1,
+   "giai": "Chóp rễ che cho phần non phía sau khi rễ đâm qua đất cứng.",
+   "xem": "chop"
+  }
+ ]
 }

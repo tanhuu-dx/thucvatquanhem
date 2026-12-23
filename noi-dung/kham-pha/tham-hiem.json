@@ -1,0 +1,952 @@
+{
+ "ghiChu": "Sai thì thử lại, không tính giờ, không chấm điểm.",
+ "chuyen": [
+  {
+   "id": "giot-nuoc",
+   "ten": "Theo chân giọt nước",
+   "anh": "re",
+   "hoi": "Từ đất ẩm lên tới chiếc lá trên cao, giọt nước đi đường nào?",
+   "mo": "Bạn thu nhỏ lại, bé bằng một giọt nước. Đốm bay trước soi đường. Đi thôi!",
+   "buoc": [
+    {
+     "canh": "re",
+     "ai": "dom",
+     "noi": "Tối quá! Mình đang ở trong lòng đất. Quanh đây có một cửa vào rễ cây.",
+     "viec": "Tìm những sợi tí xíu biết uống nước, rồi chạm vào.",
+     "can": {
+      "cham": "long-hut"
+     },
+     "goiY": "Nhìn hai bên thân rễ, chỗ tua tủa như lông.",
+     "xong": "Đúng cửa rồi! Nước chui qua lông hút để vào rễ."
+    },
+    {
+     "canh": "re",
+     "ai": "dom",
+     "noi": "Vào trong rồi! Giờ mình cần tìm ống dẫn lên trên.",
+     "viec": "Tìm đường ống chạy ở chính giữa rễ.",
+     "can": {
+      "cham": "mach"
+     },
+     "goiY": "Ống nằm trong cùng, ngay lõi của rễ.",
+     "xong": "Trụ giữa gom nước lại và đẩy lên thân."
+    },
+    {
+     "canh": "than-go",
+     "ai": "dom",
+     "noi": "Vèo! Mình đang ở trong thân cây. Có phần gỗ chở nước, có phần thì không.",
+     "viec": "Đoán xem: nước chạy trong phần gỗ nào?",
+     "can": {
+      "doan": [
+       "Gỗ lõi sẫm màu ở giữa",
+       "Gỗ giác sáng màu ở ngoài"
+      ],
+      "dung": 1
+     },
+     "goiY": "Phần gỗ già ở giữa đã nghỉ việc từ lâu.",
+     "xong": "Đúng thế! Gỗ giác sáng màu, còn đang chở nước."
+    },
+    {
+     "canh": "than-go",
+     "ai": "dom",
+     "noi": "Bám chắc vào nhé, mình sắp lên cao lắm!",
+     "viec": "Chạm vào gỗ giác để đi lên.",
+     "can": {
+      "cham": "go-giac"
+     },
+     "goiY": "Phần gỗ sáng màu, nằm giữa vỏ và lõi sẫm.",
+     "xong": "Lên nào! Không có máy bơm đâu. Nước bay ra ở lá kéo cả dòng nước phía sau đi lên."
+    },
+    {
+     "canh": "la",
+     "ai": "dom",
+     "noi": "Sáng quá! Mình tới chiếc lá rồi. Còn một cánh cửa nữa để ra ngoài trời.",
+     "viec": "Tìm cái miệng bé xíu ở mặt dưới lá.",
+     "can": {
+      "cham": "khi-khong"
+     },
+     "goiY": "Nhìn phía dưới cùng của lá, có khe nhỏ mở ra.",
+     "xong": "Phù! Bạn bay ra ngoài thành hơi nước rồi."
+    },
+    {
+     "canh": "la",
+     "ai": "mam",
+     "noi": "Hôm nay trời hạn. Cây đang lo hết nước đấy!",
+     "viec": "Đổi đất sang Khô hạn, xem cánh cửa làm gì.",
+     "can": {
+      "dat": "nuoc",
+      "tu": 0,
+      "den": 0
+     },
+     "goiY": "Tìm hai nút Khô hạn và Đủ nước.",
+     "xong": "Cửa khép lại! Cây giữ nước cho mình.",
+     "s": {
+      "nuoc": 1
+     }
+    }
+   ],
+   "ket": "Bạn đã đi hết con đường của nước: đất, rễ, thân, lá, rồi bầu trời.",
+   "nha": "Nhờ người lớn cắm một cọng cải thảo hoặc cành hoa trắng vào cốc nước pha màu thực phẩm. Vài giờ sau xem màu chạy tới đâu."
+  },
+  {
+   "id": "cuu-la",
+   "ten": "Cứu chiếc lá héo",
+   "anh": "te-bao",
+   "hoi": "Lá rũ xuống rồi! Tìm ra nguyên nhân kịp không?",
+   "mo": "Có một chiếc lá đang rũ xuống. Bạn là bác sĩ của cây. Mình khám cho nó nhé!",
+   "buoc": [
+    {
+     "canh": "te-bao",
+     "ai": "mam",
+     "noi": "Ôi, tế bào của lá mềm oặt. Có thứ gì đó bị xẹp mất rồi.",
+     "viec": "Tìm chiếc túi to đang bị xẹp.",
+     "can": {
+      "cham": "khong-bao"
+     },
+     "goiY": "Chiếc túi to nhất, nằm giữa tế bào.",
+     "xong": "Đúng rồi, đó là không bào, túi nước của tế bào.",
+     "s": {
+      "nuoc": 0
+     }
+    },
+    {
+     "canh": "te-bao",
+     "ai": "mam",
+     "noi": "Bác sĩ nghĩ sao?",
+     "viec": "Lá này bị thiếu gì?",
+     "can": {
+      "doan": [
+       "Thiếu nước",
+       "Thiếu màu xanh",
+       "Thiếu gió"
+      ],
+      "dung": 0
+     },
+     "goiY": "Túi nước đang xẹp mà.",
+     "xong": "Chẩn đoán chính xác! Thiếu nước."
+    },
+    {
+     "canh": "te-bao",
+     "ai": "mam",
+     "noi": "Tưới thôi nào!",
+     "viec": "Kéo thanh nước lên tới Đầy đủ.",
+     "can": {
+      "dat": "nuoc",
+      "tu": 0.85,
+      "den": 1
+     },
+     "goiY": "Kéo thanh Nước trong tế bào sang bên phải.",
+     "xong": "Nhìn kìa, túi căng phồng, ép vào vách. Tế bào đứng thẳng lên!"
+    },
+    {
+     "canh": "te-bao",
+     "ai": "ong",
+     "noi": "Ông đố cháu: cái gì giữ cho tế bào khỏi vỡ khi nước vào đầy?",
+     "viec": "Tìm bức tường cứng bao quanh tế bào.",
+     "can": {
+      "cham": "vach"
+     },
+     "goiY": "Lớp ngoài cùng của tế bào.",
+     "xong": "Giỏi lắm. Có vách cứng nên tế bào căng mà không vỡ."
+    },
+    {
+     "canh": "la",
+     "ai": "mam",
+     "noi": "Lá khỏe rồi. Giờ cho nó đón nắng đi!",
+     "viec": "Kéo Ánh sáng tới Giữa trưa.",
+     "can": {
+      "dat": "nang",
+      "tu": 0.75,
+      "den": 1
+     },
+     "goiY": "Kéo thanh Ánh sáng sang bên phải.",
+     "xong": "Bếp quang hợp chạy ầm ầm. Chiếc lá cảm ơn bác sĩ!",
+     "s": {
+      "nang": 0,
+      "nuoc": 1
+     }
+    }
+   ],
+   "ket": "Bạn đã cứu được chiếc lá. Lá tươi là nhờ hàng triệu túi nước đang căng.",
+   "nha": "Lấy một cọng rau hơi héo, ngâm vào nước mát nửa giờ. So với cọng không ngâm."
+  },
+  {
+   "id": "bi-mat-xanh",
+   "ten": "Bí mật của màu xanh",
+   "anh": "luc-lap",
+   "hoi": "Ai đã sơn cho hàng tỉ chiếc lá?",
+   "mo": "Cả khu rừng đều xanh. Ai sơn vậy? Mình chui thật sâu vào lá để tìm thủ phạm.",
+   "buoc": [
+    {
+     "canh": "la",
+     "ai": "dom",
+     "noi": "Lá có nhiều lớp. Có một lớp xanh đậm nhất, chen nhau hứng nắng.",
+     "viec": "Tìm hàng tế bào đứng sát nhau.",
+     "can": {
+      "cham": "mo-giau"
+     },
+     "goiY": "Ngay dưới lớp da trên của lá.",
+     "xong": "Đây là mô giậu, nơi hứng nắng nhiều nhất. Chui vào một tế bào nhé!"
+    },
+    {
+     "canh": "te-bao",
+     "ai": "dom",
+     "noi": "Ở trong này có nhiều thứ quá. Cái gì làm tế bào xanh?",
+     "viec": "Tìm những hạt màu xanh.",
+     "can": {
+      "cham": "luc-lap"
+     },
+     "goiY": "Các hạt bầu dục màu xanh nằm sát thành.",
+     "xong": "Lục lạp! Nhỏ xíu mà xanh thật. Chui vào tiếp!"
+    },
+    {
+     "canh": "luc-lap",
+     "ai": "dom",
+     "noi": "Sâu lắm rồi! Trong hạt xanh có một chất biết bắt nắng.",
+     "viec": "Tìm ra thủ phạm: chất làm lá có màu xanh.",
+     "can": {
+      "cham": "diep-luc"
+     },
+     "goiY": "Chất này nằm ngay trên các đĩa.",
+     "xong": "Bắt được rồi! Tên nó là chất diệp lục."
+    },
+    {
+     "canh": "luc-lap",
+     "ai": "ong",
+     "noi": "Ông đố cháu nhé.",
+     "viec": "Vì sao ta thấy diệp lục màu xanh?",
+     "can": {
+      "doan": [
+       "Nó thích màu xanh nhất nên giữ lại",
+       "Nó hứng màu xanh kém, để màu xanh dội ra"
+      ],
+      "dung": 1
+     },
+     "goiY": "Màu nào dội vào mắt thì mình thấy màu đó.",
+     "xong": "Đúng vậy. Màu xanh là phần ánh sáng lá dùng ít nhất nên dội lại mắt ta."
+    },
+    {
+     "canh": "luc-lap",
+     "ai": "mam",
+     "noi": "Mình thử cho chắc!",
+     "viec": "Chiếu ánh sáng Xanh lục vào.",
+     "can": {
+      "dat": "mau",
+      "tu": 3,
+      "den": 3
+     },
+     "goiY": "Bấm nút Xanh lục ở phần Chiếu ánh sáng.",
+     "xong": "Thấy chưa, phần lớn các viên sáng bị dội ra."
+    },
+    {
+     "canh": "luc-lap",
+     "ai": "mam",
+     "noi": "Còn màu nào được dùng nhiều?",
+     "viec": "Chiếu ánh sáng Đỏ hoặc Xanh lam.",
+     "can": {
+      "dat": "mau",
+      "tu": 1,
+      "den": 2
+     },
+     "goiY": "Bấm nút Đỏ hoặc Xanh lam.",
+     "xong": "Lần này ánh sáng được giữ lại để làm đường."
+    }
+   ],
+   "ket": "Thủ phạm là chất diệp lục. Nó bắt nắng đỏ và lam, để màu lục dội ra.",
+   "nha": "Xin người lớn một lá rau muống. Kẹp lá vào giấy trắng rồi miết bằng thìa. Vết xanh trên giấy có chất diệp lục."
+  },
+  {
+   "id": "tham-tu-go",
+   "ten": "Thám tử đọc vòng gỗ",
+   "anh": "than-go",
+   "hoi": "Cái cây kể tuổi của mình bằng cách nào?",
+   "mo": "Cây không biết nói, nhưng thân cây có ghi nhật ký. Thám tử ơi, đọc giúp với!",
+   "buoc": [
+    {
+     "canh": "than-go",
+     "ai": "mam",
+     "noi": "Manh mối đầu tiên nằm trên mặt cắt của thân.",
+     "viec": "Tìm những vòng tròn ghi lại tuổi cây.",
+     "can": {
+      "cham": "vong"
+     },
+     "goiY": "Các đường tròn lồng vào nhau trên mặt cắt.",
+     "xong": "Mỗi vòng thường là một năm."
+    },
+    {
+     "canh": "than-go",
+     "ai": "ong",
+     "noi": "Ông trồng cây này từ khi nó bé tẹo.",
+     "viec": "Kéo thời gian về lúc cây còn 3 đến 5 năm tuổi.",
+     "can": {
+      "dat": "tuoi",
+      "tu": 0,
+      "den": 0.05
+     },
+     "goiY": "Kéo thanh Tuổi của cây hết sang bên trái.",
+     "xong": "Bé quá! Chỉ có mấy vòng thôi."
+    },
+    {
+     "canh": "than-go",
+     "ai": "ong",
+     "noi": "Giờ cho thời gian chạy nhanh.",
+     "viec": "Đưa cây tới lúc già nhất.",
+     "can": {
+      "dat": "tuoi",
+      "tu": 0.97,
+      "den": 1
+     },
+     "goiY": "Kéo hết sang bên phải, hoặc bấm Tự chạy.",
+     "xong": "Mấy chục năm vừa trôi qua! Lõi cũng sẫm dần."
+    },
+    {
+     "canh": "than-go",
+     "ai": "mam",
+     "noi": "Thám tử suy luận nhé.",
+     "viec": "Vòng mới nhất nằm ở đâu?",
+     "can": {
+      "doan": [
+       "Ở chính giữa",
+       "Ở sát vỏ"
+      ],
+      "dung": 1
+     },
+     "goiY": "Cây to ra từ phía ngoài.",
+     "xong": "Chính xác! Giữa thân là năm đầu tiên, sát vỏ là năm vừa rồi."
+    },
+    {
+     "canh": "than-go",
+     "ai": "mam",
+     "noi": "Ai đã xây các vòng này?",
+     "viec": "Tìm lớp mỏng nằm giữa gỗ và vỏ.",
+     "can": {
+      "cham": "tang-sinh"
+     },
+     "goiY": "Một lớp rất mỏng, ngay dưới vỏ.",
+     "xong": "Tìm ra thợ xây rồi: tầng sinh gỗ!"
+    }
+   ],
+   "ket": "Vụ án khép lại. Mỗi vòng gỗ là một trang nhật ký, trang mới luôn ở sát vỏ.",
+   "nha": "Tìm một khúc gỗ hay chiếc thớt gỗ trong nhà, cùng người lớn đếm các vòng."
+  },
+  {
+   "id": "dem-xuong-rong",
+   "ten": "Một đêm ở sa mạc",
+   "anh": "xuong-rong",
+   "hoi": "Cả tháng không mưa, xương rồng sống sao?",
+   "mo": "Nóng quá! Cả tháng chưa có giọt mưa nào. Mình ở lại một đêm xem xương rồng làm gì.",
+   "buoc": [
+    {
+     "canh": "xuong-rong",
+     "ai": "dom",
+     "noi": "Ở đây chẳng thấy chiếc lá nào!",
+     "viec": "Lá trốn đâu rồi? Tìm và chạm vào.",
+     "can": {
+      "cham": "gai"
+     },
+     "goiY": "Chúng nhỏ, nhọn và mọc khắp thân.",
+     "xong": "Lá đã biến thành gai. Nhỏ như vậy thì ít mất nước."
+    },
+    {
+     "canh": "xuong-rong",
+     "ai": "dom",
+     "noi": "Vậy nó để nước ở đâu?",
+     "viec": "Tìm kho nước bên trong thân.",
+     "can": {
+      "cham": "bung-nuoc"
+     },
+     "goiY": "Phần thịt dày nằm trong thân.",
+     "xong": "Cả một kho nước!"
+    },
+    {
+     "canh": "xuong-rong",
+     "ai": "mam",
+     "noi": "Nếu mãi không mưa thì sao nhỉ?",
+     "viec": "Kéo nước xuống tới Hạn lâu ngày.",
+     "can": {
+      "dat": "nuoc",
+      "tu": 0,
+      "den": 0.25
+     },
+     "goiY": "Kéo thanh Nước trong thân sang bên trái.",
+     "xong": "Thân gầy đi, các khía hằn sâu. Nó đang dùng nước để dành."
+    },
+    {
+     "canh": "xuong-rong",
+     "ai": "mam",
+     "noi": "Mưa rồi, vui quá!",
+     "viec": "Kéo nước lên tới Vừa mưa xong.",
+     "can": {
+      "dat": "nuoc",
+      "tu": 0.85,
+      "den": 1
+     },
+     "goiY": "Kéo thanh nước sang bên phải.",
+     "xong": "Ực ực! Thân phồng ra như đàn xếp."
+    },
+    {
+     "canh": "xuong-rong",
+     "ai": "dom",
+     "noi": "Suỵt, trời sắp tối. Đốm soi đèn cho.",
+     "viec": "Chuyển sang Ban đêm và nhìn kỹ các viên khí.",
+     "can": {
+      "dat": "dem",
+      "tu": 1,
+      "den": 1
+     },
+     "goiY": "Bấm nút Ban đêm.",
+     "xong": "Đêm mát, xương rồng mới mở miệng lấy khí. Thông minh ghê!",
+     "s": {
+      "nuoc": 1
+     }
+    },
+    {
+     "canh": "xuong-rong",
+     "ai": "ong",
+     "noi": "Ông hỏi cháu câu cuối.",
+     "viec": "Vì sao nó đợi tới đêm mới mở?",
+     "can": {
+      "doan": [
+       "Vì ban ngày nó ngủ",
+       "Vì đêm mát, ít mất nước"
+      ],
+      "dung": 1
+     },
+     "goiY": "Nghĩ xem quần áo phơi lúc nào khô nhanh hơn.",
+     "xong": "Đúng rồi. Trưa nắng mà mở ra thì nước bay mất nhiều."
+    }
+   ],
+   "ket": "Bí quyết ở sa mạc: gai thay lá, thân chứa nước, và đợi đêm mới mở miệng.",
+   "nha": "Phơi hai khăn ướt bằng nhau, một cái ngoài nắng, một cái trong bóng râm. Đoán xem cái nào khô trước."
+  },
+  {
+   "id": "mot-ngay-lam-ong",
+   "ten": "Một ngày làm ong",
+   "anh": "hoa",
+   "hoi": "Bạn là ong. Hôm nay có việc quan trọng!",
+   "mo": "Vù vù! Hôm nay bạn là một chú ong thợ. Bụng đang đói. Đi tìm hoa nào!",
+   "buoc": [
+    {
+     "canh": "hoa",
+     "ai": "mam",
+     "noi": "Hoa còn ngủ, chưa mở cửa.",
+     "viec": "Kéo thời gian cho hoa nở ra.",
+     "can": {
+      "dat": "tg",
+      "tu": 0.14,
+      "den": 0.34
+     },
+     "goiY": "Kéo thanh Thời gian sang phải một chút, tới Hoa nở.",
+     "xong": "Cửa hàng mở cửa rồi!",
+     "s": {
+      "tg": 0
+     }
+    },
+    {
+     "canh": "hoa",
+     "ai": "dom",
+     "noi": "Bạn ngửi thấy mùi gì ngọt ngọt không?",
+     "viec": "Tìm chỗ có mật.",
+     "can": {
+      "cham": "mat"
+     },
+     "goiY": "Mật giấu sâu dưới đáy hoa.",
+     "xong": "Ngon quá! Nhưng khoan, có gì dính vào mình bạn kìa.",
+     "s": {
+      "tg": 0.28
+     }
+    },
+    {
+     "canh": "hoa",
+     "ai": "dom",
+     "noi": "Bột vàng đầy người!",
+     "viec": "Bột vàng đó từ đâu ra? Tìm đi.",
+     "can": {
+      "cham": "nhi"
+     },
+     "goiY": "Các sợi mảnh đứng quanh, trên đầu có túi phấn.",
+     "xong": "Từ nhị hoa. Bạn đang chở hàng mà không biết."
+    },
+    {
+     "canh": "hoa",
+     "ai": "dom",
+     "noi": "Sang bông hoa tiếp theo, bột vàng rơi vào đúng một chỗ dính.",
+     "viec": "Tìm chỗ dính đón hạt phấn.",
+     "can": {
+      "cham": "dau-nhuy"
+     },
+     "goiY": "Ở đầu cái cột đứng giữa hoa.",
+     "xong": "Giao hàng thành công! Người ta gọi là thụ phấn."
+    },
+    {
+     "canh": "hoa",
+     "ai": "ong",
+     "noi": "Ông đố cháu ong nhé.",
+     "viec": "Rồi hoa sẽ thành gì?",
+     "can": {
+      "doan": [
+       "Thành chiếc lá",
+       "Thành quả có hạt"
+      ],
+      "dung": 1
+     },
+     "goiY": "Nhớ tới quả bưởi, quả cam xem.",
+     "xong": "Đúng rồi. Nhờ có ong mà ông có quả để hái."
+    },
+    {
+     "canh": "hoa",
+     "ai": "ong",
+     "noi": "Cho thời gian chạy đi cháu.",
+     "viec": "Kéo tới lúc Quả chín.",
+     "can": {
+      "dat": "tg",
+      "tu": 0.9,
+      "den": 1
+     },
+     "goiY": "Kéo hết sang bên phải, hoặc bấm Tự chạy.",
+     "xong": "Một quả chín đầy hạt. Cảm ơn bạn ong!"
+    }
+   ],
+   "ket": "Bạn ong đi tìm mật, còn hoa thì có hạt. Đôi bên cùng có lợi.",
+   "nha": "Cùng người lớn đứng cách một khóm hoa vài bước, ngồi yên năm phút. Đếm xem có mấy loài ghé thăm. Đừng xua ong."
+  },
+  {
+   "id": "chiec-bay",
+   "ten": "Vụ án con kiến mất tích",
+   "anh": "nap-am",
+   "hoi": "Kiến đi kiếm mật rồi không về. Chuyện gì xảy ra?",
+   "mo": "Có một con kiến đi tìm mật rồi không thấy về. Dấu vết cuối cùng ở cạnh chiếc ấm này.",
+   "buoc": [
+    {
+     "canh": "nap-am",
+     "ai": "dom",
+     "noi": "Kiến thích ngọt. Có gì ngọt ở đây không?",
+     "viec": "Tìm chỗ có mật dụ kiến.",
+     "can": {
+      "cham": "nap"
+     },
+     "goiY": "Nhìn lên trên cùng, có những giọt vàng.",
+     "xong": "Mật nằm dưới nắp. Kiến đã bị dụ tới đây."
+    },
+    {
+     "canh": "nap-am",
+     "ai": "dom",
+     "noi": "Dấu chân kiến dừng ở một chỗ rất trơn.",
+     "viec": "Tìm chỗ kiến bị trượt chân.",
+     "can": {
+      "cham": "vanh"
+     },
+     "goiY": "Vòng tròn đỏ quanh miệng ấm.",
+     "xong": "Vành ấm ướt thì trơn lắm."
+    },
+    {
+     "canh": "nap-am",
+     "ai": "mam",
+     "noi": "Dựng lại hiện trường thôi!",
+     "viec": "Bấm Cho kiến ghé thăm và nhìn theo.",
+     "can": {
+      "lam": "kien"
+     },
+     "goiY": "Nút Cho kiến ghé thăm ở phần Thử xem.",
+     "xong": "Trượt… rồi tõm! Vậy là rõ."
+    },
+    {
+     "canh": "nap-am",
+     "ai": "mam",
+     "noi": "Nó không trèo ra được sao?",
+     "viec": "Tìm bức tường trơn phía trên mặt nước.",
+     "can": {
+      "cham": "sap"
+     },
+     "goiY": "Phần vách nhạt màu ở nửa trên của ấm.",
+     "xong": "Vách phủ sáp nên khó bám lắm."
+    },
+    {
+     "canh": "nap-am",
+     "ai": "ong",
+     "noi": "Cây này có lá xanh, vẫn đón nắng. Vậy cháu nghĩ xem.",
+     "viec": "Cây bắt kiến để lấy gì?",
+     "can": {
+      "doan": [
+       "Lấy chất bổ mà đất ở đó thiếu",
+       "Lấy năng lượng thay cho nắng",
+       "Để cho vui"
+      ],
+      "dung": 0
+     },
+     "goiY": "Nơi nó mọc đất rất nghèo.",
+     "xong": "Đúng. Đất nghèo nên cây tìm chất bổ bằng cách khác."
+    },
+    {
+     "canh": "nap-am",
+     "ai": "dom",
+     "noi": "Tìm nốt bằng chứng cuối cùng!",
+     "viec": "Tìm những chấm nhỏ hút chất bổ.",
+     "can": {
+      "cham": "tuyen"
+     },
+     "goiY": "Các chấm đỏ ở vách phía dưới.",
+     "xong": "Phá án thành công!"
+    }
+   ],
+   "ket": "Cây nắp ấm không đuổi bắt ai cả. Nó chỉ đứng yên với mật ngọt, vành trơn và chiếc bụng đầy nước.",
+   "nha": "Đổ vài giọt nước lên một chiếc đĩa nhựa phẳng, thử đẩy một cục tẩy trên chỗ khô và chỗ ướt. Chỗ nào trượt dễ hơn?"
+  },
+  {
+   "id": "la-biet-so",
+   "ten": "Chiếc lá biết xấu hổ",
+   "anh": "trinh-nu",
+   "hoi": "Chạm một cái là cụp. Nó sợ à?",
+   "mo": "Ở đây có một cái cây rất nhạy. Bạn thử làm nhà khoa học nhé: chạm, nhìn, rồi suy nghĩ.",
+   "buoc": [
+    {
+     "canh": "trinh-nu",
+     "ai": "mam",
+     "noi": "Thí nghiệm thứ nhất: thật nhẹ thôi.",
+     "viec": "Bấm Chạm nhẹ một nhánh.",
+     "can": {
+      "lam": "nhe"
+     },
+     "goiY": "Nút Chạm nhẹ một nhánh ở phần Thử xem.",
+     "xong": "Chỉ một nhánh cụp lại, lần lượt như đô-mi-nô."
+    },
+    {
+     "canh": "trinh-nu",
+     "ai": "mam",
+     "noi": "Thí nghiệm thứ hai.",
+     "viec": "Chạm mạnh vào lá. Em chạm thẳng lên hình cũng được.",
+     "can": {
+      "lam": "manh"
+     },
+     "goiY": "Nút Chạm mạnh ở phần Thử xem.",
+     "xong": "Cả chiếc lá gập xuống!"
+    },
+    {
+     "canh": "trinh-nu",
+     "ai": "dom",
+     "noi": "Nó gập ở một chỗ giống khuỷu tay.",
+     "viec": "Tìm cái khớp phồng ở gốc cuống lá.",
+     "can": {
+      "cham": "goi-la"
+     },
+     "goiY": "Chỗ cuống lá dính vào thân.",
+     "xong": "Đây là gối lá, bản lề của chiếc lá."
+    },
+    {
+     "canh": "trinh-nu",
+     "ai": "dom",
+     "noi": "Có kính lúp đây, nhìn vào trong khớp nhé.",
+     "viec": "Tìm hàng tế bào vừa mất nước.",
+     "can": {
+      "cham": "te-bao"
+     },
+     "goiY": "Nhìn vào chiếc kính tròn to.",
+     "xong": "Một nửa xẹp, một nửa căng, nên lá nghiêng xuống."
+    },
+    {
+     "canh": "trinh-nu",
+     "ai": "mam",
+     "noi": "Nếu không ai chạm thì sao?",
+     "viec": "Cho trời tối xem.",
+     "can": {
+      "dat": "toi",
+      "tu": 1,
+      "den": 1
+     },
+     "goiY": "Bấm nút Ban đêm.",
+     "xong": "Nó tự khép lá đi ngủ. Vậy đâu phải chỉ vì bị chạm!"
+    },
+    {
+     "canh": "trinh-nu",
+     "ai": "ong",
+     "noi": "Cháu làm nhà khoa học giỏi lắm. Ông hỏi nhé.",
+     "viec": "Cây có biết xấu hổ thật không?",
+     "can": {
+      "doan": [
+       "Có, nó ngượng",
+       "Không, đó là phản ứng của tế bào"
+      ],
+      "dung": 1
+     },
+     "goiY": "Xấu hổ là cảm xúc của người.",
+     "xong": "Đúng. Gọi là cây xấu hổ cho vui thôi. Cụp lại có lẽ để tránh bị ăn."
+    }
+   ],
+   "ket": "Không có cơ bắp, không có não, chiếc lá vẫn cử động nhờ nước chạy trong tế bào.",
+   "nha": "Cùng người lớn tìm cây trinh nữ ven đường. Chạm nhẹ một lá rồi đếm xem bao lâu nó mở lại. Cẩn thận gai nhé."
+  },
+  {
+   "id": "cuoc-dua-hat",
+   "ten": "Cuộc đua của những chiếc hạt",
+   "anh": "hat-di",
+   "hoi": "Dù, cánh, phao hay lò xo: ai đi xa nhất?",
+   "mo": "Loa loa! Bốn tay đua hạt giống đã vào vạch. Bạn làm trọng tài nhé!",
+   "buoc": [
+    {
+     "canh": "hat-di",
+     "ai": "mam",
+     "noi": "Tay đua số một: bồ công anh.",
+     "viec": "Kéo gió thật mạnh.",
+     "can": {
+      "dat": "gio",
+      "tu": 0.85,
+      "den": 1
+     },
+     "goiY": "Kéo thanh Sức gió sang bên phải.",
+     "xong": "Gió lên rồi!",
+     "s": {
+      "cach": 0,
+      "gio": 0.1
+     }
+    },
+    {
+     "canh": "hat-di",
+     "ai": "mam",
+     "noi": "Chuẩn bị… xuất phát!",
+     "viec": "Bấm Thả hạt.",
+     "can": {
+      "lam": "tha"
+     },
+     "goiY": "Nút Thả hạt ở phần Thử xem.",
+     "xong": "Cả đàn dù bay đi!"
+    },
+    {
+     "canh": "hat-di",
+     "ai": "mam",
+     "noi": "Tay đua số hai có cánh.",
+     "viec": "Chọn Quả hai cánh rồi Thả hạt.",
+     "can": {
+      "lam": "tha",
+      "khi": {
+       "cach": 1
+      }
+     },
+     "goiY": "Bấm Quả hai cánh trước, sau đó bấm Thả hạt.",
+     "xong": "Xoay tít như chong chóng!"
+    },
+    {
+     "canh": "hat-di",
+     "ai": "mam",
+     "noi": "Tay đua số ba biết bơi.",
+     "viec": "Chọn Dừa rồi Thả hạt.",
+     "can": {
+      "lam": "tha",
+      "khi": {
+       "cach": 2
+      }
+     },
+     "goiY": "Bấm Dừa, rồi bấm Thả hạt.",
+     "xong": "Trôi tới bãi cát và nảy mầm luôn."
+    },
+    {
+     "canh": "hat-di",
+     "ai": "dom",
+     "noi": "Ơ, gió tắt mất rồi!",
+     "viec": "Lặng gió thì ai vẫn tự đi được?",
+     "can": {
+      "doan": [
+       "Bồ công anh",
+       "Quả bóng nước",
+       "Quả hai cánh"
+      ],
+      "dung": 1
+     },
+     "goiY": "Có một quả tự bắn được như lò xo.",
+     "xong": "Đúng! Bóng nước không cần gió.",
+     "s": {
+      "gio": 0
+     }
+    },
+    {
+     "canh": "hat-di",
+     "ai": "dom",
+     "noi": "Cho nó biểu diễn đi.",
+     "viec": "Chọn Bóng nước rồi Thả hạt.",
+     "can": {
+      "lam": "tha",
+      "khi": {
+       "cach": 3
+      }
+     },
+     "goiY": "Bấm Bóng nước, rồi bấm Thả hạt.",
+     "xong": "Tách! Hạt bắn tung ra."
+    }
+   ],
+   "ket": "Mỗi hạt có một tài riêng, hợp với nơi nó sống. Hôm nay ai cũng về đích.",
+   "nha": "Gấp một chong chóng giấy: cắt dải giấy, xẻ đôi một đầu, bẻ hai cánh ngược nhau, kẹp ghim ở dưới. Thả từ trên cao xem nó xoay."
+  },
+  {
+   "id": "chu-sau",
+   "ten": "Chú sâu liều lĩnh",
+   "anh": "cay-doc",
+   "hoi": "Chiếc lá đẹp thế, cắn một miếng có sao không?",
+   "mo": "Có chú sâu đói bụng gặp một chiếc lá thật đẹp. Mình đi theo xem chuyện gì xảy ra.",
+   "buoc": [
+    {
+     "canh": "cay-doc",
+     "ai": "mam",
+     "noi": "Nhìn ngoài thì đẹp ghê.",
+     "viec": "Xem mặt lá có dấu hiệu gì không.",
+     "can": {
+      "cham": "mat-la"
+     },
+     "goiY": "Lớp trên cùng của lá.",
+     "xong": "Chẳng có biển báo nào cả!"
+    },
+    {
+     "canh": "cay-doc",
+     "ai": "mam",
+     "noi": "Chú sâu bảo: lá đẹp thì chắc ngon.",
+     "viec": "Chú sâu nghĩ thế có đúng không?",
+     "can": {
+      "doan": [
+       "Đúng, đẹp là ăn được",
+       "Sai, nhìn không biết được"
+      ],
+      "dung": 1
+     },
+     "goiY": "Vừa rồi mặt lá có báo gì đâu.",
+     "xong": "Đúng rồi. Đẹp hay xấu đều không cho biết cây có độc hay không."
+    },
+    {
+     "canh": "cay-doc",
+     "ai": "dom",
+     "noi": "Ôi, chú sâu không nghe!",
+     "viec": "Bấm Cho sâu cắn thử.",
+     "can": {
+      "lam": "can"
+     },
+     "goiY": "Nút Cho sâu cắn thử ở phần Thử xem.",
+     "xong": "Ối! Cả đám kim bắn ra."
+    },
+    {
+     "canh": "cay-doc",
+     "ai": "dom",
+     "noi": "Kim ở đâu mà nhiều thế?",
+     "viec": "Tìm bó kim giấu trong lá.",
+     "can": {
+      "cham": "bo-kim"
+     },
+     "goiY": "Trong một chiếc túi khác hẳn các tế bào xanh.",
+     "xong": "Kim nhỏ tới mức mắt thường không thấy."
+    },
+    {
+     "canh": "cay-doc",
+     "ai": "ong",
+     "noi": "Chú sâu nhớ đời rồi. Còn cháu?",
+     "viec": "Gặp cây lạ ngoài vườn, cháu làm gì?",
+     "can": {
+      "doan": [
+       "Nếm một chút cho biết",
+       "Chỉ ngắm, không nếm, hỏi người lớn"
+      ],
+      "dung": 1
+     },
+     "goiY": "Nhớ chuyện chú sâu.",
+     "xong": "Ông yên tâm rồi. Lỡ nuốt phải cây lạ thì báo người lớn ngay nhé."
+    }
+   ],
+   "ket": "Cây không chạy được nên tự vệ bằng cách giấu vũ khí bên trong.",
+   "nha": "Cùng người lớn đi một vòng quanh nhà, hỏi xem cây cảnh nào không được đụng tới hay cho vào miệng."
+  },
+  {
+   "id": "co-may-thoi-gian",
+   "ten": "Cỗ máy thời gian",
+   "anh": "vong-doi",
+   "hoi": "Xem cả một đời cây trong vài phút.",
+   "mo": "Mời lên cỗ máy thời gian! Hôm nay ta xem trọn đời của ba cái cây.",
+   "buoc": [
+    {
+     "canh": "vong-doi",
+     "ai": "ong",
+     "noi": "Ga đầu tiên: một hạt đậu xanh.",
+     "viec": "Đưa thời gian về lúc hạt còn trong đất.",
+     "can": {
+      "dat": "tg",
+      "tu": 0,
+      "den": 0.08
+     },
+     "goiY": "Kéo thanh Thời gian hết sang trái.",
+     "xong": "Hạt đang ngủ, chờ nước.",
+     "s": {
+      "cay": 0,
+      "tg": 0.5
+     }
+    },
+    {
+     "canh": "vong-doi",
+     "ai": "ong",
+     "noi": "Khi thức dậy, hạt làm gì trước?",
+     "viec": "Phần nào chui ra đầu tiên?",
+     "can": {
+      "doan": [
+       "Lá",
+       "Rễ",
+       "Hoa"
+      ],
+      "dung": 1
+     },
+     "goiY": "Phải uống nước trước đã.",
+     "xong": "Đúng, rễ ra trước để uống nước."
+    },
+    {
+     "canh": "vong-doi",
+     "ai": "mam",
+     "noi": "Cho chạy nhanh nào!",
+     "viec": "Kéo tới lúc cây đậu Kết quả.",
+     "can": {
+      "dat": "tg",
+      "tu": 0.68,
+      "den": 0.85
+     },
+     "goiY": "Kéo thanh Thời gian sang phải, dừng ở chữ Kết quả.",
+     "xong": "Hạt đậu nay đã thành mẹ của nhiều hạt đậu."
+    },
+    {
+     "canh": "vong-doi",
+     "ai": "mam",
+     "noi": "Cây đậu sống mấy tháng. Có cây sống lâu hơn cả ông!",
+     "viec": "Chọn cây Dừa rồi kéo thời gian tới lúc ra quả nhiều năm liền.",
+     "can": {
+      "dat": "tg",
+      "tu": 0.68,
+      "den": 1,
+      "khi": {
+       "cay": 1
+      }
+     },
+     "goiY": "Bấm nút Dừa, rồi kéo thanh Thời gian sang phải.",
+     "xong": "Năm nào cũng ra quả! Cây dừa có thể sống vài chục năm, có cây gần trăm năm."
+    },
+    {
+     "canh": "vong-doi",
+     "ai": "dom",
+     "noi": "Ga cuối: cây tre bí ẩn.",
+     "viec": "Chọn Tre.",
+     "can": {
+      "dat": "cay",
+      "tu": 2,
+      "den": 2
+     },
+     "goiY": "Bấm nút Tre.",
+     "xong": "Măng tre cao lên vùn vụt, có loài cao thêm cả gang tay trong một ngày."
+    },
+    {
+     "canh": "vong-doi",
+     "ai": "dom",
+     "noi": "Tre có một chuyện rất hiếm.",
+     "viec": "Đưa thời gian tới lúc tre Ra hoa.",
+     "can": {
+      "dat": "tg",
+      "tu": 0.8,
+      "den": 1
+     },
+     "goiY": "Kéo thanh Thời gian gần hết sang phải.",
+     "xong": "Hiếm lắm đấy! Nhiều loài tre mấy chục năm mới ra hoa một lần."
+    }
+   ],
+   "ket": "Có cây sống ba tháng, có cây sống gần trăm năm. Cây nào cũng kịp để lại hạt.",
+   "nha": "Đặt vài hạt đậu lên bông ẩm. Mỗi ngày vẽ lại một lần xem phần nào mọc ra trước."
+  }
+ ],
+ "duyet": "chua-duyet"
+}

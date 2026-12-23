@@ -11,7 +11,7 @@ function ve(t) {
   const canh = [-62, -30, 30, 62].map((g, i) => `<g transform="translate(${rung * (i - 1.5) * 46} ${rung * 150}) rotate(${g + rung * g} 180 240)" opacity="${1 - pha(t, 4.2, 5)}"><path d="M180 240C136 190 142 96 180 74 218 96 224 190 180 240z" fill="#f7a9c0" stroke="#e07b9c" stroke-width="2"/></g>`).join('');
   const nhi = [-52, 52].map(x => `<g opacity="${1 - pha(t, 3, 4)}"><path d="M180 250Q${180 + x * .5} 190 ${180 + x} 128" fill="none" stroke="#fbe9d6" stroke-width="5"/><ellipse cx="${180 + x}" cy="126" rx="9" ry="13" fill="#e8a52c" stroke="#b97a14" stroke-width="2"/></g>`).join('');
   const L = 96 + ong * (cy - hy - 92);
-  return `<svg viewBox="0 0 360 330" role="img" aria-label="Bên trong bông hoa, bước ${Math.round(t) + 1} trên 8"><rect width="360" height="330" fill="#dff0f6"/><path d="M180 330V${cy + ry - 6}" stroke="#6f9a3f" stroke-width="12"/>${canh}${nhi}
+  return `<svg viewBox="0 0 360 330" role="img" aria-label="Bên trong bông hoa, bước ${Math.round(t) + 1} trên 8"><rect width="360" height="330" fill="#dff0f6" data-phang=""/><path d="M180 330V${cy + ry - 6}" stroke="#6f9a3f" stroke-width="12"/>${canh}${nhi}
     <g opacity="${voi}"><rect x="173" y="92" width="14" height="${cy - ry - 84}" fill="#b7d77a" stroke="#7fa23f" stroke-width="2"/><ellipse cx="180" cy="90" rx="22" ry="11" fill="#d8e79a" stroke="#7fa23f" stroke-width="2"/></g>
     <ellipse cx="180" cy="${cy}" rx="${rx}" ry="${ry}" fill="rgb(${mau})" stroke="${chin > .5 ? '#d9553f' : '#6f9a3f'}" stroke-width="4"/>
     <ellipse cx="180" cy="${cy}" rx="${hx + 5}" ry="${hy + 5}" fill="${t > 4.5 ? '#8a5a3b' : '#eef6cf'}"/><ellipse cx="180" cy="${cy}" rx="${hx}" ry="${hy}" fill="${t > 4.5 ? '#f3e2bd' : '#fff'}" stroke="#c9b06a" stroke-width="2"/>

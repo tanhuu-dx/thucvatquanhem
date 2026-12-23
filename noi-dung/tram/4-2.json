@@ -106,7 +106,7 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/n-re.svg",
+      "anh": "mon/n-re.webp",
       "ten": "Rễ"
      },
      "b": "Hút nước cho bếp",
@@ -115,7 +115,7 @@
     },
     {
      "a": {
-      "anh": "mon/k-lokhi.svg",
+      "anh": "mon/k-lokhi.webp",
       "ten": "Lỗ khí"
      },
      "b": "Mở cửa cho khí vào",
@@ -124,7 +124,7 @@
     },
     {
      "a": {
-      "anh": "mon/k-luc.svg",
+      "anh": "mon/k-luc.webp",
       "ten": "Chất diệp lục"
      },
      "b": "Hứng ánh nắng",
@@ -133,7 +133,7 @@
     },
     {
      "a": {
-      "anh": "mon/k-duong.svg",
+      "anh": "mon/k-duong.webp",
       "ten": "Đường"
      },
      "b": "Nuôi cả cây lớn",
@@ -146,7 +146,7 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/n-re.svg",
+      "anh": "mon/n-re.webp",
       "ten": "Rễ"
      },
      "b": "Hút nước và chất khoáng",
@@ -155,7 +155,7 @@
     },
     {
      "a": {
-      "anh": "mon/k-lokhi.svg",
+      "anh": "mon/k-lokhi.webp",
       "ten": "Lỗ khí"
      },
      "b": "Cho các-bô-níc vào, ô-xy ra",
@@ -164,7 +164,7 @@
     },
     {
      "a": {
-      "anh": "mon/k-luc.svg",
+      "anh": "mon/k-luc.webp",
       "ten": "Chất diệp lục"
      },
      "b": "Bắt ánh sáng để có năng lượng",
@@ -173,7 +173,7 @@
     },
     {
      "a": {
-      "anh": "mon/k-duong.svg",
+      "anh": "mon/k-duong.webp",
       "ten": "Đường"
      },
      "b": "Nuôi cây và để dành",
@@ -182,7 +182,7 @@
     },
     {
      "a": {
-      "anh": "mon/k-oxyra.svg",
+      "anh": "mon/k-oxyra.webp",
       "ten": "Ô-xy"
      },
      "b": "Bay ra ngoài cho muôn loài thở",

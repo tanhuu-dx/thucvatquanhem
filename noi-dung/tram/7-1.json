@@ -121,7 +121,7 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/s-giun.svg",
+      "anh": "mon/s-giun.webp",
       "ten": "Giun đất"
      },
      "b": "Đào hang cho đất tơi",
@@ -130,7 +130,7 @@
     },
     {
      "a": {
-      "anh": "mon/s-mun.svg",
+      "anh": "mon/s-mun.webp",
       "ten": "Mùn"
      },
      "b": "Cho chất khoáng, giữ nước",
@@ -139,7 +139,7 @@
     },
     {
      "a": {
-      "anh": "mon/s-cat.svg",
+      "anh": "mon/s-cat.webp",
       "ten": "Cát"
      },
      "b": "Cho nước chảy qua nhanh",
@@ -152,7 +152,7 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/s-giun.svg",
+      "anh": "mon/s-giun.webp",
       "ten": "Giun đất"
      },
      "b": "Đào hang, làm đất thoáng",
@@ -161,7 +161,7 @@
     },
     {
      "a": {
-      "anh": "mon/s-sointam.svg",
+      "anh": "mon/s-sointam.webp",
       "ten": "Sợi nấm"
      },
      "b": "Phân hủy lá, cành khô",
@@ -170,7 +170,7 @@
     },
     {
      "a": {
-      "anh": "mon/s-set.svg",
+      "anh": "mon/s-set.webp",
       "ten": "Sét"
      },
      "b": "Hạt rất mịn, giữ nước lâu",
@@ -179,7 +179,7 @@
     },
     {
      "a": {
-      "anh": "mon/s-cat.svg",
+      "anh": "mon/s-cat.webp",
       "ten": "Cát"
      },
      "b": "Hạt to, thoát nước nhanh",

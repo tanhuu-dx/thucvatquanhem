@@ -16,7 +16,7 @@
 - Người dùng yêu cầu nâng mạnh đồ họa và thêm chế độ khám phá ngoài bản đồ. Xong 10 cảnh: cả cây, lá, tế bào, lục lạp, thân gỗ, đầu rễ, hoa thành quả, vòng đời (đậu xanh, dừa, tre), xương rồng, cây có độc. Bảy tranh vùng trên bản đồ chụp lại từ hình 3D.
 - Đợt 2: thêm 3 cảnh (cây nắp ấm, trinh nữ, hạt đi du lịch), 11 chuyến thám hiểm có nhiệm vụ, câu Đố em, lời ví von cho từng phần, Đốm bay dẫn đường, hiệu ứng lặn giữa các cảnh.
 - Quyết định "không 3D, không thư viện ngoài" của `KE_HOACH.md` được thay: dùng three.js đặt sẵn trong repo, chỉ tải khi mở cảnh.
-- Chưa làm: tranh bên trong 34 trạm vẫn là tranh phẳng cũ. Chưa thử trên điện thoại thật. Lời mới chưa có giáo viên duyệt.
+- Chưa thử trên điện thoại thật. Lời mới chưa có giáo viên duyệt.
 
 ## Quyết định đã tự đưa ra
 - Danh sách vùng và trạm ở `noi-dung/ban-do.json`; vùng chưa khám phá hiện màu nhạt, đậm dần theo số trạm xong.
@@ -75,5 +75,6 @@
 ## Đợt 3D cho 34 trạm
 - 52 cây (cả rễ và phần trên mặt đất), 34 tranh mở đầu, tranh kết, hai tranh tìm đồ vật (2.5, 3.5), ông, Mầm, Đốm, nền vườn, chậu đậu (4.1, 4.4), sáu nơi sống (2.1) nay dựng bằng 3D rồi chụp thành ảnh webp. Trang không tải thêm three.js.
 - Sửa hình ở `cong-cu/cay-3d.js`, `cong-cu/canh-3d.js`, chụp lại bằng `node cong-cu/chup-cay.js [mã]`, `node cong-cu/chup-canh.js [mã]`, rồi chạy `python3 cong-cu/danh-sach-tep.py`.
+- Đợt 4: hơn 230 hình nhỏ (`tranh/mon`) và bông hoa bổ dọc ở trạm 6.1 chụp từ 3D; các hoạt động vẽ bằng mã được tạo khối tự động (`js/loi/to-khoi.js`) và đặt thêm hình 3D. Các tệp `cong-cu/ve-*.py` sinh tranh phẳng cũ, không dùng nữa.
 - Còn là tranh phẳng: các món nhỏ ở `tranh/mon`, lớp hoa ở 6.1 (`tranh/hoa`), hình vẽ ngay trong mã của vài hoạt động (1.2, 1.4, 2.4, 7.x). `cay/ca-chua.svg`, `cay/duoc.svg` giữ lại vì hai hoạt động 1.2, 2.4 cần tách từng bộ phận.
 - Màn nhận quà có lối sang cảnh 3D hoặc chuyến thám hiểm cùng chủ đề: bảng `tram` trong `noi-dung/kham-pha/danh-sach.json`.

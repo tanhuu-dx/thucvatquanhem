@@ -7,7 +7,7 @@ export default function boQua(khung, { thamSo: c, xong }) {
   const dai = tao('ol', { class: 'ds-tim', 'aria-label': 'Hạt đã đi xa' }, c.qua.map(() => tao('li', { 'aria-label': 'chưa xong' }, '?')));
   khung.append(mam.el, san, nut, dai);
   let i = 0;
-  const hinh = (id, lop = '') => tao('img', { class: lop, src: `tranh/mon/${id}.svg`, alt: '' });
+  const hinh = (id, lop = '') => tao('img', { class: lop, src: `tranh/mon/${id}.webp`, alt: '' });
   function moi() {
     const q = c.qua[i]; mam.noi(q.moi); san.className = 'san-qua'; san.replaceChildren(hinh(`q-${q.id}`, 'moc qua-to'));
     nut.replaceChildren(tao('button', { class: 'nut chinh to ca-hang', type: 'button', onclick: () => {

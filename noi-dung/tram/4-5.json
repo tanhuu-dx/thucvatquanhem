@@ -279,7 +279,7 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/t-sau.svg",
+      "anh": "mon/t-sau.webp",
       "ten": "Sâu"
      },
      "b": "Lá cây",
@@ -288,7 +288,7 @@
     },
     {
      "a": {
-      "anh": "mon/t-chimsau.svg",
+      "anh": "mon/t-chimsau.webp",
       "ten": "Chim sâu"
      },
      "b": "Sâu bọ",
@@ -297,7 +297,7 @@
     },
     {
      "a": {
-      "anh": "mon/t-meo.svg",
+      "anh": "mon/t-meo.webp",
       "ten": "Mèo"
      },
      "b": "Chuột",
@@ -306,7 +306,7 @@
     },
     {
      "a": {
-      "anh": "mon/t-trau.svg",
+      "anh": "mon/t-trau.webp",
       "ten": "Trâu"
      },
      "b": "Cỏ và rơm",
@@ -319,7 +319,7 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/t-sau.svg",
+      "anh": "mon/t-sau.webp",
       "ten": "Sâu"
      },
      "b": "Lá cây",
@@ -328,7 +328,7 @@
     },
     {
      "a": {
-      "anh": "mon/t-chimsau.svg",
+      "anh": "mon/t-chimsau.webp",
       "ten": "Chim sâu"
      },
      "b": "Sâu bọ",
@@ -337,7 +337,7 @@
     },
     {
      "a": {
-      "anh": "mon/t-ran.svg",
+      "anh": "mon/t-ran.webp",
       "ten": "Rắn"
      },
      "b": "Chuột và ếch",
@@ -346,7 +346,7 @@
     },
     {
      "a": {
-      "anh": "mon/t-trau.svg",
+      "anh": "mon/t-trau.webp",
       "ten": "Trâu"
      },
      "b": "Cỏ và rơm",
@@ -355,7 +355,7 @@
     },
     {
      "a": {
-      "anh": "mon/t-namdat.svg",
+      "anh": "mon/t-namdat.webp",
       "ten": "Nấm trong đất"
      },
      "b": "Lá rụng, xác cây",

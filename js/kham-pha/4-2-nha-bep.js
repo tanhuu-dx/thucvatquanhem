@@ -1,22 +1,23 @@
 // Trạm 4.2: nhà bếp trong lá. Số phần đường làm ra bằng nguyên liệu ít nhất trong ba thứ: nắng, nước, các-bô-níc.
 import { tao, bongThoai } from '../man-hinh/chung.js';
+import { hinh } from '../loi/to-khoi.js';
 import { keng, ngo, vui } from '../loi/am-thanh.js';
 
-const giot = (x, y) => `<path d="M${x} ${y - 12}c-8 10 -11 15 -11 20a11 10 0 0 0 22 0c0 -5 -3 -10 -11 -20z" fill="#4fa9d8"/>`;
+const giot = (x, y) => hinh('y-nuoc', x - 21, y - 18, 42);
 const khi = (x, y, chu, mau) => `<circle cx="${x}" cy="${y}" r="24" fill="${mau}" stroke="#fff" stroke-width="2.5"/><text x="${x}" y="${y + 6}" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">${chu}</text>`;
-const duong = (x, y) => `<g class="vien-duong"><path d="M${x} ${y}l15 -8 15 8v16l-15 8 -15 -8z" fill="#fff" stroke="#b79f6c" stroke-width="2"/><path d="M${x} ${y}l15 8 15 -8M${x + 15} ${y + 8}v16" fill="none" stroke="#b79f6c" stroke-width="2"/></g>`;
+const duong = (x, y) => `<g class="vien-duong">${hinh('e-duong', x - 5, y - 13, 40)}</g>`;
 
 export default function nhaBep(khung, { thamSo: c, xong }) {
   const mam = bongThoai('mam', 'Mầm', c.don[0].moi), san = tao('div', { class: 'nha-bep' }), nut = tao('div', { class: 'nut-gio' });
   const v = { nang: 0, nuoc: 0, khi: 0 }; let i = 0, daThu = new Set();
   const keo = c.nguyenLieu.map(n => tao('input', { type: 'range', min: '0', max: '3', step: '1', value: '0', 'data-nl': n.id, 'aria-label': n.ten, oninput: e => { v[n.id] = +e.target.value; daThu.add(n.id); nau(); } }));
-  const bang = tao('div', { class: 'bep-keo' }, c.nguyenLieu.map((n, k) => tao('label', { class: 'thanh-keo' }, tao('img', { src: `tranh/mon/${n.anh}.svg`, alt: '' }), tao('span', {}, n.ten), keo[k])));
+  const bang = tao('div', { class: 'bep-keo' }, c.nguyenLieu.map((n, k) => tao('label', { class: 'thanh-keo' }, tao('img', { src: `tranh/mon/${n.anh}.webp`, alt: '' }), tao('span', {}, n.ten), keo[k])));
   khung.append(mam.el, tao('p', { class: 'giua don-hang' }), san, bang, nut);
   const don = khung.querySelector('.don-hang');
   function ve() {
     const n = Math.min(v.nang, v.nuoc, v.khi), dem = c.don[i].dem, ds = k => [0, 1, 2].slice(0, k);
     san.innerHTML = `<svg viewBox="0 0 640 330" role="img" aria-label="Nhà bếp trong lá: nắng ${v.nang}, nước ${v.nuoc}, các-bô-níc ${v.khi}, làm ra ${n} phần đường"><rect width="640" height="330" fill="${dem ? '#2f3a63' : '#d3eef9'}"/>
-      ${dem ? '<path d="M92 30a34 34 0 1 0 22 56 28 28 0 0 1 -22 -56z" fill="#f4e6a8"/>' : `<circle cx="80" cy="62" r="34" fill="#f6b92c"/>`}
+      ${dem ? hinh('e-trang', 48, 22, 74) : hinh('y-nang', 20, 4, 116)}
       ${ds(v.nang).map(k => `<path class="tia" d="M${120 + k * 6} ${50 + k * 24}L${222 + k * 8} ${92 + k * 24}" stroke="#f6b92c" stroke-width="9" stroke-linecap="round"/>`).join('')}
       <path d="M150 188C190 60 440 20 600 120 540 270 290 330 150 188z" fill="${dem ? '#2f6b3a' : '#5da24c'}"/><path d="M60 236Q110 214 150 188 350 190 580 124" fill="none" stroke="#cfe8a6" stroke-width="8" stroke-linecap="round"/>
       <rect x="262" y="96" width="196" height="116" rx="18" fill="#fffdf7" stroke="#7a6a4a" stroke-width="4"/>

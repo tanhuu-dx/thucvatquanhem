@@ -165,44 +165,44 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/q-dua.svg",
+      "anh": "mon/q-dua.webp",
       "ten": "Quả dừa"
      },
      "b": {
-      "anh": "mon/c-dua.svg",
+      "anh": "mon/c-dua.webp",
       "ten": "Bên trong"
      },
      "dung": "Trong hạt dừa có cùi trắng và nước!"
     },
     {
      "a": {
-      "anh": "mon/q-sim.svg",
+      "anh": "mon/q-sim.webp",
       "ten": "Quả sim"
      },
      "b": {
-      "anh": "mon/c-sim.svg",
+      "anh": "mon/c-sim.webp",
       "ten": "Bên trong"
      },
      "dung": "Quả sim bé tí mà nhiều hạt ghê!"
     },
     {
      "a": {
-      "anh": "mon/q-bong-nuoc.svg",
+      "anh": "mon/q-bong-nuoc.webp",
       "ten": "Quả bóng nước"
      },
      "b": {
-      "anh": "mon/c-bong-nuoc.svg",
+      "anh": "mon/c-bong-nuoc.webp",
       "ten": "Bên trong"
      },
      "dung": "Vỏ xoắn lại là hạt văng ra!"
     },
     {
      "a": {
-      "anh": "mon/q-dau-rai.svg",
+      "anh": "mon/q-dau-rai.webp",
       "ten": "Quả dầu rái"
      },
      "b": {
-      "anh": "mon/c-dau-rai.svg",
+      "anh": "mon/c-dau-rai.webp",
       "ten": "Bên trong"
      },
      "dung": "Hạt nằm gọn dưới hai chiếc cánh!"
@@ -213,66 +213,66 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/q-dua.svg",
+      "anh": "mon/q-dua.webp",
       "ten": "Quả dừa"
      },
      "b": {
-      "anh": "mon/c-dua.svg",
+      "anh": "mon/c-dua.webp",
       "ten": "Vỏ xơ như phao"
      },
      "dung": "Vỏ xơ giúp dừa nổi trên biển."
     },
     {
      "a": {
-      "anh": "mon/q-sim.svg",
+      "anh": "mon/q-sim.webp",
       "ten": "Quả sim"
      },
      "b": {
-      "anh": "mon/c-sim.svg",
+      "anh": "mon/c-sim.webp",
       "ten": "Nhiều hạt nhỏ"
      },
      "dung": "Chim ăn cả quả, hạt nhỏ theo ra ngoài."
     },
     {
      "a": {
-      "anh": "mon/q-bong-nuoc.svg",
+      "anh": "mon/q-bong-nuoc.webp",
       "ten": "Quả bóng nước"
      },
      "b": {
-      "anh": "mon/c-bong-nuoc.svg",
+      "anh": "mon/c-bong-nuoc.webp",
       "ten": "Vỏ tự xoắn"
      },
      "dung": "Vỏ căng như lò xo, chạm là bung."
     },
     {
      "a": {
-      "anh": "mon/q-dau-rai.svg",
+      "anh": "mon/q-dau-rai.webp",
       "ten": "Quả dầu rái"
      },
      "b": {
-      "anh": "mon/c-dau-rai.svg",
+      "anh": "mon/c-dau-rai.webp",
       "ten": "Hạt dưới cánh"
      },
      "dung": "Cánh làm quả xoay và rơi chậm lại."
     },
     {
      "a": {
-      "anh": "mon/q-bo-cong-anh.svg",
+      "anh": "mon/q-bo-cong-anh.webp",
       "ten": "Bồ công anh"
      },
      "b": {
-      "anh": "mon/c-bo-cong-anh.svg",
+      "anh": "mon/c-bo-cong-anh.webp",
       "ten": "Quả có dù"
      },
      "dung": "Có hạt bay xa hàng trăm mét."
     },
     {
      "a": {
-      "anh": "mon/xoai.svg",
+      "anh": "mon/xoai.webp",
       "ten": "Quả xoài"
      },
      "b": {
-      "anh": "mon/c-xoai.svg",
+      "anh": "mon/c-xoai.webp",
       "ten": "Một hạt to dẹt"
      },
      "dung": "Xoài chỉ có một hạt to, dẹt."

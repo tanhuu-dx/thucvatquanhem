@@ -12,7 +12,7 @@ export default function dungLai(khung, { thamSo: c, xong }) {
   function ve(them = '') {
     const g = c.gap[i];
     san.className = `san-tay den-${gan} ${them}`;
-    san.replaceChildren(tao('img', { class: `vat gan-${gan}`, src: `tranh/mon/${g.id}.svg`, alt: g.ta }), tay());
+    san.replaceChildren(tao('img', { class: `vat gan-${gan}`, src: `tranh/mon/${g.id}.webp`, alt: g.ta }), tay());
     duong.replaceChildren(...c.gap.map((_, k) => tao('li', { class: k < i ? 'qua' : k === i ? 'nay-ngay' : '' }, tao('span', { class: 'an-di' }, `Chỗ ${k + 1}`))));
   }
   function den() {

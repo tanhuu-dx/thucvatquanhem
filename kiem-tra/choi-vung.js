@@ -29,7 +29,7 @@ const KHAM = {
   async '1-4-cham-chau'(t, c, chup, bao) {
     const tuan = async f => { for (let i = 0; i < 7; i++) await t.locator('.nut-tuoi button').nth(1 + f(i)).click(); };
     await tuan(() => 0); if (await t.locator('.lich .heo').count() < 2) bao('không tưới mà cây không héo'); await chup('3b-kho');
-    const mauLa = () => t.evaluate(() => getComputedStyle(document.querySelector('.than-chau path[fill^="#"]')).fill.match(/\d+/g).map(Number));
+    const mauLa = () => t.evaluate(() => document.querySelector('.than-chau path[fill^="#"]').getAttribute('fill').match(/[0-9a-f]{2}/g).map(x => parseInt(x, 16)));
     await t.click('text=Chăm lại cách khác'); const xanh = await mauLa(); if (xanh[1] < 120 || xanh[0] > xanh[1]) bao('lá khỏe không xanh', xanh);
     await tuan(() => 2); const vang = await mauLa(); if (vang[0] < 170) bao('lá úng không vàng', vang); if (await t.locator('.lich .ung').count() < 3) bao('tưới thừa mà cây không úng'); await chup('3c-ung');
     await t.click('text=Chăm lại cách khác');

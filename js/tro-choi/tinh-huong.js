@@ -8,7 +8,7 @@ export default function tinhHuong(khung, { canh, xong }) {
   khung.append(mam.el, san, nut);
   function ve(i) {
     const t = canh[i];
-    mam.noi(t.ke); san.replaceChildren(tao('img', { src: `tranh/mon/${t.anh}.svg`, alt: '' }));
+    mam.noi(t.ke); san.replaceChildren(tao('img', { src: `tranh/mon/${t.anh}.webp`, alt: '' }));
     nut.replaceChildren(...t.chon.map(c => tao('button', { class: 'the o-chon', type: 'button', onclick: e => {
       mam.noi(c.kq);
       if (!c.tot) { ngo(); e.currentTarget.classList.add('da-thu'); return; }

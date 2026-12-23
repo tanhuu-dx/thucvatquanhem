@@ -5,12 +5,12 @@ import { keng, ngo, vui } from '../loi/am-thanh.js';
 export default function laiOng(khung, { thamSo: c, xong }) {
   const mam = bongThoai('mam', 'Mầm', c.moDau), nut = tao('div', { class: 'tum' }), da = new Set();
   let mang = null, tai = -1;
-  const ong = tao('img', { class: 'ong-bay', src: 'tranh/mon/ong-mat.svg', alt: '' });
-  const hoa = c.hoa.map((h, i) => tao('button', { class: 'bong-hoa', type: 'button', style: `left:${h.x}%;top:${h.y}%`, 'aria-label': h.ten, onclick: () => bay(i) }, tao('img', { src: `tranh/mon/${h.anh}.svg`, alt: '' }), tao('span', {}, h.ten)));
+  const ong = tao('img', { class: 'ong-bay', src: 'tranh/mon/ong-mat.webp', alt: '' });
+  const hoa = c.hoa.map((h, i) => tao('button', { class: 'bong-hoa', type: 'button', style: `left:${h.x}%;top:${h.y}%`, 'aria-label': h.ten, onclick: () => bay(i) }, tao('img', { src: `tranh/mon/${h.anh}.webp`, alt: '' }), tao('span', {}, h.ten)));
   const phan = tao('p', { class: 'giua don-hang' }), san = tao('div', { class: 'dong-hoa' }, hoa, ong);
   khung.append(mam.el, phan, san, nut);
   const can = c.hoa.map((h, i) => i).filter(i => c.hoa[i].can);
-  function ghi() { phan.textContent = `Ong đang mang: ${mang ? `phấn ${c.loai[mang.loai]}` : 'chưa có phấn'}. Đã giúp ${da.size} trên ${can.length} loài hoa.`; ong.src = `tranh/mon/${mang ? 'ong-phan' : 'ong-mat'}.svg`; }
+  function ghi() { phan.textContent = `Ong đang mang: ${mang ? `phấn ${c.loai[mang.loai]}` : 'chưa có phấn'}. Đã giúp ${da.size} trên ${can.length} loài hoa.`; ong.src = `tranh/mon/${mang ? 'ong-phan' : 'ong-mat'}.webp`; }
   function bay(i) {
     const h = c.hoa[i]; if (i === tai) { mam.noi(c.loi.dang); return; }
     ong.style.left = `${h.x}%`; ong.style.top = `${h.y - 17}%`; tai = i;

@@ -195,7 +195,7 @@
       "ten": "Cây cà chua"
      },
      "b": {
-      "anh": "mon/qua-ca-chua.svg",
+      "anh": "mon/qua-ca-chua.webp",
       "ten": "Quả cà chua"
      },
      "dung": "Cà chua đỏ mọng tới từ cây này!"
@@ -206,7 +206,7 @@
       "ten": "Cây lúa"
      },
      "b": {
-      "anh": "mon/bat-com.svg",
+      "anh": "mon/bat-com.webp",
       "ten": "Bát cơm"
      },
      "dung": "Hạt lúa bỏ vỏ thành gạo, nấu thành cơm!"
@@ -217,7 +217,7 @@
       "ten": "Cây hoa hồng"
      },
      "b": {
-      "anh": "mon/bo-hoa.svg",
+      "anh": "mon/bo-hoa.webp",
       "ten": "Bó hoa"
      },
      "dung": "Bó hoa hồng tặng bà nhân ngày vui!"
@@ -228,7 +228,7 @@
       "ten": "Cây chuối"
      },
      "b": {
-      "anh": "mon/qua-chuoi.svg",
+      "anh": "mon/qua-chuoi.webp",
       "ten": "Nải chuối"
      },
      "dung": "Cây chuối tặng ta nải chuối vàng!"
@@ -243,7 +243,7 @@
       "ten": "Cây cà chua"
      },
      "b": {
-      "anh": "mon/qua-ca-chua.svg",
+      "anh": "mon/qua-ca-chua.webp",
       "ten": "Quả cà chua"
      },
      "dung": "Cà chua là quả, dù bà hay xếp cùng rau."
@@ -254,7 +254,7 @@
       "ten": "Cây lúa"
      },
      "b": {
-      "anh": "mon/bat-com.svg",
+      "anh": "mon/bat-com.webp",
       "ten": "Bát cơm"
      },
      "dung": "Lúa là cây lương thực: hạt nấu thành cơm."
@@ -265,7 +265,7 @@
       "ten": "Cây chuối"
      },
      "b": {
-      "anh": "mon/la-chuoi.svg",
+      "anh": "mon/la-chuoi.webp",
       "ten": "Lá gói bánh"
      },
      "dung": "Ngoài quả, chuối còn cho lá gói bánh."
@@ -276,7 +276,7 @@
       "ten": "Cây sen"
      },
      "b": {
-      "anh": "mon/hoa-sen.svg",
+      "anh": "mon/hoa-sen.webp",
       "ten": "Hoa sen"
      },
      "dung": "Sen cho hoa đẹp, hạt và củ còn làm món ăn."
@@ -287,7 +287,7 @@
       "ten": "Cây phượng"
      },
      "b": {
-      "anh": "mon/bong-mat.svg",
+      "anh": "mon/bong-mat.webp",
       "ten": "Chỗ nghỉ mát"
      },
      "dung": "Tán phượng rộng cho chỗ ngồi mát."
@@ -298,7 +298,7 @@
       "ten": "Rau muống"
      },
      "b": {
-      "anh": "mon/dia-rau.svg",
+      "anh": "mon/dia-rau.webp",
       "ten": "Đĩa rau xanh"
      },
      "dung": "Thân và lá non của rau muống nấu ăn rất ngon."

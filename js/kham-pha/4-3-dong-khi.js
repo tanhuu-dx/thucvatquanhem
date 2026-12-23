@@ -1,5 +1,6 @@
 // Trạm 4.3: kéo 24 giờ trong ngày, xem hai dòng khí của lá: quang hợp theo nắng, hô hấp chạy đều cả ngày đêm.
 import { tao, bongThoai } from '../man-hinh/chung.js';
+import { hinh } from '../loi/to-khoi.js';
 import { keng, ngo } from '../loi/am-thanh.js';
 
 const nang = h => Math.max(0, Math.sin(Math.PI * (h - 6) / 12));
@@ -18,7 +19,7 @@ export default function dongKhi(khung, { thamSo: c, xong }) {
     gio.textContent = `${h} giờ`; keo.setAttribute('aria-valuetext', `${h} giờ, ${dem ? 'trời tối' : 'có nắng'}`);
     const x = 60 + (dem ? ((h + 6) % 24) / 12 : (h - 6) / 12) * 520, y = 62 - Math.sin(Math.PI * (dem ? ((h + 6) % 24) / 12 : (h - 6) / 12)) * 28;
     san.innerHTML = `<svg viewBox="0 0 640 340" role="img" aria-label="${h} giờ. Quang hợp ${dem ? 'đang nghỉ' : n > 0.8 ? 'rất mạnh' : 'đang chạy'}. Hô hấp đang chạy."><rect width="640" height="340" fill="${dem ? '#2f3a63' : '#bfe6f7'}" style="fill:${troi}"/>
-      ${dem ? `<circle cx="${x}" cy="${y}" r="20" fill="#f4e6a8"/><circle cx="${x + 9}" cy="${y - 5}" r="17" fill="#2f3a63"/>` : `<circle cx="${x}" cy="${y}" r="${20 + n * 8}" fill="#f6b92c"/>`}
+      ${dem ? hinh('e-trang', x - 24, y - 24, 48) : hinh('y-nang', x - 34 - n * 14, y - 34 - n * 14, 68 + n * 28)}
       <path d="M30 218C110 120 480 100 612 196 520 292 160 306 30 218z" fill="${dem ? '#2f6b3a' : '#5da24c'}"/><path d="M4 226Q300 226 590 198" fill="none" stroke="#cfe8a6" stroke-width="6" stroke-linecap="round"/>
       <g font-family="inherit" font-size="24" font-weight="700" text-anchor="middle"><rect x="102" y="184" width="170" height="34" rx="17" fill="#fffdf7"/><text x="187" y="207" fill="#2f2a20">Quang hợp</text><rect x="383" y="184" width="140" height="34" rx="17" fill="#fffdf7"/><text x="453" y="207" fill="#2f2a20">Hô hấp</text></g>
       ${dem ? '<g><rect x="124" y="236" width="126" height="30" rx="15" fill="#f4e6a8"/><text x="187" y="257" text-anchor="middle" font-size="21" font-weight="600" fill="#2f2a20">đang nghỉ</text></g>' : mui(120, 122, 176, C, w) + khi(120, 90, 'CO₂', C, 24 + n * 9) + mui(254, 176, 126, O, w) + khi(254, 90, 'O₂', O, 24 + n * 9)}

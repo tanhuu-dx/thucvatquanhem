@@ -12,7 +12,7 @@ export default function thamHiem(khung, { thamSo: c, xong }) {
   function ghi() {
     const mam = bongThoai('mam', 'Mầm', c.ghi.dong[0].hoi), nut = tao('div', { class: 'nut-gio hai' });
     const o = c.ghi.dong.map(d => tao('dd', {}, '…'));
-    const phieu = tao('dl', { class: 'the phieu-mau' }, tao('img', { src: 'tranh/cay/bang.svg#vuon', alt: '' }), tao('div', {}, c.ghi.dong.flatMap((d, i) => [tao('dt', {}, d.ten), o[i]])));
+    const phieu = tao('dl', { class: 'the phieu-mau' }, tao('img', { src: 'tranh/cay/bang-vuon.webp', alt: '' }), tao('div', {}, c.ghi.dong.flatMap((d, i) => [tao('dt', {}, d.ten), o[i]])));
     mot.replaceChildren(mam.el, phieu, nut);
     function dong(i) {
       const d = c.ghi.dong[i]; if (i) mam.noi(`${c.ghi.dong[i - 1].dung} ${d.hoi}`);

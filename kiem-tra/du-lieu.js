@@ -14,7 +14,7 @@ for (const v of doc('noi-dung/ban-do.json').vung) for (const t of v.tram) {
   can(d.id === t.id && d.ten === t.ten, o('mã hoặc tên lệch với bản đồ'));
   d.yeuCauCanDat.forEach(m => can(ma.has(m), o(`mã lạ ${m}`)));
   can(d.doan.luaChon.length === d.doan.nhinLai.length, o('đoán và nhìn lại lệch số'));
-  can(co(`tranh/canh/${d.toMo.canh}.svg`), o('thiếu cảnh'));
+  can(co(`tranh/canh/${d.toMo.canh}.webp`), o('thiếu cảnh'));
   can(co(`js/kham-pha/${d.khamPha.module}.js`), o('thiếu hoạt động khám phá'));
   can(co(`js/tro-choi/${d.choi.loai}.js`), o('thiếu trò chơi'));
   can(d.nguon.length >= 2, o('cần ít nhất 2 nguồn'));
@@ -22,13 +22,13 @@ for (const v of doc('noi-dung/ban-do.json').vung) for (const t of v.tram) {
   const chu = d.daoSau.join(' ').split(/\s+/).length; can(chu >= 140 && chu <= 320, o(`đào sâu ${chu} chữ`));
   can(d.ngoaiDoi.anToan, o('thiếu lời dặn an toàn'));
   for (const de of [d.choi.deBe, d.choi.deLon]) for (const m of de?.mon ?? []) { const gio = de.gio ?? d.choi.gio, tm = d.choi.thuMuc ?? "mon";
-    can(co(`tranh/${tm}/${m.id}.svg`), o(`thiếu tranh ${m.id}`));
+    can(co(`tranh/${tm}/${m.id}.${tm === 'cay' ? 'webp' : 'svg'}`), o(`thiếu tranh ${m.id}`));
     if (m.gio) m.gio.forEach(g => can(gio.some(x => x.id === g), o(`giỏ lạ ${g}`)));
   }
   if (d.choi.loai === 'sap-thu-tu') for (const de of [d.choi.deBe, d.choi.deLon]) (de?.buoc ?? []).forEach((b, i, ds) => {
     can(i === ds.length - 1 || b.quaMuon, o(`bước "${b.ten}" thiếu lời khi đặt quá muộn`)); can(i === 0 || b.quaSom, o(`bước "${b.ten}" thiếu lời khi đặt quá sớm`));
   });
-  for (const c of [...d.qua.theCay, d.qua.cayVuon]) { can(co(`noi-dung/cay/${c}.json`), o(`thiếu thẻ ${c}`)); can(co(`tranh/cay/${c}.svg`) && fs.readFileSync(path.join(goc, `tranh/cay/${c}.svg`), 'utf8').includes('<view id="vuon"'), o(`tranh cây ${c} thiếu, hoặc thiếu khung nhìn #vuon`)); }
+  for (const c of [...d.qua.theCay, d.qua.cayVuon]) { can(co(`noi-dung/cay/${c}.json`), o(`thiếu thẻ ${c}`)); can(co(`tranh/cay/${c}.webp`) && co(`tranh/cay/${c}-vuon.webp`), o(`thiếu ảnh cây ${c}, chạy node cong-cu/chup-cay.js ${c}`)); }
   const be = [...(d.voLe.be ?? []), ...d.toMo.loi.map(l => l.cau.be ?? l.cau)].join(' ');
   for (const c of be.split(/[.!?:]\s*/)) if (c.trim().split(/\s+/).length > 12) nhac.push(o(`câu dài cho bé: ${c.trim()}`));
 }
@@ -39,8 +39,9 @@ for (const c of kp.canh) {
   can(co(`js/khong-gian/canh/${c.id}.js`), o('thiếu cảnh 3D')); can(co(`tranh/kham-pha/${c.id}.webp`), o('thiếu ảnh bìa, chạy node cong-cu/chup-tranh.js')); can(kp.nhom.some(n => n.canh.includes(c.id)), o('chưa xếp vào nhóm nào'));
   can(d.ten === c.ten && d.diem.map(x => x.id).join() === c.diem.join(), o('tên hoặc các phần lệch với danh-sach.json')); can(d.nguon.length >= 2, o('cần ít nhất 2 nguồn')); can(d.duyet, o('thiếu trường duyet'));
   for (const x of d.diem) { can((x.be && x.lon) || x.tung?.every(t => t.be && t.lon), o(`phần ${x.id} thiếu lời`)); can(!x.toi || kp.canh.some(k => k.id === x.toi), o(`lối đi lạ ${x.toi}`)); for (const t of x.tung ?? [x]) for (const cau of t.be.split(/[.!?:]\s*/)) if (cau.trim().split(/\s+/).length > 14) nhac.push(o(`câu dài cho bé: ${cau.trim()}`)); }
-  for (const x of d.ds?.cay ?? []) can(co(`tranh/${x.tranh}.svg`), o(`thiếu tranh ${x.tranh}`));
+  for (const x of d.ds?.cay ?? []) can(co(`tranh/${x.tranh}`), o(`thiếu tranh ${x.tranh}`));
 }
+for (const [t, ma] of Object.entries(kp.tram)) can(co(`noi-dung/tram/${t}.json`) && (ma.startsWith('chuyen-') ? doc('noi-dung/kham-pha/tham-hiem.json').chuyen.some(c => c.id === ma.slice(7)) : kp.canh.some(c => c.id === ma)), `danh-sach.json: lối 3D của trạm ${t} trỏ tới ${ma} không có`);
 const dsTep = new Set(doc('danh-sach-tep.json'));
 // Chuyến thám hiểm: việc của mỗi chặng phải trỏ tới phần, nút có thật trong cảnh
 const th = doc('noi-dung/kham-pha/tham-hiem.json');

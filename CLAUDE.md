@@ -17,4 +17,5 @@ Trạng thái và việc kế tiếp: `docs/TIEN_DO.md` (đọc trước, cập 
 ## Cách làm
 - Nhánh `claude/phat-trien`, không đẩy `main`. Commit tiếng Việt, push sau mỗi phần chạy được.
 - Chế độ khám phá 3D: cảnh ở `js/khong-gian/canh/`, lời ở `noi-dung/kham-pha/`, kiểm bằng `node kiem-tra/kham-pha.js [cảnh]`; chuyến thám hiểm ở `noi-dung/kham-pha/tham-hiem.json`, kiểm bằng `node kiem-tra/tham-hiem.js [chuyến]`. Đổi hình thì chụp lại ảnh bìa: `node cong-cu/chup-tranh.js [mã]`.
+- Cây, tranh trạm, nhân vật là ảnh chụp từ 3D: sửa `cong-cu/cay-3d.js`, `cong-cu/canh-3d.js` rồi chạy `node cong-cu/chup-cay.js [mã]`, `node cong-cu/chup-canh.js [mã]`.
 - Chạy thử: `python3 -m http.server 8000`; chụp ảnh: `node kiem-tra/chup.js`.

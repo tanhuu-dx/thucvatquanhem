@@ -11,9 +11,9 @@ function o(noi, da, g) {
 }
 export default function soiNam(khung, { thamSo: c, xong }) {
   const mam = bongThoai('mam', 'Mầm', c.moDau), san = tao('div', { class: 'san-nam' }), nut = tao('div', { class: 'tum' });
-  const anh = tao('img', { src: 'tranh/cay/nam-rom.svg', alt: 'Nấm rơm mọc trên rơm, dưới rơm có nhiều sợi trắng' }), thay = new Set();
+  const anh = tao('img', { src: 'tranh/cay/nam-rom.webp', alt: 'Nấm rơm mọc trên rơm, dưới rơm có nhiều sợi trắng' }), thay = new Set();
   const mot = (chu, viec) => { nut.replaceChildren(tao('button', { class: 'nut chinh to', type: 'button', onclick: viec }, chu)); };
-  const the = (src, ten, alt) => tao('div', { class: 'the' }, tao('img', { src: `tranh/${src}.svg`, alt }), tao('strong', {}, ten));
+  const the = (src, ten, alt) => tao('div', { class: 'the' }, tao('img', { src: `tranh/${src}`, alt }), tao('strong', {}, ten));
   san.append(anh, ...c.boPhan.map((b, i) => tao('button', { class: 'cham-soi', type: 'button', style: `left:${b.x}%;top:${b.y}%`, 'aria-label': b.ten, onclick: e => {
     keng(520 + i * 60, 0.15); mam.noi(b.noi); thay.add(i); e.currentTarget.classList.add('thay'); e.currentTarget.textContent = '✓';
     if (thay.size === c.boPhan.length && !nut.firstChild) mot(c.toi.nut, toi);
@@ -22,10 +22,10 @@ export default function soiNam(khung, { thamSo: c, xong }) {
 
   // Che tối cả hai rồi xem ai yếu đi
   function toi() {
-    mam.noi(c.toi.hoi); san.className = 'cap-so'; san.replaceChildren(the('mon/m-namrom', 'Nấm rơm', 'Nấm rơm'), the('chau/khoe', 'Cây đậu', 'Cây đậu xanh tốt'));
+    mam.noi(c.toi.hoi); san.className = 'cap-so'; san.replaceChildren(the('mon/m-namrom.svg', 'Nấm rơm', 'Nấm rơm'), the('chau/khoe.webp', 'Cây đậu', 'Cây đậu xanh tốt'));
     nut.replaceChildren(...c.toi.chon.map(x => tao('button', { class: 'nut to', type: 'button', onclick: () => {
       x.tot ? keng(740, 0.25) : ngo(); san.classList.add('trong-toi'); mam.noi(`${x.kq} ${c.toi.ket}`);
-      san.replaceChildren(the('mon/m-namrom', 'Nấm rơm: vẫn lớn', 'Nấm rơm vẫn khỏe'), the('chau/vang', 'Cây đậu: vàng lá', 'Cây đậu vàng lá, yếu đi'));
+      san.replaceChildren(the('mon/m-namrom.svg', 'Nấm rơm: vẫn lớn', 'Nấm rơm vẫn khỏe'), the('chau/vang.webp', 'Cây đậu: vàng lá', 'Cây đậu vàng lá, yếu đi'));
       mot(c.nutBaoTu, baoTu);
     } }, x.chu)));
   }

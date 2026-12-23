@@ -108,7 +108,7 @@ async function canh3d(muc, ds, kenh) {
     dieuKhien.length > 0 && tao('section', { class: 'thu3d' }, tao('h2', {}, 'Thử xem'), tt.loiThu && tao('p', {}, theoMuc(tt.loiThu)), dieuKhien, chuTin),
     !kenh && tt.do?.length > 0 && tao('section', { class: 'cac-do' }, tao('h2', {}, 'Đố em'), tt.do.map(doEm)),
     tt.anToan && tao('p', { class: 'the an-toan' }, tao('strong', {}, 'Nhớ nhé: '), tt.anToan),
-    !kenh && tt.ds && tao('section', {}, tao('h2', {}, tt.ds.ten), tao('ul', { class: 'ds-doc' }, tt.ds.cay.map(c => tao('li', {}, tao('img', { src: `tranh/${c.tranh}.svg`, alt: '', loading: 'lazy' }), tao('div', {}, tao('h3', {}, c.ten), tao('p', {}, theoMuc(c))))))),
+    !kenh && tt.ds && tao('section', {}, tao('h2', {}, tt.ds.ten), tao('ul', { class: 'ds-doc' }, tt.ds.cay.map(c => tao('li', {}, tao('img', { src: `tranh/${c.tranh}`, alt: '', loading: 'lazy' }), tao('div', {}, tao('h3', {}, c.ten), tao('p', {}, theoMuc(c))))))),
     !kenh && tao('details', { class: 'ngan', open: lay().muc === 'nguoi-lon' }, tao('summary', {}, 'Đào sâu', laBe() && tao('span', { class: 'phu' }, ' (cho anh chị và người lớn)')),
       tt.daoSau.map(d => tao('p', {}, d)), tao('p', { class: 'phu' }, 'Nguồn:'), tao('ul', { class: 'phu' }, tt.nguon.map(n => tao('li', {}, tao('a', { href: n.url, target: '_blank', rel: 'noopener' }, n.ten))))),
     tao('p', { class: 'phu' }, tt.luuY ?? 'Mô hình vẽ phóng to, màu tô cho dễ phân biệt.'),

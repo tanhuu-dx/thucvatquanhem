@@ -23,7 +23,7 @@ export const theoMuc = o => (o && typeof o === 'object' && !Array.isArray(o) && 
 export function bongThoai(anh, ten, cau) {
   const p = tao('span', {}, cau);
   const el = tao('div', { class: 'loi-thoai gon' },
-    tao('img', { src: `tranh/${anh}.svg`, alt: '' }),
+    tao('img', { src: `tranh/${anh}.webp`, alt: '' }),
     tao('div', { class: 'the', 'aria-live': 'polite' }, tao('p', {}, tao('strong', {}, `${ten}: `), p), nutLoa(() => p.textContent)));
   return { el, noi(c) { p.textContent = c; el.classList.remove('nay'); void el.offsetWidth; el.classList.add('nay'); } };
 }
@@ -32,7 +32,7 @@ export function bongThoai(anh, ten, cau) {
 export const veCanh = khung => { if (innerHeight < 480 && khung.getBoundingClientRect().top < 0) khung.scrollIntoView({ block: 'start' }); };
 
 export const loiThoai = (anh, ten, cau) => tao('div', { class: 'loi-thoai' },
-  tao('img', { src: `tranh/${anh}.svg`, alt: ten }),
+  tao('img', { src: `tranh/${anh}.webp`, alt: ten }),
   tao('div', { class: 'the' }, tao('p', {}, tao('strong', {}, `${ten}: `), cau), nutLoa(cau)));
 
 const kho = {};

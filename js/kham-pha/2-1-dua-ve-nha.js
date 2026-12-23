@@ -6,11 +6,11 @@ import { keng, ngo } from '../loi/am-thanh.js';
 export default function duaVeNha(khung, { thamSo: c, xong }) {
   const mam = bongThoai('mam', 'Mầm', c.moDau), ten = id => c.noi.find(n => n.id === id).ten;
   let con = c.cay.length, thu = false;
-  const anh = (k, lop = '') => tao('img', { class: `cay-noi ${lop}`, src: `tranh/cay/${k.id}.svg${k.caRe ? '' : '#vuon'}`, alt: '', draggable: 'false' });
-  const mon = k => tao('button', { class: 'mon', type: 'button', 'data-vat': k.id, 'aria-pressed': 'false' }, tao('img', { src: `tranh/cay/${k.id}.svg#vuon`, alt: '', draggable: 'false' }), k.ten);
+  const anh = (k, lop = '') => tao('img', { class: `cay-noi ${lop}`, src: `tranh/cay/${k.id}${k.caRe ? '' : '-vuon'}.webp`, alt: '', draggable: 'false' });
+  const mon = k => tao('button', { class: 'mon', type: 'button', 'data-vat': k.id, 'aria-pressed': 'false' }, tao('img', { src: `tranh/cay/${k.id}-vuon.webp`, alt: '', draggable: 'false' }), k.ten);
   const khay = tao('div', { class: 'khay nho', role: 'group', 'aria-label': 'Các bạn cây' }, c.cay.map(mon));
   const dai = tao('div', { class: 'lat-cat' }, c.noi.map(n => tao('button', { class: `noi-song noi-${n.id}`, type: 'button', 'data-dich': n.id },
-    tao('img', { class: 'nen-noi', src: `tranh/noi/${n.id}.svg`, alt: '', draggable: 'false' }), tao('span', { class: 'cho-cay' }), tao('span', { class: 'ten-noi' }, n.ten))));
+    tao('img', { class: 'nen-noi', src: `tranh/noi/${n.id}.webp`, alt: '', draggable: 'false' }), tao('span', { class: 'cho-cay' }), tao('span', { class: 'ten-noi' }, n.ten))));
   khung.append(mam.el, dai, khay);
   const khoc = (k, dich) => {
     const [vi, loi] = k.sai[dich.dataset.dich], cho = dich.querySelector('.cho-cay');

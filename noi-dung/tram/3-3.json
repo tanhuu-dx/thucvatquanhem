@@ -169,7 +169,7 @@
    "cap": [
     {
      "a": {
-      "anh": "cay/chuoi.svg#vuon",
+      "anh": "cay/chuoi-vuon.webp",
       "ten": "Chuối"
      },
      "b": "Lá thật to, hứng được nhiều nắng",
@@ -178,7 +178,7 @@
     },
     {
      "a": {
-      "anh": "cay/xuong-rong.svg#vuon",
+      "anh": "cay/xuong-rong-vuon.webp",
       "ten": "Xương rồng"
      },
      "b": "Lá thành gai, đỡ mất nước",
@@ -187,7 +187,7 @@
     },
     {
      "a": {
-      "anh": "cay/sen.svg#vuon",
+      "anh": "cay/sen-vuon.webp",
       "ten": "Sen"
      },
      "b": "Nước rơi vào là lăn đi",
@@ -196,7 +196,7 @@
     },
     {
      "a": {
-      "anh": "cay/trinh-nu.svg#vuon",
+      "anh": "cay/trinh-nu-vuon.webp",
       "ten": "Trinh nữ"
      },
      "b": "Khép lại khi có ai chạm vào",
@@ -209,7 +209,7 @@
    "cap": [
     {
      "a": {
-      "anh": "cay/chuoi.svg#vuon",
+      "anh": "cay/chuoi-vuon.webp",
       "ten": "Chuối"
      },
      "b": "Phiến rộng hứng nắng, gió xé vẫn không gãy",
@@ -218,7 +218,7 @@
     },
     {
      "a": {
-      "anh": "cay/xuong-rong.svg#vuon",
+      "anh": "cay/xuong-rong-vuon.webp",
       "ten": "Xương rồng"
      },
      "b": "Lá thu nhỏ thành gai để giữ nước",
@@ -227,7 +227,7 @@
     },
     {
      "a": {
-      "anh": "cay/thong.svg#vuon",
+      "anh": "cay/thong-vuon.webp",
       "ten": "Thông"
      },
      "b": "Lá nhỏ, dài và cứng như kim",
@@ -236,7 +236,7 @@
     },
     {
      "a": {
-      "anh": "cay/trinh-nu.svg#vuon",
+      "anh": "cay/trinh-nu-vuon.webp",
       "ten": "Trinh nữ"
      },
      "b": "Lá con khép lại khi bị chạm",
@@ -245,7 +245,7 @@
     },
     {
      "a": {
-      "anh": "cay/sen.svg#vuon",
+      "anh": "cay/sen-vuon.webp",
       "ten": "Sen"
      },
      "b": "Mặt lá phủ sáp, giọt nước lăn tròn",

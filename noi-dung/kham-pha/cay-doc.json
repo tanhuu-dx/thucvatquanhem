@@ -64,25 +64,25 @@
   "ten": "Mỗi cây một cách tự vệ",
   "cay": [
    {
-    "tranh": "cay/truc-dao",
+    "tranh": "cay/truc-dao.webp",
     "ten": "Trúc đào: độc cả cây",
     "be": "Hoa đẹp nhưng lá, hoa, cành, nhựa đều độc. Khô rồi vẫn độc. Em chỉ ngắm từ xa.",
     "lon": "Mọi phần đều độc, cả khi tươi lẫn khi khô, khói đốt cũng có hại. Chỉ ngắm, không bẻ cành, không đốt."
    },
    {
-    "tranh": "kham-pha/mon-truong-sinh",
+    "tranh": "kham-pha/mon-truong-sinh.svg",
     "ten": "Môn trường sinh: kim trong lá",
     "be": "Lá có đốm trắng đẹp mắt. Đừng cắn, đừng bẻ.",
     "lon": "Nhai lá gây rát và sưng miệng. Nhà có em nhỏ hoặc thú nuôi nên đặt chậu ở chỗ cao."
    },
    {
-    "tranh": "cay/cao-su",
+    "tranh": "cay/cao-su.webp",
     "ten": "Cao su: nhựa dính",
     "be": "Vỏ bị xước thì nhựa trắng chảy ra, dính chặt miệng côn trùng.",
     "lon": "Nhựa mủ chảy tới chỗ bị thương, đông lại, dính côn trùng và chứa chất chống lại chúng. Người ta lấy nhựa này làm cao su."
    },
    {
-    "tranh": "cay/hoa-hong",
+    "tranh": "cay/hoa-hong.webp",
     "ten": "Hoa hồng: gai ngoài vỏ",
     "be": "Không có độc, nhưng có gai nhọn. Ai định bẻ cũng phải nghĩ lại.",
     "lon": "Gai hồng là phần lồi ra của lớp vỏ ngoài, khác với gai xương rồng vốn là lá biến thành."

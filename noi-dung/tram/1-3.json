@@ -191,7 +191,7 @@
    "cap": [
     {
      "a": {
-      "anh": "cay/ca-chua.svg#vuon",
+      "anh": "cay/ca-chua-vuon.webp",
       "ten": "Cây cà chua"
      },
      "b": {
@@ -202,7 +202,7 @@
     },
     {
      "a": {
-      "anh": "cay/lua.svg#vuon",
+      "anh": "cay/lua-vuon.webp",
       "ten": "Cây lúa"
      },
      "b": {
@@ -213,7 +213,7 @@
     },
     {
      "a": {
-      "anh": "cay/hoa-hong.svg#vuon",
+      "anh": "cay/hoa-hong-vuon.webp",
       "ten": "Cây hoa hồng"
      },
      "b": {
@@ -224,7 +224,7 @@
     },
     {
      "a": {
-      "anh": "cay/chuoi.svg#vuon",
+      "anh": "cay/chuoi-vuon.webp",
       "ten": "Cây chuối"
      },
      "b": {
@@ -239,7 +239,7 @@
    "cap": [
     {
      "a": {
-      "anh": "cay/ca-chua.svg#vuon",
+      "anh": "cay/ca-chua-vuon.webp",
       "ten": "Cây cà chua"
      },
      "b": {
@@ -250,7 +250,7 @@
     },
     {
      "a": {
-      "anh": "cay/lua.svg#vuon",
+      "anh": "cay/lua-vuon.webp",
       "ten": "Cây lúa"
      },
      "b": {
@@ -261,7 +261,7 @@
     },
     {
      "a": {
-      "anh": "cay/chuoi.svg#vuon",
+      "anh": "cay/chuoi-vuon.webp",
       "ten": "Cây chuối"
      },
      "b": {
@@ -272,7 +272,7 @@
     },
     {
      "a": {
-      "anh": "cay/sen.svg#vuon",
+      "anh": "cay/sen-vuon.webp",
       "ten": "Cây sen"
      },
      "b": {
@@ -283,7 +283,7 @@
     },
     {
      "a": {
-      "anh": "cay/phuong.svg#vuon",
+      "anh": "cay/phuong-vuon.webp",
       "ten": "Cây phượng"
      },
      "b": {
@@ -294,7 +294,7 @@
     },
     {
      "a": {
-      "anh": "cay/rau-muong.svg#vuon",
+      "anh": "cay/rau-muong-vuon.webp",
       "ten": "Rau muống"
      },
      "b": {

@@ -10,7 +10,7 @@ const DAY = '<path d="M10 40Q100 -4 190 40 176 104 100 108 24 104 10 40z" fill="
 export default function nangLau(khung, { thamSo: c, xong }) {
   const mam = bongThoai('mam', 'Mầm', c.moDau), san = tao('div', { class: 'san-nang' }), nut = tao('div', { class: 'nut-gio hai' });
   khung.append(mam.el, san, nut);
-  const anh = c.hai.map(h => tao('img', { src: `tranh/cay/${h.id}.svg#vuon`, alt: '' }));
+  const anh = c.hai.map(h => tao('img', { src: `tranh/cay/${h.id}-vuon.webp`, alt: '' }));
   const nhan = c.hai.map(h => tao('span', { class: 'ten-noi' }, h.ten));
   const keo = tao('input', { type: 'range', min: '0', max: '14', step: '1', value: '0', 'aria-label': 'Số ngày không mưa', oninput: ngay });
   const so = tao('strong', {}, 'Ngày 0');

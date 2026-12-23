@@ -71,3 +71,9 @@
 
 ## Chặng 6, vòng mài giũa 11
 - 0 nặng, 0 vừa. Sửa nốt lỗi nhẹ: câu chữ 1.4, 2.1, 2.4; hai nút gió ở 1.2 nằm cạnh nhau trên điện thoại; liên kết ở Góc thầy cô cao 48px.
+
+## Đợt 3D cho 34 trạm
+- 52 cây (cả rễ và phần trên mặt đất), 34 tranh mở đầu, tranh kết, hai tranh tìm đồ vật (2.5, 3.5), ông, Mầm, Đốm, nền vườn, chậu đậu (4.1, 4.4), sáu nơi sống (2.1) nay dựng bằng 3D rồi chụp thành ảnh webp. Trang không tải thêm three.js.
+- Sửa hình ở `cong-cu/cay-3d.js`, `cong-cu/canh-3d.js`, chụp lại bằng `node cong-cu/chup-cay.js [mã]`, `node cong-cu/chup-canh.js [mã]`, rồi chạy `python3 cong-cu/danh-sach-tep.py`.
+- Còn là tranh phẳng: các món nhỏ ở `tranh/mon`, lớp hoa ở 6.1 (`tranh/hoa`), hình vẽ ngay trong mã của vài hoạt động (1.2, 1.4, 2.4, 7.x). `cay/ca-chua.svg`, `cay/duoc.svg` giữ lại vì hai hoạt động 1.2, 2.4 cần tách từng bộ phận.
+- Màn nhận quà có lối sang cảnh 3D hoặc chuyến thám hiểm cùng chủ đề: bảng `tram` trong `noi-dung/kham-pha/danh-sach.json`.

@@ -6,7 +6,7 @@ import { keng, ngo } from '../loi/am-thanh.js';
 export default function phanLoai(khung, { loiMo, gio, mon, xong, thuMuc = 'mon', nhieuGio = false, caRe = false }) {
   const mam = bongThoai('mam', 'Mầm', loiMo);
   let con = mon.length;
-  const anh = (m, alt = '') => tao('img', { src: `tranh/${thuMuc}/${m.id}.svg${thuMuc === 'cay' && !caRe ? '#vuon' : ''}`, alt, draggable: 'false' });
+  const anh = (m, alt = '') => tao('img', { src: thuMuc === 'cay' ? `tranh/cay/${m.id}${caRe ? '' : '-vuon'}.webp` : `tranh/${thuMuc}/${m.id}.svg`, alt, draggable: 'false' });
   const da = {};
   const khay = tao('div', { class: 'khay', role: 'group', 'aria-label': 'Các món' }, mon.map((m, i) =>
     tao('button', { class: 'mon', type: 'button', 'data-vat': i, 'aria-pressed': 'false' }, anh(m), m.ten)));

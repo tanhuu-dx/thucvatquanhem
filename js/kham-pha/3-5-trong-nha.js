@@ -7,7 +7,7 @@ export default function trongNha(khung, { thamSo: c, xong }) {
   const nut = tao('div', { class: 'truy-nguoc' });
   timTranh(khung, { ...c.tim, xong, khiThay(m, tiep, dom) {
     dom.noi(m.hoi); const tranh = khung.querySelector('.san-tim'); tranh.hidden = true;
-    nut.replaceChildren(tao('img', { src: m.anh ? `tranh/${m.anh}` : `tranh/cay/${m.cay}.svg#vuon`, alt: m.anh ? m.ten : `Cây ${m.tenCay}` }), tao('div', { class: 'nut-gio' }, m.chon.map(x => tao('button', { class: 'nut', type: 'button', onclick: () => {
+    nut.replaceChildren(tao('img', { src: m.anh ? `tranh/${m.anh}` : `tranh/cay/${m.cay}-vuon.webp`, alt: m.anh ? m.ten : `Cây ${m.tenCay}` }), tao('div', { class: 'nut-gio' }, m.chon.map(x => tao('button', { class: 'nut', type: 'button', onclick: () => {
       if (x.sai) { ngo(); dom.noi(x.sai); return; }
       keng(740, 0.25); nut.replaceChildren(); tranh.hidden = false; tiep(m.dung);
     } }, x.chu))));

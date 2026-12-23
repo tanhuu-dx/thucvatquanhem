@@ -98,7 +98,7 @@
    "cap": [
     {
      "a": {
-      "anh": "cay/sen.svg#vuon",
+      "anh": "cay/sen-vuon.webp",
       "ten": "Sen"
      },
      "b": "Cuống có nhiều ống nhỏ dẫn khí",
@@ -107,7 +107,7 @@
     },
     {
      "a": {
-      "anh": "cay/beo-tay.svg#vuon",
+      "anh": "cay/beo-tay-vuon.webp",
       "ten": "Bèo tây"
      },
      "b": "Cuống phồng lên như cái phao",
@@ -116,7 +116,7 @@
     },
     {
      "a": {
-      "anh": "cay/duoc.svg",
+      "anh": "cay/duoc.webp",
       "ten": "Đước"
      },
      "b": "Rễ chống như cái nơm trên bùn",
@@ -125,7 +125,7 @@
     },
     {
      "a": {
-      "anh": "cay/co-bien.svg#vuon",
+      "anh": "cay/co-bien-vuon.webp",
       "ten": "Cỏ biển"
      },
      "b": "Lá mềm, uốn theo dòng nước",
@@ -138,7 +138,7 @@
    "cap": [
     {
      "a": {
-      "anh": "cay/sen.svg#vuon",
+      "anh": "cay/sen-vuon.webp",
       "ten": "Sen"
      },
      "b": "Ống khí chạy từ lá xuống tận củ",
@@ -147,7 +147,7 @@
     },
     {
      "a": {
-      "anh": "cay/beo-tay.svg#vuon",
+      "anh": "cay/beo-tay-vuon.webp",
       "ten": "Bèo tây"
      },
      "b": "Cuống phồng xốp giúp nổi, rễ thả lơ lửng",
@@ -156,7 +156,7 @@
     },
     {
      "a": {
-      "anh": "cay/duoc.svg",
+      "anh": "cay/duoc.webp",
       "ten": "Đước"
      },
      "b": "Rễ chống giữ cây và lọc bớt muối",
@@ -165,7 +165,7 @@
     },
     {
      "a": {
-      "anh": "cay/co-bien.svg#vuon",
+      "anh": "cay/co-bien-vuon.webp",
       "ten": "Cỏ biển"
      },
      "b": "Thụ phấn được ngay dưới nước",
@@ -174,7 +174,7 @@
     },
     {
      "a": {
-      "anh": "cay/rau-muong.svg#vuon",
+      "anh": "cay/rau-muong-vuon.webp",
       "ten": "Rau muống"
      },
      "b": "Thân rỗng một ống to, bò nổi trên mặt nước",

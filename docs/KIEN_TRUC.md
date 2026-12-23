@@ -24,7 +24,7 @@ Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi 
 - `js/loi/am-thanh.js`: `keng`, `vui`, `ngo`, `doc`. Nút loa tự ẩn khi máy không có giọng Việt.
 
 ## Tranh
-- `tranh/cay/<id>.svg`: cây cho thẻ và vườn. Phải có `<view id="vuon" …>` cắt phần rễ, vì vườn hiện `#vuon`.
+- `tranh/cay/<id>.webp` (cả rễ) và `<id>-vuon.webp` (trên mặt đất): ảnh chụp từ hình 3D trong `cong-cu/cay-3d.js`, tạo bằng `node cong-cu/chup-cay.js <id>`. Tranh mở đầu trạm và nhân vật: `cong-cu/canh-3d.js`, tạo bằng `node cong-cu/chup-canh.js <mã>`. Tệp trong `cong-cu/` không được trang tải.
 - `tranh/canh/<id>.svg` (640×360): cảnh mở đầu, cử động bằng CSS trong SVG, có `prefers-reduced-motion`.
 
 ## Kiểm tra

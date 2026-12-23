@@ -13,6 +13,6 @@ export async function manPhieu(ma) {
   if (!p) return tao('div', {}, tao('h1', {}, 'Phiếu để in'), tao('ul', { class: 'ds-tram' }, ds.map(x => tao('li', {}, tao('a', { class: 'the tram', href: `#/phieu/${x.id}` }, tao('span', { class: 'noi' }, tao('strong', {}, x.ten), tao('br'), tao('span', { class: 'phu' }, x.lop)))))));
   return tao('div', {},
     tao('p', { class: 'hang khong-in' }, tao('button', { class: 'nut chinh to', type: 'button', onclick: () => print() }, 'In phiếu'), tao('a', { class: 'nut', href: `#/tram/${p.tram}` }, 'Về trạm'), tao('a', { class: 'nut', href: '#/phieu' }, 'Phiếu khác')),
-    tao('article', { class: 'phieu-in' }, tao('header', {}, tao('img', { src: 'tranh/dom.svg', alt: '' }), tao('div', {}, tao('h1', {}, p.ten), tao('p', { class: 'dong-ke' }, 'Tên em:'))),
+    tao('article', { class: 'phieu-in' }, tao('header', {}, tao('img', { src: 'tranh/dom.webp', alt: '' }), tao('div', {}, tao('h1', {}, p.ten), tao('p', { class: 'dong-ke' }, 'Tên em:'))),
       p.muc.map(o => VE[o.loai](o)), tao('p', { class: 'an-toan-in' }, tao('strong', {}, 'Nhớ nhé: '), p.anToan)));
 }

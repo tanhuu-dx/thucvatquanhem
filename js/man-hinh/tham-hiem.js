@@ -8,7 +8,7 @@ import { lan } from '../khong-gian/lan.js';
 const AI = { mam: ['Mầm', 'mam'], dom: ['Đốm', 'dom'], ong: ['Ông', 'ong'] };
 export const daXong = id => daGhi('thamHiem', id);
 const nut = (chu, lam, o = {}) => tao('button', { class: 'nut', type: 'button', onclick: lam, ...o }, chu);
-const thoai = (ai, cau) => tao('div', { class: `thoai3d noi-${ai}` }, tao('img', { src: `tranh/${AI[ai][1]}.svg`, alt: '', width: 64, height: 64 }), tao('p', {}, tao('strong', {}, `${AI[ai][0]}: `), cau));
+const thoai = (ai, cau) => tao('div', { class: `thoai3d noi-${ai}` }, tao('img', { src: `tranh/${AI[ai][1]}.webp`, alt: '', width: 64, height: 64 }), tao('p', {}, tao('strong', {}, `${AI[ai][0]}: `), cau));
 
 export async function manChuyen(ch, th, moCanh) {
   const vo = tao('div', { class: 'chuyen3d' }), the = tao('section', { class: 'the-chang', 'aria-live': 'polite' });

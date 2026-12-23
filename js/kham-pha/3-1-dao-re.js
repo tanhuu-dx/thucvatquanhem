@@ -3,7 +3,7 @@ import { tao, bongThoai } from '../man-hinh/chung.js';
 import { keng, ngo } from '../loi/am-thanh.js';
 
 const hop = k => k.vb.split(' ').map(Number);
-const anhCay = k => { const [x, y, w, h] = hop(k); return `<image href="tranh/cay/${k.id}.svg" x="${x}" y="${y}" width="${w}" height="${h}"/>`; };
+const anhCay = k => { const [x, y, w, h] = hop(k); return `<image href="tranh/cay/${k.id}.webp" x="${x}" y="${y}" width="${w}" height="${h}"/>`; };
 const dat = '<rect y="402" width="400" height="118" fill="#8a5a3b"/><path d="M40 440h12M120 486h14M330 450h12M270 500h14M200 506h8" stroke="#6d4429" stroke-width="7" stroke-linecap="round"/>';
 
 export default function daoRe(khung, { thamSo: c, xong }) {

@@ -27,12 +27,12 @@ export async function manChuyen(ch, th, moCanh) {
     clearTimeout(hen); tra(); xong = false; const b = ch.buoc[k];
     if (b.canh !== canhNay) { await new Promise(r => lan('#123f36', async () => { await sangCanh(b.canh, b.s); r(); })); if (!vo.isConnected) return; }
     else { kenh.veDau(); for (const q in b.s) kenh.dat(q, b.s[q]); }
-    i = k; veBuoc(b); vo.classList.add('dang-di'); if (innerWidth < 861) scrollTo({ top: 0 });
+    i = k; veBuoc(b); the.querySelector('.viec3d').focus({ preventScroll: true }); vo.classList.add('dang-di'); if (innerWidth < 861) scrollTo({ top: 0 });
   }
   let nhac;
   function veBuoc(b) {
     clearTimeout(hen); nhac = tao('p', { class: 'nhac3d' }); const can = b.can;
-    const viec = tao('p', { class: 'viec3d' }, b.viec), nghe = nutLoa(`${b.noi} ${b.viec}`);
+    const viec = tao('p', { class: 'viec3d', tabindex: -1 }, b.viec), nghe = nutLoa(`${b.noi} ${b.viec}`);
     if (can.doan) {
       const ds = can.doan.map((c, j) => nut(c, e => { if (xong) return; if (j === can.dung) { e.currentTarget.classList.add('dung'); dat(b); } else { e.currentTarget.classList.add('chua'); ngo(); nhac.textContent = `Chưa phải. ${b.goiY}`; } }, { class: 'nut doan-to' }));
       if (Math.random() < 0.5) ds.reverse(); return veThe(thoai(b.ai, b.noi), viec, tao('div', { class: 'chon-doan' }, ds), nhac, nghe);

@@ -18,6 +18,7 @@ const { chuyen } = require('../noi-dung/kham-pha/tham-hiem.json'), CO = [[360, 6
         const ra = [], $ = s => document.querySelector(s), cho = k => new Promise(r => setTimeout(r, k));
         if (document.documentElement.scrollWidth > innerWidth) ra.push('tràn ngang');
         for (const n of document.querySelectorAll('.the-chang button, .the-chang a')) { const r = n.getBoundingClientRect(); if (r.width && (r.height < 47.5 || r.width < 47.5)) ra.push(`nút nhỏ ${n.textContent}`); }
+        if (dong !== 1) { await cho(120); const v = $('.viec3d').getBoundingClientRect(); if (v.top < 0 || v.top > innerHeight) ra.push('việc cần làm nằm ngoài màn'); }
         if (/undefined|NaN|\[object/.test($('.man3d').textContent)) ra.push('chữ lỗi');
         const chot = id => [...document.querySelectorAll('.chot')].find(b => b.dataset.id === id);
         if (can.cham) {

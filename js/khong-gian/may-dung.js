@@ -88,9 +88,12 @@ export function dungMay(cho, moDul, { tt, khiChon, khiDung, khiLam }) {
   vai.addEventListener('pointerup', e => {
     if (!nhan || Math.hypot(e.clientX - nhan[0], e.clientY - nhan[1]) > 7) return; nhan = null;
     const k = vai.getBoundingClientRect(), x = e.clientX - k.left, y = e.clientY - k.top;
-    if (c.cham) { tia.setFromCamera(new T.Vector2(x / k.width * 2 - 1, 1 - y / k.height * 2), mat); const ten = c.cham(tia); if (ten) { khiLam?.(ten); veTiep(); return; } }
+    if (c.cham) { tia.setFromCamera(new T.Vector2(x / k.width * 2 - 1, 1 - y / k.height * 2), mat); const ten = c.cham(tia); if (ten) { chayTam(); khiLam?.(ten); veTiep(); return; } }
     const gan = chot.filter(q => !q.b.classList.contains('mat')).map(q => [Math.hypot(q.px - x, q.py - y), q.id]).sort((a, b) => a[0] - b[0])[0]; if (gan && gan[0] < 64) khiChon(gan[1]);
   });
+
+  // Cảnh đang đứng yên mà bé bấm một việc: cho chạy đủ để thấy việc đó rồi dừng lại
+  let tamChay = 0; const chayTam = () => { if (!chay || tamChay) { chay = true; tamChay = t + 11; } };
 
   // Vòng vẽ
   let chay = !it, t = 0, truoc = 0, hen = 0, conVe = 0, tiLe = Math.min(devicePixelRatio, 2), cham = 0, dem = 0, song = true, thay = true, veHinh = true, w0 = 0, h0 = 0;
@@ -105,7 +108,7 @@ export function dungMay(cho, moDul, { tt, khiChon, khiDung, khiLam }) {
     const that = truoc ? (gio - truoc) / 1000 : 0.016, dt = Math.min(0.05, that); truoc = gio;
     for (const k in mucTieu) s[k] = Math.abs(mucTieu[k] - s[k]) < 1e-3 || it ? mucTieu[k] : s[k] + (mucTieu[k] - s[k]) * Math.min(1, dt * (tt.mem?.[k] ?? 4));
     const dang = Object.keys(mucTieu).some(k => s[k] !== mucTieu[k]);
-    if (chay) t += dt;
+    if (chay) t += dt; if (tamChay && t > tamChay) { tamChay = 0; chay = false; }
     if (bay) { bay.k = Math.min(1, bay.k + dt / 1.1); const k = buoc(0, 1, bay.k), dich = layO(bay.g.nhin ?? bay.g.o).clone(); dk.target.lerpVectors(bay.t0, dich, k); mat.position.lerpVectors(bay.p0, dich.addScaledVector(bay.h, bay.xa), k); if (bay.k === 1) bay = null; }
     else if (tuXoay && chay && !dangChon && !c.dungYen) { const p = mat.position.clone().sub(dk.target); p.applyAxisAngle(V(0, 1, 0), Math.cos(t * 0.35) * dt * 0.07); mat.position.copy(dk.target).add(p); }
     dk.update(); c.capNhat?.(t, chay ? dt : 0, s, mucTieu); mat.updateMatrixWorld(); datChot();
@@ -128,14 +131,14 @@ export function dungMay(cho, moDul, { tt, khiChon, khiDung, khiLam }) {
     dom(id) { domToi = id; veTiep(); },
     lanVao(id) { const d = c.diem[id]; dangChon = id; toi({ nhin: d?.o ?? c.goc.nhin, r: (d?.r ?? c.goc.r) * 0.3 }); dk.minDistance = 0.1; },
     thay: id => !c.diem[id]?.an?.(),
-    lam(ten) { const r = c.lam?.[ten]?.(s); veTiep(); return r; },
+    lam(ten) { const r = c.lam?.[ten]?.(s); chayTam(); veTiep(); return r; },
     tin: () => c.tin?.(mucTieu, s),
     phong(k) { bay = null; const p = mat.position.clone().sub(dk.target), l = kep(p.length() * k, dk.minDistance, dk.maxDistance); mat.position.copy(dk.target).add(p.setLength(l)); veTiep(); },
     xoay(goc) { bay = null; tuXoay = false; const p = mat.position.clone().sub(dk.target).applyAxisAngle(V(0, 1, 0), goc); mat.position.copy(dk.target).add(p); veTiep(); },
     veLai() { dangChon = null; chot.forEach(x => x.b.classList.remove('chon')); toi(c.goc); },
-    chay(b) { chay = b; truoc = 0; veTiep(); }, dangChay: () => chay,
+    chay(b) { chay = b; tamChay = 0; truoc = 0; veTiep(); }, dangChay: () => chay && !tamChay,
     // Dành cho bài kiểm và chụp ảnh: đặt thẳng trạng thái rồi vẽ một khung
-    chup(tt2 = {}, giay = 3, g) { Object.assign(mucTieu, tt2); Object.assign(s, tt2); chay = false; tuXoay = false; toi(g ?? c.goc, true); for (let i = 0; i < giay * 20; i++) c.capNhat?.(t += 0.05, 0.05, s, mucTieu); dk.update(); mat.updateMatrixWorld(); datChot(); if (domDom) { const d = c.diem?.[domToi ?? dangChon]; for (let i = 0; i < 60; i++) domDom.capNhat(t + i * 0.05, 0.05, d ? layO(d.o) : null, layO(c.goc.nhin), mat, dk.target); bui.capNhat(t); } may.render(canh, mat); },
+    chup(tt2 = {}, giay = 3, g) { tamChay = 0; Object.assign(mucTieu, tt2); Object.assign(s, tt2); chay = false; tuXoay = false; toi(g ?? c.goc, true); for (let i = 0; i < giay * 20; i++) c.capNhat?.(t += 0.05, 0.05, s, mucTieu); dk.update(); mat.updateMatrixWorld(); datChot(); if (domDom) { const d = c.diem?.[domToi ?? dangChon]; for (let i = 0; i < 60; i++) domDom.capNhat(t + i * 0.05, 0.05, d ? layO(d.o) : null, layO(c.goc.nhin), mat, dk.target); bui.capNhat(t); } may.render(canh, mat); },
     // Cũng cho bài kiểm: tính ngay một khung mà không vẽ, để kiểm nhanh trên máy không có card đồ họa
     tinhNgay() { veHinh = false; Object.assign(s, mucTieu); canh.updateMatrixWorld(); c.capNhat?.(t, 0, s, mucTieu); canh.updateMatrixWorld(); if (nhin && dangChon) toi(nhin, true); dk.update(); mat.updateMatrixWorld(); datChot(); },
     huy() { song = false; cancelAnimationFrame(hen); quanSat.disconnect(); document.removeEventListener('visibilitychange', anHien); dk.dispose(); xoaKhoi(canh); canh.environment?.dispose(); may.dispose(); may.forceContextLoss(); cho.replaceChildren(); },

@@ -87,7 +87,7 @@ async function canh3d(muc, ds, kenh) {
       return tao('div', { class: 'dk3d', 'data-dk': d.id }, tao('div', { class: 'dau-dk' }, tao('label', { for: ma }, d.ten), ra), tao('div', { class: 'hang-dk' }, o, chay || null));
     }
     if (d.loai === 'bat') {
-      const ds2 = d.chon.map((c, i) => nut(c, () => { dungTuChay(); ds2.forEach((x, k) => x.setAttribute('aria-pressed', String(k === i))); dat(d.id, i); keng(440 + i * 90); for (const o of bang.querySelectorAll('input[type=range]')) { if (d.veDau) o.datGia(0); o.capNhatMoc(); } if (tt.tungTheo === d.id && dangChon) chon(dangChon, false); }, { 'aria-pressed': String(s[d.id] === i) }));
+      const chonNut = i => { dungTuChay(); ds2.forEach((x, k) => x.setAttribute('aria-pressed', String(k === i))); dat(d.id, i); keng(440 + i * 90); for (const o of bang.querySelectorAll('input[type=range]')) { if (d.veDau) o.datGia(0); o.capNhatMoc(); } if (tt.tungTheo === d.id && dangChon) chon(dangChon, false); }, ds2 = d.chon.map((c, i) => nut(c, () => chonNut(i), { 'aria-pressed': String(s[d.id] === i) })); ds2.forEach((x, i) => { x.dat = () => chonNut(i); });
       return tao('div', { class: 'dk3d', 'data-dk': d.id, role: 'group', 'aria-label': d.ten }, tao('div', { class: 'dau-dk' }, tao('span', {}, d.ten)), tao('div', { class: 'doan3d' }, ds2));
     }
     return tao('div', { class: 'dk3d', 'data-dk': d.id }, nut(d.ten, () => lam(d.id), { class: 'nut chinh' }));
@@ -99,7 +99,7 @@ async function canh3d(muc, ds, kenh) {
     vui(); ghiViec('khamPha', `${id}:do-${k}`); for (const b of o.querySelectorAll('.doan3d button')) b.disabled = true; ra.textContent = d.giai;
     if (d.dat || d.xem) o.append(nut('Xem trên hình', () => { dungTuChay(); for (const q in d.dat) datGia(q, d.dat[q]); chon(d.xem ?? null); if (innerWidth < 861) goc.scrollIntoView({ block: 'start' }); }, { class: 'nut chinh' }));
   })))), ra); return o; };
-  const datGia = (k, v) => { const o = goc.querySelector(`#dk-${k}`); if (o) return o.datGia(v); const b = goc.querySelectorAll(`[data-dk="${k}"] .doan3d button`)[v]; b ? b.click() : dat(k, v); };
+  const datGia = (k, v) => { const o = goc.querySelector(`#dk-${k}`); if (o) return o.datGia(v); const b = goc.querySelectorAll(`[data-dk="${k}"] .doan3d button`)[v]; b ? b.dat() : dat(k, v); };
 
   const i = ds.canh.findIndex(c => c.id === id), ke = ds.canh[(i + 1) % ds.canh.length];
   const bang = tao('div', { class: 'bang3d' },

@@ -136,6 +136,8 @@ async function canh3d(muc, ds, kenh) {
     } catch (loi) {
       console.warn(loi); xongLan(); if (roi) return;
       cho.replaceChildren(tao('img', { src: `tranh/kham-pha/${id}.webp`, alt: '' }), 'Máy này chưa dựng được hình 3D. Em xem ảnh và đọc các phần bên cạnh nhé.'); cho.classList.add('khong3d');
+      // Không có mô hình thì nút thử không diễn được gì; trong chuyến thám hiểm vẫn giữ để đi tiếp
+      if (!kenh) goc.querySelector('.thu3d')?.replaceChildren(tao('p', { class: 'phu' }, 'Phần Thử xem chỉ chạy khi máy có hình 3D.'));
     }
   })();
   chon(null, false);

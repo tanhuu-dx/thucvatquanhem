@@ -1,0 +1,288 @@
+{
+ "vung": 3,
+ "lop": 3,
+ "id": "3-7",
+ "ten": "Cây cao lên từ chỗ nào?",
+ "yeuCauCanDat": [
+  "TNXH3-TV-01"
+ ],
+ "toMo": {
+  "canh": "3-7",
+  "moTa": "Mầm đo chiều cao bên cây xà cừ có buộc ruy băng đỏ",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Mình buộc ruy băng lên cây, ngang đầu mình nhé!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Mười năm nữa ruy băng ở đâu, cháu đoán xem!",
+     "lon": "Cây sẽ cao gấp mấy lần. Còn ruy băng thì sao? Cháu đoán rồi xem mười năm trôi nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Cây lớn lên thì chỗ nào dài ra?",
+  "luaChon": [
+   "Phần ngọn",
+   "Phần gốc",
+   "Cả thân cùng dài"
+  ],
+  "nhinLai": [
+   "Đúng rồi! Cây cao lên từ các ngọn.",
+   "Gốc chỉ to ra chứ không đẩy cây lên.",
+   "Thân cũ không dài thêm, chỉ to ra thôi."
+  ]
+ },
+ "khamPha": {
+  "module": "3-7-lon-len",
+  "thamSo": {
+   "moDau": "Ruy băng buộc cách đất một mét. Mười năm nữa nó ở đâu?",
+   "viec": "Em đoán xem!",
+   "doan": [
+    "Lên cao theo cây",
+    "Vẫn ở chỗ cũ",
+    "Tụt xuống đất"
+   ],
+   "dung": 1,
+   "keoDi": "Kéo cho năm tháng trôi nhé!",
+   "nam": [
+    {
+     "tu": 0,
+     "noi": "Cây còn non, thân bé xíu."
+    },
+    {
+     "tu": 2,
+     "noi": "Ngọn cây vươn lên rồi!"
+    },
+    {
+     "tu": 4,
+     "noi": "Cây cao hơn nhiều. Nhìn ruy băng xem!"
+    },
+    {
+     "tu": 6,
+     "noi": "Thân to ra, ruy băng bắt đầu chật."
+    },
+    {
+     "tu": 10,
+     "noi": "Mười năm rồi!"
+    }
+   ],
+   "trung": "Bạn đoán trúng! Ruy băng vẫn ở một mét.",
+   "lech": "Bất ngờ chưa? Ruy băng vẫn ở một mét!",
+   "siet": "Nhưng nó siết đau thân cây kìa.",
+   "nutNoi": "Tháo ruy băng ra",
+   "daNoi": "Phù! Cây dễ chịu rồi. Buộc gì vào cây cũng nhớ tháo nhé.",
+   "nutVong": "Xem bên trong thân",
+   "hoiVong": {
+    "cau": "Ở nơi có mùa rõ rệt, mỗi năm cây thêm một vòng. Đếm xem cây này mấy tuổi?",
+    "chon": [
+     {
+      "chu": "5 tuổi",
+      "kq": "Đếm từ giữa ra ngoài nhé. Còn nhiều vòng nữa!"
+     },
+     {
+      "chu": "10 tuổi",
+      "kq": "Đúng mười vòng, mười tuổi!",
+      "tot": true
+     },
+     {
+      "chu": "20 tuổi",
+      "kq": "Hơi nhiều rồi. Đếm lại từng vòng xem."
+     }
+    ]
+   },
+   "hoiCao": {
+    "cau": "Vậy cây cao lên từ đâu?",
+    "chon": [
+     {
+      "chu": "Từ ngọn",
+      "kq": "Đúng! Ngọn dài ra, thân cũ chỉ to thêm.",
+      "tot": true
+     },
+     {
+      "chu": "Từ gốc đẩy lên",
+      "kq": "Nếu gốc đẩy lên thì ruy băng đã bay cao rồi."
+     },
+     {
+      "chu": "Cả thân giãn ra",
+      "kq": "Nếu thân giãn thì ruy băng phải lên cao chứ."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Cây cao lên từ ngọn.",
+   "Thân to ra theo năm tháng.",
+   "Đừng buộc chặt dây vào cây."
+  ],
+  "lon": [
+   "Ngọn cây là nơi dài ra, nên vật buộc trên thân không lên cao theo.",
+   "Thân gỗ to dần ra, dây buộc chặt sẽ siết vào vỏ.",
+   "Ở nơi có mùa rõ rệt, đếm vòng gỗ biết được tuổi cây."
+  ]
+ },
+ "choi": {
+  "loai": "tinh-huong",
+  "ten": "Cây lớn rồi, tính sao?",
+  "deBe": {
+   "canh": [
+    {
+     "anh": "h-becanh",
+     "ke": "Bạn khắc tên lên thân. Mười năm nữa chữ ở đâu?",
+     "chon": [
+      {
+       "chu": "Lên tận ngọn cây",
+       "kq": "Thân cũ không dài ra mà. Nhớ ruy băng nhé."
+      },
+      {
+       "chu": "Vẫn ở chỗ đó, thành sẹo",
+       "kq": "Đúng, vết sẹo ở lại mãi. Đừng khắc lên cây nhé!",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "cay-con",
+     "ke": "Cây non có dây cọc buộc rất chặt.",
+     "chon": [
+      {
+       "chu": "Nhờ người lớn nới dây ra",
+       "kq": "Cây thoải mái lớn rồi!",
+       "tot": true
+      },
+      {
+       "chu": "Để yên cho chắc",
+       "kq": "Thân to ra, dây sẽ siết đau cây đấy."
+      }
+     ]
+    },
+    {
+     "anh": "bong-mat",
+     "ke": "Bạn muốn treo xích đu lên cành thấp.",
+     "chon": [
+      {
+       "chu": "Đợi cành tự lên cao",
+       "kq": "Cành thấp vẫn ở chỗ thấp thôi."
+      },
+      {
+       "chu": "Nhờ người lớn chọn cành khác",
+       "kq": "Phải rồi! Cành khỏe và đủ cao mới được.",
+       "tot": true
+      }
+     ]
+    }
+   ]
+  },
+  "deLon": {
+   "canh": [
+    {
+     "anh": "h-becanh",
+     "ke": "Ngọn chính của cây non bị gãy.",
+     "chon": [
+      {
+       "chu": "Cây sẽ ngừng cao mãi mãi",
+       "kq": "Chưa đâu! Các chồi bên còn mọc được."
+      },
+      {
+       "chu": "Chồi bên sẽ mọc lên thay",
+       "kq": "Đúng! Cây thường rậm ra từ các chồi bên.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "cay-con",
+     "ke": "Biển tên bằng dây thép quấn quanh thân.",
+     "chon": [
+      {
+       "chu": "Thay bằng dây co giãn, mỗi năm nới ra",
+       "kq": "Hay lắm! Vỏ cây không bị cứa.",
+       "tot": true
+      },
+      {
+       "chu": "Quấn thêm vòng nữa cho chắc",
+       "kq": "Dây siết đứt vỏ, đường lên của cây nghẽn lại."
+      }
+     ]
+    },
+    {
+     "anh": "h-khokhat",
+     "ke": "Một vòng gỗ rất hẹp trong thân cây.",
+     "chon": [
+      {
+       "chu": "Năm đó cây lớn chậm, có thể vì hạn",
+       "kq": "Đúng! Vòng gỗ kể chuyện thời tiết.",
+       "tot": true
+      },
+      {
+       "chu": "Năm đó cây không sống",
+       "kq": "Cây chết thì đâu có vòng tiếp theo."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu buộc lỏng một sợi len lên cành, tháng sau ra xem.",
+   "lon": "Cháu buộc lỏng sợi len ngay dưới ngọn một cây trong chậu. Hai tuần đo một lần khoảng từ sợi len tới ngọn. Xong thì tháo len."
+  },
+  "anToan": "Hỏi người lớn chọn cây. Buộc thật lỏng và nhớ tháo ra. Không khắc, không đóng đinh vào thân cây."
+ },
+ "camOn": {
+  "be": "Cháu tháo ruy băng cho cây. Ông cảm ơn cháu.",
+  "lon": "Cháu biết cây cao lên từ ngọn. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "xa-cu",
+   "bang"
+  ],
+  "cayVuon": "xa-cu"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Vì sao thân cây to ra được?",
+   "dap": "Dưới vỏ có một lớp mỏng luôn làm thêm gỗ ở phía trong và vỏ ở phía ngoài. Mỗi năm thân dày thêm một chút."
+  },
+  {
+   "hoi": "Cây ở Việt Nam có vòng gỗ không?",
+   "dap": "Nhiều cây xứ nóng lớn quanh năm nên vòng mờ, khó đếm. Nơi có mùa khô, mùa mưa rõ thì vòng dễ thấy hơn."
+  },
+  {
+   "hoi": "Muốn biết tuổi cây phải chặt cây à?",
+   "dap": "Không cần. Người ta khoan lấy một que gỗ nhỏ như chiếc bút chì rồi đếm, cây vẫn sống."
+  }
+ ],
+ "daoSau": [
+  "Cây dài ra nhờ những nhóm tế bào luôn phân chia ở đầu ngọn và đầu rễ. Phần thân phía dưới đã già thì không dài thêm. Vì thế một cái đinh trên thân cây sẽ ở nguyên độ cao dù cây cao gấp mấy lần.",
+  "Thân gỗ to ra nhờ tầng sinh gỗ, một lớp tế bào mỏng nằm giữa gỗ và vỏ. Nếu dây siết đứt một vòng vỏ quanh thân, đường nuôi rễ bị cắt và cây có thể chết.",
+  "Cau, dừa và tre không có tầng sinh gỗ như cây xoài hay cây phượng, nên thân không to dần thành vòng năm. Ở nơi nóng ẩm quanh năm, nhiều cây gỗ cũng có vòng mờ, khó đếm được tuổi.",
+  "Ở nơi có mùa rõ rệt, gỗ làm ra đầu mùa sáng và xốp, cuối mùa sẫm và chắc, tạo thành vòng. Năm mưa nhiều vòng rộng, năm hạn vòng hẹp. Các nhà khoa học đọc vòng gỗ để biết khí hậu xưa."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Meristem (mô phân sinh) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Meristem"
+  },
+  {
+   "ten": "OpenStax Biology 2e: Stems (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/30-2-stems"
+  },
+  {
+   "ten": "Wikipedia: Girdling (siết vỏ cây) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Girdling"
+  },
+  {
+   "ten": "Wikipedia: Dendrochronology (đếm vòng gỗ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Dendrochronology"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

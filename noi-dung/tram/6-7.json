@@ -1,0 +1,329 @@
+{
+ "vung": 6,
+ "lop": 5,
+ "id": "6-7",
+ "ten": "Thiết kế bông hoa mời khách",
+ "yeuCauCanDat": [
+  "KH5-SS-03"
+ ],
+ "toMo": {
+  "canh": "6-7",
+  "moTa": "Ông và Đốm ngắm hoa thanh long trắng nở trong đêm",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Hoa thanh long nở lúc khuya, trắng và thơm lừng."
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Hoa ăn mặc theo khách đấy. Cháu làm thợ thiết kế nhé!",
+     "lon": "Mỗi bông hoa ăn mặc để mời đúng vị khách giúp nó thụ phấn. Cháu thử làm nhà thiết kế hoa nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Hoa nhờ gió thụ phấn trông thế nào?",
+  "luaChon": [
+   "To và sặc sỡ",
+   "Nhỏ, màu nhạt, không thơm",
+   "Đỏ rực và nhiều mật"
+  ],
+  "nhinLai": [
+   "Gió đâu có mắt, khoe màu làm gì cho tốn.",
+   "Đúng rồi! Gió không cần màu hay mùi.",
+   "Hoa đỏ nhiều mật thường để mời chim."
+  ]
+ },
+ "khamPha": {
+  "module": "6-7-thiet-ke-hoa",
+  "thamSo": {
+   "moDau": "Ghép hoa cho từng vị khách.",
+   "nhom": [
+    {
+     "id": "mau",
+     "ten": "Màu",
+     "chon": [
+      {
+       "id": "vang",
+       "chu": "Vàng tươi"
+      },
+      {
+       "id": "trang",
+       "chu": "Trắng to"
+      },
+      {
+       "id": "xanh",
+       "chu": "Xanh, nhỏ"
+      }
+     ]
+    },
+    {
+     "id": "mui",
+     "ten": "Mùi",
+     "chon": [
+      {
+       "id": "thom",
+       "chu": "Thơm"
+      },
+      {
+       "id": "khong",
+       "chu": "Không mùi"
+      }
+     ]
+    },
+    {
+     "id": "gio",
+     "ten": "Giờ nở",
+     "chon": [
+      {
+       "id": "ngay",
+       "chu": "Ban ngày"
+      },
+      {
+       "id": "dem",
+       "chu": "Ban đêm"
+      }
+     ]
+    }
+   ],
+   "khach": [
+    {
+     "id": "ong",
+     "ten": "Ong mật",
+     "viec": "Mời ong mật tới hoa",
+     "moi": "Ong mật bay ban ngày, thích vàng và thơm.",
+     "hop": {
+      "mau": [
+       "vang"
+      ],
+      "mui": [
+       "thom"
+      ],
+      "gio": [
+       "ngay"
+      ]
+     },
+     "sai": {
+      "mau": "Ong bay ngang qua. Màu vàng nổi bật hơn cơ!",
+      "mui": "Ong ngửi mãi không thấy gì, bay mất.",
+      "gio": "Đêm ong ngủ trong tổ rồi!"
+     },
+     "dung": "Ong sà vào ngay! Phấn dính đầy lông."
+    },
+    {
+     "id": "buom",
+     "ten": "Bướm đêm",
+     "viec": "Mời bướm đêm tới hoa",
+     "moi": "Trời tối, bướm đêm tìm hoa nhờ màu sáng và mùi.",
+     "hop": {
+      "mau": [
+       "trang"
+      ],
+      "mui": [
+       "thom"
+      ],
+      "gio": [
+       "dem"
+      ]
+     },
+     "sai": {
+      "mau": "Tối quá, bướm chẳng thấy hoa. Màu nào sáng nhất?",
+      "mui": "Trong tối, bướm cần mùi dẫn đường.",
+      "gio": "Ban ngày bướm đêm nấp mất rồi."
+     },
+     "dung": "Bướm đêm tìm thấy hoa! Thanh long cũng nở kiểu này."
+    },
+    {
+     "id": "gio",
+     "ten": "Gió",
+     "viec": "Nhờ gió mang phấn đi",
+     "moi": "Gió không có mắt, chẳng có mũi. Hoa cần gì?",
+     "hop": {
+      "mau": [
+       "xanh"
+      ],
+      "mui": [
+       "khong"
+      ]
+     },
+     "sai": {
+      "mau": "Cánh to cản gió, phấn không bay ra được.",
+      "mui": "Gió không biết ngửi. Làm mùi chỉ tốn sức!"
+     },
+     "dung": "Phấn bay mù mịt! Lúa và ngô cũng làm thế."
+    }
+   ],
+   "nutHoi": "Câu hỏi cuối",
+   "hoi": {
+    "cau": "Vì sao hoa ngô có rất nhiều phấn?",
+    "chon": [
+     {
+      "chu": "Để ong ăn cho no",
+      "kq": "Hoa ngô nhờ gió, không chờ ong đâu."
+     },
+     {
+      "chu": "Vì gió thổi lung tung, nhiều phấn mới trúng",
+      "kq": "Đúng! Phần lớn phấn rơi trượt mất.",
+      "tot": true
+     },
+     {
+      "chu": "Để hoa nặng, khỏi đổ",
+      "kq": "Phấn nhẹ như bụi mà, chẳng giữ được cây."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Hoa có màu, mùi để mời khách.",
+   "Hoa đêm thường trắng và thơm.",
+   "Hoa nhờ gió nhỏ và nhạt màu."
+  ],
+  "lon": [
+   "Màu, mùi và giờ nở của hoa hợp với loài mang phấn cho nó.",
+   "Hoa nhờ gió nhỏ, không thơm nhưng làm ra rất nhiều phấn.",
+   "Đây là khuynh hướng chung, ngoài đời nhiều hoa có nhiều loại khách."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Hoa nào mời ai?",
+  "loiMo": "Nối mỗi hoa với cách mời khách.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/huong-duong-vuon.webp",
+      "ten": "Hướng dương"
+     },
+     "b": "Vàng tươi mời ong ban ngày",
+     "dung": "Ong mê hướng dương lắm!",
+     "goiY": "Hoa này to, vàng như mặt trời."
+    },
+    {
+     "a": {
+      "anh": "cay/thanh-long-vuon.webp",
+      "ten": "Thanh long"
+     },
+     "b": "Trắng, nở đêm",
+     "dung": "Hoa thanh long chỉ nở một đêm!",
+     "goiY": "Hoa này trắng tinh, nở lúc khuya."
+    },
+    {
+     "a": {
+      "anh": "cay/ngo-vuon.webp",
+      "ten": "Ngô"
+     },
+     "b": "Thả phấn theo gió",
+     "dung": "Cờ ngô rung là phấn bay!",
+     "goiY": "Hoa này không có cánh sặc sỡ."
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/thanh-long-vuon.webp",
+      "ten": "Thanh long"
+     },
+     "b": "Hoa trắng to, nở một đêm",
+     "dung": "Dơi, bướm đêm và cả ong sáng sớm đều ghé.",
+     "goiY": "Hoa này dài gần ba mươi xăng-ti-mét."
+    },
+    {
+     "a": {
+      "anh": "cay/ngo-vuon.webp",
+      "ten": "Ngô"
+     },
+     "b": "Hoa nhỏ, phấn bay theo gió",
+     "dung": "Râu ngô dài để hứng phấn bay.",
+     "goiY": "Cây này có cờ ở ngọn."
+    },
+    {
+     "a": {
+      "anh": "cay/hoa-phan-vuon.webp",
+      "ten": "Hoa phấn"
+     },
+     "b": "Mở lúc chiều, ống dài có mật",
+     "dung": "Bướm vòi dài mới hút tới mật.",
+     "goiY": "Hoa này hình loa nhỏ, nở chiều muộn."
+    },
+    {
+     "a": {
+      "anh": "cay/bi-do-vuon.webp",
+      "ten": "Bí đỏ"
+     },
+     "b": "Hoa vàng to, nở buổi sáng",
+     "dung": "Hoa đực và hoa cái ở riêng nên rất cần ong.",
+     "goiY": "Hoa này có hoa đực, hoa cái."
+    },
+    {
+     "a": {
+      "anh": "cay/bim-bim-vuon.webp",
+      "ten": "Bìm bìm"
+     },
+     "b": "Loa tím, mở sáng, khép trưa",
+     "dung": "Ong phải tới sớm mới kịp!",
+     "goiY": "Hoa này leo hàng rào."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu ngồi cách xa một khóm hoa, đếm xem có mấy loại khách ghé.",
+   "lon": "Cháu chọn hai loài hoa khác màu, ngồi xem mỗi hoa năm phút. Ghi lại loài nào ghé hoa nào, vào lúc mấy giờ."
+  },
+  "anToan": "Đi cùng người lớn. Ngồi cách xa hoa, không xua tay, không chạm ong bướm. Bạn nào dị ứng ong thì xem qua cửa sổ."
+ },
+ "camOn": {
+  "be": "Cháu mời được ong, bướm và gió. Ông cảm ơn cháu.",
+  "lon": "Cháu hiểu vì sao hoa ăn mặc khác nhau. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "thanh-long",
+   "huong-duong"
+  ],
+  "cayVuon": "thanh-long"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Chim cũng thụ phấn cho hoa à?",
+   "dap": "Có. Những loài chim hút mật hay tìm hoa đỏ, cam, nhiều mật. Khi chúi mỏ vào, phấn dính lên đầu chim."
+  },
+  {
+   "hoi": "Vì sao có hoa bốc mùi thịt thối?",
+   "dap": "Hoa ấy mời ruồi. Ruồi tưởng có thịt nên bay tới và vô tình mang phấn đi."
+  },
+  {
+   "hoi": "Nông dân trồng thanh long có phải thụ phấn giúp không?",
+   "dap": "Có giống cần. Người ta ra vườn ban đêm hoặc sáng sớm, dùng chổi mềm quét phấn từ hoa này sang hoa kia."
+  }
+ ],
+ "daoSau": [
+  "Các nhà khoa học nhận thấy những hoa có cùng loại khách thường giống nhau: hoa cho ong hay vàng hoặc xanh lam, hoa cho bướm đêm hay trắng và thơm về đêm, hoa cho chim hay đỏ.",
+  "Đó là khuynh hướng, không phải luật. Nhiều bông hoa được cả ong, ruồi, bướm ghé thăm. Muốn biết chắc ai thụ phấn, phải ngồi canh và xem con vật có thật sự mang phấn tới nhụy hay không.",
+  "Mắt ong thấy được tia tử ngoại mà mắt người không thấy, nhưng khó nhận ra màu đỏ. Vì vậy có những bông hoa ta thấy một màu trơn, còn ong lại thấy các vạch dẫn đường tới chỗ có mật.",
+  "Hoa thanh long dài gần 30 xăng-ti-mét, mở vào buổi tối và tàn vào sáng hôm sau. Dơi và bướm đêm ghé ban đêm, ong tranh thủ lúc sáng sớm khi hoa chưa khép hẳn."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Pollination syndrome (kiểu hoa và loài thụ phấn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Pollination_syndrome"
+  },
+  {
+   "ten": "Wikipedia: Selenicereus undatus (thanh long) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Selenicereus_undatus"
+  },
+  {
+   "ten": "NC State Extension: Selenicereus undatus (tiếng Anh)",
+   "url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

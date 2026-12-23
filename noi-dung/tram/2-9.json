@@ -1,0 +1,261 @@
+{
+ "vung": 2,
+ "lop": 2,
+ "id": "2-9",
+ "ten": "Lan ở nhờ có ăn nhờ không?",
+ "yeuCauCanDat": [
+  "TNXH2-TV-01"
+ ],
+ "toMo": {
+  "canh": "2-9",
+  "moTa": "Đốm soi khóm phong lan tím bám trên thân cây to",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Bạn lan ngồi trên thân cây kìa! Rễ thò ra ngoài."
+   },
+   {
+    "ai": "mam",
+    "cau": {
+     "be": "Bạn ấy có ăn mất phần của cây to không nhỉ?",
+     "lon": "Bạn ấy có lấy trộm nước của cây to không? Mình soi rễ xem sao nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Phong lan bám trên cây to để làm gì?",
+  "luaChon": [
+   "Để hút nhựa cây to",
+   "Để có chỗ đứng gần nắng",
+   "Để đè cây to đổ"
+  ],
+  "nhinLai": [
+   "Rễ lan chỉ bám ngoài vỏ, không hút nhựa.",
+   "Đúng rồi! Lan chỉ xin một chỗ đứng.",
+   "Lan nhỏ và nhẹ, chẳng đè ai được đâu."
+  ]
+ },
+ "khamPha": {
+  "module": "2-9-lan-o-nho",
+  "thamSo": {
+   "moDau": "Tìm chỗ ở cho lan nào. Thử cả ba nhé!",
+   "viec": "Lan thích ở đâu?",
+   "cho": [
+    {
+     "id": "dat",
+     "chu": "Vùi trong đất ướt",
+     "ta": "Lan bị vùi rễ trong đất ướt, lá úa",
+     "kq": "Rễ lan bí hơi, thối mất rồi!"
+    },
+    {
+     "id": "nang",
+     "chu": "Giữa sân nắng gắt",
+     "ta": "Lan nằm giữa sân nắng, lá khô",
+     "kq": "Nắng gắt quá, lan khô quắt!"
+    },
+    {
+     "id": "cay",
+     "chu": "Trên thân cây to",
+     "ta": "Lan bám trên thân cây, nở hoa tím",
+     "kq": "Lan nở hoa rồi! Ở đây thoáng và râm mát.",
+     "tot": true
+    }
+   ],
+   "nutRe": "Soi rễ lan",
+   "re": {
+    "viec": "Kéo cho mưa rơi",
+    "moDau": "Rễ lan mặc áo trắng xốp. Mưa thì sao nhỉ?",
+    "muc": [
+     "Trời khô, áo rễ trắng bạc.",
+     "Sương đọng, áo bắt đầu ngậm nước.",
+     "Mưa nhỏ, áo rễ xanh dần.",
+     "Áo no nước như bọt biển!",
+     "Áo xanh mướt! Lan uống nước mưa, không uống của cây."
+    ],
+    "nut": "So với tầm gửi"
+   },
+   "hoi": {
+    "cau": "Nhìn chỗ bám. Ai lấy nước của cây chủ?",
+    "chon": [
+     {
+      "chu": "Phong lan",
+      "kq": "Rễ lan chỉ nằm ngoài vỏ thôi. Nhìn bên kia xem."
+     },
+     {
+      "chu": "Tầm gửi",
+      "kq": "Đúng! Tầm gửi cắm rễ vào gỗ để hút nước.",
+      "tot": true
+     },
+     {
+      "chu": "Cả hai",
+      "kq": "Chỉ một bạn cắm sâu vào gỗ thôi. Nhìn kỹ nhé."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Lan bám vỏ cây để có chỗ đứng.",
+   "Rễ lan uống nước mưa và sương.",
+   "Lan không ăn của cây chủ."
+  ],
+  "lon": [
+   "Cây sống bám như phong lan chỉ mượn chỗ, không lấy thức ăn của cây chủ.",
+   "Rễ lan có áo xốp hút nhanh nước mưa và sương.",
+   "Tầm gửi thì khác: rễ cắm vào cây chủ để lấy nước và chất khoáng."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Mỗi cây ở đâu?",
+  "loiMo": "Nối mỗi cây với chỗ ở của mình.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/phong-lan-vuon.webp",
+      "ten": "Phong lan"
+     },
+     "b": "Trên thân cây to",
+     "dung": "Lan có chỗ ngồi cao, thoáng gió!",
+     "goiY": "Bạn vừa soi rễ của cây này."
+    },
+    {
+     "a": {
+      "anh": "cay/beo-cai-vuon.webp",
+      "ten": "Bèo cái"
+     },
+     "b": "Trên mặt ao",
+     "dung": "Bèo cái nổi bồng bềnh!",
+     "goiY": "Bạn này trôi theo gió."
+    },
+    {
+     "a": {
+      "anh": "cay/xuong-rong-vuon.webp",
+      "ten": "Xương rồng"
+     },
+     "b": "Nơi khô, nhiều nắng",
+     "dung": "Xương rồng mang theo bình nước!",
+     "goiY": "Bạn này có gai và thân mập."
+    },
+    {
+     "a": {
+      "anh": "cay/ban-vuon.webp",
+      "ten": "Bần"
+     },
+     "b": "Trên bãi bùn",
+     "dung": "Bần có rễ thở nhọn hoắt!",
+     "goiY": "Bạn này có rễ mọc ngược lên."
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/phong-lan-vuon.webp",
+      "ten": "Phong lan"
+     },
+     "b": "Bám vỏ cây, uống nước mưa",
+     "dung": "Áo rễ xốp hút nước thật nhanh.",
+     "goiY": "Rễ cây này nằm ngoài vỏ."
+    },
+    {
+     "a": {
+      "anh": "cay/duong-xi-vuon.webp",
+      "ten": "Dương xỉ"
+     },
+     "b": "Chỗ râm, đất ẩm",
+     "dung": "Có loài dương xỉ cũng bám trên thân cây.",
+     "goiY": "Cây này sợ nắng gắt."
+    },
+    {
+     "a": {
+      "anh": "cay/rau-muong-bien-vuon.webp",
+      "ten": "Rau muống biển"
+     },
+     "b": "Bò trên cồn cát",
+     "dung": "Thân bò bén rễ, giữ cát ở lại.",
+     "goiY": "Cây này sống gần biển."
+    },
+    {
+     "a": {
+      "anh": "cay/sen-vuon.webp",
+      "ten": "Sen"
+     },
+     "b": "Rễ trong bùn đáy ao",
+     "dung": "Lá sen vươn lên khỏi mặt nước.",
+     "goiY": "Cây này có neo dưới bùn."
+    },
+    {
+     "a": {
+      "anh": "cay/duoc-vuon.webp",
+      "ten": "Đước"
+     },
+     "b": "Bãi bùn nước mặn",
+     "dung": "Rễ chống giữ cây trước sóng.",
+     "goiY": "Cây này có nhiều chân chống."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu nhìn lên cây to, tìm rêu hay dương xỉ bám trên thân.",
+   "lon": "Cháu tìm trên thân cây to những bạn sống bám: rêu, dương xỉ, lan. Vẽ lại xem các bạn bám ở phía nào."
+  },
+  "anToan": "Đi cùng người lớn. Đứng dưới đất mà nhìn, không trèo cây, không gỡ lan trên cây xuống."
+ },
+ "camOn": {
+  "be": "Cháu minh oan cho bạn lan rồi. Ông cảm ơn cháu.",
+  "lon": "Cháu phân biệt được ở nhờ và ăn nhờ. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "phong-lan",
+   "duong-xi"
+  ],
+  "cayVuon": "phong-lan"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Lan lấy chất khoáng ở đâu?",
+   "dap": "Từ bụi, lá mục và phân chim đọng quanh rễ. Nước mưa hòa tan những thứ ấy cho rễ hút."
+  },
+  {
+   "hoi": "Hạt lan to cỡ nào?",
+   "dap": "Bé như bụi. Gió thổi là hạt bay lên cành cây khác. Hạt lan cần một loại nấm giúp mới nảy mầm."
+  },
+  {
+   "hoi": "Hái lan rừng về trồng được không?",
+   "dap": "Không nên. Nhiều loài lan rừng đang ít dần. Muốn trồng, nhà mình mua lan nhân giống ở vườn ươm."
+  }
+ ],
+ "daoSau": [
+  "Cây sống bám trên cây khác mà không lấy thức ăn của cây chủ gọi là cây biểu sinh. Lan, nhiều loài dương xỉ và rêu sống kiểu này. Ở trên cao, chúng được nhiều ánh sáng hơn dưới nền rừng tối.",
+  "Áo rễ lan là lớp tế bào chết, xốp như bọt biển. Khô thì áo trắng vì chứa đầy khí. Gặp mưa hay sương, áo ngậm nước, trở nên trong nên ta thấy màu xanh ở bên trong rễ.",
+  "Hạt lan nhỏ như bụi và gần như không có chất dự trữ. Ngoài tự nhiên, hạt cần một loại nấm sống cùng để có thức ăn lúc nảy mầm. Vì thế mỗi quả lan có rất nhiều hạt mà chỉ ít hạt lớn thành cây.",
+  "Tầm gửi là cây nửa ký sinh. Nó có giác mút cắm vào gỗ của cây chủ để hút nước và chất khoáng, nhưng lá xanh vẫn tự làm lấy đường. Nhiều tầm gửi quá thì cây chủ yếu đi."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Epiphyte (cây sống bám) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Epiphyte"
+  },
+  {
+   "ten": "Wikipedia: Orchid (họ Lan) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Orchid"
+  },
+  {
+   "ten": "Wikipedia: Dendrobium (một chi phong lan) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Dendrobium"
+  },
+  {
+   "ten": "Wikipedia: Mistletoe (tầm gửi) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mistletoe"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

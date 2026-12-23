@@ -1,0 +1,253 @@
+{
+ "vung": 2,
+ "lop": 2,
+ "id": "2-6",
+ "ten": "Đứng trên bùn bằng cách nào?",
+ "yeuCauCanDat": [
+  "TNXH2-TV-01"
+ ],
+ "toMo": {
+  "canh": "2-6",
+  "moTa": "Mầm đứng trên bãi bùn ven sông có cây bần và cây đước",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Ối, bùn mềm quá! Chân mình cứ lún."
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Thế mà cây ở đây đứng vững đấy. Nhờ rễ cả!",
+     "lon": "Bãi bùn vừa mềm vừa có sóng, vậy mà cây vẫn đứng. Bí mật ở bộ rễ. Cháu thử xem nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Rễ nào giúp cây đứng vững trên bùn mềm?",
+  "luaChon": [
+   "Một rễ thẳng ngắn",
+   "Rễ tỏa rộng như chân chống",
+   "Không cần rễ"
+  ],
+  "nhinLai": [
+   "Một rễ ngắn thì sóng xô là đổ.",
+   "Đúng rồi! Rễ tỏa rộng chống đỡ như kiềng.",
+   "Không có rễ thì cây trôi đi mất."
+  ]
+ },
+ "khamPha": {
+  "module": "2-6-dung-tren-bun",
+  "thamSo": {
+   "moDau": "Chọn rễ cho cây rồi gọi sóng vào nhé!",
+   "viec": "Rễ nào giúp cây không đổ?",
+   "re": [
+    {
+     "id": "coc",
+     "chu": "Một rễ thẳng",
+     "noi": "Một rễ cắm xuống bùn. Liệu có chắc không?",
+     "kq": "Ùm! Bùn mềm, một rễ không giữ nổi cây."
+    },
+    {
+     "id": "chum",
+     "chu": "Rễ nhỏ, nông",
+     "noi": "Nhiều rễ nhỏ nằm sát mặt bùn.",
+     "kq": "Sóng xô, rễ nhỏ bật lên rồi!"
+    },
+    {
+     "id": "chong",
+     "chu": "Rễ như chân chống",
+     "noi": "Rễ tỏa ra bốn phía như chân ghế.",
+     "kq": "Sóng qua rồi mà cây vẫn đứng! Đước có rễ này."
+    }
+   ],
+   "nutSong": "Sóng vào!",
+   "dangSong": "Sóng tới rồi…",
+   "nutTho": "Rễ trong bùn thở thế nào?",
+   "tho": {
+    "moDau": "Bùn bí lắm, gần như không có khí. Rễ ngạt rồi!",
+    "viec": "Giúp cây thở",
+    "nut": "Cho rễ mọc ngược lên trời",
+    "co": "Rễ thở nhô lên khỏi bùn! Kéo nước lên xuống thử xem.",
+    "rut": "Nước rút, rễ thở hít khí vào.",
+    "len": "Nước đang lên. Ngọn rễ còn ở ngoài.",
+    "ngap": "Ngập rồi! Rễ tạm nghỉ, đợi nước rút.",
+    "nutHoi": "Em hiểu rồi"
+   },
+   "hoi": {
+    "cau": "Rễ thở của cây bần mọc ngược lên để làm gì?",
+    "chon": [
+     {
+      "chu": "Để hút nắng",
+      "kq": "Rễ không có màu xanh, nên không hứng nắng nấu ăn."
+     },
+     {
+      "chu": "Để lấy khí cho rễ dưới bùn",
+      "kq": "Đúng! Bùn thiếu khí nên rễ phải ngoi lên thở.",
+      "tot": true
+     },
+     {
+      "chu": "Để làm gai dọa cua",
+      "kq": "Cua chẳng sợ đâu, còn trốn vào đó nữa!"
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Bùn mềm, cây cần rễ tỏa rộng.",
+   "Bùn thiếu khí, rễ phải ngoi lên thở.",
+   "Rừng ngập mặn che chở bờ biển."
+  ],
+  "lon": [
+   "Rễ chống giúp cây đứng vững trên bùn có sóng.",
+   "Bùn ngập nước có rất ít khí, nên cây có rễ thở mọc lên khỏi bùn.",
+   "Rừng ngập mặn làm sóng yếu đi trước khi vào bờ."
+  ]
+ },
+ "choi": {
+  "loai": "doan-cay",
+  "ten": "Đố cháu rễ của ai?",
+  "cay": [
+   {
+    "id": "ban",
+    "ten": "Bần",
+    "net": "có rễ thở nhọn mọc lên khỏi bùn."
+   },
+   {
+    "id": "duoc",
+    "ten": "Đước",
+    "net": "có rễ như chân chống."
+   },
+   {
+    "id": "beo-tay",
+    "ten": "Bèo tây",
+    "net": "có rễ thả trong nước."
+   },
+   {
+    "id": "xuong-rong",
+    "ten": "Xương rồng",
+    "net": "sống ở nơi khô."
+   },
+   {
+    "id": "da",
+    "ten": "Đa",
+    "net": "có rễ thả từ cành xuống."
+   }
+  ],
+  "deBe": {
+   "do": [
+    {
+     "goiY": [
+      "Rễ bạn này như bãi chông nhọn.",
+      "Rễ mọc ngược lên để thở."
+     ],
+     "dap": "ban",
+     "dung": "Cây bần! Rễ thở giỏi quá!"
+    },
+    {
+     "goiY": [
+      "Bạn này đứng trên bùn, giữa sóng.",
+      "Rễ như nhiều cái chân chống."
+     ],
+     "dap": "duoc",
+     "dung": "Cây đước đứng vững như kiềng!"
+    },
+    {
+     "goiY": [
+      "Rễ bạn này không chạm đất.",
+      "Bạn ấy trôi trên mặt nước."
+     ],
+     "dap": "beo-tay",
+     "dung": "Bèo tây! Rễ thả trong nước."
+    }
+   ]
+  },
+  "deLon": {
+   "do": [
+    {
+     "goiY": [
+      "Rễ thở của bạn này hình nón, có cái cao hơn người.",
+      "Đêm xuống, đom đóm hay tụ trên cây."
+     ],
+     "dap": "ban",
+     "dung": "Cây bần đấy! Rễ thở có thể cao tới hai mét."
+    },
+    {
+     "goiY": [
+      "Rễ mọc từ cành, thả xuống đất.",
+      "Lâu năm, rễ ấy to như thân cây."
+     ],
+     "dap": "da",
+     "dung": "Cây đa! Rễ phụ đỡ những cành dài."
+    },
+    {
+     "goiY": [
+      "Hạt nảy mầm ngay trên cây mẹ.",
+      "Rễ chống tỏa quanh thân."
+     ],
+     "dap": "duoc",
+     "dung": "Đước! Cây con rơi xuống là cắm vào bùn."
+    },
+    {
+     "goiY": [
+      "Rễ bạn này nông và lan rộng.",
+      "Mưa nhỏ cũng hút kịp."
+     ],
+     "dap": "xuong-rong",
+     "dung": "Xương rồng, sống nơi khô ráo."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu cắm một que và ba que chụm vào cát ướt. Lay xem cái nào vững.",
+   "lon": "Cháu làm hai cây bằng que: một cây một chân, một cây nhiều chân chống. Đổ nước nhẹ vào khay cát xem cây nào đứng lâu."
+  },
+  "anToan": "Làm ở khay cát trong sân, có người lớn. Không tự ra bờ sông, bãi bùn hay ao. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu giúp cây đứng vững trên bùn. Ông cảm ơn cháu.",
+  "lon": "Cháu hiểu rễ chống và rễ thở. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "ban",
+   "duoc"
+  ],
+  "cayVuon": "ban"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Sao bùn lại thiếu khí?",
+   "dap": "Các hạt bùn rất nhỏ, nằm sát nhau và ngậm đầy nước. Khí khó lọt vào, phần khí ít ỏi lại bị vi khuẩn dùng hết."
+  },
+  {
+   "hoi": "Rừng ngập mặn giúp gì cho làng?",
+   "dap": "Rễ và thân cây làm sóng yếu đi, giữ đất bờ. Cá, tôm, cua con cũng lớn lên giữa các bộ rễ."
+  },
+  {
+   "hoi": "Đi trên rễ thở có sao không?",
+   "dap": "Có đấy. Rễ gãy thì cây khó thở. Vì vậy người ta đi trên cầu gỗ khi thăm rừng."
+  }
+ ],
+ "daoSau": [
+  "Đất ngập nước có rất ít khí ô-xy. Rễ thở là phần rễ mọc thẳng lên khỏi bùn, trên mặt có nhiều lỗ nhỏ cho khí lọt vào. Khí theo các khoang xốp bên trong đi xuống nuôi phần rễ nằm dưới bùn.",
+  "Mỗi loài một cách: đước dựa vào rễ chống tỏa ra từ thân, bần và mắm có rễ thở mọc lên từ rễ ngang. Rễ thở của bần hình nón, có thể cao tới hai mét ở nơi bùn bồi nhiều.",
+  "Nước ở rừng ngập mặn lên xuống theo thủy triều. Trong phần chơi, rễ thở lấy khí lúc nước rút và phải chờ lúc nước ngập. Trẻ chỉ nên ngắm rừng ngập mặn từ cầu hoặc trên bờ, cùng người lớn, vì bùn lún rất sâu.",
+  "Rừng ngập mặn làm giảm sức sóng và giữ bùn cát lại quanh rễ, bờ nhờ thế đỡ lở. Ở Đông Nam Á, đom đóm hay tụ trên cây bần ven sông, đêm nhấp nháy cả hàng cây."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Mangrove (cây ngập mặn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mangrove"
+  },
+  {
+   "ten": "Wikipedia: Sonneratia caseolaris (bần) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Sonneratia_caseolaris"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

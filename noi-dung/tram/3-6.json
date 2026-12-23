@@ -1,0 +1,350 @@
+{
+ "vung": 3,
+ "lop": 3,
+ "id": "3-6",
+ "ten": "Cây leo bám vào đâu?",
+ "yeuCauCanDat": [
+  "TNXH3-TV-01",
+  "TNXH3-TV-02"
+ ],
+ "toMo": {
+  "canh": "3-6",
+  "moTa": "Ông và Mầm bên giàn có dây bìm bìm và trầu không đang leo",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Thân bạn này mềm oặt mà leo cao thế!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Mỗi dây leo có một mẹo bám. Cháu thử nhé!",
+     "lon": "Cây leo không cần thân to, chỉ cần chỗ bám. Mỗi loài lại có mẹo riêng. Cháu cho leo thử nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Cây leo bám lên cao bằng gì?",
+  "luaChon": [
+   "Bằng keo dính",
+   "Mỗi loài một cách",
+   "Có người buộc lên"
+  ],
+  "nhinLai": [
+   "Không có keo đâu, có tua, có rễ và thân quấn.",
+   "Đúng rồi! Tua cuốn, thân quấn, rễ bám.",
+   "Ngoài rừng chẳng ai buộc mà cây vẫn leo."
+  ]
+ },
+ "khamPha": {
+  "module": "3-6-day-leo",
+  "thamSo": {
+   "moDau": "Ghép mỗi dây với chỗ bám hợp nhất nhé!",
+   "viec": "Chọn dây leo và chỗ bám",
+   "day": [
+    {
+     "id": "muop",
+     "ten": "Mướp",
+     "chao": "Mướp có những sợi tua xoăn tít.",
+     "kq": {
+      "luoi": {
+       "tot": true,
+       "noi": "Tua cuốn chặt từng sợi lưới như lò xo!"
+      },
+      "coc": {
+       "noi": "Cọc to quá, tua ngắn không ôm hết vòng."
+      },
+      "tuong": {
+       "noi": "Tường phẳng lì, tua chẳng có gì để cuốn."
+      }
+     }
+    },
+    {
+     "id": "bim-bim",
+     "ten": "Bìm bìm",
+     "chao": "Bìm bìm không có tua. Thân nó thích xoay vòng.",
+     "kq": {
+      "luoi": {
+       "noi": "Leo được đấy, nhưng lưới mềm cứ đung đưa. Tìm chỗ chắc hơn!"
+      },
+      "coc": {
+       "tot": true,
+       "noi": "Cả thân quấn quanh cọc, vòng nào chắc vòng ấy!"
+      },
+      "tuong": {
+       "noi": "Tường to thế, thân không quấn quanh được."
+      }
+     }
+    },
+    {
+     "id": "trau-khong",
+     "ten": "Trầu không",
+     "chao": "Trầu có rễ nhỏ mọc ra ở các mấu thân.",
+     "kq": {
+      "luoi": {
+       "noi": "Sợi lưới mảnh quá, rễ trầu không có chỗ bám."
+      },
+      "coc": {
+       "noi": "Cọc tre trơn bóng, rễ bám cứ tuột. Tìm chỗ nhám hơn!"
+      },
+      "tuong": {
+       "tot": true,
+       "noi": "Rễ nhỏ bám vào mặt tường nhám. Chắc ghê!"
+      }
+     }
+    }
+   ],
+   "gia": [
+    {
+     "id": "luoi",
+     "ten": "Lưới dây"
+    },
+    {
+     "id": "coc",
+     "ten": "Cọc tre"
+    },
+    {
+     "id": "tuong",
+     "ten": "Tường gạch"
+    }
+   ],
+   "nutHoi": "Leo cao để làm gì?",
+   "hoi": {
+    "cau": "Vì sao cây leo muốn lên cao?",
+    "chon": [
+     {
+      "chu": "Để ngắm cảnh",
+      "kq": "Hi hi, cây đâu có mắt! Trên cao có gì nhiều hơn nhỉ?"
+     },
+     {
+      "chu": "Để đón nhiều ánh sáng",
+      "kq": "Đúng! Lên cao thì ít bị cây khác che nắng.",
+      "tot": true
+     },
+     {
+      "chu": "Để tránh đất bẩn",
+      "kq": "Rễ vẫn ở dưới đất mà. Lá mới cần lên cao."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Có cây leo bằng tua cuốn.",
+   "Có cây quấn cả thân.",
+   "Có cây bám bằng rễ nhỏ."
+  ],
+  "lon": [
+   "Thân leo mềm, phải dựa vào vật khác để lên cao.",
+   "Mướp có tua cuốn, bìm bìm quấn thân, trầu bám bằng rễ ở mấu.",
+   "Leo cao giúp lá nhận được nhiều ánh sáng."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Thân đứng, leo hay bò?",
+  "loiMo": "Nhìn dáng thân rồi xếp nhé.",
+  "thuMuc": "cay",
+  "deBe": {
+   "gio": [
+    {
+     "id": "dung",
+     "ten": "Thân đứng"
+    },
+    {
+     "id": "leo",
+     "ten": "Thân leo"
+    }
+   ],
+   "mon": [
+    {
+     "id": "muop",
+     "ten": "Mướp",
+     "gio": [
+      "leo"
+     ],
+     "dung": "Mướp leo giàn bằng tua!",
+     "goiY": "Cây này cần giàn mới lên cao."
+    },
+    {
+     "id": "cau",
+     "ten": "Cau",
+     "gio": [
+      "dung"
+     ],
+     "dung": "Cau đứng thẳng tắp!",
+     "goiY": "Cây này cao tám que đấy."
+    },
+    {
+     "id": "bim-bim",
+     "ten": "Bìm bìm",
+     "gio": [
+      "leo"
+     ],
+     "dung": "Bìm bìm quấn quanh cọc!",
+     "goiY": "Thân cây này xoay vòng."
+    },
+    {
+     "id": "ngo",
+     "ten": "Ngô",
+     "gio": [
+      "dung"
+     ],
+     "dung": "Ngô tự đứng giữa ruộng!",
+     "goiY": "Cây này không cần cọc."
+    },
+    {
+     "id": "trau-khong",
+     "ten": "Trầu không",
+     "gio": [
+      "leo"
+     ],
+     "dung": "Trầu ôm lấy thân cau!",
+     "goiY": "Cây này có rễ bám ở mấu."
+    },
+    {
+     "id": "xoai",
+     "ten": "Xoài",
+     "gio": [
+      "dung"
+     ],
+     "dung": "Xoài có thân gỗ to khỏe!",
+     "goiY": "Cây này che mát được."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "dung",
+     "ten": "Thân đứng"
+    },
+    {
+     "id": "leo",
+     "ten": "Thân leo"
+    },
+    {
+     "id": "bo",
+     "ten": "Thân bò"
+    }
+   ],
+   "mon": [
+    {
+     "id": "trau-khong",
+     "ten": "Trầu không",
+     "gio": [
+      "leo"
+     ],
+     "dung": "Trầu bám bằng rễ mọc ở mấu thân.",
+     "goiY": "Cây này cần cọc hoặc tường."
+    },
+    {
+     "id": "dau-tay",
+     "ten": "Dâu tây",
+     "gio": [
+      "bo"
+     ],
+     "dung": "Dâu tây bò, chỗ chạm đất ra cây con.",
+     "goiY": "Thân cây này nằm sát đất."
+    },
+    {
+     "id": "keo",
+     "ten": "Keo lá to",
+     "gio": [
+      "dung"
+     ],
+     "dung": "Keo thân gỗ, trồng thành rừng.",
+     "goiY": "Cây này đứng một mình được."
+    },
+    {
+     "id": "thanh-long",
+     "ten": "Thanh long",
+     "gio": [
+      "leo"
+     ],
+     "dung": "Thanh long bám trụ bằng rễ khí.",
+     "goiY": "Người ta dựng trụ cho cây này."
+    },
+    {
+     "id": "rau-muong-bien",
+     "ten": "Rau muống biển",
+     "gio": [
+      "bo"
+     ],
+     "dung": "Bò dài trên cát, giữ cồn cát.",
+     "goiY": "Cây này phủ kín bãi cát."
+    },
+    {
+     "id": "ca-tim",
+     "ten": "Cà tím",
+     "gio": [
+      "dung"
+     ],
+     "dung": "Cà tím mọc thành bụi đứng.",
+     "goiY": "Cây này không cần giàn."
+    }
+   ],
+   "loiMo": "Thân đứng, thân leo hay thân bò?"
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu tìm một cây leo, xem nó bám bằng tua, thân hay rễ.",
+   "lon": "Cháu tìm hai cây leo gần nhà. Vẽ lại chỗ bám của từng cây và ghi: tua cuốn, thân quấn hay rễ bám."
+  },
+  "anToan": "Đi cùng người lớn. Chỉ nhìn, không kéo dây leo xuống. Không leo giàn, leo tường. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu tìm đủ ba mẹo leo. Ông cảm ơn cháu.",
+  "lon": "Cháu ghép đúng dây leo với chỗ bám. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "trau-khong",
+   "bim-bim",
+   "muop"
+  ],
+  "cayVuon": "trau-khong"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Tua cuốn biết tìm chỗ bám à?",
+   "dap": "Tua xoay chầm chậm trong không khí. Chạm vào vật gì, phía chạm lớn chậm lại nên tua cong và cuốn lấy vật đó."
+  },
+  {
+   "hoi": "Dây leo có hại cây to không?",
+   "dap": "Phần lớn chỉ mượn chỗ dựa. Nhưng dây quá dày có thể che hết nắng của cây to."
+  },
+  {
+   "hoi": "Sao người ta trồng trầu cạnh cau?",
+   "dap": "Cau thân thẳng làm chỗ cho trầu leo. Vườn ngày xưa hay có đôi bạn này."
+  }
+ ],
+ "daoSau": [
+  "Cây leo tiết kiệm được rất nhiều gỗ vì không phải làm thân to để tự đứng. Phần dành dụm ấy dùng để vươn dài thật nhanh, đưa lá lên chỗ có nắng. Đổi lại, chúng luôn cần một vật tựa.",
+  "Tua cuốn có thể là thân, lá hoặc cuống lá biến đổi thành. Khi đã cuốn chắc, tua xoắn lại như lò xo, kéo cây lại gần chỗ bám. Gió giật thì lò xo giãn ra, nên dây ít bị đứt.",
+  "Cây leo cảm nhận được sự va chạm. Khi tua chạm vào cọc, phía không chạm lớn nhanh hơn phía chạm, nên tua cong lại và ôm lấy cọc. Đó là chuyển động do lớn lên, chậm tới mức mắt ta khó thấy.",
+  "Bìm bìm quấn cả thân quanh cọc mảnh; cọc to quá thì thân không ôm nổi. Cây leo bằng rễ bám thì ngược lại, hợp với mặt rộng và nhám như thân cây to hay tường."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Vine (cây leo) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Vine"
+  },
+  {
+   "ten": "Wikipedia: Tendril (tua cuốn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Tendril"
+  },
+  {
+   "ten": "Wikipedia: Betel (trầu không) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Betel"
+  },
+  {
+   "ten": "Wikipedia: Ipomoea purpurea (bìm bìm tía) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Ipomoea_purpurea"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

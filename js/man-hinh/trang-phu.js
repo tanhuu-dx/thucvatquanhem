@@ -15,7 +15,7 @@ export async function manGocThayCo() {
       tao('tbody', {}, await Promise.all(v.tram.map(async t => {
         if (!t.sanSang) return tao('tr', {}, tao('td', {}, t.ten), tao('td', { colspan: '2', class: 'phu' }, 'Đang soạn'));
         const d = await taiJson(`noi-dung/tram/${t.id}.json`), p = phieu.find(x => x.tram === t.id);
-        return tao('tr', {}, tao('td', {}, tao('a', { href: `#/tram/${t.id}` }, t.ten)), tao('td', {}, d.yeuCauCanDat.map(m => c.yeuCau[m]).join('. ')), tao('td', {}, p ? tao('a', { href: `#/phieu/${p.id}` }, 'In phiếu') : ''));
+        return tao('tr', {}, tao('td', {}, tao('a', { href: `#/tram/${t.id}` }, t.ten), t.moRong && tao('span', { class: 'nhan mo-rong' }, 'Mở rộng')), tao('td', {}, t.moRong && 'Đi xa hơn bài học. Gần với: ', d.yeuCauCanDat.map(m => c.yeuCau[m]).join('. ')), tao('td', {}, p ? tao('a', { href: `#/phieu/${p.id}` }, 'In phiếu') : ''));
       }))))))));
   return trang('Góc thầy cô', tao('p', {}, c.moDau), tao('p', { class: 'the an-toan' }, tao('strong', {}, 'Lưu ý: '), c.canhBao),
     muc('Gợi ý một tiết 35 phút', tao('ol', {}, c.nhip.map(([ten, gio, ke]) => tao('li', {}, tao('strong', {}, `${ten} (${gio}). `), ke)))),
@@ -28,8 +28,12 @@ export async function manGocThayCo() {
 export async function manTacGia() {
   const tg = await taiJson('noi-dung/tac-gia.json');
   const dong = [['Người làm', tg.ten], ['Đơn vị', tg.donVi], ['Lời ngỏ', tg.loiNgo], ['Liên hệ', tg.lienHe]].filter(d => d[1]);
-  return trang('Tác giả', tao('div', { class: 'the' },
-    dong.length ? dong.map(([k, v]) => tao('p', {}, tao('strong', {}, `${k}: `), v)) : 'Thông tin tác giả sẽ được bổ sung.'));
+  return trang('Tác giả', tao('div', {},
+    dong.length > 0 && tao('div', { class: 'the' }, dong.map(([k, v]) => tao('p', {}, tao('strong', {}, `${k}: `), v))),
+    tao('section', { class: 'the' }, tao('h2', {}, 'Về trang này'),
+      tao('p', {}, 'Trang giúp trẻ 6 đến 11 tuổi khám phá cây cối bằng cách đoán, thử rồi ra ngoài đời quan sát.'),
+      tao('p', {}, 'Nội dung chưa có giáo viên duyệt. Nguồn tham khảo nằm ở mục Đào sâu của từng trạm.'),
+      tao('p', {}, 'Trang không cần tài khoản, không có quảng cáo và không thu thập dữ liệu. Sao, cây và sổ tay chỉ lưu trên máy của em.'))));
 }
 
 let tin = '';

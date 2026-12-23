@@ -1,0 +1,312 @@
+{
+ "vung": 3,
+ "lop": 3,
+ "id": "3-8",
+ "ten": "Tờ giấy đến từ đâu?",
+ "yeuCauCanDat": [
+  "TNXH3-TV-03"
+ ],
+ "toMo": {
+  "canh": "3-8",
+  "moTa": "Ông và Mầm phơi giấy bên hàng cây keo",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Tờ giấy này từng là cây à?"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Đúng đấy. Mình làm lại giấy cũ thành giấy mới nhé!",
+     "lon": "Giấy làm từ sợi gỗ, như gỗ cây keo kia. Giấy cũ còn làm lại được nữa. Mình thử nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Giấy viết thường được làm từ phần nào của cây?",
+  "luaChon": [
+   "Lá cây",
+   "Gỗ thân cây",
+   "Hoa"
+  ],
+  "nhinLai": [
+   "Lá mềm và ít sợi, khó làm giấy viết.",
+   "Đúng rồi! Gỗ có nhiều sợi nhỏ đan thành giấy.",
+   "Hoa mỏng manh lắm, không làm giấy viết được."
+  ]
+ },
+ "khamPha": {
+  "module": "3-8-tai-giay",
+  "thamSo": {
+   "moDau": "Có chồng giấy viết kín rồi. Làm gì trước nhỉ?",
+   "buoc": [
+    {
+     "chu": "Xé nhỏ",
+     "ta": "Giấy đã xé thành mảnh nhỏ",
+     "noi": "Xoẹt xoẹt! Mảnh nhỏ thì mau mềm.",
+     "som": ""
+    },
+    {
+     "chu": "Ngâm nước",
+     "ta": "Mảnh giấy ngâm trong chậu nước",
+     "noi": "Giấy hút nước, mềm dần ra.",
+     "som": "Giấy còn nguyên tờ, ngâm lâu mềm lắm. Xé đã nhé!"
+    },
+    {
+     "chu": "Đánh tơi",
+     "ta": "Chậu bột giấy trắng đục đầy sợi nhỏ",
+     "noi": "Thành bột rồi! Nhìn kìa, toàn sợi bé xíu.",
+     "som": "Giấy khô thì đánh sao tơi được? Cần nước đã."
+    },
+    {
+     "chu": "Vớt lên khung lưới",
+     "ta": "Khung lưới giữ lại một lớp sợi mỏng, nước chảy xuống",
+     "noi": "Nước chảy đi, sợi nằm lại đan vào nhau.",
+     "som": "Chưa có bột giấy thì vớt lên cái gì?"
+    },
+    {
+     "chu": "Ép và phơi khô",
+     "ta": "Tờ giấy mới phơi trên dây dưới nắng",
+     "noi": "Tờ giấy mới! Hơi ngà nhưng viết được.",
+     "som": "Phải có lớp giấy ướt rồi mới đem phơi chứ."
+    }
+   ],
+   "nutSoi": "Làm lại mãi được không?",
+   "soi": {
+    "viec": "Kéo số lần làm lại giấy",
+    "moDau": "Đây là sợi giấy phóng to. Kéo thử nhé!",
+    "nut": "Trộn thêm sợi mới",
+    "muc": [
+     {
+      "tu": 0,
+      "noi": "Giấy mới, sợi dài và dai."
+     },
+     {
+      "tu": 1,
+      "noi": "Làm lại một lần, sợi ngắn đi chút."
+     },
+     {
+      "tu": 3,
+      "noi": "Sợi ngắn dần, giấy bở hơn."
+     },
+     {
+      "tu": 6,
+      "noi": "Sợi cụt ngủn! Khó đan thành giấy rồi."
+     }
+    ]
+   },
+   "hoi": {
+    "cau": "Có sợi mới, giấy lại dai. Vậy cách nào đỡ tốn cây nhất?",
+    "chon": [
+     {
+      "chu": "Dùng thoải mái rồi làm lại",
+      "kq": "Lần nào làm lại cũng cần nước, điện và sợi mới."
+     },
+     {
+      "chu": "Dùng ít, viết hai mặt, rồi mới làm lại",
+      "kq": "Đúng! Dùng ít trước, làm lại sau.",
+      "tot": true
+     },
+     {
+      "chu": "Không dùng giấy nữa",
+      "kq": "Mình vẫn cần sách vở mà. Dùng khéo là được."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Giấy làm từ sợi gỗ.",
+   "Giấy cũ làm lại được.",
+   "Viết hai mặt để đỡ tốn cây."
+  ],
+  "lon": [
+   "Giấy là rất nhiều sợi nhỏ từ gỗ đan vào nhau.",
+   "Giấy cũ làm lại được vài lần, mỗi lần sợi ngắn đi.",
+   "Dùng ít và viết hai mặt có lợi hơn là chỉ trông vào làm lại."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Giấy nào làm lại được?",
+  "loiMo": "Món nào cho vào thùng giấy cũ được?",
+  "deBe": {
+   "gio": [
+    {
+     "id": "duoc",
+     "ten": "Thùng giấy cũ"
+    },
+    {
+     "id": "khong",
+     "ten": "Không bỏ vào"
+    }
+   ],
+   "mon": [
+    {
+     "id": "v-vo",
+     "ten": "Vở viết hết",
+     "gio": [
+      "duoc"
+     ],
+     "dung": "Vở cũ thành giấy mới!",
+     "goiY": "Món này làm từ gỗ thông đấy."
+    },
+    {
+     "id": "r-giay",
+     "ten": "Giấy vụn",
+     "gio": [
+      "duoc"
+     ],
+     "dung": "Giấy vụn cũng quý!",
+     "goiY": "Món này xé ra là ngâm được ngay."
+    },
+    {
+     "id": "r-nilong",
+     "ten": "Túi ni lông",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Ni lông không phải giấy!",
+     "goiY": "Ngâm nước mãi mà món này không mềm."
+    },
+    {
+     "id": "r-vochuoi",
+     "ten": "Vỏ chuối",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Vỏ chuối đem ủ thành đất nhé!",
+     "goiY": "Món này ướt, làm bẩn giấy mất."
+    },
+    {
+     "id": "r-chai",
+     "ten": "Chai nhựa",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Chai nhựa có thùng riêng!",
+     "goiY": "Món này cứng và không có sợi gỗ."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "giay",
+     "ten": "Thùng giấy cũ"
+    },
+    {
+     "id": "nhua",
+     "ten": "Thùng nhựa"
+    },
+    {
+     "id": "u",
+     "ten": "Thùng ủ"
+    }
+   ],
+   "mon": [
+    {
+     "id": "v-vo",
+     "ten": "Vở viết hết",
+     "gio": [
+      "giay"
+     ],
+     "dung": "Nhớ gỡ bìa ni lông trước nhé.",
+     "goiY": "Món này có nhiều sợi gỗ."
+    },
+    {
+     "id": "r-chai",
+     "ten": "Chai nhựa",
+     "gio": [
+      "nhua"
+     ],
+     "dung": "Tráng sạch rồi hãy bỏ vào.",
+     "goiY": "Món này không có sợi gỗ."
+    },
+    {
+     "id": "r-vochuoi",
+     "ten": "Vỏ chuối",
+     "gio": [
+      "u"
+     ],
+     "dung": "Vỏ chuối ủ sẽ thành mùn.",
+     "goiY": "Món này mục được trong đất."
+    },
+    {
+     "id": "r-giay",
+     "ten": "Giấy vụn",
+     "gio": [
+      "giay"
+     ],
+     "dung": "Giấy sạch, khô mới làm lại tốt.",
+     "goiY": "Món này xé ra ngâm được."
+    },
+    {
+     "id": "r-larung",
+     "ten": "Lá rụng",
+     "gio": [
+      "u"
+     ],
+     "dung": "Lá khô là phần nâu của đống ủ.",
+     "goiY": "Món này từ cây rơi xuống."
+    }
+   ],
+   "loiMo": "Mỗi món nên đi về đâu?"
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu gom giấy viết một mặt, đóng thành quyển nháp.",
+   "lon": "Cháu cùng người lớn làm một tờ giấy: xé giấy cũ, ngâm qua đêm, bóp tơi, vớt bằng rổ mắt nhỏ rồi phơi."
+  },
+  "anToan": "Làm cùng người lớn, chỉ dùng tay và nước sạch, không dùng thuốc tẩy. Đổ chậu nước ngay sau khi làm. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu biến giấy cũ thành giấy mới. Ông cảm ơn cháu.",
+  "lon": "Cháu biết dùng giấy cho khéo. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "keo",
+   "thong"
+  ],
+  "cayVuon": "keo"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Một cây làm được bao nhiêu giấy?",
+   "dap": "Tùy cây to nhỏ và loại giấy. Người ta thường trồng rừng keo riêng để làm giấy, chặt xong lại trồng."
+  },
+  {
+   "hoi": "Ngày xưa ông bà viết trên gì?",
+   "dap": "Người Việt làm giấy dó từ vỏ cây dó, dai và bền. Có nơi viết trên lá buông, trên tre."
+  },
+  {
+   "hoi": "Sao giấy làm lại hơi xám?",
+   "dap": "Vì còn sót chút mực cũ. Nhà máy có thể rửa mực, còn ở nhà thì để vậy cũng đẹp."
+  }
+ ],
+ "daoSau": [
+  "Gỗ được nghiền hoặc nấu cho rời ra thành bột sợi. Bột hòa với nhiều nước, đổ lên lưới, nước chảy đi còn sợi ở lại đan vào nhau. Ép và làm khô thì các sợi dính chặt thành tờ giấy.",
+  "Mỗi lần làm lại, sợi giấy bị gãy ngắn đi nên giấy kém dai. Vì vậy, nhà máy thường trộn thêm sợi mới. Số lần trong phần chơi là minh họa, còn thực tế tùy loại giấy và cách làm.",
+  "Khi làm giấy ở lớp, người lớn nên xé giấy, ngâm và xay bột, trẻ lo phần tráng và ép nước. Giấy có lớp nhựa bóng, giấy dính dầu mỡ khó làm lại được, nên cần để riêng khi gom giấy cũ.",
+  "Keo lá to lớn nhanh, cao 7 đến 30 mét, được trồng thành rừng để lấy gỗ và bột giấy. Rễ keo có những nốt nhỏ chứa vi khuẩn biết lấy đạm từ không khí, nhờ vậy cây sống được ở đất nghèo."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Papermaking (làm giấy) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Papermaking"
+  },
+  {
+   "ten": "Wikipedia: Paper recycling (tái chế giấy) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Paper_recycling"
+  },
+  {
+   "ten": "Wikipedia: Acacia mangium (keo lá to) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Acacia_mangium"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

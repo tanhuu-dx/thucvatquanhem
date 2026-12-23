@@ -1,0 +1,300 @@
+{
+ "vung": 4,
+ "lop": 4,
+ "id": "4-6",
+ "ten": "Nước trong cây bay đi đâu?",
+ "yeuCauCanDat": [
+  "KH4-TV-03"
+ ],
+ "toMo": {
+  "canh": "4-6",
+  "moTa": "Mầm nhìn chiếc túi trong trùm cành lá, bên trong đọng nước",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Mình tưới cây mỗi ngày. Nước đi đâu hết rồi?"
+   },
+   {
+    "ai": "dom",
+    "cau": {
+     "be": "Trùm một cái túi lên cành là lộ ngay!",
+     "lon": "Nước trốn đi mà mắt không thấy. Trùm túi trong lên cành, đợi vài giờ là lộ ngay!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Rễ hút nước vào. Phần lớn nước ấy đi đâu?",
+  "luaChon": [
+   "Nằm mãi trong cây",
+   "Bay ra ngoài qua lá",
+   "Chảy ngược về đất"
+  ],
+  "nhinLai": [
+   "Cây chỉ giữ lại một phần rất nhỏ thôi.",
+   "Đúng rồi! Nước bay ra qua lá thành hơi.",
+   "Nước đi một chiều từ rễ lên lá là chính."
+  ]
+ },
+ "khamPha": {
+  "module": "4-6-tui-trum",
+  "thamSo": {
+   "moDau": "Chọn số lá và chỗ đặt, rồi đợi xem túi có gì.",
+   "viec": "Làm ít nhất bốn lần thử",
+   "gio": 3,
+   "la": [
+    {
+     "id": "khong",
+     "chu": "Không lá",
+     "so": 0
+    },
+    {
+     "id": "it",
+     "chu": "4 lá",
+     "so": 4
+    },
+    {
+     "id": "nhieu",
+     "chu": "10 lá",
+     "so": 10
+    }
+   ],
+   "cho": [
+    {
+     "id": "nang",
+     "chu": "Ngoài nắng",
+     "ngan": "nắng"
+    },
+    {
+     "id": "ram",
+     "chu": "Trong râm",
+     "ngan": "râm"
+    }
+   ],
+   "ml": {
+    "khong-nang": 0,
+    "khong-ram": 0,
+    "it-nang": 5,
+    "it-ram": 2,
+    "nhieu-nang": 12,
+    "nhieu-ram": 5
+   },
+   "khong": "Túi khô ráo! Không lá thì hầu như không có nước.",
+   "co": "Trong túi có nước đọng rồi!",
+   "noi": {
+    "it-nang": "Bốn lá ngoài nắng: nước đọng thành giọt.",
+    "it-ram": "Bốn lá trong râm: chỉ mờ mờ hơi nước.",
+    "nhieu-nang": "Ồ, cả vũng nước! Mười lá ngoài nắng nhiều nhất.",
+    "nhieu-ram": "Mười lá trong râm: có nước, mà ít hơn ngoài nắng."
+   },
+   "thieuLa": "Thử cả cành không lá nhé!",
+   "thieuSang": "Giữ nguyên số lá, đổi nắng sang râm xem!",
+   "thieu": "Thử thêm một kiểu nữa nhé!",
+   "nutHoi": "Đọc sổ thí nghiệm",
+   "hoi": [
+    {
+     "cau": "Nhìn sổ xem. Nước trong túi từ đâu ra?",
+     "chon": [
+      {
+       "chu": "Từ không khí chui vào túi",
+       "kq": "Vậy sao túi trùm cành không lá lại khô?"
+      },
+      {
+       "chu": "Từ lá cây",
+       "kq": "Đúng! Không lá thì túi khô, nhiều lá thì nhiều nước.",
+       "tot": true
+      },
+      {
+       "chu": "Từ đất",
+       "kq": "Túi buộc kín trên cành, không chạm đất mà."
+      }
+     ]
+    },
+    {
+     "cau": "Trưa nắng gắt, cây nào cần nhiều nước hơn?",
+     "chon": [
+      {
+       "chu": "Cây nhiều lá, đứng ngoài nắng",
+       "kq": "Đúng! Nhiều cửa mở, nắng lại to.",
+       "tot": true
+      },
+      {
+       "chu": "Cây ít lá, đứng trong râm",
+       "kq": "Trong sổ, kiểu này mất nước ít mà."
+      },
+      {
+       "chu": "Hai cây như nhau",
+       "kq": "So lại hai dòng trong sổ xem."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Nước đi từ rễ lên lá.",
+   "Từ lá, nước bay ra thành hơi.",
+   "Nắng to thì cây mất nhiều nước."
+  ],
+  "lon": [
+   "Cây thoát hơi nước chủ yếu qua các lỗ khí trên lá.",
+   "Nhiều lá, nhiều nắng thì nước thoát ra càng nhiều.",
+   "Thoát hơi nước làm mát lá và kéo nước từ rễ đi lên."
+  ]
+ },
+ "choi": {
+  "loai": "tinh-huong",
+  "ten": "Giữ nước cho cây",
+  "deBe": {
+   "canh": [
+    {
+     "anh": "h-khokhat",
+     "ke": "Trưa hè, lá cây rũ xuống.",
+     "chon": [
+      {
+       "chu": "Đưa chậu vào chỗ râm, tưới lúc mát",
+       "kq": "Lá đỡ mất nước, chiều lại tươi!",
+       "tot": true
+      },
+      {
+       "chu": "Phơi nắng thêm cho khỏe",
+       "kq": "Nắng to, nước bay còn nhanh hơn nữa."
+      }
+     ]
+    },
+    {
+     "anh": "cay-con",
+     "ke": "Vừa chuyển cây sang chậu mới, rễ còn yếu.",
+     "chon": [
+      {
+       "chu": "Để ngoài nắng gắt ngay",
+       "kq": "Rễ chưa hút kịp mà lá mất nước, cây héo đấy."
+      },
+      {
+       "chu": "Để chỗ râm vài hôm",
+       "kq": "Đúng! Đợi rễ khỏe rồi mới ra nắng.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "bong-mat",
+     "ke": "Dưới tán cây to mát hơn ngoài sân.",
+     "chon": [
+      {
+       "chu": "Vì lá che nắng và thả hơi nước",
+       "kq": "Đúng! Cây như chiếc quạt phun sương.",
+       "tot": true
+      },
+      {
+       "chu": "Vì trong thân cây có đá lạnh",
+       "kq": "Hi hi, không có đá đâu!"
+      }
+     ]
+    }
+   ]
+  },
+  "deLon": {
+   "canh": [
+    {
+     "anh": "cay-con",
+     "ke": "Người ta cắt bớt lá khi bứng cây to đi trồng.",
+     "chon": [
+      {
+       "chu": "Để cây bớt mất nước khi rễ còn đau",
+       "kq": "Đúng! Ít lá thì ít cửa cho nước ra.",
+       "tot": true
+      },
+      {
+       "chu": "Để cây nhẹ hơn cho dễ khiêng",
+       "kq": "Có nhẹ hơn, nhưng lý do chính là giữ nước."
+      }
+     ]
+    },
+    {
+     "anh": "h-khokhat",
+     "ke": "Buổi tối, túi trùm lá có ít nước hẳn.",
+     "chon": [
+      {
+       "chu": "Vì cây ngủ, không làm gì cả",
+       "kq": "Cây vẫn hô hấp cả đêm mà."
+      },
+      {
+       "chu": "Vì phần lớn lỗ khí khép lại",
+       "kq": "Đúng! Tối thì đa số cây khép bớt cửa.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "k-lokhi",
+     "ke": "Bôi kín mặt dưới lá, nước thoát giảm nhiều.",
+     "chon": [
+      {
+       "chu": "Vì mặt dưới có nhiều lỗ khí",
+       "kq": "Chuẩn! Ở nhiều cây, lỗ khí tập trung mặt dưới.",
+       "tot": true
+      },
+      {
+       "chu": "Vì mặt dưới tối hơn",
+       "kq": "Tối hơn thật, nhưng hãy nghĩ tới các cửa bé xíu."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu cùng người lớn trùm túi trong lên một cành, chiều ra xem.",
+   "lon": "Cháu cùng người lớn trùm hai túi trong lên hai cành: một cành ngoài nắng, một cành trong râm. Sau ba giờ so nước đọng rồi tháo túi."
+  },
+  "anToan": "Làm cùng người lớn, chọn cây trong chậu mà người lớn biết rõ. Không trùm túi lên đầu, lên mặt ai. Xong thì tháo túi, cất đi và rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu bắt được giọt nước tàng hình. Ông cảm ơn cháu.",
+  "lon": "Cháu làm thí nghiệm rất công bằng. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "khoai-mon"
+  ],
+  "cayVuon": "khoai-mon"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Vì sao cây phải để nước bay đi?",
+   "dap": "Lỗ khí mở ra để lấy khí các-bô-níc nấu ăn. Cửa mở thì nước cũng thoát ra. Nhờ đó cây mát và nước từ rễ được kéo lên."
+  },
+  {
+   "hoi": "Sáng sớm mép lá có giọt nước, đó là gì?",
+   "dap": "Có thể là sương. Có khi là nước cây ứa ra ở mép lá vì đêm qua rễ hút nhiều mà lá thoát ít."
+  },
+  {
+   "hoi": "Cây ở sa mạc làm thế nào?",
+   "dap": "Nhiều loài mở lỗ khí ban đêm, có áo sáp hoặc lá rất nhỏ để giữ nước."
+  }
+ ],
+ "daoSau": [
+  "Phần lớn nước rễ hút lên, khoảng 97 đến 99,5 phần trăm, thoát ra khỏi cây dưới dạng hơi. Chỉ một phần rất nhỏ được giữ lại để cây lớn lên và làm thức ăn.",
+  "Nước thoát qua các lỗ khí, thường nằm nhiều ở mặt dưới lá. Khi hơi nước bay đi, cột nước trong các ống dẫn bị kéo lên theo. Nhờ vậy nước lên được tới ngọn những cây rất cao mà cây không cần bơm.",
+  "Khi làm thật, dùng túi trong, sạch, buộc nhẹ quanh một cành lá của cây quen thuộc rồi tháo ra sau vài giờ. Để lâu dưới nắng, trong túi rất nóng và lá có thể hỏng. Nên có người lớn cùng làm và cất túi sau khi xong.",
+  "Con số phần nước trong túi là minh họa để so sánh, không phải kết quả đo. Khi làm thật, em có thể thấy khác, tùy loại cây, gió, độ ẩm và nhiệt độ hôm đó."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Transpiration (thoát hơi nước) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Transpiration"
+  },
+  {
+   "ten": "Wikipedia: Stoma (lỗ khí) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Stoma"
+  },
+  {
+   "ten": "Wikipedia: Taro (khoai môn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Taro"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

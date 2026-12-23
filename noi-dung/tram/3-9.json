@@ -1,0 +1,281 @@
+{
+ "vung": 3,
+ "lop": 3,
+ "id": "3-9",
+ "ten": "Chiếc đồng hồ bằng hoa",
+ "yeuCauCanDat": [
+  "TNXH3-TV-01"
+ ],
+ "toMo": {
+  "canh": "3-9",
+  "moTa": "Đốm bay bên vườn hoa quỳnh, hoa phấn, mười giờ lúc chiều muộn",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Đêm nào mình cũng thấy hoa quỳnh nở. Bạn thì sao?"
+   },
+   {
+    "ai": "mam",
+    "cau": {
+     "be": "Ban ngày hoa quỳnh ngủ mà! Mình canh giờ hoa nhé.",
+     "lon": "Mình toàn thấy bìm bìm và mười giờ thôi. Hay mỗi hoa nở một giờ? Mình canh thử nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Các loài hoa có nở cùng một giờ không?",
+  "luaChon": [
+   "Có, sáng ra cùng nở",
+   "Không, mỗi loài một giờ",
+   "Lúc nào hoa cũng nở"
+  ],
+  "nhinLai": [
+   "Có loài đợi tới đêm mới nở cơ.",
+   "Đúng rồi! Sáng, trưa, chiều, đêm đều có hoa nở.",
+   "Nhiều hoa khép lại khi hết giờ của mình."
+  ]
+ },
+ "khamPha": {
+  "module": "3-9-dong-ho-hoa",
+  "thamSo": {
+   "moDau": "Kéo thanh giờ, xem hoa nào mở, hoa nào khép.",
+   "hoa": [
+    {
+     "id": "bim-bim",
+     "ten": "Bìm bìm",
+     "tu": 5,
+     "den": 11,
+     "mau": "#7a55d6",
+     "vien": "#4f36a0",
+     "canh": 5
+    },
+    {
+     "id": "muoi-gio",
+     "ten": "Mười giờ",
+     "tu": 9,
+     "den": 15,
+     "mau": "#ff4f8b",
+     "vien": "#b52d5e",
+     "canh": 7,
+     "canNang": true
+    },
+    {
+     "id": "hoa-phan",
+     "ten": "Hoa phấn",
+     "tu": 16,
+     "den": 8,
+     "mau": "#e8308a",
+     "vien": "#a01c5e",
+     "canh": 5
+    },
+    {
+     "id": "hoa-quynh",
+     "ten": "Quỳnh",
+     "tu": 21,
+     "den": 4,
+     "mau": "#fffdf6",
+     "vien": "#c9c2a8",
+     "canh": 12
+    }
+   ],
+   "khach": [
+    {
+     "viec": "Bà muốn ngắm bìm bìm nở",
+     "hoa": "bim-bim",
+     "dung": "Đúng giờ rồi! Bìm bìm nở buổi sáng.",
+     "sai": "Bìm bìm đang khép. Thử sáng sớm xem!"
+    },
+    {
+     "viec": "Bé Na tìm lúc mười giờ nở mà bìm bìm đã khép",
+     "hoa": "muoi-gio",
+     "khong": "bim-bim",
+     "dung": "Chuẩn! Quãng trưa, mười giờ còn cười tươi.",
+     "sai": "Hoa mười giờ chưa mở. Đợi nắng lên cao nhé.",
+     "saiKhac": "Bìm bìm còn đang nở kìa. Muộn hơn chút nữa!"
+    },
+    {
+     "viec": "Mẹ đi làm về, muốn thấy hoa phấn mà quỳnh chưa nở",
+     "hoa": "hoa-phan",
+     "khong": "hoa-quynh",
+     "dung": "Chiều muộn là giờ của hoa phấn!",
+     "sai": "Hoa phấn còn ngủ. Đợi chiều đã.",
+     "saiKhac": "Quỳnh nở mất rồi! Sớm hơn chút nhé."
+    },
+    {
+     "viec": "Bướm đêm tìm hoa quỳnh",
+     "hoa": "hoa-quynh",
+     "dung": "Quỳnh nở trắng trong đêm! Bướm đêm vui lắm.",
+     "sai": "Quỳnh chưa nở. Đợi đêm khuya nhé!"
+    }
+   ],
+   "nutMua": "Trời mưa lúc 10 giờ thì sao?",
+   "mua": "Mười giờ khép lại rồi! Bạn này nhìn nắng, không nhìn đồng hồ."
+  }
+ },
+ "voLe": {
+  "be": [
+   "Mỗi loài hoa có giờ nở riêng.",
+   "Có hoa nở ngày, có hoa nở đêm.",
+   "Trời mưa, hoa mười giờ khép lại."
+  ],
+  "lon": [
+   "Hoa mở vào lúc khách hay tới: ong ban ngày, bướm đêm ban đêm.",
+   "Hoa đêm thường màu trắng và thơm để khách dễ tìm.",
+   "Giờ nở còn tùy nắng, mưa và mùa, nên đồng hồ hoa chỉ gần đúng."
+  ]
+ },
+ "choi": {
+  "loai": "doan-cay",
+  "ten": "Đố cháu hoa nào đang nở?",
+  "cay": [
+   {
+    "id": "bim-bim",
+    "ten": "Bìm bìm",
+    "net": "hình loa tím, leo hàng rào."
+   },
+   {
+    "id": "muoi-gio",
+    "ten": "Hoa mười giờ",
+    "net": "thấp, lá mọng, nhiều màu."
+   },
+   {
+    "id": "hoa-phan",
+    "ten": "Hoa phấn",
+    "net": "loa nhỏ hồng, vàng."
+   },
+   {
+    "id": "hoa-quynh",
+    "ten": "Hoa quỳnh",
+    "net": "hoa trắng to."
+   },
+   {
+    "id": "huong-duong",
+    "ten": "Hướng dương",
+    "net": "hoa vàng to như cái đĩa."
+   }
+  ],
+  "deBe": {
+   "do": [
+    {
+     "goiY": [
+      "Cả nhà thức khuya để ngắm.",
+      "Hoa trắng to, sáng ra đã tàn."
+     ],
+     "dap": "hoa-quynh",
+     "dung": "Hoa quỳnh! Chỉ nở trong đêm thôi."
+    },
+    {
+     "goiY": [
+      "Nắng lên cao hoa mới mở.",
+      "Tên hoa là tên một giờ đấy!"
+     ],
+     "dap": "muoi-gio",
+     "dung": "Hoa mười giờ! Nghe tên là biết."
+    },
+    {
+     "goiY": [
+      "Sáng sớm hoa đã mở loa tím.",
+      "Gần trưa hoa cụp lại."
+     ],
+     "dap": "bim-bim",
+     "dung": "Bìm bìm dậy sớm nhất vườn!"
+    }
+   ]
+  },
+  "deLon": {
+   "do": [
+    {
+     "goiY": [
+      "Hoa mở lúc bốn, năm giờ chiều.",
+      "Hạt đen như hạt tiêu, có độc, đừng nếm."
+     ],
+     "dap": "hoa-phan",
+     "dung": "Hoa phấn! Người Anh gọi là hoa bốn giờ."
+    },
+    {
+     "goiY": [
+      "Thân dẹt trông như lá.",
+      "Hoa thơm, nở khuya, tàn trước bình minh."
+     ],
+     "dap": "hoa-quynh",
+     "dung": "Hoa quỳnh! Họ hàng của xương rồng."
+    },
+    {
+     "goiY": [
+      "Lá mọng, chứa nước.",
+      "Trời nhiều mây thì hoa không mở."
+     ],
+     "dap": "muoi-gio",
+     "dung": "Hoa mười giờ canh nắng rất giỏi."
+    },
+    {
+     "goiY": [
+      "Thân quấn quanh cọc.",
+      "Mỗi bông chỉ nở một buổi sáng."
+     ],
+     "dap": "bim-bim",
+     "dung": "Bìm bìm! Mai lại có bông khác."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu chọn một bông hoa, xem lúc sáng, trưa, chiều.",
+   "lon": "Cháu ngắm một khóm hoa vào ba giờ khác nhau trong ngày. Ghi giờ, trời nắng hay mưa, hoa mở hay khép."
+  },
+  "anToan": "Đi cùng người lớn. Chỉ nhìn, không hái hoa, không nếm hạt hoa phấn vì hạt có độc. Trời tối thì xem trong sân nhà."
+ },
+ "camOn": {
+  "be": "Cháu mời khách đúng giờ hoa. Ông cảm ơn cháu.",
+  "lon": "Cháu đọc được chiếc đồng hồ bằng hoa. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "hoa-quynh",
+   "muoi-gio",
+   "hoa-phan"
+  ],
+  "cayVuon": "hoa-phan"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Hoa biết giờ bằng cách nào?",
+   "dap": "Trong cây có nhịp ngày đêm riêng. Ánh sáng và cái nóng mỗi ngày giúp nhịp ấy chạy đúng."
+  },
+  {
+   "hoi": "Vì sao có hoa chỉ nở ban đêm?",
+   "dap": "Vì khách của hoa bay ban đêm, như bướm đêm. Hoa trắng và thơm giúp khách tìm ra trong tối."
+  },
+  {
+   "hoi": "Có đồng hồ hoa thật không?",
+   "dap": "Nhà khoa học Lin-nê ở Thụy Điển từng nghĩ ra vườn hoa xem giờ. Nhưng trời mây mưa thì hoa hay chỉ sai giờ."
+  }
+ ],
+ "daoSau": [
+  "Hoa phấn mở vào khoảng bốn giờ chiều, thơm suốt đêm và khép vào buổi sáng. Khách của nó là những loài bướm đêm có vòi dài. Hạt và rễ hoa phấn có độc nên chỉ để ngắm.",
+  "Hoa mười giờ mở khi nắng đủ mạnh và khép khi trời nhiều mây, mưa hoặc tối. Vì vậy, cùng một khóm hoa, hôm nắng mở sớm, hôm âm u có khi không mở bông nào.",
+  "Cây có đồng hồ bên trong, chạy gần đúng một vòng ngày đêm và được ánh sáng chỉnh lại mỗi ngày. Ở thế kỷ 18, nhà thực vật học Linnaeus từng nghĩ tới một vườn hoa mà nhìn hoa nở là đoán được giờ.",
+  "Giờ nở trong phần chơi là giờ gần đúng. Ngoài đời, giờ ấy đổi theo giống hoa, theo mùa và theo nơi trồng. Hoa quỳnh thường mở dần từ tối và nở to nhất lúc khuya."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Morning glory (bìm bìm) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Morning_glory"
+  },
+  {
+   "ten": "Wikipedia: Mirabilis jalapa (hoa phấn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mirabilis_jalapa"
+  },
+  {
+   "ten": "Wikipedia: Epiphyllum oxypetalum (quỳnh) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Epiphyllum_oxypetalum"
+  },
+  {
+   "ten": "NC State Extension: Portulaca grandiflora (mười giờ) (tiếng Anh)",
+   "url": "https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

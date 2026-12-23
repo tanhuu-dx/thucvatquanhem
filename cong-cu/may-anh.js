@@ -23,7 +23,7 @@ export function chupCay(id) {
 const MAY = { fov: 29, tu: [0, 2.75, 13.2], nhin: [0, 2.2, 0] };
 export function mayCanh(tiLe) { const m = new T.PerspectiveCamera(MAY.fov, tiLe, 0.5, 80); m.position.set(...MAY.tu); m.lookAt(...MAY.nhin); m.updateMatrixWorld(true); const o = (px, py, z = 0) => { const v = V(px / 50 - 1, 1 - py / 50, 0.5).unproject(m).sub(m.position); return v.multiplyScalar((z - m.position.z) / v.z).add(m.position); }; o.dat = (px, py) => { const a = o(px, py, 0).sub(m.position); return a.multiplyScalar(-m.position.y / a.y).add(m.position); }; return { m, o }; }
 export async function chupCanh(id, w = 1280, h = 720) {
-  const { CANH, NEN, TROI } = await import('./canh-3d.js'), c = CANH[id], { canh, nang, troi, vien } = buong(), g = new T.Group(), { m, o } = mayCanh(w / h); canh.add(g);
+  const { CANH, NEN, TROI } = await import('./canh-3d-2.js'), c = CANH[id], { canh, nang, troi, vien } = buong(), g = new T.Group(), { m, o } = mayCanh(w / h); canh.add(g);
   const b = nang.shadow.camera; b.left = -9; b.right = 9; b.top = 9; b.bottom = -6; nang.position.set(-6, 11, 9); nang.target.position.set(0, 1, 0); nang.shadow.mapSize.set(3072, 3072); canh.environmentIntensity = 0.5;
   const mat = new T.DirectionalLight('#fff6e6', c.toi ? 0.5 : 0.95); mat.position.set(0, 1.5, 14); canh.add(mat);
   if (c.toi) { const t = c.toi; nang.intensity = 2.4 - t * 1.6; nang.color.set(t === 1 ? '#a9bcff' : '#ffe2b0'); troi.intensity = 0.75 - t * 0.35; troi.color.set(t === 1 ? '#7f92e0' : '#ffe9c8'); canh.environmentIntensity = 0.5 - t * 0.28; }
@@ -34,7 +34,7 @@ export async function chupCanh(id, w = 1280, h = 720) {
   k.drawImage(may.domElement, 0, 0, w, h); if (c.nhat) { k.save(); k.globalCompositeOperation = 'saturation'; k.globalAlpha = c.nhat; k.fillStyle = '#888'; k.fillRect(0, 0, w, h); k.restore(); } c.phu?.(k, w, h); return v.toDataURL('image/webp', 0.82);
 }
 export async function chupRieng(id) {
-  const { RIENG } = await import('./canh-3d.js'), { khung: [x, y, w, h], px = [360, 468], dung, nen } = RIENG[id], { canh, nang, troi } = buong(); canh.add(dung()); nang.target.position.set(0, 1, 0); nang.position.set(-3, 7, 8); troi.intensity = 1.0; const den = new T.DirectionalLight('#fff6e6', 0.8); den.position.set(0, 1, 14); canh.add(den);
+  const { RIENG } = await import('./canh-3d-2.js'), { khung: [x, y, w, h], px = [360, 468], dung, nen } = RIENG[id], { canh, nang, troi } = buong(); canh.add(dung()); nang.target.position.set(0, 1, 0); nang.position.set(-3, 7, 8); troi.intensity = 1.0; const den = new T.DirectionalLight('#fff6e6', 0.8); den.position.set(0, 1, 14); canh.add(den);
   const xa = h / 2 / Math.tan(Math.PI / 30), m = new T.PerspectiveCamera(12, w / h, xa - 6, xa + 8), ng = nen ? 0.1 : 0.12; m.position.set(x, y + h / 2 + Math.sin(ng) * xa, Math.cos(ng) * xa); m.lookAt(x, y + h / 2, 0); may.setPixelRatio(1); may.setSize(px[0] * 2, px[1] * 2, false); may.render(canh, m);
   return xuat(...px, nen && ((g, a, b) => { const n = g.createLinearGradient(0, 0, 0, b * 0.7); n.addColorStop(0, nen[0]); n.addColorStop(1, nen[1]); g.fillStyle = n; g.fillRect(0, 0, a, b); }));
 }

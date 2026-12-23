@@ -1,0 +1,245 @@
+{
+ "vung": 5,
+ "lop": 4,
+ "id": "5-5",
+ "ten": "Lá rụng đi đâu mất?",
+ "yeuCauCanDat": [
+  "KH4-NAM-01",
+  "KH4-ST-01"
+ ],
+ "toMo": {
+  "canh": "5-5",
+  "moTa": "Ông và Đốm bên khúc gỗ mục có nấm sò, lá rụng đầy đất",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Năm nào lá cũng rụng đầy rừng. Sao rừng không ngập lá?"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Có đội dọn rừng đấy. Bé tí thôi. Cháu tìm xem!",
+     "lon": "Có một đội dọn dẹp làm việc suốt ngày đêm mà ít ai thấy. Cháu kéo thời gian đi xem nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Lá rụng xuống đất rồi đi đâu?",
+  "luaChon": [
+   "Gió thổi bay hết",
+   "Nấm, vi khuẩn làm mục thành mùn",
+   "Lá nằm đó mãi"
+  ],
+  "nhinLai": [
+   "Gió chỉ dời lá sang chỗ khác thôi.",
+   "Đúng rồi! Lá mục ra, nuôi lại đất.",
+   "Nếu lá nằm mãi thì rừng đã ngập lá rồi."
+  ]
+ },
+ "khamPha": {
+  "module": "5-5-la-rung",
+  "thamSo": {
+   "moDau": "Ba chỗ, ba món. Kéo cho tháng ngày trôi nhé!",
+   "viec": "Xem mười hai tháng trôi qua",
+   "o": [
+    "Lá ở đất ẩm",
+    "Lá ở chỗ khô",
+    "Túi ni lông"
+   ],
+   "thang": [
+    {
+     "tu": 0,
+     "noi": "Hôm nay cả ba còn mới nguyên."
+    },
+    {
+     "tu": 1,
+     "noi": "Lá ở đất ẩm bắt đầu mềm ra."
+    },
+    {
+     "tu": 3,
+     "noi": "Sợi trắng kìa! Nấm đang ăn lá."
+    },
+    {
+     "tu": 6,
+     "noi": "Lá ở đất ẩm chỉ còn bộ gân."
+    },
+    {
+     "tu": 9,
+     "noi": "Thành mùn rồi! Một mầm cây mọc lên."
+    },
+    {
+     "tu": 12,
+     "noi": "Một năm: lá thành đất, túi ni lông vẫn y nguyên."
+    }
+   ],
+   "nutBo": "Nếu không có nấm và vi khuẩn?",
+   "bo": "Bây giờ không còn nấm, không còn vi khuẩn. Kéo lại xem!",
+   "viecBo": "Rừng không có đội dọn dẹp",
+   "day": "Lá chất đống mãi! Đất không được trả chất khoáng.",
+   "nutHoi": "Em hiểu rồi",
+   "hoi": {
+    "cau": "Đội dọn rừng giúp gì cho cây?",
+    "chon": [
+     {
+      "chu": "Nấu thức ăn cho cây",
+      "kq": "Cây tự nấu ăn bằng ánh sáng mà. Nghĩ lại nhé."
+     },
+     {
+      "chu": "Trả chất khoáng từ lá về đất",
+      "kq": "Đúng! Rễ lại hút lên nuôi lá mới.",
+      "tot": true
+     },
+     {
+      "chu": "Tưới nước cho cây",
+      "kq": "Nước đến từ mưa. Đội này làm việc khác cơ."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Nấm và vi khuẩn làm lá mục.",
+   "Lá mục thành mùn, tốt cho đất.",
+   "Túi ni lông thì không mục."
+  ],
+  "lon": [
+   "Nấm và vi khuẩn là sinh vật phân giải: chúng biến xác cây thành mùn và chất khoáng.",
+   "Chỗ ẩm và ấm, lá mục nhanh; chỗ khô, lá mục rất chậm.",
+   "Nhựa rất khó phân hủy, nên phải dùng ít và không vứt ra đất."
+  ]
+ },
+ "choi": {
+  "loai": "sap-thu-tu",
+  "ten": "Vòng đi của chiếc lá",
+  "loiMo": "Xếp chuyện chiếc lá từ đầu tới cuối.",
+  "deBe": {
+   "buoc": [
+    {
+     "id": "la-rung",
+     "ten": "Lá rụng",
+     "dung": "Lá vàng rơi xuống đất.",
+     "quaMuon": "Chuyện bắt đầu khi lá rời cành.",
+     "quaSom": ""
+    },
+    {
+     "id": "t-namdat",
+     "ten": "Nấm làm mục lá",
+     "dung": "Nấm ăn dần chiếc lá.",
+     "quaMuon": "Phải có ai làm lá mục đã chứ.",
+     "quaSom": "Lá chưa rụng thì nấm ăn gì?"
+    },
+    {
+     "id": "s-mun",
+     "ten": "Thành mùn",
+     "dung": "Lá đã hóa mùn nâu.",
+     "quaMuon": "Mùn có trước rồi cây mới lớn tốt.",
+     "quaSom": "Ai làm lá thành mùn nhỉ?"
+    },
+    {
+     "id": "cay-con",
+     "ten": "Cây con lớn lên",
+     "dung": "Đất tốt, cây con lớn khỏe!",
+     "quaMuon": "",
+     "quaSom": "Đất cần có mùn trước đã."
+    }
+   ]
+  },
+  "deLon": {
+   "buoc": [
+    {
+     "id": "la-rung",
+     "ten": "Lá rụng",
+     "dung": "Lá mang theo chất khoáng xuống đất.",
+     "quaMuon": "Chuyện bắt đầu khi lá rời cành.",
+     "quaSom": ""
+    },
+    {
+     "id": "s-giun",
+     "ten": "Giun xé nhỏ lá",
+     "dung": "Mảnh nhỏ thì nấm, vi khuẩn dễ làm việc.",
+     "quaMuon": "Bạn này làm mảnh nhỏ trước khi nấm làm nốt.",
+     "quaSom": "Phải có lá rơi xuống đã."
+    },
+    {
+     "id": "s-vk",
+     "ten": "Nấm, vi khuẩn phân giải",
+     "dung": "Chất phức tạp thành chất đơn giản.",
+     "quaMuon": "Chưa phân giải thì chưa có mùn.",
+     "quaSom": "Lá còn to quá, ai xé nhỏ trước?"
+    },
+    {
+     "id": "s-mun",
+     "ten": "Mùn và chất khoáng",
+     "dung": "Mùn giữ nước, giữ chất khoáng.",
+     "quaMuon": "Rễ cần chất khoáng này mới hút được.",
+     "quaSom": "Mùn từ đâu mà có nhỉ?"
+    },
+    {
+     "id": "n-re",
+     "ten": "Rễ hút lên lại",
+     "dung": "Chất khoáng trở về nuôi lá mới!",
+     "quaMuon": "",
+     "quaSom": "Chất khoáng phải ở trong đất đã."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu vạch lớp lá dưới gốc cây bằng que, xem lá nào đã mục.",
+   "lon": "Cháu chôn một chiếc lá và một mẩu ni lông trong chậu đất ẩm, cắm biển. Mỗi tháng nhờ người lớn đào lên xem."
+  },
+  "anToan": "Đi cùng người lớn, dùng que, không thọc tay vào đống lá vì có thể có rắn, rết. Thấy nấm chỉ nhìn, không chạm, không hái. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu tìm ra đội dọn rừng. Ông cảm ơn cháu.",
+  "lon": "Cháu hiểu lá rụng trở về đất. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "nam-so"
+  ],
+  "cayVuon": "nam-so"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Giun đất có phải sinh vật phân giải không?",
+   "dap": "Giun ăn lá mục và xé nhỏ chúng, giúp nấm và vi khuẩn làm nốt phần việc. Vì thế giun là bạn tốt của đất."
+  },
+  {
+   "hoi": "Bao lâu thì túi ni lông mục?",
+   "dap": "Rất lâu, có thể nhiều chục năm hoặc hơn. Nó thường vỡ thành mảnh li ti chứ không biến thành mùn."
+  },
+  {
+   "hoi": "Có nên quét sạch lá dưới gốc cây không?",
+   "dap": "Trong vườn, để lại một lớp lá mỏng quanh gốc giúp đất ẩm. Lối đi thì nên quét cho khỏi trơn."
+  }
+ ],
+ "daoSau": [
+  "Nấm và vi khuẩn tiết ra chất làm tan xác cây, rồi hút lấy phần đã tan. Phần còn lại là mùn và chất khoáng trong đất. Nấm sò là một loài nấm sống nhờ gỗ mục như vậy.",
+  "Lá tan nhanh hay chậm tùy độ ẩm, độ ấm và loại lá. Rừng nóng ẩm, lá mục trong vài tháng. Nơi khô hoặc lạnh, lá nằm lại lâu hơn nhiều. Lá dày, nhiều sáp cũng mục chậm.",
+  "Giun, cuốn chiếu và nhiều con vật nhỏ cắn lá thành mảnh vụn, giúp nấm và vi khuẩn làm việc nhanh hơn. Túi ni lông không phải thức ăn của chúng, nên nằm lại trong đất rất lâu và vỡ dần thành mảnh nhỏ.",
+  "Các mốc tháng trong phần chơi là minh họa cho một chiếc lá mỏng ở nơi nóng ẩm. Khi em làm thật, thời gian có thể dài hơn hoặc ngắn hơn, tùy loại lá và đất."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Decomposer (sinh vật phân giải) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Decomposer"
+  },
+  {
+   "ten": "Wikipedia: Plant litter (lớp lá rụng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Plant_litter"
+  },
+  {
+   "ten": "Wikipedia: Pleurotus ostreatus (nấm sò) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Pleurotus_ostreatus"
+  },
+  {
+   "ten": "Wikipedia: Plastic pollution (ô nhiễm nhựa) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Plastic_pollution"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

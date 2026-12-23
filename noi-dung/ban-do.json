@@ -30,6 +30,27 @@
      "id": "1-5",
      "ten": "Cây nào không nên chạm?",
      "sanSang": true
+    },
+    {
+     "id": "1-6",
+     "ten": "Cây cao bằng mấy que?",
+     "sanSang": true
+    },
+    {
+     "id": "1-7",
+     "ten": "Chà màu, lá hiện hình",
+     "sanSang": true
+    },
+    {
+     "id": "1-8",
+     "ten": "Ai ở nhờ trên cây?",
+     "sanSang": true,
+     "moRong": true
+    },
+    {
+     "id": "1-9",
+     "ten": "Trưa nắng, đứng đâu cho mát?",
+     "sanSang": true
     }
    ],
    "huyHieu": "Bạn của vườn",
@@ -65,6 +86,27 @@
      "id": "2-5",
      "ten": "Quanh em có cây gì?",
      "sanSang": true
+    },
+    {
+     "id": "2-6",
+     "ten": "Đứng trên bùn bằng cách nào?",
+     "sanSang": true
+    },
+    {
+     "id": "2-7",
+     "ten": "Bèo có rễ không, sao nổi được?",
+     "sanSang": true
+    },
+    {
+     "id": "2-8",
+     "ten": "Trồng cây nào ở góc nào?",
+     "sanSang": true
+    },
+    {
+     "id": "2-9",
+     "ten": "Lan ở nhờ có ăn nhờ không?",
+     "sanSang": true,
+     "moRong": true
     }
    ],
    "huyHieu": "Người thám hiểm phá",
@@ -100,6 +142,29 @@
      "id": "3-5",
      "ten": "Trong nhà em có bao nhiêu thứ từ cây?",
      "sanSang": true
+    },
+    {
+     "id": "3-6",
+     "ten": "Cây leo bám vào đâu?",
+     "sanSang": true
+    },
+    {
+     "id": "3-7",
+     "ten": "Cây cao lên từ chỗ nào?",
+     "sanSang": true,
+     "moRong": true
+    },
+    {
+     "id": "3-8",
+     "ten": "Tờ giấy đến từ đâu?",
+     "sanSang": true,
+     "moRong": true
+    },
+    {
+     "id": "3-9",
+     "ten": "Chiếc đồng hồ bằng hoa",
+     "sanSang": true,
+     "moRong": true
     }
    ],
    "huyHieu": "Thợ xưởng cây",
@@ -135,6 +200,17 @@
      "id": "4-5",
      "ten": "Nếu cỏ biến mất thì sao?",
      "sanSang": true
+    },
+    {
+     "id": "4-6",
+     "ten": "Nước trong cây bay đi đâu?",
+     "sanSang": true
+    },
+    {
+     "id": "4-7",
+     "ten": "Cây có đi tìm ánh sáng không?",
+     "sanSang": true,
+     "moRong": true
     }
    ],
    "huyHieu": "Kỹ sư ánh sáng",
@@ -164,6 +240,11 @@
     {
      "id": "5-4",
      "ten": "Ai làm hỏng bánh mì?",
+     "sanSang": true
+    },
+    {
+     "id": "5-5",
+     "ten": "Lá rụng đi đâu mất?",
      "sanSang": true
     }
    ],
@@ -205,6 +286,12 @@
      "id": "6-6",
      "ten": "Không có hạt, cây có con được không?",
      "sanSang": true
+    },
+    {
+     "id": "6-7",
+     "ten": "Thiết kế bông hoa mời khách",
+     "sanSang": true,
+     "moRong": true
     }
    ],
    "huyHieu": "Bạn của ong",
@@ -234,6 +321,11 @@
     {
      "id": "7-4",
      "ten": "Em sẽ giữ vườn thế nào?",
+     "sanSang": true
+    },
+    {
+     "id": "7-5",
+     "ten": "Biến rác bếp thành đất",
      "sanSang": true
     }
    ],

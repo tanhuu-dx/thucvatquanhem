@@ -15,7 +15,7 @@ export default function mayThoiGian(khung, { thamSo: c, xong }) {
     const bo = 470 + lo * 34;
     san.innerHTML = `<svg viewBox="0 0 640 320" role="img" aria-label="${ta}"><rect width="640" height="320" fill="${rac ? '#dfe3d3' : '#c9ebf6'}"/>
       <rect y="196" width="640" height="124" fill="${rac ? '#93a68c' : '#7cc4de'}"/><path class="song" d="M-40 200q20 ${-6 - lo * 5} 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0" fill="none" stroke="#fff" stroke-width="${3 + lo * 2}" opacity=".8"/>
-      <path d="M0 268Q200 246 ${bo - 60} 226L${bo} 172 640 160V320H0z" fill="#8a6b4e"/><path d="M${bo} 172L640 160V176L${bo - 8} 188z" fill="#79b35c"/>
+      <path d="M0 268Q200 246 ${bo - 60} 226L${bo} 172 640 160V320H0z" fill="#8a6b4e"/><path d="M0 203H${bo - 36}Q${bo - 60} 250 ${bo - 70} 320H0z" fill="${rac ? '#8ba38a' : '#5fb6d8'}" fill-opacity=".62"/><path d="M${bo} 172L640 160V176L${bo - 8} 188z" fill="#79b35c"/>
       ${lo ? `<path d="M${bo} 174l-16 26 8 8 -14 20" stroke="#5e4431" stroke-width="5" fill="none"/>` : ''}
       <g transform="translate(560 ${lo > 1 ? 122 : 116}) rotate(${lo > 1 ? -7 : 0})">${hinh('e-nha', -52, -46, 104)}</g>
       ${ao ? '<path d="M60 236l130 -10 26 22 -150 14z" fill="#6f95a0" stroke="#5e4431" stroke-width="7"/><path d="M230 226l110 -8 24 18 -122 14z" fill="#6f95a0" stroke="#5e4431" stroke-width="7"/>' : ''}

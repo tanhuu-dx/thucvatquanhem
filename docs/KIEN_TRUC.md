@@ -36,5 +36,8 @@ Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi 
 - `js/man-hinh/kham-pha.js`: màn chọn và bảng lời. `js/khong-gian/may-dung.js`: vòng vẽ, xoay, phóng, chốt, tự giảm chất lượng. `do-nghe.js`, `cay-coi.js`: hình dùng lại.
 - `js/khong-gian/canh/<mã>.js` xuất một hàm nhận ngữ cảnh, trả về `goc` (khung nhìn đầu), `diem` (vị trí từng chốt, `an()` khi chưa có), `capNhat(t, dt, s)`, `tin(s)` (mã câu kết quả), `lam` (việc của nút bấm).
 - `noi-dung/kham-pha/<mã>.json`: `diem` (be/lon, hoặc `tung` theo lựa chọn, `luc` là thời điểm thấy được, `toi` là cảnh đi tiếp), `dieuKhien` (`thanh`, `bat`, `lam`), `tin`, `daoSau`, `nguon`. Thêm cảnh thì ghi vào `danh-sach.json`.
+- Mỗi phần có thêm `vi` (lời ví von). Mỗi cảnh có `do`: câu Đố em gồm `hoi`, `chon`, `dung`, `giai`, và `dat` hoặc `xem` để diễn câu trả lời trên hình. Cảnh có thể xuất `cham(tia)` để phản ứng khi bé chạm thẳng vào vật (trả về mã trong `tin`).
+- `dom-dom.js`: Đốm bay tới phần đang xem, bụi sáng. `lan.js`: vòng tròn che màn khi chui sang cảnh khác.
+- Chuyến thám hiểm `#/kham-pha/chuyen-<mã>`: `js/man-hinh/tham-hiem.js` bọc `canh3d` và nghe việc bé làm qua `kenh`. Lời ở `noi-dung/kham-pha/tham-hiem.json`, mỗi chặng có `canh`, `s` (trạng thái đặt sẵn), `viec`, `goiY`, `xong` và `can`: `{cham}`, `{dat,tu,den}`, `{lam}` (hai kiểu sau thêm được `khi`), hoặc `{doan,dung}`. Kiểm bằng `node kiem-tra/tham-hiem.js [mã]`.
 - Máy không có WebGL2 thì hiện ảnh bìa, lời vẫn đọc được. Bật "giảm chuyển động" thì cảnh đứng yên cho tới khi bấm nút chạy.
 - `tranh/vung-<số>.webp` chụp từ `cong-cu/vung-3d.js`.

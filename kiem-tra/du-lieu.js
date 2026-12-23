@@ -42,6 +42,10 @@ for (const c of kp.canh) {
   for (const x of d.ds?.cay ?? []) can(co(`tranh/${x.tranh}.svg`), o(`thiếu tranh ${x.tranh}`));
 }
 const dsTep = new Set(doc('danh-sach-tep.json'));
+// Chuyến thám hiểm: việc của mỗi chặng phải trỏ tới phần, nút có thật trong cảnh
+const th = doc('noi-dung/kham-pha/tham-hiem.json');
+for (const c of kp.canh) { const d = doc(`noi-dung/kham-pha/${c.id}.json`), o = s => `khám phá ${c.id}: ${s}`; for (const x of d.diem) can(x.vi, o(`phần ${x.id} thiếu lời ví von`)); can(d.do?.length, o('thiếu câu Đố em')); for (const q of d.do ?? []) { can(q.chon[q.dung] && q.giai, o(`câu đố "${q.hoi}" sai đáp án`)); can(!q.xem || d.diem.some(x => x.id === q.xem), o(`câu đố trỏ tới phần lạ ${q.xem}`)); for (const k in q.dat) can(d.dieuKhien.some(x => x.id === k), o(`câu đố trỏ tới nút lạ ${k}`)); } }
+for (const c of th.chuyen) { can(c.nha && c.ket && kp.canh.some(x => x.id === c.anh), `chuyến ${c.id}: thiếu lời kết, việc ngoài đời hoặc ảnh`); c.buoc.forEach((b, i) => { const o = s => `chuyến ${c.id} chặng ${i + 1}: ${s}`; if (!kp.canh.some(x => x.id === b.canh)) return can(false, o(`không có cảnh ${b.canh}`)); const d = doc(`noi-dung/kham-pha/${b.canh}.json`), k = b.can, nut = x => d.dieuKhien?.some(q => q.id === x); can(b.noi && b.viec && b.goiY && b.xong, o('thiếu lời')); can(k.cham ? d.diem.some(x => x.id === k.cham) : k.doan ? k.doan[k.dung] : nut(k.dat ?? k.lam), o('việc trỏ tới chỗ không có')); for (const q of [...Object.keys(k.khi ?? {}), ...Object.keys(b.s ?? {})]) can(nut(q), o(`không có nút ${q}`)); }); }
 for (const thu of ['css', 'js', 'fonts', 'noi-dung', 'tranh', 'thu-vien']) for (const f of fs.readdirSync(path.join(goc, thu), { recursive: true })) { const p = `${thu}/${f}`; if (/\.(css|js|json|svg|woff2|webp|png|mp3)$/.test(p)) { can(dsTep.has(p), `danh-sach-tep.json thiếu ${p}: chạy python3 cong-cu/danh-sach-tep.py`); dsTep.delete(p); } }
 for (const p of dsTep) can(p === './' || co(p), `danh-sach-tep.json thừa ${p}`);
 nhac.forEach(n => console.log('nhắc:', n)); loi.forEach(l => console.log('LỖI:', l));

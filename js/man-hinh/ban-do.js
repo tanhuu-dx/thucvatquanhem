@@ -13,7 +13,7 @@ export async function banDo() {
     loiThoai('ong', 'Ông', het ? 'Khu vườn tan hết sương rồi! Ông có quà cho cháu đây.' : 'Sương Quên phủ vườn rồi, cháu ơi. Cháu giúp ông nhìn lại cây nhé.'),
     het && tao('p', { class: 'giua' }, tao('a', { class: 'nut chinh to', href: '#/ket' }, 'Nhận danh hiệu Người Giữ Vườn')),
     tao('a', { class: 'moi-kp', href: '#/kham-pha' }, tao('img', { src: 'tranh/kham-pha/cay.webp', alt: '', width: 1280, height: 720 }),
-      tao('div', { class: 'chu' }, tao('h2', {}, 'Khám phá bên trong cây'), tao('p', {}, 'Chui vào chiếc lá, xẻ thân gỗ, xem hoa thành quả. Không cần theo thứ tự.'), tao('span', { class: 'nut chinh' }, 'Vào khám phá'))),
+      tao('div', { class: 'chu' }, tao('h2', {}, 'Thám hiểm bên trong cây'), tao('p', {}, 'Theo chân giọt nước, cứu chiếc lá héo, phá vụ án con kiến mất tích. Đốm soi đường cho em!'), tao('span', { class: 'nut chinh' }, 'Lên đường thôi'))),
     tao('h2', { class: 'muc-bd' }, 'Hoặc đi theo bản đồ'),
     loiThoai('mam', 'Mầm', 'Mình là Mầm. Bạn thích vùng nào thì bấm vào đó.'),
     tao('ol', { class: 'ban-do' }, vung.map(v => tao('li', {},

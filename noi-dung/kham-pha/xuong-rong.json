@@ -14,43 +14,50 @@
    "id": "gai",
    "ten": "Gai",
    "be": "Gai chính là lá biến thành! Gai cản con vật đến ăn và che bớt nắng.",
-   "lon": "Gai là lá biến đổi. Gai xua con vật ăn cây, tạo bóng râm và giữ một lớp không khí ẩm quanh thân. Ở nơi có sương, nước còn đọng trên gai rồi nhỏ xuống gốc."
+   "lon": "Gai là lá biến đổi. Gai xua con vật ăn cây, tạo bóng râm và giữ một lớp không khí ẩm quanh thân. Ở nơi có sương, nước còn đọng trên gai rồi nhỏ xuống gốc.",
+   "vi": "Giống hàng rào có mái che nắng."
   },
   {
    "id": "num",
    "ten": "Núm gai",
    "be": "Cái gối bông nhỏ. Gai và hoa đều mọc từ đây.",
-   "lon": "Gọi là quầng gai (areole), thực chất là một cành cực ngắn. Chỉ họ Xương rồng mới có, nên đây là dấu hiệu nhận ra xương rồng thật."
+   "lon": "Gọi là quầng gai (areole), thực chất là một cành cực ngắn. Chỉ họ Xương rồng mới có, nên đây là dấu hiệu nhận ra xương rồng thật.",
+   "vi": "Giống cái gối cắm kim của thợ may."
   },
   {
    "id": "khia",
    "ten": "Các khía",
    "be": "Như chiếc đàn xếp: uống nước thì phồng, khát thì xẹp.",
-   "lon": "Thân có nhiều khía nên phồng ra, co lại được mà không rách vỏ."
+   "lon": "Thân có nhiều khía nên phồng ra, co lại được mà không rách vỏ.",
+   "vi": "Giống chiếc đàn xếp phồng ra, ép vào."
   },
   {
    "id": "vo-xanh",
    "ten": "Lớp vỏ xanh",
    "be": "Lá thành gai mất rồi, nên thân lo việc nấu ăn.",
-   "lon": "Lớp mô xanh ngay dưới vỏ chứa lục lạp. Ở xương rồng không có lá, thân làm toàn bộ việc quang hợp."
+   "lon": "Lớp mô xanh ngay dưới vỏ chứa lục lạp. Ở xương rồng không có lá, thân làm toàn bộ việc quang hợp.",
+   "vi": "Giống mái nhà lợp pin mặt trời."
   },
   {
    "id": "bung-nuoc",
    "ten": "Mô chứa nước",
    "be": "Kho nước dự trữ cho những ngày không mưa.",
-   "lon": "Phần thịt dày gồm các tế bào lớn trữ nước. Nhờ kho nước này cây chịu được nhiều tháng khô hạn."
+   "lon": "Phần thịt dày gồm các tế bào lớn trữ nước. Nhờ kho nước này cây chịu được nhiều tháng khô hạn.",
+   "vi": "Giống bình nước em mang đi học."
   },
   {
    "id": "loi",
    "ten": "Trụ mạch dẫn",
    "be": "Bộ khung ở giữa, có ống đưa nước lên.",
-   "lon": "Vòng mạch dẫn ở giữa thân đưa nước từ rễ lên và chuyển đường đi nuôi cây."
+   "lon": "Vòng mạch dẫn ở giữa thân đưa nước từ rễ lên và chuyển đường đi nuôi cây.",
+   "vi": "Giống chiếc cột có ống nước chạy bên trong."
   },
   {
    "id": "re",
    "ten": "Rễ nông",
    "be": "Rễ nằm gần mặt đất, tỏa rộng để hứng mưa thật nhanh.",
-   "lon": "Phần lớn xương rồng có rễ nông và lan rộng, hút nhanh nước mưa trước khi nước bốc hơi. Một số loài có rễ cái to."
+   "lon": "Phần lớn xương rồng có rễ nông và lan rộng, hút nhanh nước mưa trước khi nước bốc hơi. Một số loài có rễ cái to.",
+   "vi": "Giống tấm lưới trải rộng để hứng mưa."
   }
  ],
  "s": {
@@ -135,5 +142,30 @@
    "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
   }
  ],
- "duyet": "chua-duyet"
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Gai xương rồng vốn là gì?",
+   "chon": [
+    "Cành",
+    "Lá biến thành",
+    "Móng"
+   ],
+   "dung": 1,
+   "giai": "Lá thu lại thành gai để bớt mất nước, còn thân nhận việc quang hợp.",
+   "xem": "gai"
+  },
+  {
+   "hoi": "Xương rồng mở miệng lấy khí vào lúc nào?",
+   "chon": [
+    "Buổi trưa nắng",
+    "Ban đêm mát"
+   ],
+   "dung": 1,
+   "giai": "Đêm mát nên mở ra ít mất nước. Khí lấy được cất lại để sáng mai dùng.",
+   "dat": {
+    "dem": 1
+   }
+  }
+ ]
 }

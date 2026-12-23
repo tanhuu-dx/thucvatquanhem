@@ -1,0 +1,136 @@
+{
+ "id": "nap-am",
+ "ten": "Cây nắp ấm bắt mồi",
+ "nen": [
+  "#c8ecd9",
+  "#3f8a78"
+ ],
+ "mo": {
+  "be": "Chiếc ấm này là một cái bẫy! Kiến trượt chân là rơi tõm vào trong. Ta mở ấm ra xem nhé.",
+  "lon": "Ấm mọc ở đầu lá cây nắp ấm, được xẻ một góc để nhìn vào trong. Đây là chiếc bẫy không cần cử động."
+ },
+ "diem": [
+  {
+   "id": "la-that",
+   "ten": "Phiến lá",
+   "be": "Lá vẫn xanh và vẫn nấu ăn bằng nắng như lá khác.",
+   "lon": "Phần phiến xanh vẫn quang hợp để làm ra đường. Con mồi chỉ bổ sung chất khoáng, không thay được nắng.",
+   "vi": "Giống gian bếp chính của ngôi nhà."
+  },
+  {
+   "id": "tua",
+   "ten": "Tua cuốn",
+   "be": "Sợi dây nối lá với ấm. Chiếc ấm lớn lên ở đầu dây.",
+   "lon": "Gân giữa của lá kéo dài thành tua. Đầu tua phồng lên, lớn dần thành ấm.",
+   "vi": "Giống sợi dây treo chiếc đèn lồng."
+  },
+  {
+   "id": "nap",
+   "ten": "Cái nắp",
+   "be": "Chiếc ô che mưa cho ấm. Dưới ô có mật thơm.",
+   "lon": "Nắp cản bớt nước mưa để dịch trong ấm không bị loãng. Ở nhiều loài, mặt dưới nắp có mật dụ côn trùng.",
+   "vi": "Giống chiếc ô che bát canh."
+  },
+  {
+   "id": "vanh",
+   "ten": "Vành ấm",
+   "be": "Vành đỏ rất đẹp, nhưng ướt là trơn như xà phòng.",
+   "lon": "Vành có nhiều gờ nhỏ giữ một lớp nước mỏng. Chân côn trùng không bám được nên trượt vào trong.",
+   "vi": "Giống sàn nhà vừa lau còn ướt."
+  },
+  {
+   "id": "sap",
+   "ten": "Vách sáp",
+   "be": "Bức tường trơn. Rơi xuống rồi thì rất khó trèo lên.",
+   "lon": "Phần trên của vách trong phủ sáp, chân côn trùng khó bám để trèo ra.",
+   "vi": "Giống cầu trượt, trèo ngược lên rất khó."
+  },
+  {
+   "id": "dich",
+   "ten": "Dịch trong ấm",
+   "be": "Bát canh của cây. Con mồi chìm xuống và tan dần.",
+   "lon": "Con mồi chết đuối trong dịch, rồi các chất giúp tiêu hóa phân rã phần mềm của nó.",
+   "vi": "Giống cái dạ dày của cây."
+  },
+  {
+   "id": "tuyen",
+   "ten": "Các tuyến",
+   "be": "Những chấm nhỏ hút chất bổ vào trong cây.",
+   "lon": "Các tuyến ở phần dưới ấm hấp thu chất dinh dưỡng, nhất là đạm và lân.",
+   "vi": "Giống những chiếc ống hút tí hon."
+  }
+ ],
+ "s": {
+  "mua": 0
+ },
+ "loiThu": {
+  "be": "Bấm nút cho kiến ghé thăm, rồi thử cho trời mưa.",
+  "lon": "Theo dõi con kiến từ lúc bò trên vành tới lúc thành chất bổ. Rồi xem cái nắp làm gì khi mưa."
+ },
+ "dieuKhien": [
+  {
+   "id": "kien",
+   "loai": "lam",
+   "ten": "Cho kiến ghé thăm"
+  },
+  {
+   "id": "mua",
+   "loai": "bat",
+   "ten": "Thời tiết",
+   "chon": [
+    "Trời tạnh",
+    "Trời mưa"
+   ]
+  }
+ ],
+ "tin": {
+  "kien": {
+   "be": "Kiến tìm mật… trượt chân… và rơi tõm! Chất bổ màu xanh đi vào vách ấm.",
+   "lon": "Kiến trượt trên vành ướt, rơi xuống dịch. Các chấm xanh sáng là chất dinh dưỡng được vách ấm hút vào."
+  },
+  "mua": {
+   "be": "Mưa rơi mà ấm không bị tràn, nhờ có chiếc ô.",
+   "lon": "Nắp che phần lớn nước mưa. Vành ấm ướt lại càng trơn hơn."
+  }
+ },
+ "anToan": "Em không thò tay vào ấm và không hái cây ngoài tự nhiên. Muốn xem cây thật, em đi cùng người lớn.",
+ "daoSau": [
+  "Cây nắp ấm hay mọc ở nơi đất chua và nghèo chất dinh dưỡng. Bắt côn trùng là cách để có thêm đạm và lân. Năng lượng thì cây vẫn lấy từ ánh sáng, như mọi cây xanh khác.",
+  "Trong ấm vẫn có sinh vật sống được, ví dụ ấu trùng của vài loài muỗi. Chúng ăn phần con mồi vụn ra."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia tiếng Anh, Nepenthes",
+   "url": "https://en.wikipedia.org/wiki/Nepenthes"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Carnivorous plant",
+   "url": "https://en.wikipedia.org/wiki/Carnivorous_plant"
+  }
+ ],
+ "luuY": "Con kiến và các chấm màu được phóng to. Ở cây thật, tiêu hóa mất nhiều ngày.",
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Cây nắp ấm có cần nắng không?",
+   "chon": [
+    "Không, nó ăn côn trùng rồi",
+    "Có, vẫn cần"
+   ],
+   "dung": 1,
+   "giai": "Lá vẫn quang hợp. Côn trùng chỉ cho thêm đạm và lân mà đất ở đó thiếu.",
+   "xem": "la-that"
+  },
+  {
+   "hoi": "Vì sao kiến trượt chân?",
+   "chon": [
+    "Cây rung lắc",
+    "Vành ấm ướt và rất trơn",
+    "Cây cắn kiến"
+   ],
+   "dung": 1,
+   "giai": "Chiếc bẫy không cử động. Vành ướt làm chân kiến không bám được.",
+   "xem": "vanh"
+  }
+ ]
+}

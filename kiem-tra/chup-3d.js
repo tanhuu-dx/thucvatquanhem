@@ -10,6 +10,7 @@ const may = require('./may-chu.js');
   for (const [i, x] of (tt.length ? tt : ['{}']).entries()) {
     const [c, g] = x.split('@');
     if (c.startsWith('chot:')) { await t.locator('.chip', { hasText: '' }).nth(+c.slice(5)).click(); await t.waitForTimeout(700); }
+    else if (c.startsWith('lam:')) { const [, ten, giay, tt2 = '{}'] = c.split('|')[0].split(':').concat(c.split('|')[1] ?? []); await t.evaluate(([ten, giay, o]) => { __may.chup(JSON.parse(o), 0.1); __may.lam(ten); __may.chup({}, +giay); }, [ten, giay, tt2]); }
     else await t.evaluate(([s, g]) => { const o = JSON.parse(s); __may.chup(o, 3, g ? JSON.parse(g) : undefined); }, [c, g]);
     const p = `${ra}/3d-${canh}-${w}-${i}.jpg`; await t.screenshot({ path: p, quality: 82 }); console.log(p);
   }

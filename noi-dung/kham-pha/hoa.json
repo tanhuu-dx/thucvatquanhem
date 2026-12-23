@@ -17,7 +17,8 @@
    "lon": "Cánh hoa màu sắc và có hương để gọi con vật tới. Hoa nhờ gió đưa phấn thì thường nhỏ, xanh nhạt và không có hương.",
    "luc": {
     "tg": 0.26
-   }
+   },
+   "vi": "Giống lá cờ vẫy gọi khách."
   },
   {
    "id": "nhi",
@@ -26,7 +27,8 @@
    "lon": "Bộ phận đực của hoa: một sợi chỉ nhị dài, đầu mang bao phấn. Hạt phấn được tạo ra trong bao phấn.",
    "luc": {
     "tg": 0.26
-   }
+   },
+   "vi": "Giống cây chổi nhỏ dính đầy bột vàng."
   },
   {
    "id": "dau-nhuy",
@@ -35,7 +37,8 @@
    "lon": "Phần trên cùng của nhụy. Hạt phấn rơi đúng chỗ này mới nảy mầm được.",
    "luc": {
     "tg": 0.38
-   }
+   },
+   "vi": "Giống miếng băng dính."
   },
   {
    "id": "voi",
@@ -44,19 +47,22 @@
    "lon": "Hạt phấn mọc ra một cái ống dài, chui xuống qua vòi nhụy, mang tế bào đực tới noãn.",
    "luc": {
     "tg": 0.53
-   }
+   },
+   "vi": "Giống chiếc cầu trượt dài."
   },
   {
    "id": "bau",
    "ten": "Bầu nhụy",
    "be": "Phần phình ở dưới. Sau này nó lớn lên thành quả!",
-   "lon": "Bầu chứa noãn. Sau khi thụ tinh, bầu lớn lên thành quả, còn noãn thành hạt."
+   "lon": "Bầu chứa noãn. Sau khi thụ tinh, bầu lớn lên thành quả, còn noãn thành hạt.",
+   "vi": "Giống cái nôi giữ các em bé hạt."
   },
   {
    "id": "noan",
    "ten": "Noãn, rồi thành hạt",
    "be": "Những viên bé xíu trong bầu. Sau này là hạt.",
-   "lon": "Khi tế bào đực trong ống phấn gặp tế bào trứng trong noãn, đó là thụ tinh. Noãn thụ tinh lớn lên thành hạt, trong hạt có một cây con đang ngủ."
+   "lon": "Khi tế bào đực trong ống phấn gặp tế bào trứng trong noãn, đó là thụ tinh. Noãn thụ tinh lớn lên thành hạt, trong hạt có một cây con đang ngủ.",
+   "vi": "Giống quả trứng nhỏ chờ lớn."
   },
   {
    "id": "mat",
@@ -65,7 +71,8 @@
    "lon": "Mật là phần thưởng để con vật ghé hoa. Ong tới lấy mật, vô tình mang phấn từ hoa này sang hoa khác.",
    "luc": {
     "tg": 0.26
-   }
+   },
+   "vi": "Giống ly nước mời khách tới chơi."
   }
  ],
  "s": {
@@ -163,5 +170,32 @@
    "url": "https://en.wikipedia.org/wiki/Pomelo"
   }
  ],
- "duyet": "chua-duyet"
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Quả lớn lên từ phần nào của hoa?",
+   "chon": [
+    "Cánh hoa",
+    "Bầu nhụy",
+    "Nhị"
+   ],
+   "dung": 1,
+   "giai": "Bầu nhụy lớn lên thành quả, noãn bên trong thành hạt.",
+   "dat": {
+    "tg": 0.9
+   }
+  },
+  {
+   "hoi": "Ong tới hoa để làm gì?",
+   "chon": [
+    "Cố ý giúp hoa",
+    "Tìm mật và phấn để ăn"
+   ],
+   "dung": 1,
+   "giai": "Ong đi tìm thức ăn. Phấn dính vào mình ong rồi sang hoa khác, thế là vô tình giúp hoa.",
+   "dat": {
+    "tg": 0.3
+   }
+  }
+ ]
 }

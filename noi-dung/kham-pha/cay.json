@@ -16,7 +16,8 @@
    "be": "Bếp nấu ăn của cây. Bếp chạy bằng nắng!",
    "lon": "Nơi cây dùng ánh sáng, nước và khí các-bô-níc để tự làm ra đường.",
    "toi": "la",
-   "chuToi": "Chui vào chiếc lá"
+   "chuToi": "Chui vào chiếc lá",
+   "vi": "Giống tấm pin mặt trời trên mái nhà."
   },
   {
    "id": "hoa",
@@ -24,7 +25,8 @@
    "be": "Hoa giúp cây có hạt, có cây con.",
    "lon": "Cơ quan sinh sản của cây. Sau khi thụ phấn và thụ tinh, hoa cho hạt và quả.",
    "toi": "hoa",
-   "chuToi": "Xem hoa thành quả"
+   "chuToi": "Xem hoa thành quả",
+   "vi": "Giống tấm biển sáng đèn trước cửa hàng."
   },
   {
    "id": "than",
@@ -32,7 +34,8 @@
    "be": "Thân đỡ cả cây và là đường cho nước đi.",
    "lon": "Thân nâng tán lá lên chỗ có nắng, đồng thời là đường vận chuyển hai chiều giữa rễ và lá.",
    "toi": "than-go",
-   "chuToi": "Xẻ thân gỗ ra xem"
+   "chuToi": "Xẻ thân gỗ ra xem",
+   "vi": "Giống tòa nhà có thang máy chở nước."
   },
   {
    "id": "re",
@@ -40,7 +43,8 @@
    "be": "Rễ giữ cây đứng vững và uống nước trong đất.",
    "lon": "Rễ bám đất, hút nước và chất khoáng. Phần hút nhiều nhất là những sợi lông hút li ti gần đầu rễ.",
    "toi": "re",
-   "chuToi": "Chui xuống đầu rễ"
+   "chuToi": "Chui xuống đầu rễ",
+   "vi": "Giống chiếc neo giữ con tàu, lại kiêm luôn ống hút."
   },
   {
    "id": "qua",
@@ -48,13 +52,15 @@
    "be": "Quả ôm lấy hạt và giúp hạt đi xa.",
    "lon": "Quả lớn lên từ bầu của hoa, che chở hạt bên trong và giúp hạt phát tán.",
    "toi": "vong-doi",
-   "chuToi": "Xem vòng đời của cây"
+   "chuToi": "Xem vòng đời của cây",
+   "vi": "Giống hộp quà gói hạt bên trong."
   },
   {
    "id": "ngon",
    "ten": "Ngọn cây",
    "be": "Chỗ này luôn mọc dài thêm, vươn lên đón nắng.",
-   "lon": "Đầu cành có nhóm tế bào liên tục phân chia, nhờ đó cành dài ra. Thân to ra lại nhờ một lớp khác, nằm ngay dưới vỏ."
+   "lon": "Đầu cành có nhóm tế bào liên tục phân chia, nhờ đó cành dài ra. Thân to ra lại nhờ một lớp khác, nằm ngay dưới vỏ.",
+   "vi": "Giống công trường xây thêm tầng mới mỗi ngày."
   }
  ],
  "s": {
@@ -107,5 +113,31 @@
    "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
   }
  ],
- "duyet": "chua-duyet"
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Nước trong cây chạy theo chiều nào nhiều nhất?",
+   "chon": [
+    "Từ rễ lên lá",
+    "Từ lá xuống rễ",
+    "Nước đứng yên"
+   ],
+   "dung": 0,
+   "giai": "Rễ hút nước, thân đưa nước lên lá. Phần lớn nước bay ra ngoài qua lá.",
+   "dat": {
+    "dong": 1
+   }
+  },
+  {
+   "hoi": "Cây lấy phần lớn vật liệu để lớn lên từ đâu?",
+   "chon": [
+    "Ăn đất",
+    "Không khí và nước",
+    "Ăn phân bón"
+   ],
+   "dung": 1,
+   "giai": "Cây ghép khí các-bô-níc với nước thành đường, rồi thành gỗ, thành lá. Đất chỉ góp một ít chất khoáng.",
+   "xem": "la"
+  }
+ ]
 }

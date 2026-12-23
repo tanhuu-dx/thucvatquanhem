@@ -95,7 +95,7 @@
 .moi-kp .nut{background:var(--nang);border-color:var(--nang);color:var(--chu)}
 .muc-bd{font-size:1.6rem}
 @media (max-width:620px){.moi-kp{min-height:400px;align-items:end}.moi-kp>img{object-position:50% 20%;height:72%}.moi-kp .chu{max-width:none;height:auto;padding:90px 20px 20px;background:linear-gradient(transparent,rgb(10 44 38/.95) 42%)}}
-.vung .canh,.canh-lon{height:auto}
+.canh-lon{height:auto}
 
 /* Đố em, lời ví von */
 .vi3d{padding:8px 12px 8px 14px;border-radius:14px;background:#e6f4da;font-weight:600}

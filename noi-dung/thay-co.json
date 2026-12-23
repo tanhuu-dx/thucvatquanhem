@@ -75,5 +75,47 @@
   "KH5-DAT-01": "Thành phần và vai trò của đất",
   "KH5-DAT-02": "Ô nhiễm, xói mòn đất",
   "KH5-DAT-03": "Bảo vệ môi trường"
+ },
+ "muoiPhut": {
+  "chuanBi": "Máy chiếu hoặc một máy tính bảng. Mở trạm trước giờ học để máy tải sẵn.",
+  "chang": [
+   {
+    "id": "mo",
+    "ten": "Mở đầu",
+    "phut": 1,
+    "lam": "Chiếu tranh, đọc câu hỏi, chưa giải thích."
+   },
+   {
+    "id": "doan",
+    "ten": "Đoán",
+    "phut": 1,
+    "lam": "Cho cả lớp giơ tay theo từng ý. Ghi số bạn chọn lên bảng."
+   },
+   {
+    "id": "kham",
+    "ten": "Khám phá",
+    "phut": 4,
+    "lam": "Mời hai, ba bạn lên làm trên màn hình. Các bạn khác nhắc và nhận xét."
+   },
+   {
+    "id": "chot",
+    "ten": "Chốt lại",
+    "phut": 2,
+    "lam": "Hỏi lớp thấy gì trước, rồi mới đọc các ý này."
+   },
+   {
+    "id": "hoi",
+    "ten": "Hỏi thêm",
+    "phut": 1,
+    "lam": "Để các em bàn theo cặp rồi trả lời."
+   },
+   {
+    "id": "dan",
+    "ten": "Việc về nhà",
+    "phut": 1,
+    "lam": "Dặn làm cùng người lớn. Hôm sau dành một phút cho các em kể lại."
+   }
+  ],
+  "cuoi": "Nội dung chưa có giáo viên duyệt. Thầy cô xem lại trước khi dạy."
  }
 }

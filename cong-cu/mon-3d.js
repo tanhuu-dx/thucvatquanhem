@@ -2,7 +2,7 @@
 // MON[mã] trả về một nhóm hình, máy tự căn cho vừa khung vuông. PHU[mã](c) vẽ thêm lớp phẳng lên trên, khung 120 x 120.
 import { T, V, vl, bong, ong, khoi, ban, phien, vanLa, vanVe, vanNhieu, hopTron, ngau, tron, TAU } from '../js/khong-gian/do-nghe.js';
 import { dungOng } from '../js/khong-gian/canh/hoa.js';
-import { CAY, D, G, LA, bi, dan, dat, go, hoa, la, longChim, mLa, mot, nho, rai, than } from './cay-3d.js';
+import { CAY, D, G, LA, bi, dan, dat, go, hoa, la, longChim, mLa, mot, nho, rai, than } from './cay-3d-2.js';
 import { banhMi, bat, cay, chau, chauChau, chim, mam, ongGia, coc, dao, dauNon, dieuHau, ech, giun, hatBay, may, nha, nonLa, p2, ran } from './canh-3d.js';
 const co = (k, x, y, z) => { k.scale.set(x, y, z); return k; }, xoay = (k, x = 0, y = 0, z = 0) => { k.rotation.set(x, y, z); return k; };
 const tien = (ds, m, a = TAU) => khoi(new T.LatheGeometry(p2(ds), 48, 0, a), m), kinh = (o = 0.35) => new T.MeshPhysicalMaterial({ color: '#dff4ff', transparent: true, opacity: o, roughness: 0.05, clearcoat: 1, side: T.DoubleSide, depthWrite: false });

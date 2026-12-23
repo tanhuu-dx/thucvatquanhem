@@ -1,0 +1,17 @@
+{
+ "id": "phong-lan",
+ "ten": "Phong lan",
+ "moTa": "Cây phong lan bám trên thân cây to, rễ trắng, hoa tím",
+ "noiSong": "Trên thân và cành cây trong rừng ẩm.",
+ "batNgo": "Phong lan ở nhờ trên cây khác mà không lấy thức ăn của cây chủ.",
+ "nguon": [
+  {
+   "ten": "Wikipedia: Dendrobium (một chi phong lan) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Dendrobium"
+  },
+  {
+   "ten": "Wikipedia: Epiphyte (cây sống bám) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Epiphyte"
+  }
+ ]
+}

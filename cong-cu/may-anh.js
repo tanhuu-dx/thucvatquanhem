@@ -1,7 +1,7 @@
 // Buồng chụp dùng chung cho cây trong sổ tay, tranh mở đầu trạm: ánh sáng giống các cảnh khám phá, nền trong suốt nếu cần.
 import { T, V } from '../js/khong-gian/do-nghe.js';
 import { moiTruong } from '../js/khong-gian/may-dung.js';
-import { CAY, KHUNG } from './cay-3d.js';
+import { CAY, KHUNG } from './cay-3d-2.js';
 // Bản three.js gọn của trang không xuất Box3, nên lấy lại lớp ấy từ khung bao của một hình
 const mauHop = new T.SphereGeometry(1, 4, 3); mauHop.computeBoundingBox(); const Hop3 = mauHop.boundingBox.constructor;
 let may, eMT;

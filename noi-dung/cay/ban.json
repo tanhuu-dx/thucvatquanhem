@@ -1,0 +1,17 @@
+{
+ "id": "ban",
+ "ten": "Bần",
+ "moTa": "Cây bần có rễ thở nhọn mọc ngược lên khỏi bùn",
+ "noiSong": "Bãi bùn ven sông, nơi nước lên xuống.",
+ "batNgo": "Rễ thở của bần mọc ngược lên trời. Ở Đông Nam Á, đom đóm hay tụ về cây này.",
+ "nguon": [
+  {
+   "ten": "Wikipedia: Sonneratia caseolaris (bần) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Sonneratia_caseolaris"
+  },
+  {
+   "ten": "Wikipedia: Mangrove (cây ngập mặn) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Mangrove"
+  }
+ ]
+}

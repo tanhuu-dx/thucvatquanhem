@@ -2,7 +2,7 @@
 // Mỗi cảnh: { troi: màu trời [trên, dưới], nen: loại mặt đất, dung(g, d): xếp đồ vật, phu(c, w, h): lớp vẽ phẳng phủ lên trên (sương, mưa, khói) }
 import { T, V, vl, bong, mang, ong, khoi, ban, phien, vanVe, vanNhieu, vanVo, hopTron, ngau, tron, quang, TAU } from '../js/khong-gian/do-nghe.js';
 import { dungOng } from '../js/khong-gian/canh/hoa.js';
-import { CAY, D, G, LA, bi, dan, dat, go, hoa, la, longChim, mLa, mot, nho, rai, than } from './cay-3d.js';
+import { CAY, D, G, LA, bi, dan, dat, go, hoa, la, longChim, mLa, mot, nho, rai, than } from './cay-3d-2.js';
 export const p2 = ds => ds.map(p => new T.Vector2(...p)), tien = (ds, m, n = 40, a = TAU) => khoi(new T.LatheGeometry(p2(ds), n, 0, a), m), co = (k, x, y, z) => { k.scale.set(x, y, z); return k; };
 const kinh = (o = 0.28) => new T.MeshPhysicalMaterial({ color: '#dff4ff', transparent: true, opacity: o, roughness: 0.04, clearcoat: 1, side: T.DoubleSide, depthWrite: false });
 export const cay = (id, x, z = 0, s = 1, q = 0, y = 0) => { const g = CAY[id](); g.traverse(o => { if (o.name === 'duoi') o.visible = false; }); return dat(g, x, y, z, s, q); };

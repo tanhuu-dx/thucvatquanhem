@@ -75,7 +75,7 @@ export async function manTram(id) {
       }
       return [
         tao('div', { class: 'canh-song' }, tao('img', { class: 'canh-tram', src: `tranh/canh/${t.toMo.canh}.webp`, alt: t.toMo.moTa })), noi,
-        tao('div', { class: 'cau-doan' }, tao('h2', {}, t.doan.cauHoi), nutLoa([t.doan.cauHoi, ...t.doan.luaChon].join('. '))),
+        tao('div', { class: 'cau-doan' }, tao('h2', {}, t.doan.cauHoi), nutLoa(`${t.doan.cauHoi} ${t.doan.luaChon.join('. ')}.`)),
         tao('div', { class: 'lua-chon ba-hinh' }, nut3), di];
     },
 

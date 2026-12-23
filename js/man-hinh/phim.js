@@ -63,7 +63,7 @@ export function dungPhim({ phim, xua }, { luc, xong }) {
     i = k; const c = phim[k]; vat.getAnimations?.({ subtree: true }).forEach(a => a.cancel()); vat.replaceChildren();
     [...cham.children].forEach((e, n) => e.classList.toggle('qua', n <= k)); ai.textContent = c.ai ? `${TEN[c.ai]}: ` : ''; chu.textContent = c.cau; loi.dataset.ai = c.ai ?? '';
     CANH[c.canh](); if (it) return;
-    doc(c.cau); con = Math.max(3400, 1500 + c.cau.split(' ').length * 330); cho();
+    doc(c.cau, c.ai); con = Math.max(3400, 1500 + c.cau.split(' ').length * 330); cho();
   }
   // Giọng đọc còn chưa hết câu thì chờ thêm rồi mới sang cảnh
   function cho() { han = Date.now() + con; hen = setTimeout(() => { if (!san.isConnected) return dung(); if (dangDoc()) { con = 400; return cho(); } canh(i + 1); }, con); }
@@ -81,7 +81,7 @@ export function dungPhim({ phim, xua }, { luc, xong }) {
     const l = g.createLinearGradient(0, 0, 0, H); l.addColorStop(0, '#dfe7ee'); l.addColorStop(1, '#c6d2dc'); g.fillStyle = l; g.fillRect(0, 0, W, H);
     for (let k = 0; k < 40; k++) { const x = (k * 137.5) % W, y = (k * 83.7) % H, R = 40 + (k * 29) % 70, m = g.createRadialGradient(x, y, 0, x, y, R); m.addColorStop(0, 'rgb(255 255 255/.5)'); m.addColorStop(1, 'rgb(255 255 255/0)'); g.fillStyle = m; g.fillRect(x - R, y - R, 2 * R, 2 * R); }
     const o = new Set(), CO = 12, ban = Math.max(38, W * .1); let truoc = null, het = false, dem = 0;
-    ai.textContent = 'Đốm: '; chu.textContent = xua.moi; loi.dataset.ai = 'dom'; doc(xua.moi);
+    ai.textContent = 'Đốm: '; chu.textContent = xua.moi; loi.dataset.ai = 'dom'; doc(xua.moi, 'dom');
     const tay = !it && tao('div', { class: 'ban-tay', 'aria-hidden': 'true' }); if (tay) vat.append(tay);
     function xoa(x, y) {
       g.globalCompositeOperation = 'destination-out'; const p = truoc ?? [x, y], n = Math.ceil(Math.hypot(x - p[0], y - p[1]) / (ban / 3)) || 1;
@@ -94,7 +94,7 @@ export function dungPhim({ phim, xua }, { luc, xong }) {
     function tan() {
       if (het) return; het = true; if (tay) tay.remove(); dung(); vui(); dong(v, [{ opacity: 1 }, { opacity: 0 }], 700).finished.catch(() => {}).then(() => v.remove());
       dong(giay, [{ transform: 'translate(-50%,-50%) rotate(-8deg) scale(1)' }, { transform: 'translate(-50%,-50%) rotate(4deg) scale(1.35)' }], 700, 200, { easing: EM }); nhun(lan[3], 300);
-      ai.textContent = 'Ông: '; chu.textContent = xua.xong; loi.dataset.ai = 'ong'; doc(xua.xong); const d = xong(); nut.replaceChildren(...d); d[0].focus({ preventScroll: true });
+      ai.textContent = 'Ông: '; chu.textContent = xua.xong; loi.dataset.ai = 'ong'; doc(xua.xong, 'ong'); const d = xong(); nut.replaceChildren(...d); d[0].focus({ preventScroll: true });
     }
     const giup = tao('button', { class: 'nut', type: 'button', onclick: () => { giup.disabled = true; if (it) return tan(); if (tay) tay.remove(); truoc = null; let k = 0; const buoc = () => { if (het || !v.isConnected) return; xoa(W * (.5 + .45 * Math.sin(k / 5)), H * Math.min(1, k / 75)); k++; requestAnimationFrame(buoc); }; buoc(); } }, xua.nho);
     nut.replaceChildren(giup); luc?.();

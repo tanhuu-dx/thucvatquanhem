@@ -33,7 +33,7 @@ textarea{width:100%;min-height:90px;font:inherit;border-radius:12px;border:2px s
  .thuc-don .nut{padding:2px 4px;font-size:.85rem;line-height:1.2;text-align:center}
 }
 .loa{display:none}
-:root[data-co-giong] .loa{display:inline-flex}
+:root[data-co-giong] .loa,.loa[data-thu]{display:inline-flex}
 .giua{text-align:center;justify-content:center}
 .nut.to{font-size:1.15rem;padding:10px 26px;min-height:56px}
 /* Trạm */

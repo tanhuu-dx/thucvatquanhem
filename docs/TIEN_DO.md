@@ -99,3 +99,8 @@
 - Nhật ký cây thật ở `#/nhat-ky` (`js/man-hinh/nhat-ky.js`): cao, số lá, điều thấy, hình lớn dần theo số đo, in được, chỉ lưu trong `nhatKy` trên máy. Kiểm: `node kiem-tra/nhat-ky.js`.
 - 70 trong 72 thẻ có tên khoa học (`khoaHoc`, `nhieuLoai` khi là cả nhóm); dương xỉ và cỏ biển để trống vì là nhóm rất rộng.
 - `sw.js` chỉ tải sẵn khoảng 1,7 MB; tranh lớn và hình 3D xem tới đâu lưu tới đó, hoặc bấm "Tải hết về máy" ở Cài đặt.
+
+## Đợt giọng đọc (23/12/2026)
+- Trang phát được giọng thu sẵn theo từng câu, câu chưa thu dùng giọng của máy. Cách làm ở `docs/GIONG_DOC.md`. Chưa có tệp giọng nào: đang chờ chủ dự án tạo.
+- Đã gom theo lời truyện mới (phim mở đầu, cuốn sổ, câu đáp ở đoạn đoán, tuyến Huế). `phim.js` chờ giọng thu qua `dangDoc()`.
+- `cong-cu/xuat-loi-doc.py` nay gom cả lời trong hoạt động, trò chơi và phần 3D; `nhan-giong.py` ghép tệp giọng; `goi-loi.py` chia lời thành gói để nhờ sửa câu chữ và nhận về có soát. Kiểm: `node kiem-tra/giong-doc.js`.

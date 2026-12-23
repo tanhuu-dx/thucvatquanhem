@@ -1,5 +1,6 @@
 [
 "./",
+"am-thanh/danh-sach.json",
 "css/ban-do.css",
 "css/bien.css",
 "css/cong-cu.css",
@@ -88,6 +89,7 @@
 "js/khong-gian/may-dung.js",
 "js/loi/am-thanh.js",
 "js/loi/dinh-tuyen.js",
+"js/loi/giong-doc.js",
 "js/loi/hoat-canh.js",
 "js/loi/huy-hieu.js",
 "js/loi/keo-tha.js",

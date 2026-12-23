@@ -4,10 +4,10 @@ import { keng, ngo, vui } from '../loi/am-thanh.js';
 
 export default function tachHat(khung, { thamSo: c, xong }) {
   const mam = bongThoai('mam', 'Mầm', c.moDau), nut = tao('div', { class: 'tum' });
-  const anh = tao('img', { src: 'tranh/mon/d-hat.svg', alt: 'Hạt đậu còn nguyên vỏ' }), san = tao('div', { class: 'san-hat' }, anh);
+  const anh = tao('img', { src: 'tranh/mon/d-hat.webp', alt: 'Hạt đậu còn nguyên vỏ' }), san = tao('div', { class: 'san-hat' }, anh);
   khung.append(mam.el, san, nut);
   const mot = (chu, viec) => { nut.replaceChildren(tao('button', { class: 'nut chinh to', type: 'button', onclick: viec }, chu)); };
-  const doi = (s, alt) => { anh.src = `tranh/mon/${s}.svg`; anh.alt = alt; anh.classList.remove('hien-ra'); void anh.offsetWidth; anh.classList.add('hien-ra'); keng(560, 0.15); };
+  const doi = (s, alt) => { anh.src = `tranh/mon/${s}.webp`; anh.alt = alt; anh.classList.remove('hien-ra'); void anh.offsetWidth; anh.classList.add('hien-ra'); keng(560, 0.15); };
   mot(c.nutVo, () => { doi('d-trong', 'Hạt đậu đã bóc vỏ, có đường chia đôi'); mam.noi(c.vo); mot(c.nutMo, () => {
     doi('d-doi', 'Hạt đậu mở đôi, thấy cây con bé xíu bên trong'); mam.noi(c.mo); nut.replaceChildren(); const thay = new Set();
     san.append(...c.phan.map((p, i) => tao('button', { class: 'cham-soi', type: 'button', style: `left:${p.x}%;top:${p.y}%`, 'aria-label': `Soi chỗ ${i + 1}`, onclick: e => {

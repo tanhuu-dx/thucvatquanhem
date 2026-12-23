@@ -4,7 +4,7 @@ import { keng, ngo } from '../loi/am-thanh.js';
 
 export default function dongCo(khung, { thamSo: c, xong }) {
   const mam = bongThoai('mam', 'Mầm', c.chuoi[0].hoi), san = tao('div', { class: 'dong-co' }), nut = tao('div', { class: 'tum' });
-  const hinh = m => tao('img', { src: `tranh/mon/${m.id}.svg`, alt: '' });
+  const hinh = m => tao('img', { src: `tranh/mon/${m.id}.webp`, alt: '' });
   khung.append(mam.el, san, nut);
   let ke = 1, hen = 0; const da = new Set();
   function dung() {

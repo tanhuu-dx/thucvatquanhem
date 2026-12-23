@@ -37,7 +37,7 @@ export default function lacDat(khung, { thamSo: c, xong }) {
     mam.noi(c.soi); nut.replaceChildren(); const thay = new Set(); san.className = 'khay-dat';
     san.replaceChildren(...c.bay.map((b, i) => tao('button', { class: 'o-dat-soi', type: 'button', 'aria-label': `Nhấc nắm đất số ${i + 1}`, onclick: e => {
       const o = e.currentTarget; keng(500 + i * 60, 0.15); mam.noi(b.noi); thay.add(i); o.classList.add('mo'); o.setAttribute('aria-label', b.ten);
-      if (!o.querySelector('strong')) o.replaceChildren(tao('img', { src: `tranh/mon/${b.anh}.svg`, alt: '' }), tao('strong', {}, b.ten));
+      if (!o.querySelector('strong')) o.replaceChildren(tao('img', { src: `tranh/mon/${b.anh}.webp`, alt: '' }), tao('strong', {}, b.ten));
       if (thay.size === c.bay.length) { vui(); xong(); }
     } }, String(i + 1))));
   }

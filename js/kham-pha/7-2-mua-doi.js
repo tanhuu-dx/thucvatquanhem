@@ -1,8 +1,9 @@
 // Trạm 7.2: cùng một cơn mưa trên đồi trọc và đồi có cây; rồi tìm cách giữ đất cho đồi trọc.
 import { tao, bongThoai, veCanh } from '../man-hinh/chung.js';
+import { hinh } from '../loi/to-khoi.js';
 import { keng, ngo, vui } from '../loi/am-thanh.js';
 
-const cay = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0V-26" stroke="#7a5a3a" stroke-width="6"/><ellipse cy="-40" rx="20" ry="24" fill="#4f9a48"/><path d="M0 0q-10 12 -16 22M0 0v26M0 0q10 12 16 22" fill="none" stroke="#c99a63" stroke-width="3"/></g>`;
+const cay = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0q-10 12 -16 22M0 0v26M0 0q10 12 16 22" fill="none" stroke="#c99a63" stroke-width="3"/><image href="tranh/cay/xoai-vuon.webp" x="-38" y="-70" width="76" height="76" preserveAspectRatio="xMidYMax meet"/></g>`;
 // mat: phần đất bị cuốn đi (0..1); lop: troc | cay | rom | co | bac
 function doi(lop, mua, mat) {
   const h = mat * 34, dinh = 64 + h, duong = lop === 'bac' ? `M0 ${dinh}H70V${dinh + 34}H120V${dinh + 68}H170V${dinh + 102}H214V220H0z` : `M0 ${dinh}Q70 ${dinh - 14} 120 ${dinh + 52}T226 206V220H0z`;

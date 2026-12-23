@@ -137,7 +137,7 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/lh-noan.svg",
+      "anh": "mon/lh-noan.webp",
       "ten": "Noãn"
      },
      "b": "Thành hạt",
@@ -146,7 +146,7 @@
     },
     {
      "a": {
-      "anh": "mon/lh-bau.svg",
+      "anh": "mon/lh-bau.webp",
       "ten": "Bầu nhụy"
      },
      "b": "Thành quả",
@@ -155,7 +155,7 @@
     },
     {
      "a": {
-      "anh": "mon/lh-canh.svg",
+      "anh": "mon/lh-canh.webp",
       "ten": "Cánh hoa"
      },
      "b": "Héo rồi rụng",
@@ -168,7 +168,7 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/lh-noan.svg",
+      "anh": "mon/lh-noan.webp",
       "ten": "Noãn"
      },
      "b": "Phát triển thành hạt",
@@ -177,7 +177,7 @@
     },
     {
      "a": {
-      "anh": "mon/lh-bau.svg",
+      "anh": "mon/lh-bau.webp",
       "ten": "Bầu nhụy"
      },
      "b": "Phát triển thành quả",
@@ -186,7 +186,7 @@
     },
     {
      "a": {
-      "anh": "mon/p-ong.svg",
+      "anh": "mon/p-ong.webp",
       "ten": "Hạt phấn"
      },
      "b": "Mọc ống tới noãn",
@@ -195,7 +195,7 @@
     },
     {
      "a": {
-      "anh": "mon/lh-canh.svg",
+      "anh": "mon/lh-canh.webp",
       "ten": "Cánh hoa"
      },
      "b": "Héo rồi rụng xuống",

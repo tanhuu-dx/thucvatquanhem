@@ -15,7 +15,7 @@ export async function manKet() {
       tao('ol', {}, ['Ngâm vài hạt đậu xanh qua một đêm.', 'Gieo vào chậu đất ẩm, sâu bằng một đốt ngón tay.', 'Để chỗ có nắng. Tưới khi mặt đất khô.', 'Mỗi ngày ghé thăm và vẽ lại cây.'].map(x => tao('li', {}, x))),
       tao('p', {}, tao('strong', {}, 'Nhớ nhé: '), 'Dùng hạt đậu nấu ăn còn nguyên vỏ xanh, chưa tách đôi. Không dùng hạt đã tẩm thuốc. Không ăn hạt sống, không cho hạt vào mũi, tai. Làm vườn xong thì rửa tay.')));
     tui.querySelector('h2').focus({ preventScroll: true });
-  } }, tao('img', { src: 'tranh/mon/h-hatgiong.svg', alt: '' }), 'Mở túi hạt giống');
+  } }, tao('img', { src: 'tranh/mon/h-hatgiong.webp', alt: '' }), 'Mở túi hạt giống');
   mo.classList.add('co-anh');
   return tao('div', {},
     tao('div', { class: 'khong-in' }, tao('img', { class: 'canh canh-lon', src: 'tranh/canh/ket.webp', alt: 'Khu vườn rực rỡ, ông, Mầm và Đốm đứng giữa cây và hoa' }), tao('h1', {}, 'Khu vườn đã tan hết sương!'),

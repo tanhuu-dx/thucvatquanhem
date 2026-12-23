@@ -1,4 +1,5 @@
 // Một trạm đi qua bảy nhịp: tò mò, đoán, khám phá, vỡ lẽ, chơi, ra ngoài đời, quà.
+import { toKhoi } from '../loi/to-khoi.js';
 import { tao, taiJson, loiThoai, nutLoa, theoMuc, laBe } from './chung.js';
 import { taiBanDo, banDo } from './ban-do.js';
 import { ghiSao, ghiDoan, trao, saoCuaTram, xongVung } from '../loi/phan-thuong.js';
@@ -74,7 +75,7 @@ export async function manTram(id) {
 
     async () => {
       const cho = tao('div', { class: 'cho-tiep', 'aria-live': 'polite' });
-      const cho2 = tao('div', { class: 'kham-pha' });
+      const cho2 = tao('div', { class: 'kham-pha' }); toKhoi(cho2);
       const { default: chay } = await import(`../kham-pha/${t.khamPha.module}.js`);
       let da = false;
       await chay(cho2, { thamSo: t.khamPha.thamSo, xong() {

@@ -22,7 +22,7 @@ for (const v of doc('noi-dung/ban-do.json').vung) for (const t of v.tram) {
   const chu = d.daoSau.join(' ').split(/\s+/).length; can(chu >= 140 && chu <= 320, o(`đào sâu ${chu} chữ`));
   can(d.ngoaiDoi.anToan, o('thiếu lời dặn an toàn'));
   for (const de of [d.choi.deBe, d.choi.deLon]) for (const m of de?.mon ?? []) { const gio = de.gio ?? d.choi.gio, tm = d.choi.thuMuc ?? "mon";
-    can(co(`tranh/${tm}/${m.id}.${tm === 'cay' ? 'webp' : 'svg'}`), o(`thiếu tranh ${m.id}`));
+    can(co(`tranh/${tm}/${m.id}.webp`), o(`thiếu tranh ${m.id}`));
     if (m.gio) m.gio.forEach(g => can(gio.some(x => x.id === g), o(`giỏ lạ ${g}`)));
   }
   if (d.choi.loai === 'sap-thu-tu') for (const de of [d.choi.deBe, d.choi.deLon]) (de?.buoc ?? []).forEach((b, i, ds) => {

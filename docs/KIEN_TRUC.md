@@ -12,7 +12,7 @@
 
 | Loại | Dữ liệu |
 |---|---|
-| `phan-loai` | `loiMo`, `gio[{id,ten}]`, `mon[{id,ten,gio[],dung,goiY}]`; tranh món ở `tranh/mon/<id>.svg` |
+| `phan-loai` | `loiMo`, `gio[{id,ten}]`, `mon[{id,ten,gio[],dung,goiY}]`; tranh món ở `tranh/mon/<id>.webp` |
 | `noi-cap` | `loiMo`, `cap[{a:{anh,ten}, b, dung, goiY}]` |
 | `tim-tranh` | `loiMo`, `tranh`, `moTa`, `mon[{ten,x,y,de,dung}]`, `nhieu[{ten,x,y,noi}]` (x, y theo % tranh) |
 
@@ -25,6 +25,8 @@ Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi 
 
 ## Tranh
 - `tranh/cay/<id>.webp` (cả rễ) và `<id>-vuon.webp` (trên mặt đất): ảnh chụp từ hình 3D trong `cong-cu/cay-3d.js`, tạo bằng `node cong-cu/chup-cay.js <id>`. Tranh mở đầu trạm và nhân vật: `cong-cu/canh-3d.js`, tạo bằng `node cong-cu/chup-canh.js <mã>`. Tệp trong `cong-cu/` không được trang tải.
+- `tranh/mon/<id>.webp`: hình nhỏ 240 x 240, dựng trong `cong-cu/mon-3d.js` (`MON`: hình 3D, `PHU`: lớp phẳng phủ thêm như mũi tên, khí), chụp bằng `node cong-cu/chup-mon.js [mã]`. Mã bắt đầu bằng `e-` là đồ đặt trong hình vẽ của hoạt động.
+- `js/loi/to-khoi.js`: tự thêm sáng tối cho mọi SVG vẽ trong hoạt động. Mã hoạt động chỉ cần ghi màu phẳng; muốn giữ phẳng thì thêm `data-phang`. Hàm `hinh()` đặt một hình nhỏ vào trong SVG.
 - `tranh/canh/<id>.svg` (640×360): cảnh mở đầu, cử động bằng CSS trong SVG, có `prefers-reduced-motion`.
 
 ## Kiểm tra

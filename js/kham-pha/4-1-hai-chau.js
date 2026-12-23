@@ -7,7 +7,7 @@ export default function haiChau(khung, { thamSo: c, xong }) {
   const hinh = ten => tao('img', { src: 'tranh/chau/non.webp', alt: `${ten}: cây đậu non` });
   const anhA = hinh('Chậu A'), anhB = hinh('Chậu B');
   const kyHieu = tao('div', { class: 'ky-hieu' }), kyHieuA = tao('div', { class: 'ky-hieu' });
-  const bieu = (y, mat) => tao('img', { src: `tranh/mon/${y.anh}.svg`, alt: `${mat ? 'không có' : 'có'} ${y.ten.toLowerCase()}`, class: mat ? 'mat' : '' });
+  const bieu = (y, mat) => tao('img', { src: `tranh/mon/${y.anh}.webp`, alt: `${mat ? 'không có' : 'có'} ${y.ten.toLowerCase()}`, class: mat ? 'mat' : '' });
   kyHieuA.append(...c.yeuTo.map(y => bieu(y, false)));
   const san = tao('div', { class: 'ban-tn' },
     tao('div', { class: 'o-tn' }, tao('strong', {}, 'Chậu A'), kyHieuA, anhA),

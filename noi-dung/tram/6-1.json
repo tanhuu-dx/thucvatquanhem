@@ -91,7 +91,7 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/lh-dai.svg",
+      "anh": "mon/lh-dai.webp",
       "ten": "Đài hoa"
      },
      "b": "Che cho nụ",
@@ -100,7 +100,7 @@
     },
     {
      "a": {
-      "anh": "mon/lh-canh.svg",
+      "anh": "mon/lh-canh.webp",
       "ten": "Cánh hoa"
      },
      "b": "Mời ong bướm",
@@ -109,7 +109,7 @@
     },
     {
      "a": {
-      "anh": "mon/lh-nhi.svg",
+      "anh": "mon/lh-nhi.webp",
       "ten": "Nhị"
      },
      "b": "Có hạt phấn",
@@ -122,7 +122,7 @@
    "cap": [
     {
      "a": {
-      "anh": "mon/lh-dai.svg",
+      "anh": "mon/lh-dai.webp",
       "ten": "Đài hoa"
      },
      "b": "Bọc kín nụ hoa",
@@ -131,7 +131,7 @@
     },
     {
      "a": {
-      "anh": "mon/lh-canh.svg",
+      "anh": "mon/lh-canh.webp",
       "ten": "Cánh hoa"
      },
      "b": "Mời gọi ong bướm",
@@ -140,7 +140,7 @@
     },
     {
      "a": {
-      "anh": "mon/lh-nhi.svg",
+      "anh": "mon/lh-nhi.webp",
       "ten": "Nhị"
      },
      "b": "Tạo ra hạt phấn",
@@ -149,7 +149,7 @@
     },
     {
      "a": {
-      "anh": "mon/lh-nhuy.svg",
+      "anh": "mon/lh-nhuy.webp",
       "ten": "Nhụy"
      },
      "b": "Đón hạt phấn",

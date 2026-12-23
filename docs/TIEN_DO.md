@@ -78,3 +78,11 @@
 - Đợt 4: hơn 230 hình nhỏ (`tranh/mon`) và bông hoa bổ dọc ở trạm 6.1 chụp từ 3D; các hoạt động vẽ bằng mã được tạo khối tự động (`js/loi/to-khoi.js`) và đặt thêm hình 3D. Các tệp `cong-cu/ve-*.py` sinh tranh phẳng cũ, không dùng nữa. Trạm 2.4: thêm lớp nước để cá không còn nằm trong bùn.
 - Còn vẽ tay: cây cà chua ở trạm 1.2 (cần tách từng bộ phận), hình trong mã của vài hoạt động chỉ được thêm sáng tối, chưa phải hình 3D.
 - Màn nhận quà có lối sang cảnh 3D hoặc chuyến thám hiểm cùng chủ đề: bảng `tram` trong `noi-dung/kham-pha/danh-sach.json`.
+
+## Đợt 51 trạm (23/12/2026)
+- Người dùng muốn thêm trạm cho từng lớp: 17 trạm mới (tổng 51), 20 cây mới (tổng 72 thẻ). Lớp 1, 2, 3 có 9 trạm mỗi lớp, lớp 4 và 5 có 12.
+- Trạm đi xa hơn bài học đặt `"moRong": true` ở `noi-dung/ban-do.json` (1.8, 2.9, 3.7, 3.8, 3.9, 4.7, 6.7). Các trạm này nằm ở nhóm "Mở rộng", không cần xong để nhận giấy khen. Cách chia do nhóm làm trang tự xếp, chưa đối chiếu văn bản chương trình.
+- Trang chủ có nút chọn lớp, lưu ở `lop` trong máy và đổi luôn mức lời kể.
+- Sửa theo góp ý: nút nổi không đè lời thoại, hàng cuối của lưới nằm giữa, chuyển màn nhanh hơn, ẩn phần Thử xem khi máy không có 3D, trang Tác giả có phần giới thiệu, bỏ nguồn không khớp ở thẻ sen.
+- Kiểm: chơi trọn 51 trạm ở 3 cỡ màn hình, 17 trạm mới ở cỡ xoay ngang, mất mạng: 0 lỗi. Chưa thử trên điện thoại thật.
+- Việc kế tiếp: tên khoa học cho thẻ cây, nhật ký cây thật, tải sẵn nhẹ hơn.

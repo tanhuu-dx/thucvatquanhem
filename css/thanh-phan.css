@@ -362,3 +362,16 @@ button,.nut,.loi-thoai,.kham-pha,.tro-choi{-webkit-user-select:none;user-select:
 .loi-3d{display:flex;align-items:center;gap:14px;max-width:460px;min-height:48px;margin:14px auto;padding:10px;color:inherit;text-decoration:none}.loi-3d img{width:132px;height:auto;border-radius:14px;flex:none}.loi-3d span{display:grid;gap:4px}.loi-3d strong{font-size:1.15rem;text-decoration:underline}
 .the-qua img,.mon img,.the-lat img,.cay-that{object-fit:contain}
 @media (min-width:641px) and (min-height:600px){.canh-tram{max-height:52vh}}@media (max-width:640px){.qua-tang{flex-wrap:wrap}.the-qua{width:calc(50% - 6px)}.the-qua img{height:130px}}
+
+/* Trạm mở rộng (đợt 5) */
+.cho-keo{max-width:620px;margin:0 auto;display:grid;gap:8px}.cho-keo:empty{display:none}.cho-keo:not(:empty){margin-bottom:10px}.cho-keo .hang{gap:8px;margin:0}.cho-keo .nut[aria-pressed=true],.chon-lop[aria-pressed=true]{background:var(--la-dam);color:#fff}.tum.tren{margin-bottom:0}
+.giay-cha{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair}.nut-anh{display:inline-flex;align-items:center;gap:8px}.nut-anh img{width:44px;height:44px;object-fit:contain}
+.chon-lop{min-width:64px}.ban-do>[hidden]{display:none}
+@media (max-width:640px){.cho-keo{gap:6px}.cho-keo .nut{padding:6px 11px;font-size:.98rem}.chon-lop{padding:6px 10px;min-width:56px}}
+/* Nút nổi có nền mờ dần, không đè lên lời thoại; hàng cuối của lưới nằm giữa */
+.nut-noi{bottom:0;margin:0 -8px;padding:26px 8px 12px;background:linear-gradient(transparent,var(--nen) 26px)}
+.ban-do,.ds-huy{display:flex;flex-wrap:wrap;justify-content:center}.ban-do>li{flex:0 1 330px;min-width:270px}.ds-huy>li{flex:0 1 230px}
+.nhan.mo-rong{margin-left:8px;white-space:nowrap}
+@media (max-width:640px){.ban-do>li{flex-basis:100%}.canh-tram{max-height:21vh}.cho-keo .hang,.cho-keo .tum.tren{flex-wrap:nowrap}.cho-keo .hang>strong{flex:none;width:58px;font-size:.88rem;text-align:left}.cho-keo :is(.hang,.tum.tren) .nut{flex:1 1 auto;min-width:48px;padding:4px 5px;font-size:.9rem;line-height:1.15}}
+@media (min-width:641px) and (max-height:820px){.canh-tram{max-height:33vh}}
+.the+section.the{margin-top:14px}

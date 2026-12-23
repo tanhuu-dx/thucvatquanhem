@@ -1,0 +1,299 @@
+{
+ "vung": 1,
+ "lop": 1,
+ "id": "1-8",
+ "ten": "Ai ở nhờ trên cây?",
+ "yeuCauCanDat": [
+  "TNXH1-TV-01",
+  "TNXH1-TV-02"
+ ],
+ "toMo": {
+  "canh": "1-8",
+  "moTa": "Đốm và Mầm ngước nhìn cây sung có hốc, chim và sóc ở trên cành",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Suỵt! Trên cây sung có nhiều bạn ở lắm."
+   },
+   {
+    "ai": "mam",
+    "cau": {
+     "be": "Mình ngó từng chỗ, vào sáng, trưa và đêm nhé!",
+     "lon": "Mỗi lúc trong ngày lại có bạn khác. Mình ngó đủ sáng, trưa, đêm nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Một cây to có mấy bạn cùng ở?",
+  "luaChon": [
+   "Chẳng có ai",
+   "Chỉ có chim",
+   "Nhiều bạn khác nhau"
+  ],
+  "nhinLai": [
+   "Có nhiều bạn lắm, chỉ là các bạn hay trốn.",
+   "Ngoài chim còn có sóc, cú, dơi và ếch nữa.",
+   "Đúng rồi! Mỗi bạn ở một chỗ, thức một lúc."
+  ]
+ },
+ "khamPha": {
+  "module": "1-8-nha-cay",
+  "thamSo": {
+   "moDau": "Chọn buổi, rồi bấm chỗ bạn muốn ngó.",
+   "viec": "Tìm đủ sáu bạn trên cây",
+   "buoi": [
+    {
+     "id": "sang",
+     "ten": "Sáng",
+     "noi": "Trời sáng rồi. Ngó xem ai dậy sớm!"
+    },
+    {
+     "id": "trua",
+     "ten": "Trưa",
+     "noi": "Trưa nắng. Ai đang tránh nóng nhỉ?"
+    },
+    {
+     "id": "dem",
+     "ten": "Đêm",
+     "noi": "Đêm rồi. Có bạn giờ này mới thức!"
+    }
+   ],
+   "cho": [
+    {
+     "id": "tan",
+     "ten": "Tán lá",
+     "trong": "Tán lá lúc này yên ắng. Thử buổi khác xem."
+    },
+    {
+     "id": "canh",
+     "ten": "Cành cây",
+     "trong": "Cành cây đang trống. Thử buổi khác nhé."
+    },
+    {
+     "id": "hoc",
+     "ten": "Hốc cây",
+     "trong": "Trong hốc chưa thấy ai. Lúc khác quay lại nhé."
+    },
+    {
+     "id": "goc",
+     "ten": "Gốc cây",
+     "trong": "Dưới gốc chưa có ai. Đợi buổi khác xem."
+    }
+   ],
+   "con": [
+    {
+     "id": "t-chimsau",
+     "buoi": "sang",
+     "cho": "tan",
+     "noi": "Chim sâu đây! Bạn ấy tìm sâu ăn sáng."
+    },
+    {
+     "id": "t-soc",
+     "buoi": "sang",
+     "cho": "canh",
+     "noi": "Sóc chuyền cành đi tìm quả sung chín!"
+    },
+    {
+     "id": "t-cu",
+     "buoi": "trua",
+     "cho": "hoc",
+     "noi": "Suỵt, cú mèo đang ngủ ngày trong hốc!"
+    },
+    {
+     "id": "t-ech",
+     "buoi": "trua",
+     "cho": "goc",
+     "noi": "Ếch núp dưới bóng râm cho mát da."
+    },
+    {
+     "id": "t-doi",
+     "buoi": "dem",
+     "cho": "tan",
+     "noi": "Dơi bay tới tìm quả chín trong đêm!"
+    },
+    {
+     "id": "t-sau",
+     "buoi": "dem",
+     "cho": "canh",
+     "noi": "Sâu róm bò ra. Chỉ nhìn, không chạm nhé!"
+    }
+   ],
+   "nutMat": "Nếu cây bị chặt thì sao?",
+   "hoi": {
+    "cau": "Cây mất rồi, các bạn không còn chỗ ở. Mình làm gì?",
+    "chon": [
+     {
+      "chu": "Mua một cái hốc mới",
+      "kq": "Hốc cây không mua được. Phải nhiều năm mới có."
+     },
+     {
+      "chu": "Giữ cây to, trồng thêm cây con",
+      "kq": "Đúng! Cây con lớn lên lại thành nhà cho các bạn.",
+      "tot": true
+     },
+     {
+      "chu": "Mang các bạn về nhà nuôi",
+      "kq": "Các bạn ấy cần sống ngoài trời, trên cây của mình."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Cây to là nhà của nhiều bạn.",
+   "Có bạn thức ngày, có bạn thức đêm.",
+   "Giữ cây là giữ nhà cho các bạn."
+  ],
+  "lon": [
+   "Tán, cành, hốc và gốc là những chỗ ở khác nhau trên cùng một cây.",
+   "Cây cho con vật chỗ ở, bóng mát và thức ăn.",
+   "Hốc cây cần nhiều năm mới có, nên cây to rất đáng giữ."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Đưa các bạn về nhà",
+  "loiMo": "Mỗi bạn ở chỗ nào trên cây?",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/t-cu.webp",
+      "ten": "Cú mèo"
+     },
+     "b": "Ngủ ngày trong hốc",
+     "dung": "Cú có chỗ ngủ tối om rồi!",
+     "goiY": "Bạn này thích chỗ tối và kín."
+    },
+    {
+     "a": {
+      "anh": "mon/t-soc.webp",
+      "ten": "Sóc"
+     },
+     "b": "Chuyền trên cành",
+     "dung": "Sóc nhảy thoăn thoắt!",
+     "goiY": "Bạn này có đuôi to để giữ thăng bằng."
+    },
+    {
+     "a": {
+      "anh": "mon/t-ech.webp",
+      "ten": "Ếch"
+     },
+     "b": "Núp mát dưới gốc",
+     "dung": "Gốc cây ẩm và mát!",
+     "goiY": "Bạn này không biết trèo cao đâu."
+    },
+    {
+     "a": {
+      "anh": "mon/to-chim.webp",
+      "ten": "Tổ chim"
+     },
+     "b": "Giấu trong tán lá",
+     "dung": "Lá che mưa nắng cho chim con!",
+     "goiY": "Chim mẹ muốn giấu tổ thật kín."
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/t-cu.webp",
+      "ten": "Cú mèo"
+     },
+     "b": "Hốc tối trong thân",
+     "dung": "Cú làm tổ trong hốc có sẵn, không tự khoét.",
+     "goiY": "Bạn này ngủ ngày, cần chỗ kín."
+    },
+    {
+     "a": {
+      "anh": "mon/t-doi.webp",
+      "ten": "Dơi"
+     },
+     "b": "Bay quanh tán lúc đêm",
+     "dung": "Nhiều loài dơi trú trong hốc cây ban ngày.",
+     "goiY": "Bạn này có cánh mà không phải chim."
+    },
+    {
+     "a": {
+      "anh": "mon/t-sau.webp",
+      "ten": "Sâu róm"
+     },
+     "b": "Gặm lá để lớn",
+     "dung": "Sâu ăn lá, chim lại bắt sâu.",
+     "goiY": "Bạn này là món ăn của chim sâu."
+    },
+    {
+     "a": {
+      "anh": "mon/t-namdat.webp",
+      "ten": "Nấm"
+     },
+     "b": "Mọc chỗ gốc ẩm",
+     "dung": "Nấm làm mục lá và gỗ rụng dưới gốc.",
+     "goiY": "Bạn này không phải là cây."
+    },
+    {
+     "a": {
+      "anh": "mon/t-chimsau.webp",
+      "ten": "Chim sâu"
+     },
+     "b": "Tìm sâu trong tán lá",
+     "dung": "Chim sâu giúp cây bớt bị sâu ăn.",
+     "goiY": "Tên bạn ấy nói bạn ấy ăn gì."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu ngồi yên dưới gốc cây, đếm xem gặp mấy bạn nhỏ.",
+   "lon": "Cháu chọn một cây, ngắm năm phút buổi sáng và năm phút buổi chiều. Ghi xem gặp những con vật nào."
+  },
+  "anToan": "Đi cùng người lớn. Chỉ nhìn, không thò tay vào hốc cây, không chạm tổ chim, sâu róm hay nấm. Thấy ong thì lùi ra xa."
+ },
+ "camOn": {
+  "be": "Cháu tìm ra sáu bạn trên cây. Ông cảm ơn cháu.",
+  "lon": "Cháu hiểu vì sao cây to quý. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "sung",
+   "da",
+   "nam-rom"
+  ],
+  "cayVuon": "sung"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Hốc cây có từ đâu?",
+   "dap": "Cành gãy để lại vết thương, rồi nấm làm gỗ mục dần thành hốc. Việc ấy mất nhiều năm."
+  },
+  {
+   "hoi": "Hoa sung ở đâu?",
+   "dap": "Hoa sung bé xíu, nằm kín bên trong quả. Có loài ong rất nhỏ chui vào giúp hoa thụ phấn."
+  },
+  {
+   "hoi": "Nhặt chim non rơi về nuôi được không?",
+   "dap": "Đừng mang về. Cháu gọi người lớn. Chim bố mẹ thường ở gần đó và vẫn chăm con."
+  }
+ ],
+ "daoSau": [
+  "Hốc cây là nơi trú và nuôi con của rất nhiều loài: chim, cú, sóc, dơi và cả côn trùng. Phần lớn các loài ấy không tự khoét được gỗ, nên phải chờ những hốc có sẵn trên cây già.",
+  "Quả sung mọc thành chùm trên thân và cành lớn. Khỉ, sóc và chim ăn quả rồi đưa hạt đi nơi khác. Nhờ vậy, cây cho thức ăn và cũng được giúp lại việc gieo hạt.",
+  "Khi đi quan sát, trẻ nên đứng xa, nói khẽ, không thò tay vào hốc cây và không chạm vào tổ hay chim non. Dơi, sóc và chim hoang có thể cắn hoặc mang mầm bệnh, nên chỉ ngắm bằng mắt.",
+  "Một cây to thay đổi theo ngày: sáng là bữa ăn của chim, trưa là chỗ tránh nắng, đêm là lúc cú và dơi đi kiếm mồi. Chặt một cây là cùng lúc mất nhiều chỗ ở như thế."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Tree hollow (hốc cây) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Tree_hollow"
+  },
+  {
+   "ten": "Wikipedia: Ficus racemosa (sung) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Ficus_racemosa"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

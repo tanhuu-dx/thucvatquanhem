@@ -52,7 +52,7 @@ Khu vườn của **Ông** trồng cả đời, mỗi góc là một miền cây
 - Nhân vật, hình vẽ, tên gọi đều do dự án tự sáng tạo, không giống nhân vật có sẵn nào.
 - Kết thúc hành trình: vườn rực rỡ trở lại, ông trao bé danh hiệu "Người Giữ Vườn" và một hạt giống để hai ông cháu trồng thật.
 
-### 3.2 Bảy vùng đất, 34 trạm
+### 3.2 Bảy vùng đất, 34 trạm (nay 51, xem `docs/TIEN_DO.md`)
 
 Ký hiệu trạm là `vùng.trạm`. Cột cuối là hoạt động trung tâm, phải tương tác thật.
 

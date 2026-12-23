@@ -7,7 +7,8 @@ a{color:var(--la-dam)}
 :focus-visible{outline:4px solid var(--hoa);outline-offset:3px}
 .khung{max-width:1100px;margin:0 auto;padding:12px 16px 32px}
 .an-di{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.hien{animation:hien .35s ease both}
+.hien{animation:hien .18s ease both}
+#man-hinh{min-height:calc(100dvh - 190px)}
 @keyframes hien{from{opacity:0;transform:translateY(8px)}}
 @keyframes dung-dua{50%{transform:translateY(-6px)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

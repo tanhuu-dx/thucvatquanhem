@@ -43,3 +43,8 @@ Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi 
 - Chuyến thám hiểm `#/kham-pha/chuyen-<mã>`: `js/man-hinh/tham-hiem.js` bọc `canh3d` và nghe việc bé làm qua `kenh`. Lời ở `noi-dung/kham-pha/tham-hiem.json`, mỗi chặng có `canh`, `s` (trạng thái đặt sẵn), `viec`, `goiY`, `xong` và `can`: `{cham}`, `{dat,tu,den}`, `{lam}` (hai kiểu sau thêm được `khi`), hoặc `{doan,dung}`. Kiểm bằng `node kiem-tra/tham-hiem.js [mã]`.
 - Máy không có WebGL2 thì hiện ảnh bìa, lời vẫn đọc được. Bật "giảm chuyển động" thì cảnh đứng yên cho tới khi bấm nút chạy.
 - `tranh/vung-<số>.webp` chụp từ `cong-cu/vung-3d.js`.
+
+## Phần thêm ở đợt 51 trạm
+- `js/kham-pha/chung-kp.js`: khung dùng chung cho hoạt động mới (`lam` trả về `noi`, `viec`, `ve`, `keo`, `bay`), cùng `nhomChon`, `thanhKeo`, `hoi`, `chay`. `ngau-nhien.js` cho số ngẫu nhiên lặp lại được.
+- `cong-cu/cay-3d-2.js`, `cong-cu/canh-3d-2.js`: cây và cảnh mở đầu mới; hai tệp này xuất lại mọi thứ của tệp cũ, công cụ chụp chỉ cần trỏ tới đây.
+- `moRong: true` ở `ban-do.json`: trạm mở rộng, không tính vào giấy khen (`theoBai` trong `js/loi/phan-thuong.js`).

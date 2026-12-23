@@ -1,0 +1,241 @@
+{
+ "vung": 1,
+ "lop": 1,
+ "id": "1-7",
+ "ten": "Chà màu, lá hiện hình",
+ "yeuCauCanDat": [
+  "TNXH1-TV-02",
+  "TNXH1-TV-03"
+ ],
+ "toMo": {
+  "canh": "1-7",
+  "moTa": "Mầm ngồi bên bàn gỗ có giấy trắng, xung quanh là mít, tre và phượng",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Mình giấu một chiếc lá dưới tờ giấy đấy!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Cháu chà màu lên giấy xem. Lá sẽ hiện ra!",
+     "lon": "Cháu lấy bút sáp chà nhẹ lên giấy. Chỗ nào gồ lên sẽ đậm màu. Đoán xem đó là lá gì nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Chà màu lên giấy, phần nào của lá hiện rõ nhất?",
+  "luaChon": [
+   "Màu xanh của lá",
+   "Những đường gân",
+   "Không hiện gì cả"
+  ],
+  "nhinLai": [
+   "Màu xanh không in qua giấy được đâu.",
+   "Đúng rồi! Gân gồ lên nên ăn màu nhiều hơn.",
+   "Có chứ! Gân lá gồ lên, chạm vào bút sáp."
+  ]
+ },
+ "khamPha": {
+  "module": "1-7-cha-la",
+  "thamSo": {
+   "moDau": "Di tay qua lại trên giấy như đang tô màu nhé!",
+   "nutGiup": "Chà giúp em một hàng",
+   "cauHoi": "Đây là lá của cây nào?",
+   "nutTiep": "Chiếc lá nữa",
+   "moNua": "Tờ giấy mới đây. Chà tiếp nào!",
+   "la": [
+    {
+     "id": "mit",
+     "ten": "Mít",
+     "ta": "Hình in lá mít: một gân to ở giữa, nhiều gân nhỏ nối nhau như tấm lưới",
+     "hoi": "Gân nhỏ nối nhau như tấm lưới. Lá cây nào nhỉ?",
+     "dung": "Lá mít! Gân tỏa ra như cành cây nhỏ.",
+     "sai": {
+      "tre": "Lá tre dài và nhọn cơ. Lá này tròn hơn.",
+      "phuong": "Lá phượng có rất nhiều lá bé xíu."
+     }
+    },
+    {
+     "id": "tre",
+     "ten": "Tre",
+     "ta": "Hình in lá tre: lá dài nhọn, các gân chạy dọc bên nhau",
+     "hoi": "Lá dài, gân chạy dọc bên nhau. Ai đây?",
+     "dung": "Lá tre! Gân xếp hàng dọc, thẳng tắp.",
+     "sai": {
+      "mit": "Gân lá mít đan nhau như lưới. Lá này khác!",
+      "phuong": "Lá phượng có rất nhiều lá bé xíu."
+     }
+    },
+    {
+     "id": "phuong",
+     "ten": "Phượng",
+     "ta": "Hình in lá phượng: rất nhiều lá bé xíu xếp hai bên các nhánh",
+     "hoi": "Ồ, nhiều lá bé xíu xếp hàng! Lá của ai?",
+     "dung": "Lá phượng! Cả đám lá bé là một lá to đấy.",
+     "sai": {
+      "mit": "Lá mít chỉ có một phiến liền thôi.",
+      "tre": "Lá tre là một dải dài. Lá này có nhiều mảnh."
+     }
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Trên lá có những đường gân.",
+   "Gân mang nước đi khắp lá.",
+   "Mỗi cây có kiểu gân riêng."
+  ],
+  "lon": [
+   "Gân lá vừa dẫn nước, vừa đỡ cho lá xòe ra.",
+   "Gân lá mít đan như lưới, gân lá tre chạy dọc song song.",
+   "Nhìn gân và dáng lá, ta đoán được lá của cây nào."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Lá nào của cây nào?",
+  "loiMo": "Đưa mỗi chiếc lá về đúng cây.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/l-tre.webp",
+      "ten": "Lá dài nhọn"
+     },
+     "b": "Cây tre",
+     "dung": "Lá tre xào xạc trong gió!",
+     "goiY": "Lá này của cây có thân chia đốt."
+    },
+    {
+     "a": {
+      "anh": "mon/l-phuong.webp",
+      "ten": "Lá nhiều mảnh bé"
+     },
+     "b": "Cây phượng",
+     "dung": "Lá phượng như chiếc lông chim!",
+     "goiY": "Cây này nở hoa đỏ mùa hè."
+    },
+    {
+     "a": {
+      "anh": "mon/la-chuoi.webp",
+      "ten": "Lá rất to"
+     },
+     "b": "Cây chuối",
+     "dung": "Lá chuối to dùng gói bánh!",
+     "goiY": "Lá này bà hay gói bánh."
+    },
+    {
+     "a": {
+      "anh": "mon/l-hoa-hong.webp",
+      "ten": "Lá mép răng cưa"
+     },
+     "b": "Cây hoa hồng",
+     "dung": "Lá hồng có mép răng cưa!",
+     "goiY": "Cây này có gai và hoa thơm."
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "mon/l-ngo.webp",
+      "ten": "Lá dải dài, gân dọc"
+     },
+     "b": "Cây ngô",
+     "dung": "Gân lá ngô chạy dọc từ gốc tới ngọn lá.",
+     "goiY": "Lá này của cây cho bắp vàng."
+    },
+    {
+     "a": {
+      "anh": "mon/l-phuong.webp",
+      "ten": "Lá kép, lá con bé"
+     },
+     "b": "Cây phượng",
+     "dung": "Một lá phượng có hàng trăm lá con.",
+     "goiY": "Cây này nở hoa đỏ mùa hè."
+    },
+    {
+     "a": {
+      "anh": "mon/l-xoai.webp",
+      "ten": "Lá thuôn, gân lưới"
+     },
+     "b": "Cây xoài",
+     "dung": "Lá xoài có gân giữa nổi rất rõ.",
+     "goiY": "Cây ăn quả trong vườn ông."
+    },
+    {
+     "a": {
+      "anh": "mon/l-dam-but.webp",
+      "ten": "Lá rộng, mép răng"
+     },
+     "b": "Cây dâm bụt",
+     "dung": "Lá dâm bụt có mấy gân tỏa ra từ cuống.",
+     "goiY": "Cây này hay trồng làm hàng rào."
+    },
+    {
+     "a": {
+      "anh": "mon/l-hoa-hong.webp",
+      "ten": "Lá con mép răng cưa"
+     },
+     "b": "Cây hoa hồng",
+     "dung": "Lá hồng thường có năm đến bảy lá con.",
+     "goiY": "Cây này có gai trên thân."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu nhặt lá rụng, đặt dưới giấy rồi chà bút sáp lên.",
+   "lon": "Cháu nhặt ba kiểu lá rụng khác nhau, chà hình rồi viết tên cây dưới mỗi hình."
+  },
+  "anToan": "Đi cùng người lớn. Chỉ nhặt lá rụng của cây mà người lớn biết rõ, không bẻ cành. Không cho lá, hạt vào miệng. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu làm chiếc lá hiện hình. Ông cảm ơn cháu.",
+  "lon": "Cháu đọc được gân lá như đọc bản đồ. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "mit",
+   "tre",
+   "phuong"
+  ],
+  "cayVuon": "mit"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Gân lá để làm gì?",
+   "dap": "Gân đưa nước từ thân tới mọi chỗ trên lá và chở đường lá làm ra đi nuôi cây. Gân còn đỡ lá như khung diều."
+  },
+  {
+   "hoi": "Sao gân nổi rõ ở mặt dưới lá?",
+   "dap": "Ở nhiều cây, gân to gồ hẳn ra ở mặt dưới. Vì thế khi chà màu, ta úp mặt dưới của lá lên trên."
+  },
+  {
+   "hoi": "Lá khô chà được không?",
+   "dap": "Được, nhưng lá giòn dễ vỡ. Lá vừa rụng còn mềm sẽ cho hình đẹp hơn."
+  }
+ ],
+ "daoSau": [
+  "Gân lá là các bó ống dẫn. Một loại ống đưa nước và chất khoáng từ thân lên, một loại ống chở đường từ lá đi nuôi cây. Gân cứng hơn phần thịt lá nên còn giúp lá xòe phẳng để hứng nắng.",
+  "Hai kiểu gân hay gặp là gân mạng lưới và gân song song. Gân mạng lưới thường có ở mít, xoài, hoa hồng. Gân song song thường có ở tre, ngô, lúa và các loài cỏ.",
+  "Khi chà, đặt lá úp để mặt có gân nổi quay lên trên, phủ giấy mỏng rồi nghiêng đầu bút màu, chà nhẹ tay. Lá vừa rụng, còn mềm cho hình rõ hơn lá khô giòn. Nên dùng lá của cây mà người lớn biết rõ.",
+  "Lá phượng là lá kép: cái cuống chung chia nhánh, mỗi nhánh mang nhiều lá con. Khi rụng, các lá con bé xíu thường rơi trước nên dưới gốc phượng hay có một lớp như vụn giấy xanh vàng."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Leaf (lá cây) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Leaf"
+  },
+  {
+   "ten": "Wikipedia: Jackfruit (mít) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Jackfruit"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

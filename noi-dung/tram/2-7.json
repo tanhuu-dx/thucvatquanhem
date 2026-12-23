@@ -1,0 +1,284 @@
+{
+ "vung": 2,
+ "lop": 2,
+ "id": "2-7",
+ "ten": "Bèo có rễ không, sao nổi được?",
+ "yeuCauCanDat": [
+  "TNXH2-TV-01"
+ ],
+ "toMo": {
+  "canh": "2-7",
+  "moTa": "Mầm ngồi bên ao có bèo cái, bèo tây và sen",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Bèo nằm trên nước mà chẳng chìm. Lạ ghê!"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Cháu ấn thử, thổi thử xem sao nhé!",
+     "lon": "Trong ao có cây trôi, có cây bám bùn. Cháu ấn thử, thổi gió rồi soi rễ là biết ngay."
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Vì sao bèo nổi được trên nước?",
+  "luaChon": [
+   "Vì bèo nhẹ và có khí bên trong",
+   "Vì rễ bèo chống xuống đáy",
+   "Vì có cá đỡ bên dưới"
+  ],
+  "nhinLai": [
+   "Đúng rồi! Khí trong lá làm bèo nổi như phao.",
+   "Rễ bèo lơ lửng trong nước, không chạm đáy.",
+   "Cá chỉ núp dưới bèo thôi, không đỡ bèo đâu."
+  ]
+ },
+ "khamPha": {
+  "module": "2-7-beo-noi",
+  "thamSo": {
+   "moDau": "Chọn một cây rồi thử đủ ba cách nhé!",
+   "viec": "Thử ba cách với cả ba cây",
+   "cay": [
+    {
+     "id": "beo-cai",
+     "ten": "Bèo cái",
+     "day": 200,
+     "chao": "Bèo cái như bông hoa xanh. Thử đi!",
+     "an": "Buông tay là bèo bật lên! Có bọt khí kìa.",
+     "gio": "Phù! Bèo cái trôi vèo đi.",
+     "re": "Rễ bèo buông trong nước, chẳng chạm bùn."
+    },
+    {
+     "id": "beo-tay",
+     "ten": "Bèo tây",
+     "day": 206,
+     "chao": "Bèo tây có cuống phồng. Thử đi!",
+     "an": "Bèo tây nổi lên ngay. Cuống phồng như phao!",
+     "gio": "Bèo tây cũng trôi theo gió.",
+     "re": "Rễ bèo tây đen, dài, thả lơ lửng."
+    },
+    {
+     "id": "sen",
+     "ten": "Sen",
+     "day": 216,
+     "chao": "Sen vươn lên khỏi nước. Thử đi!",
+     "an": "Lá sen chỉ nhún một chút rồi thôi.",
+     "gio": "Sen lắc lư mà không trôi đi đâu.",
+     "re": "Rễ sen bám vào bùn dưới đáy ao!"
+    }
+   ],
+   "nutHoi": "Trả lời Mầm",
+   "hoi": {
+    "cau": "Vậy vì sao gió thổi, bèo trôi mà sen không trôi?",
+    "chon": [
+     {
+      "chu": "Vì sen nặng hơn",
+      "kq": "Nặng nhẹ chưa phải lý do chính. Nhớ lại lúc soi rễ nhé."
+     },
+     {
+      "chu": "Vì rễ sen bám bùn, rễ bèo thả nổi",
+      "kq": "Đúng! Bèo như thuyền không neo, sen thì có neo.",
+      "tot": true
+     },
+     {
+      "chu": "Vì gió không thích sen",
+      "kq": "Hi hi, gió thổi ai cũng như ai mà!"
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Bèo có rễ, rễ thả trong nước.",
+   "Khí trong lá giúp bèo nổi.",
+   "Sen thì bám rễ vào bùn."
+  ],
+  "lon": [
+   "Cây dưới nước có loài trôi tự do, có loài bám rễ vào bùn.",
+   "Bèo nổi nhờ khí nằm trong lá xốp và giữa lớp lông trên lá.",
+   "Sen bám bùn nhưng đưa lá lên trên mặt nước để đón nắng."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Ai trôi, ai bám bùn?",
+  "loiMo": "Cây trôi được hay cây bám rễ một chỗ?",
+  "thuMuc": "cay",
+  "deBe": {
+   "gio": [
+    {
+     "id": "troi",
+     "ten": "Trôi trên nước"
+    },
+    {
+     "id": "bam",
+     "ten": "Bám một chỗ"
+    }
+   ],
+   "mon": [
+    {
+     "id": "beo-cai",
+     "ten": "Bèo cái",
+     "gio": [
+      "troi"
+     ],
+     "dung": "Bèo cái đi chơi khắp ao!",
+     "goiY": "Bạn vừa thổi, cây này trôi đi mà."
+    },
+    {
+     "id": "sen",
+     "ten": "Sen",
+     "gio": [
+      "bam"
+     ],
+     "dung": "Sen có neo dưới bùn!",
+     "goiY": "Gió thổi, cây này chỉ lắc lư."
+    },
+    {
+     "id": "beo-tay",
+     "ten": "Bèo tây",
+     "gio": [
+      "troi"
+     ],
+     "dung": "Bèo tây trôi theo dòng sông!",
+     "goiY": "Cuống bạn này phồng như phao."
+    },
+    {
+     "id": "duoc",
+     "ten": "Đước",
+     "gio": [
+      "bam"
+     ],
+     "dung": "Đước chống rễ xuống bùn!",
+     "goiY": "Cây này có nhiều chân chống."
+    },
+    {
+     "id": "co-bien",
+     "ten": "Cỏ biển",
+     "gio": [
+      "bam"
+     ],
+     "dung": "Cỏ biển bám rễ xuống đáy biển!",
+     "goiY": "Bạn này mọc thành thảm dưới đáy."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "troi",
+     "ten": "Trôi, rễ thả trong nước"
+    },
+    {
+     "id": "vuon",
+     "ten": "Rễ bám bùn, lá vươn lên"
+    },
+    {
+     "id": "chim",
+     "ten": "Sống chìm hẳn"
+    }
+   ],
+   "mon": [
+    {
+     "id": "beo-cai",
+     "ten": "Bèo cái",
+     "gio": [
+      "troi"
+     ],
+     "dung": "Bèo cái sinh cây con bằng thân bò.",
+     "goiY": "Rễ cây này không chạm đáy."
+    },
+    {
+     "id": "sen",
+     "ten": "Sen",
+     "gio": [
+      "vuon"
+     ],
+     "dung": "Lá sen vươn cao, rễ ở dưới bùn.",
+     "goiY": "Cây này có neo dưới bùn."
+    },
+    {
+     "id": "co-bien",
+     "ten": "Cỏ biển",
+     "gio": [
+      "chim"
+     ],
+     "dung": "Cỏ biển sống, nở hoa ngay dưới nước.",
+     "goiY": "Cây này mọc hẳn dưới đáy biển."
+    },
+    {
+     "id": "beo-tay",
+     "ten": "Bèo tây",
+     "gio": [
+      "troi"
+     ],
+     "dung": "Cuống phồng của bèo tây chứa đầy khí.",
+     "goiY": "Cây này trôi thành mảng trên sông."
+    },
+    {
+     "id": "lua",
+     "ten": "Lúa",
+     "gio": [
+      "vuon"
+     ],
+     "dung": "Lúa đứng trong ruộng nước, rễ ở dưới bùn.",
+     "goiY": "Cây này mọc thành ruộng, lá đứng lên."
+    }
+   ],
+   "loiMo": "Lá và rễ mỗi cây nằm ở đâu?"
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu thả một chiếc lá và một viên sỏi vào chậu nước. Xem ai nổi.",
+   "lon": "Cháu thả vào chậu: lá rụng, miếng xốp, viên sỏi, nắp chai rỗng. Ghi vật nào nổi rồi đoán vật nào có khí bên trong."
+  },
+  "anToan": "Chỉ làm với chậu nước nhỏ, có người lớn ở cạnh. Tuyệt đối không ra ao, hồ, sông một mình để vớt bèo. Xong nhớ đổ nước đi và rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu tìm ra phao của bèo. Ông cảm ơn cháu.",
+  "lon": "Cháu phân biệt được cây trôi và cây bám bùn. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "beo-cai",
+   "co-bien"
+  ],
+  "cayVuon": "beo-cai"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Bèo ăn gì để lớn?",
+   "dap": "Lá bèo tự làm thức ăn nhờ nắng. Rễ hút nước và chất khoáng tan ngay trong nước ao."
+  },
+  {
+   "hoi": "Bèo nhiều quá có sao không?",
+   "dap": "Có. Bèo phủ kín mặt nước thì nắng không xuống được, cá thiếu khí thở. Người ta phải vớt bớt."
+  },
+  {
+   "hoi": "Sao lá bèo cái không ướt?",
+   "dap": "Lá có lớp lông rất mịn giữ không khí. Giọt nước lăn đi, lá vẫn khô."
+  }
+ ],
+ "daoSau": [
+  "Cây dưới nước có mấy kiểu sống: trôi tự do trên mặt như bèo, bám rễ xuống bùn và vươn lá lên như sen, hoặc sống chìm hẳn như cỏ biển. Mỗi kiểu cho cây một cách lấy nắng và khí khác nhau.",
+  "Nhiều cây dưới nước có mô xốp chứa khí trong lá và cuống. Mô này vừa làm cây nổi, vừa đưa khí xuống những phần chìm trong nước. Cuống phồng của bèo tây là chỗ mô xốp rất dày.",
+  "Bèo tây có quê ở Nam Mỹ và sinh sôi rất nhanh. Khi phủ kín mặt ao, bèo che hết nắng của cây sống bên dưới và làm nước thiếu ô-xy, cá khó sống. Vì vậy nhiều nơi phải vớt bớt bèo.",
+  "Bèo cái sinh sản nhanh bằng thân bò: cây mẹ mọc ra một nhánh ngang, đầu nhánh là một cây con. Một mảng bèo cái có thể là cả gia đình còn nối với nhau."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Aquatic plant (cây dưới nước) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Aquatic_plant"
+  },
+  {
+   "ten": "Wikipedia: Pistia (bèo cái) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Pistia"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

@@ -1,0 +1,328 @@
+{
+ "vung": 4,
+ "lop": 4,
+ "id": "4-7",
+ "ten": "Cây có đi tìm ánh sáng không?",
+ "yeuCauCanDat": [
+  "KH4-TV-01"
+ ],
+ "toMo": {
+  "canh": "4-7",
+  "moTa": "Mầm nhìn cây đậu non cong mình về phía cửa sổ sáng",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Cây đậu của mình bị nghiêng về phía cửa sổ rồi!"
+   },
+   {
+    "ai": "dom",
+    "cau": {
+     "be": "Mình là đom đóm, mình rọi đèn thử nhé!",
+     "lon": "Cây không có chân mà vẫn tìm ánh sáng. Mình rọi đèn từng phía cho bạn xem nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Đặt cây cạnh cửa sổ, cây sẽ thế nào?",
+  "luaChon": [
+   "Đứng thẳng như cũ",
+   "Cong về phía sáng",
+   "Cong vào chỗ tối"
+  ],
+  "nhinLai": [
+   "Để vài ngày là cây nghiêng ngay đấy.",
+   "Đúng rồi! Ngọn cây cong về phía sáng.",
+   "Rễ mới hay tránh sáng, còn ngọn thì tìm sáng."
+  ]
+ },
+ "khamPha": {
+  "module": "4-7-tim-sang",
+  "thamSo": {
+   "moDau": "Chọn chỗ đặt đèn, xem mầm cây làm gì.",
+   "viec": "Thử đủ ba chỗ đặt đèn",
+   "den": [
+    {
+     "id": "trai",
+     "chu": "Bên trái",
+     "noi": "Mầm cong sang trái theo đèn!"
+    },
+    {
+     "id": "tren",
+     "chu": "Trên đầu",
+     "noi": "Đèn ở trên, mầm đứng thẳng."
+    },
+    {
+     "id": "phai",
+     "chu": "Bên phải",
+     "noi": "Mầm quay sang phải rồi!"
+    }
+   ],
+   "nutHop": "Nhốt mầm vào hộp mê cung",
+   "hop": {
+    "moDau": "Hộp tối, chỉ có một cửa sổ. Bạn chừa lỗ ở đâu?",
+    "viec": "Xếp hai vách rồi đợi bảy ngày",
+    "lo": [
+     {
+      "id": "trai",
+      "chu": "Lỗ trái"
+     },
+     {
+      "id": "phai",
+      "chu": "Lỗ phải"
+     },
+     {
+      "id": "kin",
+      "chu": "Bịt kín"
+     }
+    ],
+    "nut": "Đợi bảy ngày",
+    "kin": "Vách bịt kín, không có sáng. Mầm vàng và kẹt lại. Chừa lỗ nhé!",
+    "ra": "Mầm luồn qua hai lỗ, chui ra cửa sổ rồi!"
+   },
+   "nutMu": "Phần nào của mầm thấy sáng?",
+   "mu": {
+    "moDau": "Ba mầm, đèn bên phải. Mầm nào sẽ không cong?",
+    "viec": "Đoán mầm không cong theo đèn",
+    "cay": [
+     {
+      "id": "",
+      "ten": "Để trần",
+      "cong": true
+     },
+     {
+      "id": "ngon",
+      "ten": "Mũ ở ngọn",
+      "cong": false
+     },
+     {
+      "id": "goc",
+      "ten": "Bọc ở gốc",
+      "cong": true
+     }
+    ],
+    "trung": "Bạn đoán trúng!",
+    "lech": "Mầm ấy vẫn cong đấy!",
+    "ket": "Che ngọn thì mầm đứng im, không biết sáng ở đâu."
+   },
+   "nutHoi": "Kết luận",
+   "hoi": {
+    "cau": "Phần nào của mầm nhận ra ánh sáng?",
+    "chon": [
+     {
+      "chu": "Phần gốc",
+      "kq": "Bọc gốc mà mầm vẫn cong mà."
+     },
+     {
+      "chu": "Phần ngọn",
+      "kq": "Đúng! Ngọn nhận ra sáng, thân bên dưới cong theo.",
+      "tot": true
+     },
+     {
+      "chu": "Phần rễ",
+      "kq": "Rễ ở trong đất tối. Nhìn lại mầm đội mũ xem."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Cây cần ánh sáng để sống.",
+   "Ngọn cây cong về phía sáng.",
+   "Xoay chậu thì cây mọc thẳng."
+  ],
+  "lon": [
+   "Ngọn non nhận ra hướng sáng, phần thân dưới ngọn cong theo.",
+   "Phía tối của thân dài ra nhanh hơn nên thân cong về phía sáng.",
+   "Cây thiếu sáng thường vươn dài, yếu và vàng."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Cây nào cần nhiều nắng?",
+  "loiMo": "Cây này để ngoài nắng hay chỗ râm?",
+  "thuMuc": "cay",
+  "deBe": {
+   "gio": [
+    {
+     "id": "nang",
+     "ten": "Thích nắng"
+    },
+    {
+     "id": "ram",
+     "ten": "Chịu được bóng râm"
+    }
+   ],
+   "mon": [
+    {
+     "id": "huong-duong",
+     "ten": "Hướng dương",
+     "gio": [
+      "nang"
+     ],
+     "dung": "Hướng dương mê nắng lắm!",
+     "goiY": "Tên cây có chữ dương là mặt trời."
+    },
+    {
+     "id": "luoi-ho",
+     "ten": "Lưỡi hổ",
+     "gio": [
+      "ram"
+     ],
+     "dung": "Lưỡi hổ ở trong nhà vẫn khỏe!",
+     "goiY": "Cây này hay đặt trong phòng."
+    },
+    {
+     "id": "ot",
+     "ten": "Ớt",
+     "gio": [
+      "nang"
+     ],
+     "dung": "Ớt đủ nắng mới sai quả!",
+     "goiY": "Cây rau quả này trồng ngoài vườn."
+    },
+    {
+     "id": "duong-xi",
+     "ten": "Dương xỉ",
+     "gio": [
+      "ram"
+     ],
+     "dung": "Dương xỉ thích chỗ râm mát!",
+     "goiY": "Cây này gặp nắng gắt là cháy lá."
+    },
+    {
+     "id": "muoi-gio",
+     "ten": "Hoa mười giờ",
+     "gio": [
+      "nang"
+     ],
+     "dung": "Không có nắng, mười giờ không nở!",
+     "goiY": "Cây này canh nắng để nở hoa."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "nang",
+     "ten": "Góc nhiều nắng"
+    },
+    {
+     "id": "ram",
+     "ten": "Góc ít nắng"
+    }
+   ],
+   "mon": [
+    {
+     "id": "ot",
+     "ten": "Ớt",
+     "gio": [
+      "nang"
+     ],
+     "dung": "Ớt cần nhiều giờ nắng để ra hoa, đậu quả.",
+     "goiY": "Cây cho quả thường cần nhiều nắng."
+    },
+    {
+     "id": "luoi-ho",
+     "ten": "Lưỡi hổ",
+     "gio": [
+      "ram"
+     ],
+     "dung": "Lưỡi hổ chịu bóng, chịu cả khô.",
+     "goiY": "Cây này sống tốt trong phòng."
+    },
+    {
+     "id": "ca-chua",
+     "ten": "Cà chua",
+     "gio": [
+      "nang"
+     ],
+     "dung": "Thiếu nắng, cà chua ít quả và quả nhạt.",
+     "goiY": "Cây cho quả thường cần nhiều nắng."
+    },
+    {
+     "id": "duong-xi",
+     "ten": "Dương xỉ",
+     "gio": [
+      "ram"
+     ],
+     "dung": "Quê của dương xỉ là dưới tán rừng.",
+     "goiY": "Trong rừng, cây này mọc ở tầng thấp."
+    },
+    {
+     "id": "hoa-giay",
+     "ten": "Hoa giấy",
+     "gio": [
+      "nang"
+     ],
+     "dung": "Hoa giấy nhiều nắng mới rực màu.",
+     "goiY": "Thiếu nắng, cây này chỉ ra lá."
+    },
+    {
+     "id": "phong-lan",
+     "ten": "Phong lan",
+     "gio": [
+      "ram"
+     ],
+     "dung": "Nhiều loài lan thích nắng nhẹ, lọc qua tán lá.",
+     "goiY": "Cây này bám dưới tán cây to."
+    }
+   ],
+   "loiMo": "Xếp cây vào góc ban công cho hợp."
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu đặt chậu đậu cạnh cửa sổ. Ba ngày sau xem nó nghiêng về đâu.",
+   "lon": "Cháu làm hộp mê cung bằng hộp giày: nhờ người lớn khoét một lỗ, dán hai vách bìa rồi đặt mầm đậu vào. Mỗi ngày mở ra tưới và vẽ lại."
+  },
+  "anToan": "Người lớn làm phần cắt, khoét hộp. Không rọi đèn vào mắt ai, không nhìn thẳng vào Mặt Trời. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu dẫn mầm ra khỏi mê cung. Ông cảm ơn cháu.",
+  "lon": "Cháu thí nghiệm giỏi như nhà khoa học. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "ot",
+   "dau-xanh"
+  ],
+  "cayVuon": "ot"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Ai làm thí nghiệm đội mũ cho cây đầu tiên?",
+   "dap": "Ông Đác-uyn cùng con trai Phran-xít, gần 150 năm trước. Hai người che từng phần của mầm cỏ rồi đặt cạnh ánh sáng."
+  },
+  {
+   "hoi": "Sao cây trong tối lại dài và vàng?",
+   "dap": "Cây dồn sức vươn thật nhanh để tìm sáng. Chưa có sáng, cây chưa làm chất xanh nên lá vàng."
+  },
+  {
+   "hoi": "Rễ có tìm ánh sáng không?",
+   "dap": "Thường thì ngược lại. Rễ hướng xuống dưới theo sức hút của Trái Đất và nhiều rễ tránh ánh sáng."
+  }
+ ],
+ "daoSau": [
+  "Đầu ngọn non có chất nhận ra ánh sáng xanh lam. Khi sáng tới từ một phía, một chất tên là auxin dồn sang phía tối. Phía tối vì thế dài ra nhanh hơn, làm thân cong về phía sáng.",
+  "Cây cong bằng cách lớn lên chứ không cử động như tay ta. Vì vậy chỉ phần non đang lớn mới cong được, phần thân già thì đứng yên. Xoay chậu vài ngày một lần, cây sẽ mọc cân hơn.",
+  "Rễ thì ngược lại, thường mọc xuống theo sức hút của Trái Đất. Ngay cả trong hộp tối, ngọn mầm vẫn biết hướng lên. Mầm trong tối thường dài, mảnh và vàng nhạt vì chưa làm được chất diệp lục.",
+  "Trong phần chơi, mầm cong chỉ trong giây lát và ra khỏi hộp sau bảy ngày. Ngoài đời, mầm cần vài giờ mới cong rõ, còn đi hết mê cung nhanh hay chậm tùy loại hạt và cỡ hộp."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Phototropism (tính hướng sáng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Phototropism"
+  },
+  {
+   "ten": "OpenStax Biology 2e: Plant Sensory Systems (tiếng Anh)",
+   "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses"
+  },
+  {
+   "ten": "Wikipedia: Capsicum annuum (ớt) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Capsicum_annuum"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

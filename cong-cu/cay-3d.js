@@ -1,4 +1,4 @@
-// 52 cây trong sổ tay dựng bằng 3D. Chỉ dùng để chụp ảnh (cong-cu/chup-cay.js), trang web không tải tệp này.
+// 52 cây đầu tiên trong sổ tay dựng bằng 3D (20 cây thêm sau ở cay-3d-2.js). Chỉ dùng để chụp ảnh (cong-cu/chup-cay.js), trang web không tải tệp này.
 // Gốc tọa độ là mặt đất dưới gốc cây, 1 đơn vị bằng 100 điểm của tranh SVG cũ, nên ảnh mới đặt vừa chỗ ảnh cũ. Phần dưới đất nằm trong nhóm tên "duoi".
 import { T, V, vl, bong, ong, khoi, ban, phien, vanLa, vanVo, vanVe, vanNhieu, hopTron, ngau, tron, TAU } from '../js/khong-gian/do-nghe.js';
 import { tauDua } from '../js/khong-gian/cay-coi.js';
@@ -20,16 +20,16 @@ export const mot = (geo, m, x, y, z, q, a, s = 1) => { const k = khoi(geo, m, x,
 export const D = { bau: u => Math.pow(Math.sin(Math.PI * Math.pow(u, 0.62)), 0.8), dai: u => Math.pow(Math.sin(Math.PI * (0.04 + u * 0.93)), 0.7), nguoc: u => Math.pow(Math.sin(Math.PI * Math.pow(u, 1.5)), 0.75), tim: u => Math.sin(Math.PI * Math.pow(u, 0.42)), tron: u => Math.sqrt(Math.max(0, 1 - (2 * u - 1) ** 2)), kim: u => 1 - u * 0.75, rang: (n, k = 0.2) => u => Math.pow(Math.sin(Math.PI * Math.pow(u, 0.55)), 0.8) * (1 - k + k * Math.abs(Math.sin(u * Math.PI * n))) };
 export const la = (dai, rong, dang = D.bau, o = {}) => phien(dai, rong, { dang, cong: 0.5, gap: 0.2, nu: 12, nv: 6, ...o });
 // Rễ
-const duoi = (...x) => { const g = G(...x); g.name = 'duoi'; return g; };
-const reCoc = (s = 1, sau = 1, mau = '#c79c68') => { const m = nho('re' + mau, () => bong(mau, { roughness: 0.7 })), r = ngau(8), ds = [than([[0, 0.12, 0], [0.03, -0.5 * sau, 0], [-0.02, -1.05 * sau, 0]], 0.12 * s, 0.02, m)]; for (let i = 0; i < 11; i++) { const y = -0.06 - (i % 4) * 0.2 * sau, a = i * 2.4, L = (1.15 - (i % 4) * 0.2) * s; ds.push(than([[0, y, 0], [Math.cos(a) * L * 0.4, y - 0.1, Math.sin(a) * L * 0.4], [Math.cos(a) * L, y - 0.35 - r() * 0.2, Math.sin(a) * L]], 0.05 * s, 0.01, m, 16)); } return duoi(ds); };
-const reChum = (n = 18, L = 0.75, rong = 0.75, mau = '#dcb983', day = 0.028) => { const m = nho('re' + mau, () => bong(mau, { roughness: 0.7 })), r = ngau(4); return duoi(Array.from({ length: n }, (_, i) => { const a = i * 2.4, d = Math.sqrt((i + 0.5) / n) * rong, l = L * (0.7 + r() * 0.35); return than([[0, 0.03, 0], [Math.cos(a) * d * 0.55, -l * 0.35, Math.sin(a) * d * 0.55], [Math.cos(a) * d, -l * (1.05 - d / rong * 0.35), Math.sin(a) * d]], day, day * 0.35, m, 14); })); };
+export const duoi = (...x) => { const g = G(...x); g.name = 'duoi'; return g; };
+export const reCoc = (s = 1, sau = 1, mau = '#c79c68') => { const m = nho('re' + mau, () => bong(mau, { roughness: 0.7 })), r = ngau(8), ds = [than([[0, 0.12, 0], [0.03, -0.5 * sau, 0], [-0.02, -1.05 * sau, 0]], 0.12 * s, 0.02, m)]; for (let i = 0; i < 11; i++) { const y = -0.06 - (i % 4) * 0.2 * sau, a = i * 2.4, L = (1.15 - (i % 4) * 0.2) * s; ds.push(than([[0, y, 0], [Math.cos(a) * L * 0.4, y - 0.1, Math.sin(a) * L * 0.4], [Math.cos(a) * L, y - 0.35 - r() * 0.2, Math.sin(a) * L]], 0.05 * s, 0.01, m, 16)); } return duoi(ds); };
+export const reChum = (n = 18, L = 0.75, rong = 0.75, mau = '#dcb983', day = 0.028) => { const m = nho('re' + mau, () => bong(mau, { roughness: 0.7 })), r = ngau(4); return duoi(Array.from({ length: n }, (_, i) => { const a = i * 2.4, d = Math.sqrt((i + 0.5) / n) * rong, l = L * (0.7 + r() * 0.35); return than([[0, 0.03, 0], [Math.cos(a) * d * 0.55, -l * 0.35, Math.sin(a) * d * 0.55], [Math.cos(a) * d, -l * (1.05 - d / rong * 0.35), Math.sin(a) * d]], day, day * 0.35, m, 14); })); };
 // Tán lá: nhiều cụm hình trứng [x, y, z, rx, ry, rz], lá phủ mặt ngoài, lõi sẫm bên trong
-function tan(cum, n, geo, m, r = ngau(5), loi = '#3c8440') {
+export function tan(cum, n, geo, m, r = ngau(5), loi = '#3c8440') {
   const g = new T.Group(), ds = []; for (const [x, y, z, a, b, c] of cum) { const k = khoi(new T.SphereGeometry(1, 22, 16), vl(loi, { roughness: 1 }), x, y, z); k.scale.set(a * 0.68, b * 0.68, c * 0.68); g.add(k);
     for (let i = 0; i < n; i++) { const u = 1 - 2 * (i + 0.5) / n, t = i * 2.39996 + r(), s = Math.sqrt(1 - u * u), e = 0.8 + r() * 0.22; ds.push([x + Math.cos(t) * s * a * e, y + u * b * e, z + Math.sin(t) * s * c * e, Math.atan2(Math.cos(t), Math.sin(t)), 1.25 - u * 0.75 + (r() - 0.5) * 0.5, 0.75 + r() * 0.5, (r() - 0.5) * 0.8]); } }
   g.add(dan(geo, m, ds)); return g;
 }
-const canhToi = (cum, y0, r1, r2, m) => G(cum.map(([x, y, z]) => than([[0, y0, 0], [x * 0.35, tron(y0, y, 0.55), z * 0.35], [x * 0.85, y, z * 0.85]], r1, r2, m, 18)));
+export const canhToi = (cum, y0, r1, r2, m) => G(cum.map(([x, y, z]) => than([[0, y0, 0], [x * 0.35, tron(y0, y, 0.55), z * 0.35], [x * 0.85, y, z * 0.85]], r1, r2, m, 18)));
 // Hoa năm cánh và hoa nhiều cánh; ngửa: góc ngả về phía người xem
 export function hoa(mau, { canh = 5, dai = 0.24, rong = 0.2, lop = 1, nhuy = '#ffd24a', mo = 1.2, ngua = 1.05, q = 0, dang = D.nguoc, rNhuy = 0.2, nhi = 0, mauNhi = '#d9485f', cong = -0.3 } = {}) {
   const g = new T.Group(), d = new T.Group(); d.rotation.order = 'YXZ'; d.rotation.set(ngua, q, 0); g.add(d); const m = nho('hoa' + mau, () => bong(mau, { side: T.DoubleSide, roughness: 0.5, emissive: mau, emissiveIntensity: 0.14 }));
@@ -40,12 +40,12 @@ export function hoa(mau, { canh = 5, dai = 0.24, rong = 0.2, lop = 1, nhuy = '#f
 }
 export const rai = (n, f) => Array.from({ length: n }, (_, i) => f(i, i / Math.max(1, n - 1)));
 // Cụm lá mọc từ gốc
-const bui = (n, geo, m, { a0 = 0.15, a1 = 1.1, r = 0.08, s0 = 1, s1 = 0.8, lech = 0 } = {}) => dan(geo, m, rai(n, (i, u) => { const q = i * 2.4 + lech; return [Math.sin(q) * r * u, 0, Math.cos(q) * r * u, q, tron(a0, a1, u), tron(s0, s1, u)]; }));
-const laDon = (n, y0, y1, geo, m, { a = 1.1, s0 = 1, s1 = 0.6, x = 0, r = 0.03, q0 = 0.8, buoc = 2.4 } = {}) => dan(geo, m, rai(n, (i, u) => { const q = q0 + i * buoc; return [x + Math.sin(q) * r, tron(y0, y1, u), Math.cos(q) * r, q, a - u * 0.35, tron(s0, s1, u)]; }));
+export const bui = (n, geo, m, { a0 = 0.15, a1 = 1.1, r = 0.08, s0 = 1, s1 = 0.8, lech = 0 } = {}) => dan(geo, m, rai(n, (i, u) => { const q = i * 2.4 + lech; return [Math.sin(q) * r * u, 0, Math.cos(q) * r * u, q, tron(a0, a1, u), tron(s0, s1, u)]; }));
+export const laDon = (n, y0, y1, geo, m, { a = 1.1, s0 = 1, s1 = 0.6, x = 0, r = 0.03, q0 = 0.8, buoc = 2.4 } = {}) => dan(geo, m, rai(n, (i, u) => { const q = q0 + i * buoc; return [x + Math.sin(q) * r, tron(y0, y1, u), Math.cos(q) * r, q, a - u * 0.35, tron(s0, s1, u)]; }));
 // Lá kép lông chim: trả hình gộp mọc theo +Y
 export const longChim = (dai, chet, cl, cr, { cong = 0.5, dinh = true } = {}) => nho(`lc${dai}${chet}${cl}${cr}`, () => { const ds = [], p = u => [u * dai * Math.cos(u * cong * 0.6), -u * u * dai * cong * 0.5]; for (let i = 1; i <= chet; i++) for (const b of [-1, 1]) { const u = 0.12 + i / chet * 0.86, [y, z] = p(u), k = Math.sin(Math.PI * (0.2 + u * 0.7)), h = phien(cl * k, cr, { cong: 0.3, gap: 0.1, nu: 4, nv: 2, dang: D.bau }); h.rotateZ(-b * 1.15); h.translate(0, y, z); ds.push(h); } if (dinh) { const [y, z] = p(0.98), h = phien(cl * 0.8, cr, { cong: 0.3, nu: 4, nv: 2, dang: D.bau }); h.translate(0, y, z); ds.push(h); } const t = ong(rai(6, (_, u) => { const [y, z] = p(u); return V(0, y, z); }), 0.016, 0.006, 8, 5); for (const x of [t]) for (const k of Object.keys(x.attributes)) if (!['position', 'normal', 'uv'].includes(k)) x.deleteAttribute(k); ds.push(t); return T.mergeGeometries(ds.map(x => (x.index ? x.toNonIndexed() : x))); });
 const suMau = (m, x) => { const k = khoi(x, m); return k; };
-const quaTreo = (r, m, x, y, z, sy = 1, cuong = 0.25) => [bi(r, m, x, y, z, sy), than([[x, y + r * sy * 0.9, z], [x, y + r * sy + cuong, z]], 0.014, 0.014, '#7a8a3a', 4)];
+export const quaTreo = (r, m, x, y, z, sy = 1, cuong = 0.25) => [bi(r, m, x, y, z, sy), than([[x, y + r * sy * 0.9, z], [x, y + r * sy + cuong, z]], 0.014, 0.014, '#7a8a3a', 4)];
 
 export const CAY = {
   bang() { const m = go('#8d6a4c'), g = G(than([[0, -0.05, 0], [0.03, 1.6, 0], [0, 3.6, 0]], u => tron(0.2, 0.05, u) * (1 + Math.pow(1 - u, 8)), 0, m, 30)), geo = la(0.62, 0.36, D.nguoc, { cong: 0.35 }), ds = [], doL = [], r = ngau(2);

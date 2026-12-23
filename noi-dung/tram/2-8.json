@@ -1,0 +1,305 @@
+{
+ "vung": 2,
+ "lop": 2,
+ "id": "2-8",
+ "ten": "Trồng cây nào ở góc nào?",
+ "yeuCauCanDat": [
+  "TNXH2-TV-02",
+  "TNXH2-TV-04"
+ ],
+ "toMo": {
+  "canh": "2-8",
+  "moTa": "Ông và Mầm đẩy chậu cây trước sân trường có nắng, có bóng râm",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": "Trường có bốn chỗ trống. Trồng cây gì đây?"
+   },
+   {
+    "ai": "mam",
+    "cau": {
+     "be": "Có cây thích nắng, có cây thích râm. Mình xếp nhé!",
+     "lon": "Có góc nắng, góc râm, có ao nhỏ. Đặt nhầm là cây buồn đấy. Mình xếp thử nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Cây nào cũng trồng ở chỗ nào cũng được, đúng không?",
+  "luaChon": [
+   "Đúng, cây nào cũng dễ",
+   "Không, mỗi cây hợp một chỗ",
+   "Chỉ cần nhiều nắng là được"
+  ],
+  "nhinLai": [
+   "Đặt nhầm chỗ là cây héo đấy.",
+   "Đúng rồi! Chọn đúng chỗ thì cây khỏe.",
+   "Dương xỉ gặp nắng gắt là cháy lá ngay."
+  ]
+ },
+ "khamPha": {
+  "module": "2-8-san-truong",
+  "thamSo": {
+   "moDau": "Chọn một cây rồi chọn chỗ cho cây nhé!",
+   "viec": "Xếp chỗ cho bốn cây",
+   "nutCho": "Chờ một tháng",
+   "doi": "Đổi chỗ thử nhé!",
+   "duoc": "Cả bốn cây đều vui! Sân trường xanh rồi.",
+   "cho": [
+    {
+     "id": "san",
+     "ten": "Giữa sân",
+     "ngan": "Giữa sân",
+     "ta": "Rộng và nhiều nắng, có đất sâu."
+    },
+    {
+     "id": "ram",
+     "ten": "Bóng râm cạnh lớp",
+     "ngan": "Bóng râm",
+     "ta": "Ở đây mát và ẩm."
+    },
+    {
+     "id": "ao",
+     "ten": "Ao nhỏ",
+     "ngan": "Ao nhỏ",
+     "ta": "Có bùn, ngập nước quanh năm."
+    },
+    {
+     "id": "rao",
+     "ten": "Hàng rào nắng",
+     "ngan": "Hàng rào",
+     "ta": "Nắng to, đất khô, có chỗ để tựa."
+    }
+   ],
+   "cay": [
+    {
+     "id": "phuong",
+     "ten": "Phượng",
+     "cho": "san",
+     "chao": "Phượng cao to, tán rất rộng.",
+     "sai": {
+      "ram": "Phượng sát lớp học, cành chạm mái nhà mất!",
+      "ao": "Rễ phượng ngập nước nên bị thối.",
+      "rao": "Phượng to quá, rễ xô đổ hàng rào!"
+     }
+    },
+    {
+     "id": "duong-xi",
+     "ten": "Dương xỉ",
+     "cho": "ram",
+     "chao": "Dương xỉ thích mát và ẩm.",
+     "sai": {
+      "san": "Giữa sân nắng gắt, dương xỉ cháy lá.",
+      "ao": "Dương xỉ thích ẩm chứ không thích ngập.",
+      "rao": "Hàng rào khô quá, dương xỉ héo quắt."
+     }
+    },
+    {
+     "id": "sen",
+     "ten": "Sen",
+     "cho": "ao",
+     "chao": "Sen cần bùn và nước.",
+     "sai": {
+      "san": "Sân khô, sen không có nước để sống.",
+      "ram": "Ở đây không có nước, lá sen rũ xuống.",
+      "rao": "Hàng rào khô cong, sen héo mất rồi."
+     }
+    },
+    {
+     "id": "hoa-giay",
+     "ten": "Hoa giấy",
+     "cho": "rao",
+     "chao": "Hoa giấy mê nắng, thích leo.",
+     "sai": {
+      "san": "Hoa giấy có gai, để giữa sân dễ xước tay.",
+      "ram": "Thiếu nắng, hoa giấy chẳng chịu nở hoa.",
+      "ao": "Hoa giấy sợ ngập, rễ thối rồi."
+     }
+    }
+   ]
+  }
+ },
+ "voLe": {
+  "be": [
+   "Mỗi cây hợp một nơi sống.",
+   "Có cây thích nắng, có cây thích râm.",
+   "Chọn đúng chỗ, cây lớn khỏe."
+  ],
+  "lon": [
+   "Trước khi trồng, xem chỗ đó nắng hay râm, khô hay ẩm.",
+   "Chọn cây hợp với chỗ thì đỡ công chăm, cây lại khỏe.",
+   "Còn phải nghĩ tới người: cây to cần chỗ rộng, cây có gai để xa lối chơi."
+  ]
+ },
+ "choi": {
+  "loai": "tinh-huong",
+  "ten": "Người trồng cây tính sao?",
+  "deBe": {
+   "canh": [
+    {
+     "anh": "h-khokhat",
+     "ke": "Dương xỉ để ngoài nắng, lá cháy nâu.",
+     "chon": [
+      {
+       "chu": "Tưới thật nhiều rồi để yên đó",
+       "kq": "Tưới mãi mà nắng vẫn cháy lá. Đổi chỗ thì hơn."
+      },
+      {
+       "chu": "Chuyển vào chỗ râm mát",
+       "kq": "Đúng rồi! Dương xỉ thích bóng râm.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "bong-mat",
+     "ke": "Sân trường nắng quá, muốn có bóng mát.",
+     "chon": [
+      {
+       "chu": "Trồng cây tán rộng",
+       "kq": "Vài năm nữa cả lớp ngồi mát rượi!",
+       "tot": true
+      },
+      {
+       "chu": "Trồng một khóm mười giờ",
+       "kq": "Mười giờ đẹp nhưng thấp tí, chẳng che được ai."
+      }
+     ]
+    },
+    {
+     "anh": "cay-con",
+     "ke": "Có cây hoa hồng nhiều gai. Đặt ở đâu?",
+     "chon": [
+      {
+       "chu": "Sát lối các bạn chạy chơi",
+       "kq": "Bạn nào vấp vào là đau đấy."
+      },
+      {
+       "chu": "Trong bồn, xa lối chạy",
+       "kq": "Vừa đẹp vừa an toàn!",
+       "tot": true
+      }
+     ]
+    }
+   ]
+  },
+  "deLon": {
+   "canh": [
+    {
+     "anh": "cay-con",
+     "ke": "Góc tường nhỏ, ít nắng, muốn có màu xanh.",
+     "chon": [
+      {
+       "chu": "Trồng cây xà cừ",
+       "kq": "Xà cừ thân to cả mét, góc này không chứa nổi."
+      },
+      {
+       "chu": "Đặt chậu lưỡi hổ, dương xỉ",
+       "kq": "Hợp lắm! Hai cây này chịu được chỗ ít nắng.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "h-tuoi",
+     "ke": "Hoa giấy xanh um mà không ra hoa.",
+     "chon": [
+      {
+       "chu": "Tưới nhiều hơn nữa",
+       "kq": "Tưới nhiều càng ra lá. Hoa giấy chịu hạn mà."
+      },
+      {
+       "chu": "Đưa ra chỗ nắng hơn",
+       "kq": "Đúng! Hoa giấy cần nhiều nắng để nở.",
+       "tot": true
+      }
+     ]
+    },
+    {
+     "anh": "h-raccay",
+     "ke": "Chỗ trũng sau trường hay đọng nước mưa.",
+     "chon": [
+      {
+       "chu": "Trồng cây ưa ẩm như khoai môn",
+       "kq": "Khoai môn thích đất ẩm. Hợp chỗ lắm!",
+       "tot": true
+      },
+      {
+       "chu": "Trồng xương rồng",
+       "kq": "Xương rồng ngập nước là thối rễ."
+      }
+     ]
+    },
+    {
+     "anh": "bong-mat",
+     "ke": "Lớp muốn trồng cây to gần dây điện.",
+     "chon": [
+      {
+       "chu": "Trồng luôn cho kịp",
+       "kq": "Vài năm nữa cành vướng dây điện, nguy hiểm."
+      },
+      {
+       "chu": "Hỏi thầy cô, chọn chỗ thoáng hơn",
+       "kq": "Phải rồi. Cây to cần khoảng trời riêng.",
+       "tot": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu đi quanh sân, tìm một góc nắng và một góc râm.",
+   "lon": "Cháu vẽ sơ đồ sân trường, tô vàng chỗ nắng, tô xanh chỗ râm. Rủ lớp chọn một cây hợp với mỗi góc."
+  },
+  "anToan": "Đi cùng thầy cô hoặc người lớn. Không lại gần ao một mình. Không chạm cây có gai. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu tìm đúng chỗ cho bốn cây. Ông cảm ơn cháu.",
+  "lon": "Cháu biết chọn cây hợp với đất. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "hoa-giay",
+   "duong-xi",
+   "luoi-ho"
+  ],
+  "cayVuon": "hoa-giay"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Phần màu hồng của hoa giấy là gì?",
+   "dap": "Đó là lá đổi màu, mỏng như giấy, gọi là lá bắc. Hoa thật bé xíu, màu trắng, nằm ở giữa."
+  },
+  {
+   "hoi": "Làm sao biết chỗ nào nhiều nắng?",
+   "dap": "Ra xem ba lần: sáng, trưa và chiều. Lần nào cũng có nắng là chỗ nhiều nắng."
+  },
+  {
+   "hoi": "Trồng nhầm rồi có dời được không?",
+   "dap": "Cây nhỏ thì dời được, nhớ giữ bầu đất quanh rễ. Cây to dời rất khó, nên phải chọn chỗ trước."
+  }
+ ],
+ "daoSau": [
+  "Cây chịu bóng thường có lá rộng và mỏng để hứng được chút ánh sáng ít ỏi. Đem ra nắng gắt, lá mất nước nhanh và dễ cháy. Cây ưa nắng để trong bóng thì mọc yếu, ít hoa.",
+  "Hoa giấy quê ở Nam Mỹ, ưa nắng và chịu được khô hạn. Cành có gai, dùng để móc vào cây khác hay hàng rào mà leo. Vì có gai, người ta trồng nó ở cổng, bờ rào hơn là ở lối chơi.",
+  "Khi chọn cây cho trường học, người lớn còn xem cây có gai, có nhựa độc hay dễ gãy cành không. Cây to cần trồng cách xa tường và đường dây điện, vì rễ và tán sẽ còn lớn thêm nhiều năm nữa.",
+  "Trong phần chơi, một tháng là cách kể cho gọn. Ngoài đời, cây đặt nhầm chỗ có thể yếu dần trong nhiều tuần, và phượng cần nhiều năm mới tỏa bóng."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Bougainvillea (hoa giấy) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Bougainvillea"
+  },
+  {
+   "ten": "Wikipedia: Shade tolerance (khả năng chịu bóng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Shade_tolerance"
+  },
+  {
+   "ten": "Wikipedia: Houseplant (cây trong nhà) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Houseplant"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

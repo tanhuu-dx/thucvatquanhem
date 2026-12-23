@@ -1,0 +1,307 @@
+{
+ "vung": 1,
+ "lop": 1,
+ "id": "1-9",
+ "ten": "Trưa nắng, đứng đâu cho mát?",
+ "yeuCauCanDat": [
+  "TNXH1-TV-04",
+  "TNXH1-TV-01"
+ ],
+ "toMo": {
+  "canh": "1-9",
+  "moTa": "Ông ngồi nghỉ dưới bóng cây me rộng giữa trưa nắng",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": "Nắng quá cháu ơi! Ông muốn ngồi chỗ râm."
+   },
+   {
+    "ai": "mam",
+    "cau": {
+     "be": "Bóng cây ở đâu nhỉ? Mình tìm cho ông nhé!",
+     "lon": "Lạ ghê, bóng cây cứ dời chỗ suốt ngày. Mình tìm chỗ râm cho ông nhé!"
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Bóng của cây có đứng yên cả ngày không?",
+  "luaChon": [
+   "Có, đứng yên",
+   "Không, bóng dời đi",
+   "Chỉ có bóng lúc trưa"
+  ],
+  "nhinLai": [
+   "Bóng dời đi đấy, vì Mặt Trời đổi chỗ trên trời.",
+   "Đúng rồi! Mặt Trời đổi chỗ thì bóng dời theo.",
+   "Sáng và chiều cũng có bóng, mà còn dài hơn."
+  ]
+ },
+ "khamPha": {
+  "module": "1-9-bong-nang",
+  "thamSo": {
+   "moDau": "Mặt Trời ở bên này. Bóng cây ngả về đâu?",
+   "cho": [
+    {
+     "id": "trai",
+     "chu": "Bên trái"
+    },
+    {
+     "id": "giua",
+     "chu": "Sát gốc"
+    },
+    {
+     "id": "phai",
+     "chu": "Bên phải"
+    }
+   ],
+   "luot": [
+    {
+     "gio": 9,
+     "viec": "9 giờ sáng. Đặt ghế cho ông ở đâu?",
+     "dung": "phai",
+     "noi": "Mát rồi! Mặt Trời bên trái, bóng ngả bên phải.",
+     "sai": {
+      "trai": "Chỗ này nắng chang chang. Ông toát mồ hôi!",
+      "giua": "Sát gốc chỉ râm một chút. Tìm chỗ bóng rộng hơn."
+     }
+    },
+    {
+     "gio": 12,
+     "viec": "12 giờ trưa. Ông ngồi đâu?",
+     "dung": "giua",
+     "noi": "Trưa rồi, bóng nằm ngay dưới gốc!",
+     "sai": {
+      "trai": "Ra xa gốc là gặp nắng rồi.",
+      "phai": "Lúc nãy ở đây mát, giờ bóng đi mất rồi!"
+     }
+    },
+    {
+     "gio": 15,
+     "viec": "3 giờ chiều. Ông ngồi đâu?",
+     "dung": "trai",
+     "noi": "Chiều bóng ngả sang trái. Bạn giỏi quá!",
+     "sai": {
+      "giua": "Bóng đã dời khỏi gốc rồi. Nhìn dưới đất xem.",
+      "phai": "Mặt Trời đang ở bên này mà. Nắng lắm!"
+     }
+    }
+   ],
+   "nua": "Mặt Trời đi tiếp rồi. Ông phải đổi chỗ!",
+   "nutKeo": "Cho Mặt Trời đi cả ngày",
+   "keo": "Kéo thanh giờ, nhìn bóng cây chạy theo.",
+   "moc": "Sáng và chiều bóng dài, trưa bóng ngắn.",
+   "nutCau": "Thay bằng cây cau",
+   "cau": "Bóng cau bé tí! Muốn mát phải có tán rộng."
+  }
+ },
+ "voLe": {
+  "be": [
+   "Cây che nắng, tạo ra bóng mát.",
+   "Mặt Trời đổi chỗ, bóng cũng dời.",
+   "Tán rộng cho nhiều bóng mát."
+  ],
+  "lon": [
+   "Bóng cây luôn ngả về phía đối diện Mặt Trời.",
+   "Sáng và chiều bóng dài, giữa trưa bóng ngắn nhất.",
+   "Cây bóng mát tốt thường có tán rộng và nhiều lá."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Trồng cây nào lấy bóng mát?",
+  "loiMo": "Cây nào cho nhiều bóng, cây nào ít?",
+  "thuMuc": "cay",
+  "deBe": {
+   "gio": [
+    {
+     "id": "nhieu",
+     "ten": "Nhiều bóng mát"
+    },
+    {
+     "id": "it",
+     "ten": "Ít bóng mát"
+    }
+   ],
+   "mon": [
+    {
+     "id": "me",
+     "ten": "Me",
+     "gio": [
+      "nhieu"
+     ],
+     "dung": "Dưới tán me mát rượi!",
+     "goiY": "Ông vừa ngồi dưới cây này đấy."
+    },
+    {
+     "id": "cau",
+     "ten": "Cau",
+     "gio": [
+      "it"
+     ],
+     "dung": "Cau chỉ có một chùm lá nhỏ!",
+     "goiY": "Nhớ cái bóng bé tí lúc nãy không?"
+    },
+    {
+     "id": "phuong",
+     "ten": "Phượng",
+     "gio": [
+      "nhieu"
+     ],
+     "dung": "Phượng xòe tán như chiếc ô!",
+     "goiY": "Cây này che mát sân trường."
+    },
+    {
+     "id": "hoa-cuc",
+     "ten": "Hoa cúc",
+     "gio": [
+      "it"
+     ],
+     "dung": "Hoa cúc thấp, chỉ che được chú kiến!",
+     "goiY": "Cây này thấp hơn đầu gối bạn."
+    },
+    {
+     "id": "da",
+     "ten": "Đa",
+     "gio": [
+      "nhieu"
+     ],
+     "dung": "Gốc đa làng ai cũng thích ngồi!",
+     "goiY": "Tán cây này rộng nhất làng."
+    },
+    {
+     "id": "ngo",
+     "ten": "Ngô",
+     "gio": [
+      "it"
+     ],
+     "dung": "Lá ngô hẹp, đứng dưới vẫn nắng!",
+     "goiY": "Lá cây này dài và hẹp thôi."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "nhieu",
+     "ten": "Hợp lấy bóng mát"
+    },
+    {
+     "id": "it",
+     "ten": "Hợp việc khác"
+    }
+   ],
+   "mon": [
+    {
+     "id": "me",
+     "ten": "Me",
+     "gio": [
+      "nhieu"
+     ],
+     "dung": "Me sống lâu, tán rộng, hay trồng ven đường.",
+     "goiY": "Lá nhỏ mà nhiều, che kín cả khoảng."
+    },
+    {
+     "id": "cau",
+     "ten": "Cau",
+     "gio": [
+      "it"
+     ],
+     "dung": "Cau đẹp nhưng tán hẹp, bóng bé.",
+     "goiY": "Bạn vừa so bóng của cây này."
+    },
+    {
+     "id": "xa-cu",
+     "ten": "Xà cừ",
+     "gio": [
+      "nhieu"
+     ],
+     "dung": "Xà cừ được trồng nhiều ở phố Hà Nội.",
+     "goiY": "Cây này to mấy vòng tay ôm."
+    },
+    {
+     "id": "xuong-rong",
+     "ten": "Xương rồng",
+     "gio": [
+      "it"
+     ],
+     "dung": "Xương rồng có gai, để ngắm thôi.",
+     "goiY": "Cây này không có lá rộng."
+    },
+    {
+     "id": "phuong",
+     "ten": "Phượng",
+     "gio": [
+      "nhieu"
+     ],
+     "dung": "Phượng có tán xòe ngang rất rộng.",
+     "goiY": "Tán cây này như chiếc ô."
+    },
+    {
+     "id": "hoa-giay",
+     "ten": "Hoa giấy",
+     "gio": [
+      "it"
+     ],
+     "dung": "Hoa giấy hợp leo giàn, làm đẹp cổng.",
+     "goiY": "Cây này có gai, hay leo cổng nhà."
+    }
+   ],
+   "loiMo": "Cây nào hợp trồng ở sân trường để lấy bóng?"
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu tìm bóng một cái cây lúc sáng. Chiều ra xem bóng ở đâu.",
+   "lon": "Cháu nhờ người lớn vạch bóng cây trên sân lúc 8 giờ và 4 giờ chiều. So xem bóng dời về phía nào."
+  },
+  "anToan": "Đi cùng người lớn, đội mũ. Không nhìn thẳng vào Mặt Trời. Trời có giông thì không đứng dưới gốc cây."
+ },
+ "camOn": {
+  "be": "Cháu tìm được chỗ mát cho ông. Ông cảm ơn cháu.",
+  "lon": "Cháu đoán được bóng cây dời về đâu. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "me",
+   "da",
+   "cau"
+  ],
+  "cayVuon": "me"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Vì sao dưới tán cây mát hơn dưới mái tôn?",
+   "dap": "Lá che nắng và còn thả hơi nước ra không khí. Mái tôn thì nóng lên rồi hắt nóng xuống."
+  },
+  {
+   "hoi": "Buổi trưa có bóng không?",
+   "dap": "Có, nhưng rất ngắn. Mặt Trời lên cao nên bóng thu lại gần gốc cây."
+  },
+  {
+   "hoi": "Trời giông có trú dưới cây được không?",
+   "dap": "Không được. Cây cao dễ bị sét đánh, cành có thể gãy. Cháu vào trong nhà nhé."
+  }
+ ],
+ "daoSau": [
+  "Bóng là vùng ánh sáng bị vật chặn lại, nên bóng luôn nằm ở phía đối diện nguồn sáng. Mặt Trời thấp thì bóng dài, Mặt Trời lên cao thì bóng ngắn. Ngày xưa người ta dựng cọc, nhìn bóng để biết giờ.",
+  "Me có thể cao 25 đến 30 mét, tán rộng nên được trồng ven đường để lấy bóng. Cây bóng mát còn giúp phố đỡ nóng vì lá che nắng cho mặt đường và tường nhà.",
+  "Dưới tán cây mát hơn ngoài nắng còn vì lá thoát hơi nước, hơi nước bay đi mang theo bớt nhiệt. Mái tôn cũng cho bóng nhưng không có tác dụng này. Dù đứng trong bóng cây, trẻ vẫn cần đội mũ và uống đủ nước.",
+  "Trong phần chơi, Mặt Trời đi từ trái sang phải cho dễ nhìn. Ngoài đời, Mặt Trời mọc ở phía đông và lặn ở phía tây, nên bóng cây buổi sáng ngả về phía tây, buổi chiều ngả về phía đông."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Shade tree (cây bóng mát) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Shade_tree"
+  },
+  {
+   "ten": "Wikipedia: Tamarind (me) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Tamarind"
+  },
+  {
+   "ten": "Wikipedia: Shadow (bóng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Shadow"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

@@ -1,0 +1,300 @@
+{
+ "vung": 7,
+ "lop": 5,
+ "id": "7-5",
+ "ten": "Biến rác bếp thành đất",
+ "yeuCauCanDat": [
+  "KH5-DAT-03",
+  "KH5-DAT-01"
+ ],
+ "toMo": {
+  "canh": "7-5",
+  "moTa": "Ông và Mầm bên thùng ủ rác bếp, cạnh cây cà tím sai quả",
+  "loi": [
+   {
+    "ai": "ong",
+    "cau": "Vỏ rau, lá khô đừng vứt. Cho vào thùng này."
+   },
+   {
+    "ai": "mam",
+    "cau": {
+     "be": "Thùng này ăn rác rồi nhả ra đất à? Hay ghê!",
+     "lon": "Rác vào, đất ra! Nhưng phải chăm thùng cho khéo, không là bốc mùi đấy."
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Thùng ủ muốn tốt cần những gì?",
+  "luaChon": [
+   "Càng nhiều rau tươi càng tốt",
+   "Đủ nâu, xanh, nước và không khí",
+   "Đậy thật kín, không mở"
+  ],
+  "nhinLai": [
+   "Toàn rau tươi thì ướt nhẹp và hôi.",
+   "Đúng rồi! Bốn thứ ấy phải vừa đủ.",
+   "Bí khí là thùng bốc mùi ngay."
+  ]
+ },
+ "khamPha": {
+  "module": "7-5-u-rac",
+  "thamSo": {
+   "moDau": "Mỗi tuần nhìn cột ẩm, cột khí và số rổ rồi chăm thùng.",
+   "viec": "Nuôi thùng ủ tới khi thành đất",
+   "viecLam": {
+    "nau": {
+     "chu": "Thêm rổ lá khô",
+     "noi": "Lá khô là phần nâu, giúp thùng thoáng."
+    },
+    "xanh": {
+     "chu": "Thêm rổ vỏ rau",
+     "noi": "Vỏ rau là phần xanh, nhiều nước."
+    },
+    "nuoc": {
+     "chu": "Tưới một chút",
+     "noi": "Ẩm như miếng bọt biển vắt ráo là vừa."
+    },
+    "dao": {
+     "chu": "Đảo đều",
+     "noi": "Đảo lên cho không khí lọt vào!"
+    }
+   },
+   "nutTuan": "Cho tuần trôi qua",
+   "loi": {
+    "nhieuXanh": "Ướt nhẹp và hôi! Nhiều xanh quá, thêm lá khô nhé.",
+    "nhieuNau": "Toàn lá khô, mục chậm lắm. Thêm vỏ rau nhé.",
+    "thieuKhi": "Bí khí rồi, bốc mùi! Phải đảo đều lên.",
+    "uot": "Nước nhiều quá, thùng úng. Tuần này đừng tưới.",
+    "kho": "Khô quá, đội dọn dẹp đi vắng. Tưới một chút!"
+   },
+   "tot": [
+    "Tốt lắm! Thùng ấm lên, đội vi khuẩn đang làm việc.",
+    "Lá vụn dần rồi. Nhìn cột ẩm và cột khí nhé!",
+    "Nâu sẫm, tơi ra rồi!",
+    "Sắp được rồi, thơm mùi đất!"
+   ],
+   "chin": "Thành đất rồi! Nâu, tơi, thơm mùi rừng sau mưa.",
+   "nutHoi": "Bón cho cà tím",
+   "hoi": {
+    "cau": "Đất ủ này giúp gì cho cây cà tím?",
+    "chon": [
+     {
+      "chu": "Là thức ăn của cây",
+      "kq": "Cây tự làm thức ăn bằng ánh sáng cơ mà."
+     },
+     {
+      "chu": "Thêm chất khoáng và làm đất tơi, giữ nước",
+      "kq": "Đúng! Rễ dễ thở, dễ hút chất khoáng.",
+      "tot": true
+     },
+     {
+      "chu": "Làm quả có màu tím",
+      "kq": "Màu tím là do giống cây, không do đất ủ."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Rác bếp ủ được thành đất.",
+   "Cần nâu, xanh, nước và khí.",
+   "Thịt, cá, nhựa không bỏ vào."
+  ],
+  "lon": [
+   "Ủ là nhờ vi khuẩn và nấm biến rác từ cây thành mùn.",
+   "Phần nâu nên nhiều gấp hai, ba lần phần xanh.",
+   "Giữ vừa ẩm và đảo đều để có không khí thì thùng không hôi."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Bỏ gì vào thùng ủ?",
+  "loiMo": "Nâu, xanh, hay không bỏ vào?",
+  "deBe": {
+   "gio": [
+    {
+     "id": "u",
+     "ten": "Bỏ vào thùng ủ"
+    },
+    {
+     "id": "khong",
+     "ten": "Không bỏ vào"
+    }
+   ],
+   "mon": [
+    {
+     "id": "r-vochuoi",
+     "ten": "Vỏ chuối",
+     "gio": [
+      "u"
+     ],
+     "dung": "Vỏ chuối mục nhanh lắm!",
+     "goiY": "Món này từ cây mà ra."
+    },
+    {
+     "id": "r-larung",
+     "ten": "Lá rụng",
+     "gio": [
+      "u"
+     ],
+     "dung": "Lá khô làm thùng thoáng!",
+     "goiY": "Món này rụng đầy sân trường."
+    },
+    {
+     "id": "r-nilong",
+     "ten": "Túi ni lông",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Ni lông không mục được!",
+     "goiY": "Món này để cả năm vẫn y nguyên."
+    },
+    {
+     "id": "r-rau",
+     "ten": "Cuống rau",
+     "gio": [
+      "u"
+     ],
+     "dung": "Rau thừa thành đất tốt!",
+     "goiY": "Món này là phần xanh đấy."
+    },
+    {
+     "id": "r-pin",
+     "ten": "Pin cũ",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Pin độc, để riêng nơi thu gom!",
+     "goiY": "Món này làm hại đất."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "xanh",
+     "ten": "Phần xanh"
+    },
+    {
+     "id": "nau",
+     "ten": "Phần nâu"
+    },
+    {
+     "id": "khong",
+     "ten": "Không bỏ vào"
+    }
+   ],
+   "mon": [
+    {
+     "id": "r-rau",
+     "ten": "Cuống rau",
+     "gio": [
+      "xanh"
+     ],
+     "dung": "Rau tươi nhiều nước, nhiều đạm.",
+     "goiY": "Món này tươi và ướt."
+    },
+    {
+     "id": "r-larung",
+     "ten": "Lá khô",
+     "gio": [
+      "nau"
+     ],
+     "dung": "Lá khô giúp thùng thoáng khí.",
+     "goiY": "Món này khô và giòn."
+    },
+    {
+     "id": "m-thitda",
+     "ten": "Thịt thừa",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Thịt cá bốc mùi, gọi chuột tới.",
+     "goiY": "Món này không từ cây mà ra."
+    },
+    {
+     "id": "r-vochuoi",
+     "ten": "Vỏ chuối",
+     "gio": [
+      "xanh"
+     ],
+     "dung": "Xé nhỏ thì vỏ chuối mục nhanh hơn.",
+     "goiY": "Món này tươi và ướt."
+    },
+    {
+     "id": "r-giay",
+     "ten": "Giấy vụn sạch",
+     "gio": [
+      "nau"
+     ],
+     "dung": "Giấy sạch xé nhỏ cũng là phần nâu.",
+     "goiY": "Món này khô, làm từ gỗ."
+    },
+    {
+     "id": "r-chai",
+     "ten": "Chai nhựa",
+     "gio": [
+      "khong"
+     ],
+     "dung": "Nhựa để riêng cho thùng tái chế.",
+     "goiY": "Món này không mục được."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu giúp nhà để riêng vỏ rau quả vào một chiếc hộp.",
+   "lon": "Cháu cùng người lớn làm một thùng ủ nhỏ: một rổ vỏ rau, hai đến ba rổ lá khô, tưới ẩm rồi mỗi tuần đảo một lần. Ghi lại từng tuần."
+  },
+  "anToan": "Làm cùng người lớn, đeo găng tay. Không bỏ thịt cá, dầu mỡ, nhựa, pin. Không hít sát thùng ủ. Xong nhớ rửa tay bằng xà phòng."
+ },
+ "camOn": {
+  "be": "Cháu biến rác thành đất tốt. Ông cảm ơn cháu.",
+  "lon": "Cháu chăm thùng ủ rất khéo. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "ca-tim",
+   "cai-xanh"
+  ],
+  "cayVuon": "ca-tim"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Vì sao thùng ủ nóng lên?",
+   "dap": "Vi khuẩn làm việc thì tỏa nhiệt, giống như ta chạy thì người nóng. Đống ủ lớn có thể nóng hơn cả nước tắm."
+  },
+  {
+   "hoi": "Bao lâu thì xong?",
+   "dap": "Chăm tốt thì vài tháng, để mặc thì có khi cả năm. Khi thấy nâu sẫm, tơi và thơm mùi đất là được."
+  },
+  {
+   "hoi": "Không có vườn thì ủ được không?",
+   "dap": "Được, dùng thùng nhỏ có lỗ thoáng. Hoặc góp vỏ rau cho vườn trường, vườn hàng xóm."
+  }
+ ],
+ "daoSau": [
+  "Phần nâu như lá khô, giấy, rơm có nhiều các-bon. Phần xanh như vỏ rau, cỏ tươi có nhiều ni-tơ và nước. Người ta khuyên dùng nâu gấp hai, ba lần xanh để vi khuẩn làm việc tốt mà không sinh mùi.",
+  "Đống ủ cần ẩm như miếng bọt biển đã vắt ráo và cần không khí. Thiếu khí, loại vi khuẩn khác sẽ làm việc và sinh mùi hôi. Đảo đều chính là cách đưa khí vào giữa đống.",
+  "Khi vi khuẩn làm việc mạnh, giữa đống ủ lớn có thể nóng tới hơn 50 độ C. Người lớn nên là người đảo đống ủ. Không bỏ thịt, cá, dầu mỡ vào vì dễ bốc mùi và gọi chuột tới. Trẻ xong việc thì rửa tay.",
+  "Bốn lần chăm đúng trong phần chơi là kể cho gọn. Ngoài đời, ủ rác mất nhiều tuần tới nhiều tháng, tùy cỡ đống, tùy trời nóng hay lạnh và tùy rác được cắt nhỏ hay để nguyên."
+ ],
+ "nguon": [
+  {
+   "ten": "EPA: Composting at Home (tiếng Anh)",
+   "url": "https://www.epa.gov/recycle/composting-home"
+  },
+  {
+   "ten": "Wikipedia: Compost (phân ủ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Compost"
+  },
+  {
+   "ten": "Wikipedia: Eggplant (cà tím) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Eggplant"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

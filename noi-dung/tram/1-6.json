@@ -1,0 +1,328 @@
+{
+ "vung": 1,
+ "lop": 1,
+ "id": "1-6",
+ "ten": "Cây cao bằng mấy que?",
+ "yeuCauCanDat": [
+  "TNXH1-TV-02"
+ ],
+ "toMo": {
+  "canh": "1-6",
+  "moTa": "Ông và Mầm đứng dưới cây cau cao, cạnh cây chuối và cây ngô",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Cây cau cao quá! Cao bằng mấy bạn mình nhỉ?"
+   },
+   {
+    "ai": "ong",
+    "cau": {
+     "be": "Mình đo thử nhé. Que này cao bằng một bạn nhỏ.",
+     "lon": "Không trèo cũng đo được cháu ạ. Mình chồng que lên mà đếm. Mỗi que cao bằng một bạn nhỏ."
+    }
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Cây nào có thân to nhất, khó ôm nhất?",
+  "luaChon": [
+   "Cây cao nhất thì to nhất",
+   "Cây thấp nhưng thân to",
+   "Cây nào cũng to như nhau"
+  ],
+  "nhinLai": [
+   "Cây cau cao nhất mà thân lại bé tí.",
+   "Đúng rồi! Cao và to là hai chuyện khác nhau.",
+   "Mỗi cây một khác: cau ôm một mình được, xà cừ thì không."
+  ]
+ },
+ "khamPha": {
+  "module": "1-6-do-cay",
+  "thamSo": {
+   "moDau": "Chồng que lên cho bằng ngọn cây nhé!",
+   "cay": [
+    {
+     "id": "ngo",
+     "ten": "Ngô",
+     "que": 2,
+     "day": 0.95,
+     "viec": "Đo cây ngô",
+     "noi": "Ngô cao hai que. Cao hơn bạn rồi!"
+    },
+    {
+     "id": "chuoi",
+     "ten": "Chuối",
+     "que": 3,
+     "day": 0.95,
+     "viec": "Đo cây chuối",
+     "noi": "Chuối cao ba que!"
+    },
+    {
+     "id": "cau",
+     "ten": "Cau",
+     "que": 8,
+     "day": 0.94,
+     "viec": "Đo cây cau",
+     "noi": "Tám que! Cau cao nhất vườn."
+    }
+   ],
+   "thieu": "Que còn thấp hơn ngọn cây. Thêm nữa nào!",
+   "thua": "Que cao quá ngọn rồi. Bớt đi nhé!",
+   "cayNua": "Sang cây kế bên!",
+   "nutOm": "Giờ thử ôm thân cây",
+   "om": [
+    {
+     "id": "cau",
+     "ten": "Thân cau",
+     "ban": 1,
+     "r": 24,
+     "viec": "Cần mấy bạn ôm hết thân cau?",
+     "moi": "Nhìn từ trên xuống nhé. Rủ bạn ra ôm nào!",
+     "chua": "Chưa kín vòng.",
+     "du": "Một bạn đã ôm hết thân cau rồi!"
+    },
+    {
+     "id": "xa-cu",
+     "ten": "Thân xà cừ",
+     "ban": 3,
+     "r": 84,
+     "viec": "Cần mấy bạn ôm hết thân xà cừ?",
+     "moi": "Cây xà cừ này thấp hơn cau. Ôm thử xem!",
+     "chua": "Tay chưa chạm nhau. Rủ thêm bạn!",
+     "du": "Ba bạn mới ôm hết! Thân xà cừ to thật."
+    }
+   ],
+   "hoi": {
+    "cau": "Vậy cây cao nhất có phải cây to nhất không?",
+    "chon": [
+     {
+      "chu": "Phải, cao là to",
+      "kq": "Nhớ lại nhé: cau cao nhất mà ôm một mình được."
+     },
+     {
+      "chu": "Không, cao và to khác nhau",
+      "kq": "Đúng! Muốn tả cây, bạn nói cả cao lẫn to.",
+      "tot": true
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Cây có cao, có thấp.",
+   "Thân có to, có nhỏ.",
+   "Cây cao chưa chắc thân đã to."
+  ],
+  "lon": [
+   "Muốn tả cỡ của cây, ta nói cả chiều cao và độ to của thân.",
+   "Vật quen như que hay vòng tay cũng dùng để đo được.",
+   "Cau cao vút mà thân mảnh; xà cừ thân to mấy vòng tay."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Cao hơn hay thấp hơn ông?",
+  "loiMo": "Cây lớn rồi thì cao hơn ông không?",
+  "thuMuc": "cay",
+  "deBe": {
+   "gio": [
+    {
+     "id": "cao",
+     "ten": "Cao hơn ông"
+    },
+    {
+     "id": "thap",
+     "ten": "Thấp hơn ông"
+    }
+   ],
+   "mon": [
+    {
+     "id": "cau",
+     "ten": "Cau",
+     "gio": [
+      "cao"
+     ],
+     "dung": "Cau cao vút tới trời!",
+     "goiY": "Bạn vừa đo tám que đấy."
+    },
+    {
+     "id": "muoi-gio",
+     "ten": "Hoa mười giờ",
+     "gio": [
+      "thap"
+     ],
+     "dung": "Mười giờ nằm sát mặt đất!",
+     "goiY": "Cây này mọc trong bồn hoa thấp."
+    },
+    {
+     "id": "xa-cu",
+     "ten": "Xà cừ",
+     "gio": [
+      "cao"
+     ],
+     "dung": "Xà cừ che mát cả con đường!",
+     "goiY": "Cây này trồng dọc đường phố mà."
+    },
+    {
+     "id": "cai-xanh",
+     "ten": "Cải xanh",
+     "gio": [
+      "thap"
+     ],
+     "dung": "Cải thấp, ông phải cúi xuống hái!",
+     "goiY": "Bạn hay thấy cải ở luống rau."
+    },
+    {
+     "id": "dua",
+     "ten": "Dừa",
+     "gio": [
+      "cao"
+     ],
+     "dung": "Dừa cao, quả ở tít trên ngọn!",
+     "goiY": "Quả dừa ở trên đầu ông đấy."
+    },
+    {
+     "id": "dau-tay",
+     "ten": "Dâu tây",
+     "gio": [
+      "thap"
+     ],
+     "dung": "Dâu tây bò sát đất!",
+     "goiY": "Quả đỏ nằm ngay gần mặt đất."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "cao",
+     "ten": "Cao hơn nhà"
+    },
+    {
+     "id": "vua",
+     "ten": "Cỡ người lớn"
+    },
+    {
+     "id": "thap",
+     "ten": "Dưới đầu gối"
+    }
+   ],
+   "mon": [
+    {
+     "id": "cau",
+     "ten": "Cau",
+     "gio": [
+      "cao"
+     ],
+     "dung": "Cau có thể cao tới 20 mét.",
+     "goiY": "Tám que chồng lên nhau đấy."
+    },
+    {
+     "id": "ngo",
+     "ten": "Ngô",
+     "gio": [
+      "vua"
+     ],
+     "dung": "Ngô chừng hai que, hơn đầu người một chút.",
+     "goiY": "Bạn vừa đo cây này: hai que."
+    },
+    {
+     "id": "dau-tay",
+     "ten": "Dâu tây",
+     "gio": [
+      "thap"
+     ],
+     "dung": "Dâu tây chỉ cao hơn bàn chân.",
+     "goiY": "Quả của cây nằm gần sát đất."
+    },
+    {
+     "id": "xa-cu",
+     "ten": "Xà cừ",
+     "gio": [
+      "cao"
+     ],
+     "dung": "Xà cừ cao 15 đến 30 mét.",
+     "goiY": "Cây bóng mát lớn trên phố."
+    },
+    {
+     "id": "ca-tim",
+     "ten": "Cà tím",
+     "gio": [
+      "vua"
+     ],
+     "dung": "Cà tím cao chừng nửa mét đến mét rưỡi.",
+     "goiY": "Cây rau này mọc thành bụi đứng."
+    },
+    {
+     "id": "muoi-gio",
+     "ten": "Hoa mười giờ",
+     "gio": [
+      "thap"
+     ],
+     "dung": "Mười giờ mọc bò, thấp lè tè.",
+     "goiY": "Cây này phủ kín mặt bồn hoa."
+    }
+   ],
+   "loiMo": "Nhìn dáng cây: cao, vừa hay thấp?"
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu ôm thử một cây ở sân trường xem tay có chạm nhau không.",
+   "lon": "Cháu và các bạn nắm tay ôm một cây to. Đếm xem mấy bạn thì khép vòng rồi ghi vào sổ."
+  },
+  "anToan": "Đi cùng người lớn. Chọn cây người lớn biết rõ, thân không có gai, không có kiến hay sâu róm. Không trèo cây. Xong nhớ rửa tay."
+ },
+ "camOn": {
+  "be": "Cháu đo được cây cau cao vút. Ông cảm ơn cháu.",
+  "lon": "Cháu biết đo cây bằng que và vòng tay. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "cau",
+   "xa-cu",
+   "ngo"
+  ],
+  "cayVuon": "cau"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Người ta đo độ to của cây ở chỗ nào?",
+   "dap": "Thường đo quanh thân, ở quãng ngang ngực người lớn. Đo cùng một chỗ thì mới so được cây này với cây kia."
+  },
+  {
+   "hoi": "Cây nào cao nhất thế giới?",
+   "dap": "Đó là một cây cù tùng ở Mỹ, cao hơn 115 mét. Nếu mỗi que cao 1 mét 2 thì phải chồng hơn 95 que."
+  },
+  {
+   "hoi": "Sao cau cao mà không gãy?",
+   "dap": "Thân cau có nhiều sợi dai nên uốn được theo gió. Lá lại chỉ có một chùm trên ngọn, gió ít đẩy."
+  }
+ ],
+ "daoSau": [
+  "Người làm rừng đo chu vi thân cây ở độ cao khoảng 1,3 đến 1,5 mét. Gốc cây thường loe ra nên đo sát đất sẽ được con số lớn hơn thật. Có chu vi rồi, họ tính ra đường kính của thân.",
+  "Cau có thể cao tới 20 mét, nhưng thân chỉ rộng chừng 10 đến 20 xăng-ti-mét. Xà cừ cao 15 đến 30 mét, thân rộng tới khoảng 1 mét. Hai cây cao gần bằng nhau mà dáng khác hẳn nhau.",
+  "Thầy cô có thể cho trẻ đo cùng một cây bằng gang tay của nhiều bạn. Mỗi bạn ra một con số khác nhau vì tay to nhỏ khác nhau. Từ đó trẻ tự thấy vì sao mọi người cần dùng chung một thước đo.",
+  "Số que trong phần chơi là số làm tròn cho dễ đếm. Ngoài đời, mỗi cây ngô, cây chuối, cây cau cao thấp khác nhau, tùy giống, tùy tuổi và tùy đất."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Tree measurement (đo cây) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Tree_measurement"
+  },
+  {
+   "ten": "Wikipedia: Areca catechu (cau) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Areca_catechu"
+  },
+  {
+   "ten": "Wikipedia: Khaya senegalensis (xà cừ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Khaya_senegalensis"
+  },
+  {
+   "ten": "Wikipedia: Eggplant (cà tím) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Eggplant"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

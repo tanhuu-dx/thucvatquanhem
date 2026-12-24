@@ -1,0 +1,16 @@
+/* Thí nghiệm ở nhà và trò Thật hay đùa */
+.khung-chuyen{max-width:520px;margin:12px auto;padding:14px}
+.khung-chuyen img{display:block;margin:0 auto;height:clamp(150px,30vh,260px);max-width:100%;object-fit:contain}
+.cau-chuyen{font-size:1.35rem;font-weight:700;margin:10px 0 0}
+.khi-tn{font-weight:700;margin:8px 0 0}
+.nut-that,.nut-dua{min-width:128px;font-size:1.2rem}
+.ds-tn .moi-nho img{object-fit:contain;background:#e6f2dc;padding:10px;box-sizing:border-box}
+.do-can{columns:2;column-gap:28px;margin:0;padding-left:22px}
+.do-can li{break-inside:avoid;margin:4px 0}
+.cac-buoc{list-style:none;counter-reset:b;margin:0;padding:0}
+.cac-buoc li{counter-increment:b;position:relative;padding:8px 0 8px 50px;min-height:36px;display:flex;align-items:center}
+.cac-buoc li::before{content:counter(b);position:absolute;left:0;top:50%;translate:0 -50%;width:36px;height:36px;border-radius:50%;background:var(--la-dam);color:#fff;font-weight:700;display:grid;place-items:center}
+#cach-lam{scroll-margin-top:calc(var(--cao-dau,64px) + 12px)}
+.ds-moi .moi-nho img[src*="/mon/"],.ds-moi .moi-nho img[src*="/cay/"]{object-fit:contain;background:#e6f2dc;padding:10px;box-sizing:border-box}
+@media (max-width:560px){.do-can{columns:1}.cau-chuyen{font-size:1.2rem}}
+@media (max-width:560px){.man-tn h1,.man-that-dua h1{margin:4px 0 6px;font-size:1.45rem}.khung-chuyen{margin:8px auto;padding:8px 10px}.khung-chuyen img{height:clamp(110px,21vh,200px)}.khi-tn{margin:4px 0 0}.man-tn .hang.giua{gap:8px;margin:8px 0}.man-tn .hang.giua .nut.to{padding:8px 14px;font-size:1rem;min-height:48px}.man-tn .loi-thoai,.man-that-dua .loi-thoai{margin:4px 0}}

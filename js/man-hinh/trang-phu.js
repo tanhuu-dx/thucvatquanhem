@@ -18,7 +18,7 @@ export async function manGocThayCo() {
         return tao('tr', {}, tao('td', {}, tao('a', { href: `#/tram/${t.id}` }, t.ten), t.moRong && tao('span', { class: 'nhan mo-rong' }, 'Mở rộng')), tao('td', {}, t.moRong && 'Đi xa hơn bài học. Gần với: ', d.yeuCauCanDat.map(m => c.yeuCau[m]).join('. ')), tao('td', {}, p ? tao('a', { href: `#/phieu/${p.id}` }, 'In phiếu') : ''));
       }))))))));
   return trang('Góc thầy cô', tao('p', {}, c.moDau), tao('p', { class: 'the an-toan' }, tao('strong', {}, 'Lưu ý: '), c.canhBao),
-    muc('Dùng ngay', tao('div', { class: 'hang' }, tao('a', { class: 'nut chinh', href: '#/bai-10' }, 'Bài học 10 phút'), tao('a', { class: 'nut chinh', href: '#/chieu' }, 'Trình chiếu'), tao('a', { class: 'nut', href: '#/tim' }, 'Tìm trạm, tìm cây'), tao('a', { class: 'nut', href: '#/hue' }, 'Tuyến Huế xanh'))),
+    muc('Dùng ngay', tao('div', { class: 'hang' }, tao('a', { class: 'nut chinh', href: '#/bai-10' }, 'Bài học 10 phút'), tao('a', { class: 'nut chinh', href: '#/chieu' }, 'Trình chiếu'), tao('a', { class: 'nut', href: '#/tim' }, 'Tìm trạm, tìm cây'), tao('a', { class: 'nut', href: '#/thi-nghiem' }, 'Thí nghiệm ở nhà'), tao('a', { class: 'nut', href: '#/that-dua' }, 'Thật hay đùa?'), tao('a', { class: 'nut', href: '#/hue' }, 'Tuyến Huế xanh'))),
     muc('Gợi ý một tiết 35 phút', tao('ol', {}, c.nhip.map(([ten, gio, ke]) => tao('li', {}, tao('strong', {}, `${ten} (${gio}). `), ke)))),
     muc('Câu hỏi mở dùng cho mọi trạm', ds(c.cauHoi)),
     tao('h2', {}, 'Trạm nào ứng với bài nào'), ...bang,

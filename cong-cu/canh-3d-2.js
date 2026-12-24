@@ -1,7 +1,7 @@
 // Tranh mở đầu của 17 trạm mở rộng (đợt 5). Cùng quy ước với canh-3d.js: người dẫn đứng bên trái, vật chính từ giữa sang phải.
 import { T, V, vl, bong, ong, khoi, hopTron, phien, TAU } from '../js/khong-gian/do-nghe.js';
-import { D, G, LA, bi, dat, go, la, mLa, mot, than } from './cay-3d-2.js';
-import { CANH, ban4, cay, chau, chim, coc, da, dauNon, dom, giun, mam, may, nha, ongGia } from './canh-3d.js';
+import { D, G, LA, bi, dat, go, la, mLa, mot, than, dan, rai } from './cay-3d-2.js';
+import { CANH, ban4, cay, chau, chim, coc, da, dauNon, dom, giun, mam, may, nha, ongGia, bat } from './canh-3d.js';
 import { MON } from './mon-3d.js';
 import { thuyen } from './ban-do-3d.js';
 export * from './canh-3d.js';
@@ -37,4 +37,17 @@ Object.assign(CANH, {
   'hue-ru-cha': { nen: 'pha', dung(g) { may2(g); const b = khoi(new T.SphereGeometry(1, 56, 28), vl('#7a6250', { roughness: 0.75 }), 2.2, -0.42, 0); b.scale.set(7.6, 0.62, 3.6); g.add(b, ongGia(-4.2, 1.5, 1.05, 0.45), mam(-2.3, 0, 2.1, 0.85, 0.4), cay('cha', 0.7, 0.2, 1.3, 0, 0.14), cay('cha', 3.6, -0.6, 1.45, 2, 0.14), cay('cha', 2.2, -2.6, 1.2, 4, 0.1), cay('duoc', 6.4, -1.6, 1.05, 0, 0.08)); } },
   'hue-thanh-tra': { nen: 'vuon', dung(g) { may2(g); g.add(ongGia(-4.0, 1.5, 1.1, 0.45, { gio: 1 }), mam(-1.9, 0, 2.1, 0.95, 0.35), cay('thanh-tra', 1.1, 0, 1.25), cay('thanh-tra', 4.4, -0.8, 1.35, 2), cay('thanh-tra', 7.0, -3.4, 1.2, 4), cay('thanh-tra', -0.6, -4.4, 1.1, 1)); } },
   'hue-ru-cat': { nen: 'cat', dung(g) { may2(g); g.add(dom(-3.6, 2.6, 1.8, 1.05, 0.4), mam(-2.0, 0, 2.0, 1.0, 0.4), cay('tram', 1.0, 0, 1.2), cay('tram', 3.0, -1.2, 1.35, 1), cay('sim', 2.4, 1.6, 0.75), cay('tram', 5.0, -0.8, 1.25, 2), cay('sim', 4.6, 1.5, 0.7, 2), cay('tram', 6.8, -2.8, 1.2, 3), cay('rau-muong-bien', -0.2, 2.7, 0.55), da(5.9, 2.3, 0.4)); } },
+});
+
+// Đợt 8: năm trạm thêm
+const co = (k, x, y, z) => { k.scale.set(x, y, z); return k; };
+Object.assign(CANH, {
+  '1-10': { nen: 'vuon', dung(g) { may2(g); g.add(ongGia(-4.0, 1.4, 1.1, 0.45), mam(-1.9, 0, 2.0, 1.0, 0.4), cay('mai', 1.5, 0, 1.4), cay('quat', 5.0, -0.8, 1.15), cay('la-dong', 7.2, -2.6, 1.1)); const xanh = bong('#5f8a36', { roughness: 0.6 }), lat = bong('#f3e6b8'); const b = G(hop(1.1, 0.42, 1.1, xanh, 0, 0, 0, 0.06), ...[-0.25, 0.25].flatMap(x => [hop(0.05, 0.46, 1.14, lat, x, 0, 0, 0.02), hop(1.14, 0.46, 0.05, lat, 0, 0, x, 0.02)])); g.add(dat(b, 3.4, 0.24, 2.2, 1, 0.5), dat(b.clone(), 3.5, 0.68, 2.15, 0.95, 0.9)); } },
+  '2-10': { nen: 'co', dung(g) { may2(g); const n = khoi(hopTron(12, 0.1, 5, 0.05), new T.MeshPhysicalMaterial({ color: '#7cc3dc', roughness: 0.1, clearcoat: 1 }), 5.2, 0.04, -1.6); g.add(n, ongGia(-4.0, 1.5, 1.1, 0.45), dom(-1.7, 2.4, 1.7, 1.05, 0.4)); for (let i = 0; i < 13; i++) g.add(cay('lua', 1.2 + (i % 5) * 1.6 + (i > 4 ? 0.7 : 0), 0.4 - Math.floor(i / 5) * 1.7, 0.82, i, 0.03)); g.add(bat(1.2, 0.05, 2.7, 0.62, '#3f86c4', co(khoi(new T.SphereGeometry(0.8, 36, 24), vl('#ffffff', { roughness: 0.8 }), 0, 0.72, 0), 1, 0.6, 1))); } },
+  '3-10': { troi: 'trong', nen: 'trong', dung(g) { const cam = bong('#f08a2e'), la2 = la(0.7, 0.16, D.dai), sup = vl('#fffbe8', { roughness: 0.9 }); g.add(ban4(2.0, 1.15, 0.8, 8.4, 2.4), ongGia(-4.2, 1.2, 1.05, 0.45), mam(-2.5, 0, 2.0, 1.1, 0.4));
+    for (const [x, q] of [[-0.9, 0.3], [-0.45, 0.05]]) { const c = G(khoi(new T.ConeGeometry(0.2, 1.15, 24).rotateX(Math.PI), cam), dan(la2, LA(), rai(6, i => [0, 0.55, 0, i, 0.35, 1]))); c.rotation.set(-1.1, 0, q); c.position.set(x, 1.42, 1.0); g.add(c); }
+    const s = G(co(bi(0.62, sup, 0, 0.55, 0), 1, 0.7, 1), ...rai(40, i => { const u = 1 - (i + 0.5) / 40 * 0.9, a = i * 2.4, r = Math.sqrt(1 - u * u); return bi(0.17, sup, Math.cos(a) * r * 0.62, 0.55 + u * 0.46, Math.sin(a) * r * 0.62); }), dan(la(0.95, 0.62, D.nguoc, { cong: -0.6 }), mLa('#4f8f4a', '#8fc56a', '#f0f7d8'), rai(9, i => [Math.sin(i * 0.7) * 0.25, 0, Math.cos(i * 0.7) * 0.25, i * 0.7, 0.8, 1]))); g.add(dat(s, 1.1, 1.2, 0.7, 0.95));
+    for (const [x, z] of [[2.5, 1.0], [3.1, 0.6], [2.95, 1.35]]) g.add(co(bi(0.34, vl('#d3a868', { roughness: 0.85 }), x, 1.48, z), 1.25, 0.9, 1)); for (const z of [0.6, 0.95]) { const d = khoi(new T.CapsuleGeometry(0.16, 0.95, 10, 24), bong('#4f9a3f')); d.rotation.set(0, 0.25, 1.5); d.position.set(4.5, 1.38, z); g.add(d); } g.add(bat(5.7, 1.2, 0.9, 0.5, '#3f86c4', co(khoi(new T.SphereGeometry(0.8, 36, 24), vl('#ffffff'), 0, 0.72, 0), 1, 0.6, 1))); } },
+  '4-8': { troi: 'chieu', dung(g) { may2(g); g.add(mam(-3.9, 0, 1.7, 1.25, 0.5), dom(-1.7, 2.6, 1.7, 1.1, 0.35), cay('bang', 4.6, -2.0, 1.5)); const M = [LA(), mLa('#c99a1c', '#f5d24a', '#fff3b8'), mLa('#a82a24', '#e2503a', '#ffd0a0')].map((m, i) => { const n = m.clone(); n.emissive.set(['#4c8a28', '#c98a10', '#b01818'][i]); return n; }), l = la(0.75, 0.42); for (let i = 0; i < 40; i++) { const a = i * 2.4, r = 0.6 + (i % 9) * 0.5; g.add(mot(l, M[i % 3], 2.6 + Math.cos(a) * r, 0.1, 1.4 + Math.sin(a) * r * 0.42, a, 1.45, 0.8 + (i % 4) * 0.12)); } const L = la(1.7, 1.0); [[0.6, 0], [2.0, 1], [3.4, 2]].forEach(([x, i]) => { const k = khoi(L, M[i], x, 0.35, 2.3); k.rotation.set(0.05, Math.PI, 0.16 * (i - 1)); g.add(k); }); } },
+  '6-8': { troi: 'suong', nen: 'vuon', dung(g) { may2(g); g.add(ongGia(-4.0, 1.4, 1.1, 0.45), dom(-1.6, 2.5, 1.7, 1.05, 0.4), cay('duong-xi', 1.7, 0.8, 1.7), cay('duong-xi', 4.9, -0.6, 1.35, 1), cay('duong-xi', 7.0, -2.4, 1.2, 2), cay('duong-xi', 3.4, 2.4, 0.6, 3), da(5.6, 1.9, 0.5), da(0.0, -1.2, 0.7)); } },
 });

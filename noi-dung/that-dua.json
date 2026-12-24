@@ -1,0 +1,203 @@
+{
+ "ten": "Thật hay đùa?",
+ "loi": "Đốm nghe được nhiều chuyện lạ. Bạn gỡ xem chuyện nào thật nhé!",
+ "cau": [
+  {
+   "cau": "Tre là họ hàng của cỏ.",
+   "that": true,
+   "giai": "Tre, lúa, ngô và mía đều thuộc họ cỏ.",
+   "anh": "tranh/cay/tre-vuon.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Bamboo (tre) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Bamboo"
+    }
+   ]
+  },
+  {
+   "cau": "Củ khoai tây là rễ cây.",
+   "that": false,
+   "giai": "Khoai tây là thân phình ra dưới đất. Mắt khoai chính là chỗ mọc chồi.",
+   "anh": "tranh/mon/khoai-tay.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Tuber (củ) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Tuber"
+    }
+   ]
+  },
+  {
+   "cau": "Cây chuối là một cây cỏ khổng lồ.",
+   "that": true,
+   "giai": "Thân chuối ta thấy là các bẹ lá cuộn chặt vào nhau, không có gỗ.",
+   "anh": "tranh/cay/chuoi-vuon.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Banana (chuối) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Banana"
+    }
+   ]
+  },
+  {
+   "cau": "Nấm là một loại cây.",
+   "that": false,
+   "giai": "Nấm có nhóm riêng, không phải cây. Nấm còn gần với động vật hơn là với cây!",
+   "anh": "tranh/mon/m-namrom.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Fungus (nấm) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Fungus"
+    }
+   ]
+  },
+  {
+   "cau": "Nuốt hạt dưa hấu, cây sẽ mọc trong bụng.",
+   "that": false,
+   "giai": "Trong bụng hạt không mọc được. Nhưng ăn vẫn nên nhả hạt kẻo bị hóc.",
+   "anh": "tranh/mon/that-dua.webp",
+   "nguon": [
+    {
+     "ten": "Wonderopolis: Nuốt hạt dưa hấu thì sao? (tiếng Anh)",
+     "url": "https://wonderopolis.org/wonder/will-a-watermelon-grow-in-your-belly-if-you-swallow-a-seed"
+    },
+    {
+     "ten": "Wikipedia: Watermelon (dưa hấu) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Watermelon"
+    }
+   ]
+  },
+  {
+   "cau": "Có loài hoa rộng tới một mét.",
+   "that": true,
+   "giai": "Hoa Rafflesia rộng chừng một mét, mùi như thịt thối để gọi ruồi.",
+   "anh": "tranh/mon/that-hoato.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Rafflesia arnoldii (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Rafflesia_arnoldii"
+    }
+   ]
+  },
+  {
+   "cau": "Có cây có hoa bé hơn hạt gạo.",
+   "that": true,
+   "giai": "Bèo Wolffia chưa tới hai mi-li-mét mà vẫn biết nở hoa.",
+   "anh": "tranh/mon/that-beo.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Wolffia (bèo tấm hạt) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Wolffia"
+    }
+   ]
+  },
+  {
+   "cau": "Ban ngày cây không thở.",
+   "that": false,
+   "giai": "Cây thở cả ngày lẫn đêm, giống như em.",
+   "anh": "tranh/mon/k-ngaydem.webp",
+   "nguon": [
+    {
+     "ten": "KidsGardening: Ban đêm cây làm gì? (tiếng Anh)",
+     "url": "https://kidsgardening.org/resources/digging-deeper-what-do-plants-do-at-night/"
+    }
+   ]
+  },
+  {
+   "cau": "Củ lạc lớn lên dưới lòng đất.",
+   "that": true,
+   "giai": "Hoa lạc nở trên cao, rồi cuống chui xuống đất để kết quả.",
+   "anh": "tranh/cay/lac.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Peanut (lạc) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Peanut"
+    }
+   ]
+  },
+  {
+   "cau": "Chạm vào cây trinh nữ, lá khép lại mãi mãi.",
+   "that": false,
+   "giai": "Chỉ vài phút sau là lá mở ra lại thôi.",
+   "anh": "tranh/cay/trinh-nu-vuon.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Mimosa pudica (trinh nữ) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Mimosa_pudica"
+    }
+   ]
+  },
+  {
+   "cau": "Có cây sống hơn bốn nghìn năm.",
+   "that": true,
+   "giai": "Một cây thông ở Mỹ tên Methuselah khoảng 4.800 tuổi.",
+   "anh": "tranh/cay/thong-vuon.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Methuselah (cây thông già) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)"
+    }
+   ]
+  },
+  {
+   "cau": "Có loài tre một ngày cao thêm gần một mét.",
+   "that": true,
+   "giai": "Kỷ lục là 91 xăng-ti-mét một ngày. Gần bằng một em bé hai tuổi!",
+   "anh": "tranh/cay/tre-vuon.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Bamboo (tre) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Bamboo"
+    }
+   ]
+  },
+  {
+   "cau": "Cà chua là quả.",
+   "that": true,
+   "giai": "Bên trong có hạt nên cà chua là quả, dù ta nấu như rau.",
+   "anh": "tranh/mon/qua-ca-chua.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Vegetable (rau) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Vegetable"
+    }
+   ]
+  },
+  {
+   "cau": "Gai xương rồng dùng để hút nước.",
+   "that": false,
+   "giai": "Gai là lá biến thành, che nắng và dọa con vật. Hút nước là việc của rễ.",
+   "anh": "tranh/mon/xuong-rong.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Cactus (xương rồng) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Cactus"
+    }
+   ]
+  },
+  {
+   "cau": "Quả thông tự khép lại khi bị ướt.",
+   "that": true,
+   "giai": "Ướt thì khép, khô thì mở, để hạt bay ra ngày nắng ráo.",
+   "anh": "tranh/mon/thong-khep.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Conifer cone (nón thông) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Conifer_cone"
+    }
+   ]
+  },
+  {
+   "cau": "Hạt dâu tây nằm ở bên ngoài.",
+   "that": true,
+   "giai": "Mỗi chấm nhỏ ngoài vỏ là một quả bé xíu có hạt bên trong.",
+   "anh": "tranh/cay/dau-tay-vuon.webp",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Strawberry (dâu tây) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Strawberry"
+    }
+   ]
+  }
+ ],
+ "duyet": "chua-duyet"
+}

@@ -1,0 +1,267 @@
+{
+ "vung": 2,
+ "lop": 2,
+ "id": "2-10",
+ "ten": "Hạt cơm từ đâu ra?",
+ "yeuCauCanDat": [
+  "TNXH2-TV-01"
+ ],
+ "toMo": {
+  "canh": "2-10",
+  "moTa": "Ông và Đốm đứng bên ruộng lúa, có bát cơm trắng",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Bát cơm này từ đâu ra thế ông?"
+   },
+   {
+    "ai": "ong",
+    "cau": "Từ ruộng lúa kia. Cháu làm ruộng với ông nhé!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Hạt cơm nằm ở đâu trên cây lúa?",
+  "luaChon": [
+   "Trong bông lúa",
+   "Dưới rễ lúa",
+   "Trong thân lúa"
+  ],
+  "dung": 0,
+  "dap": [
+   "Bông lúa à? Cháu trồng một vụ xem nhé!",
+   "Dưới rễ à? Dưới đó toàn bùn là bùn!",
+   "Trong thân à? Thân lúa rỗng như ống hút đấy!"
+  ],
+  "nhinLai": [
+   "Đúng rồi! Mỗi hạt thóc trên bông là một hạt gạo.",
+   "Rễ lúa chỉ giữ cây và hút nước.",
+   "Thân lúa rỗng, không có hạt bên trong."
+  ]
+ },
+ "khamPha": {
+  "module": "2-10-ruong-lua",
+  "thamSo": {
+   "moDau": "Bạn giữ nước cho ruộng nhé. Lúc cần thì thêm, lúc thừa thì tháo!",
+   "viec": "Ruộng đang cần gì?",
+   "nutVao": "Cho nước vào",
+   "nutRa": "Tháo nước ra",
+   "dot": [
+    {
+     "ten": "Cấy mạ",
+     "cao": 0.3,
+     "can": "vao",
+     "noi": "Ruộng khô quá! Mạ non sắp được cấy.",
+     "dung": "Nước lấp xấp, mạ đứng vững rồi!",
+     "sai": "Ruộng đang khô mà. Tháo nữa thì mạ héo mất!"
+    },
+    {
+     "ten": "Đẻ nhánh",
+     "cao": 0.55,
+     "can": "vao",
+     "noi": "Nắng làm nước bốc hơi. Lúa đang đẻ nhánh.",
+     "dung": "Nước về, lúa lên xanh mướt!",
+     "sai": "Lúa đang lớn, còn khát nước đấy!"
+    },
+    {
+     "ten": "Trổ bông",
+     "cao": 0.85,
+     "can": "vao",
+     "noi": "Lúa trổ bông! Lúc này lúa sợ khát lắm.",
+     "dung": "Đủ nước, hạt lúa căng dần lên!",
+     "sai": "Thiếu nước thì hạt sẽ lép đấy!"
+    },
+    {
+     "ten": "Lúa chín",
+     "cao": 0.85,
+     "can": "ra",
+     "chin": true,
+     "noi": "Lúa chín vàng, sắp gặt rồi!",
+     "dung": "Ruộng ráo nước, vào gặt thôi!",
+     "sai": "Ruộng lầy lội thì gặt sao được!"
+    }
+   ],
+   "nutTiep": "Lúa lớn tiếp",
+   "nutGat": "Gặt lúa",
+   "hat": [
+    {
+     "anh": "g-thoc",
+     "ten": "Hạt thóc",
+     "noi": "Đây là hạt thóc, mặc áo vỏ trấu cứng.",
+     "nut": "Bóc vỏ trấu"
+    },
+    {
+     "anh": "g-gaolut",
+     "ten": "Gạo lứt",
+     "noi": "Bỏ trấu ra là gạo lứt, còn lớp cám nâu.",
+     "nut": "Xát lớp cám"
+    },
+    {
+     "anh": "g-gaotrang",
+     "ten": "Gạo trắng",
+     "noi": "Hết cám, hạt gạo trắng tinh!",
+     "nut": "Nấu cơm"
+    },
+    {
+     "anh": "bat-com",
+     "ten": "Bát cơm",
+     "noi": "Thơm quá! Mỗi hạt cơm là một hạt lúa."
+    }
+   ],
+   "hoi": {
+    "cau": "Vì sao lúa đứng trong nước mà không úng?",
+    "chon": [
+     {
+      "chu": "Thân lúa có ống dẫn khí",
+      "kq": "Đúng! Khí đi theo ống xuống tận rễ.",
+      "tot": true
+     },
+     {
+      "chu": "Rễ lúa không cần khí",
+      "kq": "Rễ nào cũng cần khí để sống đấy."
+     },
+     {
+      "chu": "Lúa uống hết nước ngay",
+      "kq": "Ruộng vẫn đầy nước đó thôi!"
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Hạt gạo nằm trong hạt thóc.",
+   "Lúa lớn cần nước.",
+   "Sắp gặt thì tháo nước ra."
+  ],
+  "lon": [
+   "Mỗi hạt thóc có vỏ trấu, lớp cám và hạt gạo trắng.",
+   "Lúa nước sống ở ruộng ngập nông, lúc sắp gặt thì tháo nước.",
+   "Thân lúa có ống dẫn khí xuống rễ, nên rễ không bị ngạt."
+  ]
+ },
+ "choi": {
+  "loai": "sap-thu-tu",
+  "ten": "Từ hạt thóc tới bát cơm",
+  "loiMo": "Xếp chuyện hạt cơm từ đầu tới cuối.",
+  "deBe": {
+   "buoc": [
+    {
+     "id": "g-lua",
+     "ten": "Bông lúa chín",
+     "dung": "Bông lúa vàng trĩu xuống!",
+     "quaMuon": "Phải có lúa chín trước đã.",
+     "quaSom": ""
+    },
+    {
+     "id": "g-thoc",
+     "ten": "Hạt thóc",
+     "dung": "Gặt về, được hạt thóc!",
+     "quaMuon": "Thóc còn vỏ, chưa nấu được đâu.",
+     "quaSom": "Chưa gặt lúa thì chưa có thóc."
+    },
+    {
+     "id": "g-gaotrang",
+     "ten": "Hạt gạo",
+     "dung": "Bỏ vỏ, ra hạt gạo!",
+     "quaMuon": "Có gạo rồi mới nấu cơm.",
+     "quaSom": "Phải bóc vỏ thóc trước đã."
+    },
+    {
+     "id": "bat-com",
+     "ten": "Bát cơm",
+     "dung": "Cơm chín thơm phức!",
+     "quaMuon": "",
+     "quaSom": "Chưa có gạo thì nấu gì?"
+    }
+   ]
+  },
+  "deLon": {
+   "buoc": [
+    {
+     "id": "g-lua",
+     "ten": "Bông lúa chín",
+     "dung": "Lúa chín, tháo nước rồi gặt.",
+     "quaMuon": "Phải có lúa chín trước đã.",
+     "quaSom": ""
+    },
+    {
+     "id": "g-thoc",
+     "ten": "Thóc phơi khô",
+     "dung": "Phơi khô, thóc để được lâu.",
+     "quaMuon": "Còn nguyên vỏ thì đứng trước gạo.",
+     "quaSom": "Chưa gặt thì chưa có thóc."
+    },
+    {
+     "id": "g-trau",
+     "ten": "Tách vỏ trấu",
+     "dung": "Vỏ trấu bay ra!",
+     "quaMuon": "Lớp vỏ ngoài cùng phải bỏ trước.",
+     "quaSom": "Có thóc rồi mới tách vỏ được."
+    },
+    {
+     "id": "g-gaolut",
+     "ten": "Gạo lứt",
+     "dung": "Gạo lứt còn lớp cám nâu.",
+     "quaMuon": "Gạo còn cám có trước gạo trắng.",
+     "quaSom": "Còn vỏ trấu thì chưa thấy gạo."
+    },
+    {
+     "id": "g-gaotrang",
+     "ten": "Gạo trắng",
+     "dung": "Xát hết cám, gạo trắng tinh.",
+     "quaMuon": "",
+     "quaSom": "Phải xát lớp cám nâu trước."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu xin người lớn một nhúm gạo, tìm xem có hạt thóc nào còn vỏ không.",
+   "lon": "Cháu so gạo trắng với gạo lứt: màu, mùi, độ cứng. Ghi lại hạt nào còn lớp cám."
+  },
+  "anToan": "Không cho hạt gạo, hạt thóc vào mũi, tai hay miệng. Không tự ra ruộng, ra mương nước."
+ },
+ "camOn": {
+  "be": "Cháu làm ra hạt gạo rồi! Ông cảm ơn cháu.",
+  "lon": "Cháu giữ nước cho cả vụ lúa. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "lua"
+  ],
+  "cayVuon": "lua"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Lúa có bắt buộc phải ngâm trong nước không?",
+   "dap": "Không. Có giống lúa nương trồng trên đất dốc, chỉ nhờ nước mưa. Lúa nước thì hợp với ruộng ngập nông."
+  },
+  {
+   "hoi": "Vỏ trấu bỏ đi à?",
+   "dap": "Không bỏ phí. Trấu dùng làm chất đốt, trộn vào đất trồng cây hoặc lót chuồng."
+  },
+  {
+   "hoi": "Gạo lứt khác gạo trắng ở đâu?",
+   "dap": "Gạo lứt mới bỏ vỏ trấu, còn lớp cám nâu và phôi. Gạo trắng đã xát hết lớp cám."
+  }
+ ],
+ "daoSau": [
+  "Lúa là cây thân cỏ, cùng họ với ngô, mía và tre. Người trồng thường gieo mạ, chờ mạ lớn rồi cấy ra ruộng. Một vụ lúa dài vài tháng, tùy giống và tùy mùa.",
+  "Ruộng lúa nước thường ngập vài xăng-ti-mét. Khoảng một tuần trước khi gặt, người ta tháo nước cho ruộng ráo. Ngập liên tục quá lâu cũng không tốt, nên nhiều nơi để ruộng ngập rồi khô xen kẽ. Cách này còn giúp ruộng bớt thải khí mê-tan.",
+  "Hạt thóc có nhiều lớp. Ngoài cùng là vỏ trấu cứng. Bỏ trấu thì được gạo lứt, còn lớp cám và phôi. Xát bỏ cám và phôi thì được gạo trắng. Phôi chính là phần có thể mọc thành cây lúa mới, vì thế gạo trắng đem gieo không nảy mầm.",
+  "Rễ cây nào cũng cần khí oxy. Trong thân và lá lúa có những khoang rỗng dẫn khí từ trên cao xuống rễ. Nhờ vậy lúa đứng trong bùn ngập nước mà rễ vẫn sống khỏe."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Rice (cây lúa) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Rice"
+  },
+  {
+   "ten": "Wikipedia: Paddy field (ruộng lúa nước) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Paddy_field"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

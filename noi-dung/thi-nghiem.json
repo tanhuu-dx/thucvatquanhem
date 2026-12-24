@@ -1,0 +1,472 @@
+{
+ "ten": "Thí nghiệm ở nhà",
+ "loi": "Đoán trước, tự tay làm, rồi mới xem kết quả. Làm sai cũng vui, sai mới lòi ra điều hay!",
+ "nhac": "Cây thật không giống nhau. Kết quả của em khác hình cũng là một phát hiện, em ghi lại nhé.",
+ "bai": [
+  {
+   "id": "gia-do",
+   "ten": "Giá đỗ trong tối, ngoài sáng",
+   "lau": "4 đến 6 ngày",
+   "de": "Dễ",
+   "hoi": "Hai khay đậu, một để ngoài sáng, một úp hộp kín. Khay nào cao hơn?",
+   "chon": [
+    "Khay ngoài sáng",
+    "Khay trong tối",
+    "Cao bằng nhau"
+   ],
+   "dung": 1,
+   "can": [
+    "Hai khay hay hai cốc nhỏ",
+    "Bông hoặc khăn giấy ẩm",
+    "Khoảng 20 hạt đậu xanh",
+    "Một chiếc hộp kín"
+   ],
+   "buoc": [
+    "Ngâm đậu trong nước một đêm.",
+    "Lót bông ẩm, rải đậu vào hai khay.",
+    "Một khay để chỗ sáng, một khay úp hộp.",
+    "Mỗi ngày phun nước cho bông luôn ẩm.",
+    "Ngày thứ năm, mở hộp ra so."
+   ],
+   "moc": [
+    {
+     "anh": "tranh/mon/tn-gia0.webp",
+     "khi": "Ngày đầu",
+     "noi": "Hai khay giống hệt nhau."
+    },
+    {
+     "anh": "tranh/mon/tn-gia1.webp",
+     "khi": "Ngày thứ năm, khay ngoài sáng",
+     "noi": "Thân thấp, chắc, lá xanh."
+    },
+    {
+     "anh": "tranh/mon/tn-gia2.webp",
+     "khi": "Ngày thứ năm, khay trong tối",
+     "noi": "Thân cao lêu nghêu, lá vàng nhạt!"
+    }
+   ],
+   "viSao": {
+    "be": "Trong tối, cây vươn thật nhanh để đi tìm ánh sáng.",
+    "lon": "Thiếu ánh sáng, cây dồn sức làm thân dài ra để tìm chỗ sáng. Cây đậu cũng cần ánh sáng mới làm được diệp lục, nên lá vàng nhạt. Đưa ra chỗ sáng, lá sẽ xanh dần."
+   },
+   "anToan": "Rửa tay trước và sau khi làm. Giá làm thí nghiệm thì không ăn.",
+   "tram": "4-7",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Etiolation (cây vươn trong tối) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Etiolation"
+    },
+    {
+     "ten": "Wikipedia: Chlorophyll (diệp lục) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Chlorophyll"
+    }
+   ]
+  },
+  {
+   "id": "rau-uong-mau",
+   "ten": "Lá cải uống nước màu",
+   "lau": "1 đến 24 giờ",
+   "de": "Dễ",
+   "hoi": "Cắm lá cải trắng vào nước pha màu đỏ. Ngày mai lá thế nào?",
+   "chon": [
+    "Vẫn trắng tinh",
+    "Lá đỏ dần lên",
+    "Nước hết đỏ"
+   ],
+   "dung": 1,
+   "can": [
+    "Một lá cải thảo nhạt màu",
+    "Một cốc nước",
+    "Màu thực phẩm"
+   ],
+   "buoc": [
+    "Rót nước vào nửa cốc.",
+    "Nhỏ khoảng mười giọt màu, khuấy đều.",
+    "Nhờ người lớn cắt mới cuống lá.",
+    "Cắm lá vào, để chỗ thoáng.",
+    "Một giờ sau ngó một lần, rồi xem lại hôm sau."
+   ],
+   "moc": [
+    {
+     "anh": "tranh/mon/tn-mau0.webp",
+     "khi": "Lúc mới cắm",
+     "noi": "Lá còn trắng, nước đỏ nằm yên trong cốc."
+    },
+    {
+     "anh": "tranh/mon/tn-mau1.webp",
+     "khi": "Vài giờ sau",
+     "noi": "Mép lá và gân lá hồng lên rồi!"
+    },
+    {
+     "anh": "tranh/mon/tn-mau2.webp",
+     "khi": "Hôm sau",
+     "noi": "Màu đi theo các đường gân, khắp chiếc lá."
+    }
+   ],
+   "viSao": {
+    "be": "Trong lá có nhiều ống nhỏ xíu. Nước leo theo ống lên lá.",
+    "lon": "Nước đi từ cuống lên lá trong những ống rất nhỏ gọi là mạch gỗ. Lá thoát hơi nước ra ngoài nên nước phía dưới được kéo lên. Màu đi theo nước nên ta nhìn thấy đường đi."
+   },
+   "anToan": "Người lớn cầm dao. Màu dây ra áo khó giặt, nhớ mặc áo cũ. Lá đã nhuộm thì không ăn.",
+   "tram": "3-2",
+   "nguon": [
+    {
+     "ten": "University of California Cooperative Extension: thí nghiệm lá cải hút màu (tiếng Anh)",
+     "url": "https://ucanr.edu/node/124561"
+    },
+    {
+     "ten": "OpenStax, Biology 2e, mục 30.5: Vận chuyển nước trong cây (tiếng Anh)",
+     "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+    }
+   ]
+  },
+  {
+   "id": "la-noi-bot",
+   "ten": "Chiếc lá nổi bọt",
+   "lau": "1 đến 2 giờ",
+   "de": "Dễ",
+   "hoi": "Thả một lá tươi vào cốc nước, để ngoài nắng. Trên lá có gì?",
+   "chon": [
+    "Bọt nhỏ li ti",
+    "Lá tan mất",
+    "Không có gì"
+   ],
+   "dung": 0,
+   "can": [
+    "Hai cốc trong suốt",
+    "Hai chiếc lá xanh vừa hái",
+    "Nước sạch",
+    "Một chiếc hộp kín"
+   ],
+   "buoc": [
+    "Thả mỗi cốc một lá, đè nhẹ cho lá chìm.",
+    "Một cốc để ngoài nắng nhẹ.",
+    "Cốc kia úp trong hộp tối.",
+    "Chờ một tới hai giờ.",
+    "So số bọt trên hai chiếc lá."
+   ],
+   "moc": [
+    {
+     "anh": "tranh/mon/tn-bot0.webp",
+     "khi": "Lúc mới thả",
+     "noi": "Lá nằm im trong nước, mặt lá trơn láng."
+    },
+    {
+     "anh": "tranh/mon/tn-bot1.webp",
+     "khi": "Hai giờ sau, cốc ngoài nắng",
+     "noi": "Nhiều bọt nhỏ bám trên lá!"
+    },
+    {
+     "anh": "tranh/mon/tn-bot0.webp",
+     "khi": "Hai giờ sau, cốc trong tối",
+     "noi": "Lá có rất ít bọt, có khi chẳng có."
+    }
+   ],
+   "viSao": {
+    "be": "Có nắng, lá làm đồ ăn và nhả ra khí. Khí thành bọt.",
+    "lon": "Khi có ánh sáng, lá quang hợp và nhả khí oxy, khí đọng thành bọt trên mặt lá. Nhưng cẩn thận: nước ấm lên cũng tự nhả ra chút không khí. Vì thế phải có cốc trong tối để so sánh."
+   },
+   "anToan": "Đặt cốc ở chỗ chắc chắn. Hỏi người lớn lá nào được hái, tránh cây có nhựa trắng.",
+   "tram": "4-2",
+   "nguon": [
+    {
+     "ten": "Exploratorium: Photosynthetic Floatation (tiếng Anh)",
+     "url": "https://www.exploratorium.edu/snacks/photosynthetic-floatation"
+    },
+    {
+     "ten": "Wikipedia: Photosynthesis (quang hợp) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Photosynthesis"
+    }
+   ]
+  },
+  {
+   "id": "khoai-lang",
+   "ten": "Củ khoai mọc trong cốc",
+   "lau": "2 đến 4 tuần",
+   "de": "Cần kiên nhẫn",
+   "hoi": "Ngâm nửa củ khoai lang vào nước. Cái gì mọc ra trước?",
+   "chon": [
+    "Rễ trắng",
+    "Hoa",
+    "Củ khoai con"
+   ],
+   "dung": 0,
+   "can": [
+    "Một củ khoai lang còn tươi",
+    "Một cốc miệng rộng",
+    "Bốn que tăm"
+   ],
+   "buoc": [
+    "Nhờ người lớn cắm tăm quanh củ khoai.",
+    "Đặt khoai lên miệng cốc, đầu nhọn quay xuống.",
+    "Đổ nước ngập nửa củ.",
+    "Để nơi sáng, mỗi tuần thay nước một lần.",
+    "Mỗi tuần vẽ lại một lần."
+   ],
+   "moc": [
+    {
+     "anh": "tranh/mon/tn-khoai0.webp",
+     "khi": "Ngày đầu",
+     "noi": "Củ khoai nằm im như đang ngủ."
+    },
+    {
+     "anh": "tranh/mon/tn-khoai1.webp",
+     "khi": "Khoảng một tới hai tuần",
+     "noi": "Rễ trắng tua tủa dưới nước!"
+    },
+    {
+     "anh": "tranh/mon/tn-khoai2.webp",
+     "khi": "Khoảng ba, bốn tuần",
+     "noi": "Dây khoai tím vươn lên, lá hình tim."
+    }
+   ],
+   "viSao": {
+    "be": "Củ khoai cất sẵn đồ ăn, nên mọc cây được ngay.",
+    "lon": "Khoai lang là rễ phình to, chứa đầy chất dự trữ. Có nước và hơi ấm, củ dùng đồ dự trữ ấy để mọc rễ và chồi mới. Trồng dây xuống đất, cây lại làm ra củ."
+   },
+   "anToan": "Người lớn cầm tăm. Nước có mùi thì thay ngay. Củ đã ngâm thì không ăn.",
+   "tram": "6-6",
+   "nguon": [
+    {
+     "ten": "Fulton County Cooperative Extension: Potato in Water (tiếng Anh)",
+     "url": "https://cm.fultoncountyga.gov/-/media/Departments/Cooperative-Extension/Potato-in-Water.ashx"
+    },
+    {
+     "ten": "Wikipedia: Sweet potato (khoai lang) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Sweet_potato"
+    },
+    {
+     "ten": "Wikipedia: Tuber (củ) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Tuber"
+    }
+   ]
+  },
+  {
+   "id": "re-quay-dau",
+   "ten": "Rễ biết quay đầu",
+   "lau": "5 đến 8 ngày",
+   "de": "Dễ",
+   "hoi": "Rễ đang mọc xuống mà ta lật ngược túi, rễ sẽ làm gì?",
+   "chon": [
+    "Mọc lên trên",
+    "Quay xuống lại",
+    "Ngừng mọc"
+   ],
+   "dung": 1,
+   "can": [
+    "Túi trong có khóa kéo",
+    "Khăn giấy ẩm",
+    "Vài hạt đậu đã ngâm một đêm",
+    "Băng dính"
+   ],
+   "buoc": [
+    "Lót khăn giấy ẩm vào túi, đặt hạt vào giữa.",
+    "Kéo khóa, dán túi lên tường.",
+    "Chờ hai, ba ngày cho rễ dài ra.",
+    "Lật ngược túi, dán lại.",
+    "Hai ngày sau nhìn đầu rễ."
+   ],
+   "moc": [
+    {
+     "anh": "tranh/mon/tn-tui0.webp",
+     "khi": "Ngày đầu",
+     "noi": "Ba hạt đậu nằm trong túi."
+    },
+    {
+     "anh": "tranh/mon/tn-tui1.webp",
+     "khi": "Ngày thứ ba",
+     "noi": "Rễ đâm thẳng xuống dưới."
+    },
+    {
+     "anh": "tranh/mon/tn-tui2.webp",
+     "khi": "Hai ngày sau khi lật",
+     "noi": "Rễ uốn cong, lại chui xuống!"
+    }
+   ],
+   "viSao": {
+    "be": "Rễ biết đâu là phía dưới, dù trong tối.",
+    "lon": "Ở đầu rễ có những hạt nặng nhỏ xíu luôn rơi về phía dưới. Nhờ đó rễ biết hướng của mặt đất và uốn mình theo. Người ta gọi đó là tính hướng đất."
+   },
+   "anToan": "Hạt đậu nhỏ, không cho vào mũi, tai hay miệng. Có mốc thì để nguyên túi, bỏ thùng rác.",
+   "tram": "6-5",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Gravitropism (rễ mọc xuống) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Gravitropism"
+    },
+    {
+     "ten": "Burpee: Starting Seeds in a Jar (tiếng Anh)",
+     "url": "https://www.burpee.com/blog/article11156.html"
+    }
+   ]
+  },
+  {
+   "id": "bap-cai-tim",
+   "ten": "Nước bắp cải đổi màu",
+   "lau": "30 phút",
+   "de": "Làm với người lớn",
+   "hoi": "Nhỏ chanh vào nước bắp cải tím. Nước thành màu gì?",
+   "chon": [
+    "Vẫn màu tím",
+    "Màu hồng đỏ",
+    "Màu xanh lá"
+   ],
+   "dung": 1,
+   "can": [
+    "Vài lá bắp cải tím",
+    "Nước ấm",
+    "Ba chiếc cốc trong",
+    "Nước chanh",
+    "Một thìa nhỏ muối nở (baking soda)"
+   ],
+   "buoc": [
+    "Người lớn ngâm bắp cải xé nhỏ trong nước ấm.",
+    "Chờ nguội, chắt nước tím ra ba cốc.",
+    "Cốc một để nguyên.",
+    "Cốc hai nhỏ nước chanh.",
+    "Cốc ba thêm muối nở, khuấy nhẹ."
+   ],
+   "moc": [
+    {
+     "anh": "tranh/mon/tn-bc-tim.webp",
+     "khi": "Cốc để nguyên",
+     "noi": "Nước bắp cải màu tím."
+    },
+    {
+     "anh": "tranh/mon/tn-bc-do.webp",
+     "khi": "Cốc có chanh",
+     "noi": "Bùm! Nước hóa hồng."
+    },
+    {
+     "anh": "tranh/mon/tn-bc-xanh.webp",
+     "khi": "Cốc có muối nở",
+     "noi": "Nước chuyển sang xanh!"
+    }
+   ],
+   "viSao": {
+    "be": "Màu tím trong lá biết đổi áo khi gặp thứ chua.",
+    "lon": "Bắp cải tím có sắc tố anthocyanin. Gặp chất chua như chanh, nó ngả hồng đỏ. Gặp chất kiềm như muối nở, nó ngả xanh. Cũng sắc tố này làm nhiều chiếc lá, cánh hoa có màu đỏ, tím."
+   },
+   "anToan": "Người lớn rót nước nóng. Không uống, không để bắn vào mắt. Làm xong đổ bỏ và rửa tay.",
+   "tram": "4-8",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Red cabbage (bắp cải tím) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Red_cabbage"
+    },
+    {
+     "ten": "Wikipedia: Autumn leaf color (lá đổi màu) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Autumn_leaf_color"
+    }
+   ]
+  },
+  {
+   "id": "che-la",
+   "ten": "Che nắng cho lá",
+   "lau": "7 đến 10 ngày",
+   "de": "Cần kiên nhẫn",
+   "hoi": "Dán giấy che một phần chiếc lá. Tuần sau chỗ đó ra sao?",
+   "chon": [
+    "Nhạt màu đi",
+    "Xanh đậm hơn",
+    "Thủng một lỗ"
+   ],
+   "dung": 0,
+   "can": [
+    "Một cây khỏe có lá to trong chậu",
+    "Giấy dày sẫm màu",
+    "Kẹp giấy"
+   ],
+   "buoc": [
+    "Cắt hai mảnh giấy bằng nhau.",
+    "Kẹp giấy che cả mặt trên và mặt dưới lá.",
+    "Tưới cây như bình thường.",
+    "Bảy tới mười ngày sau gỡ giấy ra.",
+    "So chỗ bị che với chỗ có nắng."
+   ],
+   "moc": [
+    {
+     "anh": "tranh/mon/tn-che0.webp",
+     "khi": "Ngày đầu",
+     "noi": "Chiếc lá đeo băng giấy."
+    },
+    {
+     "anh": "tranh/mon/tn-che1.webp",
+     "khi": "Khoảng mười ngày sau",
+     "noi": "Chỗ bị che nhạt hẳn đi!"
+    }
+   ],
+   "viSao": {
+    "be": "Không có nắng, màu xanh của lá phai dần.",
+    "lon": "Chất diệp lục luôn cũ đi và được làm mới, mà làm mới thì cần ánh sáng. Chỗ bị che không làm thêm được nên nhạt dần. Lá dày, già thì đổi chậm hơn."
+   },
+   "anToan": "Chỉ che một hai lá của cây nhà mình. Kẹp nhẹ tay cho lá khỏi rách.",
+   "tram": "4-1",
+   "nguon": [
+    {
+     "ten": "Education.com: Light and Leaves (tiếng Anh)",
+     "url": "https://www.education.com/activity/article/light-and-leaves/"
+    },
+    {
+     "ten": "Wikipedia: Chlorophyll (diệp lục) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Chlorophyll"
+    }
+   ]
+  },
+  {
+   "id": "qua-thong",
+   "ten": "Quả thông xem thời tiết",
+   "lau": "Vài giờ tới 1 ngày",
+   "de": "Dễ",
+   "hoi": "Thả quả thông khô đang xòe vào nước. Quả thông sẽ thế nào?",
+   "chon": [
+    "Xòe to hơn",
+    "Khép lại",
+    "Vỡ ra"
+   ],
+   "dung": 1,
+   "can": [
+    "Một quả thông khô đã xòe",
+    "Một chậu nước",
+    "Khăn lau"
+   ],
+   "buoc": [
+    "Vẽ lại quả thông lúc khô.",
+    "Thả vào chậu nước, đè cho ngập.",
+    "Xem lại sau một giờ, rồi vài giờ.",
+    "Vớt ra, để chỗ nắng cho khô.",
+    "Hôm sau xem lại lần nữa."
+   ],
+   "moc": [
+    {
+     "anh": "tranh/mon/thong-mo.webp",
+     "khi": "Lúc khô",
+     "noi": "Các vảy xòe rộng."
+    },
+    {
+     "anh": "tranh/mon/thong-khep.webp",
+     "khi": "Sau vài giờ trong nước",
+     "noi": "Vảy khép chặt lại!"
+    },
+    {
+     "anh": "tranh/mon/thong-mo.webp",
+     "khi": "Phơi khô trở lại",
+     "noi": "Lại xòe ra như cũ."
+    }
+   ],
+   "viSao": {
+    "be": "Trời khô, quả thông mở cửa cho hạt bay đi.",
+    "lon": "Mỗi vảy có hai lớp hút nước khác nhau nên ướt thì cong vào, khô thì cong ra. Nhờ vậy hạt thông chỉ bay ra vào ngày khô ráo, dễ theo gió đi xa. Quả thông đã rụng, đã chết mà vẫn làm được."
+   },
+   "anToan": "Không để chậu nước gần em bé. Làm xong đổ nước đi ngay.",
+   "tram": "3-4",
+   "nguon": [
+    {
+     "ten": "Wikipedia: Conifer cone (nón thông) (tiếng Anh)",
+     "url": "https://en.wikipedia.org/wiki/Conifer_cone"
+    }
+   ]
+  }
+ ],
+ "duyet": "chua-duyet"
+}

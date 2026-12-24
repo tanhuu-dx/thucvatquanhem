@@ -250,6 +250,26 @@ const KHAM = {
     for (const k of c.khach) { for (const n of c.nhom) await chon(n, n.chon.find(x => !k.hop[n.id]?.includes(x.id)).id); for (const n of c.nhom) { if (!k.hop[n.id]) continue; await t.click('.tum .chinh'); await t.waitForTimeout(900); await chon(n, k.hop[n.id][0]); } await t.click('.tum .chinh'); await t.waitForTimeout(1000); await chup(`3b-${k.id}`); await t.click('.tum .chinh'); }
     await traLoi(t, c.hoi);
   },
+  async '1-10-canh-mai'(t, c, chup) {
+    for (const [v, cac] of [[0, [8, 27, 19]], [1, [22, 15]]]) for (const n of cac) { await t.fill('.thanh-keo input', String(n)); await chup(`3b-${v}-${n}`); await t.click('.tum .chinh'); await t.waitForSelector('.tum .chinh', { timeout: 9000 }); await chup(`3c-${v}-${n}`); await t.click('.tum .chinh'); }
+    await traLoi(t, c.hoiSao); await t.click('.tum .chinh'); await chup('3d-la'); await traLoi(t, c.hoiLa);
+  },
+  async '2-10-ruong-lua'(t, c, chup) {
+    for (const [i, d] of c.dot.entries()) { const n = x => t.locator('.tum button', { hasText: x }).click(); await n(d.can === 'vao' ? c.nutRa : c.nutVao); await chup(`3b-${i}`); await n(d.can === 'vao' ? c.nutVao : c.nutRa); await t.waitForSelector('.tum .chinh'); await chup(`3c-${i}`); await t.click('.tum .chinh'); }
+    for (const i of c.hat.keys()) { await chup(`3d-${i}`); await t.click('.tum .chinh'); } await traLoi(t, c.hoi);
+  },
+  async '3-10-dia-rau'(t, c, chup) {
+    for (const [i, m] of c.mon.entries()) { const n = p => t.locator('.tum button', { hasText: p.ten }).click(); await n(c.phan.find(p => p.id !== m.la)); await n(c.phan.find(p => p.id === m.la)); await chup(`3b-${i}`); await t.click('.tum .chinh'); } await traLoi(t, c.hoi);
+  },
+  async '4-8-doi-mau'(t, c, chup) {
+    for (const l of ['v', 'd']) { for (const v of ['0', '5', '10']) { await t.fill('.thanh-keo input', v); await chup(`3b-${l}${v}`); } await t.click('.tum .chinh'); }
+    await chup('3c-cuong'); await t.click('.tum .chinh'); await t.waitForSelector('.tum .chinh'); await chup('3d-roi'); await t.click('.tum .chinh'); await traLoi(t, c.hoi);
+  },
+  async '6-8-bao-tu'(t, c, chup) {
+    const tiep = async ten => { await t.waitForSelector('.tum .chinh'); if (ten) await chup(ten); await t.click('.tum .chinh'); };
+    await tiep(); await tiep('3b-lat'); await tiep('3c-bung'); for (const x of [...c.cho].sort((a, b) => !!a.tot - !!b.tot)) { await t.locator('.tum button', { hasText: x.ten }).click(); await chup(`3d-${x.id}`); }
+    await tiep('3e-tim'); await tiep(); await traLoi(t, c.hoiMua); await tiep('3f-con'); await tiep('3g-lon'); await traLoi(t, c.hoi);
+  },
   async '7-5-u-rac'(t, c, chup, bao) {
     const n = x => t.locator('.tum button', { hasText: x }).click(), V = c.viecLam; await n(c.nutTuan); await chup('3b-hoi'); await n(V.nau.chu); await n(V.nuoc.chu);
     for (let i = 0; i < 8 && await t.locator('.tum button', { hasText: c.nutTuan }).count(); i++) { if (i % 2 === 0) await n(V.dao.chu); if (i) await n(V.nuoc.chu); await n(c.nutTuan); if (i === 2) await chup('3c-giua'); } await chup('3d-chin'); if (!await t.locator('.tum button', { hasText: c.nutHoi }).count()) bao('chăm đúng mà không chín'); await n(c.nutHoi); await traLoi(t, c.hoi);

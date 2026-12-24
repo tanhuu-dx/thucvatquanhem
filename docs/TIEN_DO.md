@@ -24,6 +24,12 @@
 - Bảng đặc điểm 74 cây (`noi-dung/dac-diem.json`) soạn từ kiến thức phổ thông, chưa có giáo viên duyệt, chưa ghi nguồn riêng từng ô.
 - Chưa thử quét mã QR và in hai mặt bằng máy thật.
 
+## Đợt 8 (25/12/2026): bổ sung nội dung
+- Người dùng nhờ "bổ sung nội dung gì được thì bổ sung". Thêm 5 trạm Mở rộng: 1.10 Tết và cây mai, 2.10 hạt cơm, 3.10 phần ăn được của cây, 4.8 lá đổi màu, 6.8 dương xỉ và bào tử (tổng 56). Thêm 4 thẻ cây: mai, quất, lá dong, dưa hấu (tổng 78).
+- Góc Thí nghiệm ở nhà (8 bài) và trò Thật hay đùa (16 câu, mỗi ngày một câu ở trang chủ).
+- Số ngày tuốt lá mai (11 và 15) là số tròn để bé thấy quy luật, dựa trên kinh nghiệm báo chí nêu, mỗi năm mỗi khác.
+- Chưa tự tay làm thử 8 thí nghiệm; mốc thời gian lấy theo nguồn và kiến thức phổ thông. Lời mới chưa có giáo viên duyệt, chưa có giọng đọc.
+
 ## Đợt 7 (23/12/2026): sau khi người dùng mở trên iPhone
 - Phản hồi: đoạn đoán không có gì để nhìn; truyện phải bấm từng câu, chán. Nguyên nhân là thiết kế, có ở cả 51 trạm.
 - Đã làm: gộp Tò mò với Đoán, 153 hình cho các lựa chọn, 153 lời đáp; truyện mở đầu thành phim khoảng 35 giây rồi bé tự xoa sương; hình cây của Mầm rõ dần; Vỡ lẽ đặt hình đã đoán cạnh điều thật; thêm câu đố người nhà; bóng cây trạm 1.1 đậm rõ hơn.

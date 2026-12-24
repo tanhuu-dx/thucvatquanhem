@@ -51,6 +51,12 @@
      "id": "1-9",
      "ten": "Trưa nắng, đứng đâu cho mát?",
      "sanSang": true
+    },
+    {
+     "id": "1-10",
+     "ten": "Tết này nhà mình có cây gì?",
+     "sanSang": true,
+     "moRong": true
     }
    ],
    "huyHieu": "Bạn của vườn",
@@ -105,6 +111,12 @@
     {
      "id": "2-9",
      "ten": "Lan ở nhờ có ăn nhờ không?",
+     "sanSang": true,
+     "moRong": true
+    },
+    {
+     "id": "2-10",
+     "ten": "Hạt cơm từ đâu ra?",
      "sanSang": true,
      "moRong": true
     }
@@ -165,6 +177,12 @@
      "ten": "Chiếc đồng hồ bằng hoa",
      "sanSang": true,
      "moRong": true
+    },
+    {
+     "id": "3-10",
+     "ten": "Em ăn phần nào của cây?",
+     "sanSang": true,
+     "moRong": true
     }
    ],
    "huyHieu": "Thợ xưởng cây",
@@ -209,6 +227,12 @@
     {
      "id": "4-7",
      "ten": "Cây có đi tìm ánh sáng không?",
+     "sanSang": true,
+     "moRong": true
+    },
+    {
+     "id": "4-8",
+     "ten": "Vì sao lá đổi màu?",
      "sanSang": true,
      "moRong": true
     }
@@ -290,6 +314,12 @@
     {
      "id": "6-7",
      "ten": "Thiết kế bông hoa mời khách",
+     "sanSang": true,
+     "moRong": true
+    },
+    {
+     "id": "6-8",
+     "ten": "Cây không hoa sinh con thế nào?",
      "sanSang": true,
      "moRong": true
     }

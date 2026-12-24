@@ -49,6 +49,13 @@ def cau_doc():
     for v in mo('noi-dung/ban-do.json')['vung']:
         them(1, v['ten'], 'ong', v['loi'])
         if v.get('loiMung'): them(1, v['ten'], 'ong', v['loiMung'])
+    tn = mo('noi-dung/thi-nghiem.json'); them(1, tn['ten'], 'ong', tn['loi'])
+    for b in tn['bai']:
+        them(3, tn['ten'], 'dom', b['hoi'])
+        for x in b['moc']: them(3, tn['ten'], 'dom', x['noi'])
+        them(3, tn['ten'], 'ong', b['viSao'])
+    td = mo('noi-dung/that-dua.json'); them(1, td['ten'], 'dom', td['loi'])
+    for x in td['cau']: them(2, td['ten'], 'dom', x['cau']); them(2, td['ten'], 'dom', f"{'Chuyện này thật đấy!' if x['that'] else 'Chuyện đùa thôi!'} {x['giai']}")
     for p in cac('noi-dung/tram/*.json'):
         t = mo(p); n = f"Trạm {t['id'].replace('-', '.')}"; kp = t['khamPha']; ch = t['choi']
         for l in t['toMo']['loi']: them(1, n, l['ai'], l['cau'])

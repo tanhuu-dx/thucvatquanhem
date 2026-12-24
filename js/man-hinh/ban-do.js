@@ -3,6 +3,7 @@ import { lay, sua } from '../loi/luu-tru.js';
 import { keng } from '../loi/am-thanh.js';
 import { oTim } from './thu-vien.js';
 import { tiLeMau, theoBai, saoCuaTram, xongVung } from '../loi/phan-thuong.js';
+import { cauHomNay } from './that-dua.js';
 
 const taiBanDo = () => taiJson('noi-dung/ban-do.json');
 const NS = 'http://www.w3.org/2000/svg';
@@ -34,7 +35,8 @@ function khuVuon(vung, cho, ke) {
 const theMoi = (href, tranh, ten, loi, nut) => tao('a', { class: 'moi-nho the', href }, tao('img', { src: tranh, alt: '', width: 800, height: 450, loading: 'lazy' }), tao('div', {}, tao('h3', {}, ten), tao('p', {}, loi), tao('span', { class: 'nut' }, nut)));
 
 export async function banDo() {
-  const [{ vung }, cho] = await Promise.all([taiBanDo(), taiJson('noi-dung/ban-do-cho.json')]);
+  const [{ vung }, cho, dua] = await Promise.all([taiBanDo(), taiJson('noi-dung/ban-do-cho.json'), taiJson('noi-dung/that-dua.json')]);
+  const so = cauHomNay(dua.cau.length), cau = dua.cau[so];
   const het = vung.every(xongVung), moi = !lay().daXemMo && !Object.keys(lay().tram).length;
   const { o, el } = khuVuon(vung, cho, tramKe(vung));
   // Chọn lớp: vùng của lớp ấy sáng lên, vùng khác mờ đi mà vẫn vào được; lời kể đổi theo tuổi
@@ -57,6 +59,8 @@ export async function banDo() {
     tao('a', { class: 'moi-kp', href: '#/kham-pha' }, tao('img', { src: 'tranh/kham-pha/cay.webp', alt: '', width: 1280, height: 720, loading: 'lazy' }),
       tao('div', { class: 'chu' }, tao('h2', {}, 'Thám hiểm bên trong cây'), tao('p', {}, 'Theo chân giọt nước, cứu chiếc lá héo, phá vụ án con kiến mất tích. Đốm soi đường cho em!'), tao('span', { class: 'nut chinh' }, 'Lên đường thôi'))),
     tao('div', { class: 'ds-moi' },
+      theMoi(`#/that-dua/${so + 1}`, cau.anh, 'Thật hay đùa?', `Chuyện hôm nay: “${cau.cau}”`, 'Đoán xem'),
+      theMoi('#/thi-nghiem', 'tranh/mon/tn-khoai2.webp', 'Thí nghiệm ở nhà', 'Tám trò làm với hạt đậu, lá cải, quả thông. Đoán trước rồi làm!', 'Làm thử'),
       theMoi('#/truyen', 'tranh/vuon.webp', 'Cuốn sổ của Ông', 'Bảy trang sổ bay mất. Mầm là hạt của cây gì?', 'Mở cuốn sổ'),
       theMoi('#/hue', 'tranh/canh/hue-ru-cha.webp', 'Tuyến Huế xanh', 'Phá Tam Giang, Rú Chá, vườn thanh trà, rú cát.', 'Đi một vòng'),
       theMoi('#/cay', 'tranh/canh/1-3.webp', 'Thư viện cây', 'Tra tên, xem rễ, lá, hoa, quả. So sánh hai cây.', 'Vào thư viện')));

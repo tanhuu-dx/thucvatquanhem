@@ -64,3 +64,9 @@ Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi 
 - `doan` trong mỗi trạm: `cauHoi`, `luaChon` (3 ý ngắn), `dung` (số thứ tự ý đúng), `dap` (lời nhân vật đáp lại từng ý, không lộ đúng sai; người nói là `toMo.loi[1].ai`), `nhinLai`. `toMo.loi[0]` hiện cùng tranh, `toMo.loi[1]` nối sau lời đáp để rủ bé đi thử.
 - Hình từng ý: `tranh/doan/<trạm>-<0..2>.webp`, ghép từ ảnh có sẵn bằng `python3 cong-cu/ghep-doan.py [trạm...]`. Thêm trạm thì phải thêm ba hình; `du-lieu.js` sẽ báo nếu thiếu.
 - Lý do thiết kế và nguồn nghiên cứu: `docs/TAM_LY_TRE.md`.
+
+## Thí nghiệm ở nhà và Thật hay đùa (đợt 8)
+- `#/thi-nghiem/<mã>`: `noi-dung/thi-nghiem.json`, mỗi bài có `hoi`, `chon` (3 ý), `dung`, `can`, `buoc`, `moc` (ảnh theo thời gian, mốc đầu là lúc bắt đầu), `viSao`, `anToan`, `tram`, `nguon`. Bài đã làm lưu ở `thiNghiem` trên máy.
+- `#/that-dua/<số>`: `noi-dung/that-dua.json`, mỗi câu có `cau`, `that`, `giai`, `anh`, `nguon`. Trang chủ mỗi ngày hiện một câu.
+- `doiAnh` trong `chung.js` chỉ đổi ảnh khi ảnh mới đã tải xong, để hình không lệch lời.
+- Kiểm: `node kiem-tra/thi-nghiem.js`. Trang bỏ qua cú chạm đúp dưới 400 ms, nên bài kiểm phải chờ giữa hai lần bấm cùng chỗ.

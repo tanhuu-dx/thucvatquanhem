@@ -1,0 +1,270 @@
+{
+ "vung": 4,
+ "lop": 4,
+ "id": "4-8",
+ "ten": "Vì sao lá đổi màu?",
+ "yeuCauCanDat": [
+  "KH4-TV-02"
+ ],
+ "toMo": {
+  "canh": "4-8",
+  "moTa": "Đốm và Mầm giữa những chiếc lá xanh, vàng, đỏ rơi quanh gốc bàng",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Ai lén sơn chiếc lá này thành màu vàng?"
+   },
+   {
+    "ai": "mam",
+    "cau": "Hôm qua nó còn xanh mà. Soi thử xem!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Màu vàng trên lá từ đâu tới?",
+  "luaChon": [
+   "Nắng nhuộm vàng",
+   "Có sẵn trong lá",
+   "Bụi vàng bám vào"
+  ],
+  "dung": 1,
+  "dap": [
+   "Nắng nhuộm à? Vậy sao lá non không vàng nhỉ?",
+   "Có sẵn à? Thế nó trốn ở đâu?",
+   "Bụi à? Mình thử lau xem có hết không!"
+  ],
+  "nhinLai": [
+   "Nắng không nhuộm lá. Màu vàng vốn ở trong lá.",
+   "Đúng rồi! Màu vàng có sẵn, bị màu xanh che đi.",
+   "Lau không hết được, vì màu nằm bên trong lá."
+  ]
+ },
+ "khamPha": {
+  "module": "4-8-doi-mau",
+  "thamSo": {
+   "moDau": "Soi vào lá, có hạt xanh và cả hạt vàng này!",
+   "viec": "Kéo cho ngày trôi, nhìn vào kính lúp",
+   "ngay": [
+    {
+     "tu": 0,
+     "noi": "Hạt xanh đông quá, lá trông xanh lè."
+    },
+    {
+     "tu": 3,
+     "noi": "Hạt xanh bắt đầu tan bớt."
+    },
+    {
+     "tu": 6,
+     "noi": "Hạt vàng lộ ra! Chúng ở đó từ đầu."
+    },
+    {
+     "tu": 10,
+     "noi": "Hết xanh rồi, lá vàng ươm!"
+    }
+   ],
+   "nutDo": "Thử một loài cây khác",
+   "do": [
+    {
+     "tu": 0,
+     "noi": "Lá cây này cũng xanh, giống hệt lúc nãy."
+    },
+    {
+     "tu": 5,
+     "noi": "Ơ, có hạt đỏ mới mọc ra!"
+    },
+    {
+     "tu": 10,
+     "noi": "Lá đỏ rực! Hạt đỏ này cây vừa mới làm."
+    }
+   ],
+   "nutCuong": "Xem cuống lá",
+   "cuong": "Ở cuống lá, cây xây một lớp ngăn. Bạn chạm vào lá nhé.",
+   "nutRoi": "Chạm vào lá",
+   "roi": "Lá rời cành nhẹ nhàng, vết cuống đã lành sẵn!",
+   "hoi": {
+    "cau": "Hạt nào có sẵn, hạt nào mới làm ra?",
+    "chon": [
+     {
+      "chu": "Vàng có sẵn, đỏ mới làm",
+      "kq": "Đúng! Vàng lộ ra, còn đỏ là mới.",
+      "tot": true
+     },
+     {
+      "chu": "Đỏ có sẵn, vàng mới làm",
+      "kq": "Nhớ lại kính lúp lúc đầu: có hạt màu gì?"
+     },
+     {
+      "chu": "Cả hai đều mới làm",
+      "kq": "Lúc lá còn xanh đã có một loại hạt rồi."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Lá xanh có sẵn màu vàng.",
+   "Màu xanh tan đi, màu vàng lộ ra.",
+   "Màu đỏ thì cây mới làm."
+  ],
+  "lon": [
+   "Chất diệp lục màu xanh tan dần, sắc tố vàng có sẵn mới lộ ra.",
+   "Sắc tố đỏ ở nhiều loài được làm mới lúc lá sắp rụng.",
+   "Trước khi lá rụng, cây xây một lớp ngăn ở cuống lá."
+  ]
+ },
+ "choi": {
+  "loai": "tinh-huong",
+  "ten": "Lá vàng, có sao không?",
+  "deBe": {
+   "canh": [
+    {
+     "anh": "la-vang",
+     "ke": "Một chiếc lá già dưới gốc bị vàng.",
+     "chon": [
+      {
+       "chu": "Chuyện thường, lá già sẽ rụng",
+       "kq": "Đúng! Lá già rụng, lá non thay.",
+       "tot": true
+      },
+      {
+       "chu": "Cây sắp chết rồi",
+       "kq": "Chỉ một lá già thôi. Ngọn cây vẫn xanh mà!"
+      }
+     ]
+    },
+    {
+     "anh": "tn-gia2",
+     "ke": "Mầm giá đỗ mọc trong tối, lá vàng nhạt.",
+     "chon": [
+      {
+       "chu": "Đưa ra chỗ sáng",
+       "kq": "Có ánh sáng, lá sẽ xanh dần!",
+       "tot": true
+      },
+      {
+       "chu": "Sơn xanh cho lá",
+       "kq": "Sơn làm lá ngạt mất! Nó cần gì nhỉ?"
+      }
+     ]
+    },
+    {
+     "anh": "la-rung",
+     "ke": "Sân trường đầy lá rụng.",
+     "chon": [
+      {
+       "chu": "Gom lại ủ thành phân",
+       "kq": "Hay quá! Lá lại nuôi đất.",
+       "tot": true
+      },
+      {
+       "chu": "Đốt cho nhanh",
+       "kq": "Khói cay mắt và làm bẩn không khí đấy."
+      }
+     ]
+    }
+   ]
+  },
+  "deLon": {
+   "canh": [
+    {
+     "anh": "la-do",
+     "ke": "Lá bàng chuyển đỏ rồi rụng hàng loạt vào mùa khô.",
+     "chon": [
+      {
+       "chu": "Cây bỏ lá để đỡ mất nước",
+       "kq": "Đúng! Ít lá thì ít thoát hơi nước.",
+       "tot": true
+      },
+      {
+       "chu": "Cây bị ai đó đầu độc",
+       "kq": "Năm nào bàng cũng thế rồi ra lá mới."
+      }
+     ]
+    },
+    {
+     "anh": "la-vang",
+     "ke": "Lá non trên ngọn bị vàng, dù chưa già.",
+     "chon": [
+      {
+       "chu": "Tìm xem cây thiếu gì",
+       "kq": "Đúng! Lá non vàng có thể do úng nước, thiếu chất hoặc sâu bệnh.",
+       "tot": true
+      },
+      {
+       "chu": "Kệ, lá nào chẳng vàng",
+       "kq": "Lá non mà vàng là dấu hiệu bất thường đấy."
+      }
+     ]
+    },
+    {
+     "anh": "tn-gia2",
+     "ke": "Giá đỗ ủ trong tối vì sao không xanh?",
+     "chon": [
+      {
+       "chu": "Thiếu ánh sáng để làm diệp lục",
+       "kq": "Đúng! Đậu cần ánh sáng mới làm được chất xanh.",
+       "tot": true
+      },
+      {
+       "chu": "Vì tưới nước lạnh",
+       "kq": "Tưới nước gì thì trong tối vẫn vàng nhạt."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu nhặt ba chiếc lá rụng khác màu, xếp từ xanh tới vàng.",
+   "lon": "Cháu chọn một chiếc lá sắp vàng trên cây, không hái, mỗi ngày vẽ lại màu của nó cho tới khi rụng."
+  },
+  "anToan": "Chỉ nhặt lá đã rụng ở nơi sạch, không trèo cây. Rửa tay sau khi nhặt."
+ },
+ "camOn": {
+  "be": "Cháu tìm ra màu vàng trốn trong lá! Ông cảm ơn cháu.",
+  "lon": "Cháu đọc được màu của lá. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "bang"
+  ],
+  "cayVuon": "bang"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Vì sao cây bỏ màu xanh đi?",
+   "dap": "Trước khi lá rụng, cây tháo dỡ chất xanh và rút bớt chất quý về thân, cành để dùng lại."
+  },
+  {
+   "hoi": "Vì sao có lá màu tím quanh năm?",
+   "dap": "Lá đó có nhiều sắc tố tím đỏ che mất màu xanh. Bên trong vẫn có diệp lục để làm đồ ăn."
+  },
+  {
+   "hoi": "Ở Việt Nam sao ít thấy cả rừng đổi màu?",
+   "dap": "Nhiều nơi ấm và ẩm quanh năm nên cây thay lá rải rác. Vài loài như bàng thì đổi màu rồi rụng lá vào mùa khô."
+  }
+ ],
+ "daoSau": [
+  "Lá xanh nhờ diệp lục, chất hút ánh sáng đỏ và xanh dương để làm đồ ăn, còn ánh sáng xanh lục thì bị trả lại nên mắt ta thấy lá xanh. Trong lá còn có carotenoid màu vàng, cam, nhưng bị diệp lục che đi.",
+  "Khi lá già hoặc khi ngày ngắn và trời mát ở xứ lạnh, cây ngừng làm thêm diệp lục. Diệp lục cũ tan dần, màu vàng và cam lộ ra. Màu đỏ và tím là anthocyanin, ở nhiều loài chỉ được làm ra vào cuối đời chiếc lá.",
+  "Ở gốc cuống lá có một vùng tế bào đặc biệt. Khi lá sắp rụng, vùng này tạo thành lớp ngăn, đường nước vào lá bị chặn lại, rồi lá rời ra. Vết sẹo đã được che kín nên cây ít mất nước.",
+  "Hoạt động trong trạm vẽ các hạt màu to và ít để dễ nhìn. Trong lá thật, sắc tố nhỏ tới mức kính lúp không thấy được từng hạt."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Autumn leaf color (lá đổi màu) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Autumn_leaf_color"
+  },
+  {
+   "ten": "Wikipedia: Chlorophyll (diệp lục) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Chlorophyll"
+  },
+  {
+   "ten": "Wikipedia: Terminalia catappa (cây bàng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Terminalia_catappa"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

@@ -1,0 +1,354 @@
+{
+ "vung": 3,
+ "lop": 3,
+ "id": "3-10",
+ "ten": "Em ăn phần nào của cây?",
+ "yeuCauCanDat": [
+  "TNXH3-TV-03",
+  "TNXH3-TV-01"
+ ],
+ "toMo": {
+  "canh": "3-10",
+  "moTa": "Mầm và ông bên bàn đầy rau củ: cà rốt, súp lơ, khoai tây, dưa chuột",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Bữa trưa nay có rễ, có thân, có cả hoa!"
+   },
+   {
+    "ai": "ong",
+    "cau": "Rau củ trên bàn là phần nào của cây nhỉ?"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Khi ăn súp lơ, em ăn phần nào?",
+  "luaChon": [
+   "Lá",
+   "Nụ hoa",
+   "Rễ"
+  ],
+  "dung": 1,
+  "dap": [
+   "Lá à? Súp lơ có lá thật, cháu nhìn kỹ nhé!",
+   "Nụ hoa à? Nghe lạ tai đấy, xem thử nào!",
+   "Rễ à? Rễ súp lơ nằm dưới đất cơ mà!"
+  ],
+  "nhinLai": [
+   "Lá súp lơ bọc bên ngoài, phần trắng là nụ hoa.",
+   "Đúng rồi! Cả bông súp lơ là một đám nụ hoa.",
+   "Rễ ở dưới đất, còn bông súp lơ ở trên."
+  ]
+ },
+ "khamPha": {
+  "module": "3-10-dia-rau",
+  "thamSo": {
+   "moDau": "Mỗi món là một phần của cây. Bạn chỉ đúng chỗ nhé!",
+   "viec": "Món này là phần nào?",
+   "phan": [
+    {
+     "id": "re",
+     "ten": "Rễ"
+    },
+    {
+     "id": "than",
+     "ten": "Thân"
+    },
+    {
+     "id": "la",
+     "ten": "Lá"
+    },
+    {
+     "id": "hoa",
+     "ten": "Hoa"
+    },
+    {
+     "id": "qua",
+     "ten": "Quả"
+    },
+    {
+     "id": "hat",
+     "ten": "Hạt"
+    }
+   ],
+   "mon": [
+    {
+     "anh": "ca-rot",
+     "ten": "Cà rốt",
+     "la": "re",
+     "dung": "Củ cà rốt là cái rễ phình to!",
+     "goiY": "Cà rốt mọc dưới đất, có rễ con bám quanh."
+    },
+    {
+     "anh": "q-suplo",
+     "ten": "Súp lơ",
+     "la": "hoa",
+     "dung": "Súp lơ là cả đám nụ hoa chưa nở!",
+     "goiY": "Để lâu ngoài ruộng, chỗ trắng ấy sẽ nở vàng."
+    },
+    {
+     "anh": "khoai-tay",
+     "ten": "Khoai tây",
+     "la": "than",
+     "dung": "Khoai tây là thân phình ra dưới đất!",
+     "goiY": "Củ này có mắt. Mắt mọc ra chồi, rễ thì không có mắt."
+    },
+    {
+     "anh": "dua-chuot",
+     "ten": "Dưa chuột",
+     "la": "qua",
+     "dung": "Bên trong có hạt nên là quả!",
+     "goiY": "Cắt ngang ra, bên trong có gì nhỉ?"
+    },
+    {
+     "anh": "bat-com",
+     "ten": "Hạt cơm",
+     "la": "hat",
+     "dung": "Mỗi hạt cơm là một hạt lúa!",
+     "goiY": "Món này lấy từ bông lúa."
+    },
+    {
+     "anh": "mia",
+     "ten": "Mía",
+     "la": "than",
+     "dung": "Mía ngọt vì thân cất đường!",
+     "goiY": "Khúc này đứng thẳng trên đất, chia từng đốt."
+    },
+    {
+     "anh": "khoai-lang",
+     "ten": "Khoai lang",
+     "la": "re",
+     "dung": "Khoai lang là rễ phình to!",
+     "goiY": "Trông giống khoai tây mà không có mắt."
+    },
+    {
+     "anh": "r-rau",
+     "ten": "Rau cải",
+     "la": "la",
+     "dung": "Rau cải thì ăn lá là chính!",
+     "goiY": "Phần này xanh, mỏng và hứng nắng."
+    }
+   ],
+   "cuoi": "Bạn vừa ăn hết cả cái cây rồi đấy!",
+   "hoi": {
+    "cau": "Củ nào cũng là rễ, đúng không?",
+    "chon": [
+     {
+      "chu": "Đúng, củ nào cũng là rễ",
+      "kq": "Nhớ mắt của khoai tây nhé. Rễ đâu có mắt!"
+     },
+     {
+      "chu": "Không, có củ là thân",
+      "kq": "Đúng! Khoai tây, củ gừng là thân dưới đất.",
+      "tot": true
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Ta ăn được nhiều phần của cây.",
+   "Cà rốt là rễ. Súp lơ là nụ hoa.",
+   "Khoai tây là thân đấy!"
+  ],
+  "lon": [
+   "Rau củ hằng ngày có thể là rễ, thân, lá, hoa, quả hoặc hạt.",
+   "Củ có mắt mọc chồi như khoai tây là thân, củ khoai lang là rễ.",
+   "Phần có hạt bên trong như dưa chuột, cà chua là quả."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Dọn chợ cho bà",
+  "loiMo": "Đưa mỗi món về đúng quầy nhé.",
+  "deBe": {
+   "gio": [
+    {
+     "id": "duoi",
+     "ten": "Mọc dưới đất"
+    },
+    {
+     "id": "tren",
+     "ten": "Mọc trên mặt đất"
+    }
+   ],
+   "mon": [
+    {
+     "id": "ca-rot",
+     "ten": "Cà rốt",
+     "gio": [
+      "duoi"
+     ],
+     "dung": "Nhổ lên mới thấy củ!",
+     "goiY": "Muốn lấy phải nhổ lên cơ."
+    },
+    {
+     "id": "q-suplo",
+     "ten": "Súp lơ",
+     "gio": [
+      "tren"
+     ],
+     "dung": "Súp lơ nằm giữa vòng lá!",
+     "goiY": "Bạn này nằm giữa những chiếc lá."
+    },
+    {
+     "id": "khoai-tay",
+     "ten": "Khoai tây",
+     "gio": [
+      "duoi"
+     ],
+     "dung": "Phải đào đất lên mới có!",
+     "goiY": "Vỏ còn dính đất kìa."
+    },
+    {
+     "id": "dua-chuot",
+     "ten": "Dưa chuột",
+     "gio": [
+      "tren"
+     ],
+     "dung": "Dưa chuột treo trên giàn!",
+     "goiY": "Bạn này treo lủng lẳng trên giàn."
+    },
+    {
+     "id": "xoai",
+     "ten": "Quả xoài",
+     "gio": [
+      "tren"
+     ],
+     "dung": "Xoài ở tít trên cành!",
+     "goiY": "Muốn hái phải ngước lên."
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "re",
+     "ten": "Rễ"
+    },
+    {
+     "id": "than",
+     "ten": "Thân"
+    },
+    {
+     "id": "qua",
+     "ten": "Quả"
+    }
+   ],
+   "mon": [
+    {
+     "id": "ca-rot",
+     "ten": "Cà rốt",
+     "gio": [
+      "re"
+     ],
+     "dung": "Rễ cọc phình to để cất đồ ăn.",
+     "goiY": "Có rễ con bám quanh, không có mắt."
+    },
+    {
+     "id": "v-gung",
+     "ten": "Củ gừng",
+     "gio": [
+      "than"
+     ],
+     "dung": "Gừng là thân mọc ngang dưới đất.",
+     "goiY": "Trên củ có đốt và chồi."
+    },
+    {
+     "id": "khoai-lang",
+     "ten": "Khoai lang",
+     "gio": [
+      "re"
+     ],
+     "dung": "Khoai lang là rễ phình to.",
+     "goiY": "Củ này không có mắt xếp quanh."
+    },
+    {
+     "id": "mia",
+     "ten": "Mía",
+     "gio": [
+      "than"
+     ],
+     "dung": "Thân mía cất rất nhiều đường.",
+     "goiY": "Nhìn các đốt đi."
+    },
+    {
+     "id": "qua-ca-chua",
+     "ten": "Cà chua",
+     "gio": [
+      "qua"
+     ],
+     "dung": "Có hạt bên trong, là quả.",
+     "goiY": "Bổ ra thấy đầy hạt."
+    },
+    {
+     "id": "khoai-tay",
+     "ten": "Khoai tây",
+     "gio": [
+      "than"
+     ],
+     "dung": "Mắt khoai mọc ra chồi, nên là thân.",
+     "goiY": "Tìm mắt trên củ xem."
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Bữa cơm tối, cháu chỉ một món rau và nói đó là phần nào của cây.",
+   "lon": "Cháu lập bảng rau củ nhà mình trong ba ngày: tên món, phần ăn được, mọc trên hay dưới đất."
+  },
+  "anToan": "Chỉ ăn món người lớn đã rửa sạch và nấu. Cây ngoài vườn, ngoài đường thì không nếm thử."
+ },
+ "camOn": {
+  "be": "Cháu nhìn đĩa rau giỏi quá! Ông cảm ơn cháu.",
+  "lon": "Cháu nhận ra rễ, thân, lá, hoa ngay trên mâm. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "ca-rot",
+   "dua-hau"
+  ],
+  "cayVuon": "dua-hau"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Vì sao rễ và thân lại phình thành củ?",
+   "dap": "Cây cất chất dinh dưỡng vào đó để dành. Mùa sau, củ có sẵn đồ ăn để mọc chồi mới."
+  },
+  {
+   "hoi": "Cà chua là rau hay là quả?",
+   "dap": "Cả hai cách gọi đều được. Trong bếp người ta gọi là rau, còn với cây thì đó là quả vì có hạt."
+  },
+  {
+   "hoi": "Có ăn được mọi phần của một cây không?",
+   "dap": "Không. Có cây ăn được củ mà lá lại độc. Củ khoai tây đã xanh vỏ hoặc mọc mầm cũng không nên ăn. Hãy hỏi người lớn."
+  }
+ ],
+ "daoSau": [
+  "Rau trong bữa ăn có thể là rễ như cà rốt, củ cải; là thân như mía; là lá như rau cải; là cụm hoa như súp lơ; là quả như dưa chuột, cà chua; hoặc là hạt như gạo và đậu.",
+  "Củ khoai tây là thân củ. Mỗi mắt khoai là một đốt, có vết sẹo lá và chồi, các mắt xếp theo đường xoắn quanh củ. Khoai lang là rễ củ, không có đốt và không có mắt xếp đều như vậy. Chồi khoai lang thường mọc ra từ phía đầu gắn với cây mẹ.",
+  "Phần trắng của súp lơ là một đám nụ hoa dày đặc chưa phát triển. Nếu không cắt, bông súp lơ sẽ vươn dài và nở hoa nhỏ màu vàng.",
+  "Trong khoa học, quả là phần lớn lên từ bầu nhụy và mang hạt. Vì thế dưa chuột, cà chua, bí đỏ đều là quả, dù trong bếp chúng ta quen gọi là rau."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Vegetable (rau) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Vegetable"
+  },
+  {
+   "ten": "Wikipedia: Tuber (củ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Tuber"
+  },
+  {
+   "ten": "Wikipedia: Cauliflower (súp lơ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Cauliflower"
+  },
+  {
+   "ten": "Wikipedia: Sugarcane (mía) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Sugarcane"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

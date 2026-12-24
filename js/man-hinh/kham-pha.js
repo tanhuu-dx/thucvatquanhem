@@ -117,7 +117,7 @@ async function canh3d(muc, ds, kenh) {
   const nutChay = nut('', () => { may.chay(!may.dangChay()); veNutChay(); }, { class: 'nut tron3d' });
   const veNutChay = () => { nutChay.replaceChildren(hinhNut(may.dangChay() ? 'dung' : 'chay')); nutChay.setAttribute('aria-label', may.dangChay() ? 'Dừng chuyển động' : 'Cho chuyển động'); nutChay.title = nutChay.getAttribute('aria-label'); };
   const cu = (h, ten, lam) => { const b = nut(hinhNut(h), lam, { class: `nut tron3d ${h === 'trai' || h === 'phai' ? 'xoay' : ''}`, 'aria-label': ten, title: ten }); return b; };
-  const dungCu = tao('div', { class: 'dung-cu', hidden: true }, cu('trai', 'Xoay sang trái', () => may.xoay(0.5)), cu('phai', 'Xoay sang phải', () => may.xoay(-0.5)), cu('cong', 'Lại gần', () => may.phong(0.75)), cu('tru', 'Ra xa', () => may.phong(1.33)), cu('ve', 'Về góc nhìn đầu', () => chon(null)), nutChay);
+  const dungCu = tao('div', { class: 'dung-cu', hidden: true }, cu('trai', 'Xoay sang trái', () => may.xoay(0.5)), cu('phai', 'Xoay sang phải', () => may.xoay(-0.5)), cu('cong', 'Lại gần', () => may.phong(0.75)), cu('tru', 'Ra xa', () => may.phong(1.33)), cu('ve', 'Về góc nhìn đầu', () => { chon(null); dungTuChay(); for (const k in tt.veDau) datGia(k, tt.veDau[k]); }), nutChay);
   const goc = tao('div', { class: 'man3d' }, tao('div', { class: 'khung3d', style: `--nen1:${tt.nen[0]};--nen2:${tt.nen[1]}` }, san, cho, tao('a', { class: 'nut ve3d', href: '#/kham-pha' }, 'Quay lại'), dungCu), bang);
 
   // Chỉ tải thư viện 3D khi mở cảnh; rời màn thì dọn sạch bộ nhớ đồ họa
@@ -130,7 +130,7 @@ async function canh3d(muc, ds, kenh) {
       while (!san.isConnected && !roi) await new Promise(requestAnimationFrame);
       if (roi) return;
       await new Promise(x => setTimeout(x, 30));
-      may = dungMay(san, m.default, { tt: { ...tt, s }, khiChon: chon, khiLam: x => lam(x, false), khiDung: () => { cho.hidden = true; dungCu.hidden = false; xongLan(); kenh?.san?.(); } });
+      may = dungMay(san, m.default, { tt: { ...tt, s }, khiChon: chon, khiLam: x => lam(x, false), khiDat: (k, v) => { dungTuChay(); datGia(k, v); }, khiDung: () => { cho.hidden = true; dungCu.hidden = false; xongLan(); kenh?.san?.(); } });
       if (location.search.includes('kiem')) window.__may = may;
       veNutChay(); if (dangChon) may.chon(dangChon); doiTin();
     } catch (loi) {

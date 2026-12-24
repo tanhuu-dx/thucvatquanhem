@@ -1,0 +1,312 @@
+{
+ "id": "phong-la",
+ "ten": "Phóng vào chiếc lá",
+ "nen": [
+  "#4c8a4a",
+  "#173d2a"
+ ],
+ "mo": {
+  "be": "Đây là một chiếc lá trên cành. Em kéo thanh Độ phóng để chui dần vào trong nhé!",
+  "lon": "Kéo thanh Độ phóng, lăn chuột hoặc chụm mở hai ngón tay để đi từ cả chiếc lá vào tới chất diệp lục. Nhìn cây thước ở góc hình để biết mình đang ở cỡ nào."
+ },
+ "diem": [
+  {
+   "id": "mat-la",
+   "ten": "Mặt lá",
+   "be": "Mặt lá rộng và mỏng, xòe ra để hứng nắng.",
+   "lon": "Phiến lá rộng giúp hứng được nhiều ánh sáng, còn mỏng thì khí dễ đi tới mọi chỗ bên trong. Con bọ rùa ở trên giúp em so cỡ.",
+   "vi": "Giống tấm pin mặt trời trên mái nhà.",
+   "luc": {
+    "phong": 0.05
+   }
+  },
+  {
+   "id": "gan-la",
+   "ten": "Gân lá",
+   "be": "Những đường nổi trên lá. Nước đi trong đó, và gân còn giữ cho lá xòe ra.",
+   "lon": "Gân to chia thành gân nhỏ, gân nhỏ nối nhau thành lưới, nên chỗ nào của lá cũng ở gần một đường dẫn nước. Gân cũng làm khung đỡ phiến lá.",
+   "vi": "Giống đường lớn rẽ vào ngõ nhỏ, tới tận từng nhà.",
+   "luc": {
+    "phong": 0.1
+   }
+  },
+  {
+   "id": "giot-suong",
+   "ten": "Giọt sương",
+   "be": "Nhìn vào giọt nước, em thấy mặt lá to hẳn lên!",
+   "lon": "Giọt nước cong nên làm hình phía sau trông to hơn. Nước đọng thành giọt tròn được là nhờ mặt lá có lớp sáp không thích nước.",
+   "vi": "Giống một chiếc kính lúp tí hon.",
+   "luc": {
+    "phong": 0.2
+   }
+  },
+  {
+   "id": "manh-ghep",
+   "ten": "Tế bào biểu bì",
+   "be": "Da của lá là những miếng nhỏ khớp vào nhau như tranh ghép hình.",
+   "lon": "Tế bào biểu bì của nhiều loài cây có mép lượn sóng, khớp khít vào nhau. Các nhà khoa học cho rằng hình dạng ấy giúp tế bào lớn rộng ra mà vách không bị căng quá. Lớp này trong nên ta thấy màu xanh ở dưới.",
+   "vi": "Giống bộ tranh ghép hình không thừa miếng nào.",
+   "luc": {
+    "phong": 0.34
+   }
+  },
+  {
+   "id": "khi-khong",
+   "ten": "Khí khổng",
+   "be": "Một cái miệng bé xíu có hai môi. Khí ra vào qua đây.",
+   "lon": "Hai tế bào hình hạt đậu ôm lấy một khe nhỏ. Khe mở thì khí các-bô-níc vào được, nhưng hơi nước cũng thoát ra. Ở nhiều loài cây, khí khổng có nhiều hơn ở mặt dưới lá.",
+   "vi": "Giống cửa sổ: mở cho thoáng, đóng khi cần.",
+   "luc": {
+    "phong": 0.39
+   },
+   "toi": "la",
+   "chuToi": "Xem khí khổng đóng mở"
+  },
+  {
+   "id": "mo-giau",
+   "ten": "Mô giậu",
+   "be": "Những tế bào dài đứng sát nhau, đầy hạt xanh. Chúng hứng nắng nhiều nhất.",
+   "lon": "Lưỡi dao vừa cắt đôi chiếc lá. Ngay dưới lớp da trong suốt là hàng tế bào hình cột, chứa rất nhiều lục lạp. Phần lớn việc quang hợp diễn ra ở đây.",
+   "vi": "Giống hàng ghế đầu ở rạp, được xem rõ nhất.",
+   "luc": {
+    "phong": 0.52
+   },
+   "toi": "la",
+   "chuToi": "Xem lá làm việc ngày và đêm"
+  },
+  {
+   "id": "mo-xop",
+   "ten": "Mô xốp",
+   "be": "Tế bào ở đây nằm thưa. Chỗ trống là lối đi của khí.",
+   "lon": "Các tế bào tròn xếp lỏng lẻo, chừa ra những khoang rỗng. Khí từ khí khổng đi vào các khoang này rồi tới từng tế bào.",
+   "vi": "Giống miếng bọt biển nhiều lỗ.",
+   "luc": {
+    "phong": 0.5
+   }
+  },
+  {
+   "id": "gan-nho",
+   "ten": "Bên trong gân lá",
+   "be": "Gân lá là một bó ống. Ống xanh dương chở nước, ống vàng chở đường.",
+   "lon": "Mạch gỗ (tô xanh dương) đưa nước từ rễ lên. Mạch rây (tô vàng) chở đường lá vừa làm ra đi nuôi cả cây. Màu ở đây là tô thêm cho dễ nhìn.",
+   "vi": "Giống bó ống nước và ống dẫn chạy trong tường nhà.",
+   "luc": {
+    "phong": 0.51
+   },
+   "toi": "than-go",
+   "chuToi": "Theo dòng nước xuống thân"
+  },
+  {
+   "id": "te-bao",
+   "ten": "Một tế bào",
+   "be": "Một căn phòng nhỏ xíu. Hạt xanh là lục lạp, viên tím là nhân.",
+   "lon": "Tế bào này đã được cắt đôi. Ở giữa là túi nước lớn gọi là không bào, nó đẩy lục lạp dạt ra sát vách. Nhân (tô tím) giữ bản chỉ dẫn cho tế bào làm việc.",
+   "vi": "Giống căn phòng có bể nước ở giữa, đồ đạc xếp quanh tường.",
+   "luc": {
+    "phong": 0.69
+   },
+   "toi": "te-bao",
+   "chuToi": "Dạo quanh tế bào"
+  },
+  {
+   "id": "luc-lap",
+   "ten": "Lục lạp",
+   "be": "Một hạt xanh đã được bổ đôi. Đây là bếp nấu ăn của lá!",
+   "lon": "Lục lạp là nơi quang hợp. Vỏ của nó có hai lớp màng, bên trong xếp nhiều chồng đĩa xanh. Hạt trắng là tinh bột, đồ ăn lá cất tạm.",
+   "vi": "Giống căn bếp của cả cái cây.",
+   "luc": {
+    "phong": 0.79
+   },
+   "toi": "luc-lap",
+   "chuToi": "Xem lục lạp nấu ăn"
+  },
+  {
+   "id": "chong-dia",
+   "ten": "Chồng đĩa",
+   "be": "Những chiếc đĩa mỏng xếp chồng lên nhau. Nắng được đón ở đây.",
+   "lon": "Mỗi chồng là nhiều túi dẹt gọi là ti-la-cô-ít. Một lục lạp trưởng thành có thể có khoảng 40 đến 60 chồng. Xếp chồng như thế thì chỗ hứng nắng rộng ra nhiều.",
+   "vi": "Giống chồng bánh xèo để trên đĩa.",
+   "luc": {
+    "phong": 0.89
+   }
+  },
+  {
+   "id": "diep-luc",
+   "ten": "Chất diệp lục",
+   "be": "Các chấm xanh giữ chất diệp lục. Chính nó làm lá có màu xanh!",
+   "lon": "Mỗi chấm là một cụm giữ nhiều phân tử diệp lục, được vẽ đơn giản đi. Hạt vàng là ánh sáng bay tới và được bắt lấy. Diệp lục hấp thụ mạnh ánh sáng đỏ và xanh lam, còn ánh sáng xanh lục bị dội lại nhiều hơn nên mắt ta thấy lá xanh.",
+   "vi": "Giống những bàn tay bé xíu bắt lấy nắng.",
+   "luc": {
+    "phong": 1
+   },
+   "toi": "luc-lap",
+   "chuToi": "Thử chiếu đèn nhiều màu"
+  }
+ ],
+ "s": {
+  "phong": 0
+ },
+ "veDau": {
+  "phong": 0
+ },
+ "loiThu": {
+  "be": "Kéo thật chậm để không bỏ lỡ gì nhé.",
+  "lon": "Bấm Tự chạy để ngồi xem cả chuyến đi, hoặc tự kéo và dừng ở chỗ em thích."
+ },
+ "dieuKhien": [
+  {
+   "id": "phong",
+   "loai": "thanh",
+   "ten": "Độ phóng",
+   "tuChay": 45,
+   "moc": [
+    [
+     0,
+     "Cả chiếc lá"
+    ],
+    [
+     0.08,
+     "Gân lá"
+    ],
+    [
+     0.16,
+     "Giọt sương"
+    ],
+    [
+     0.27,
+     "Da lá"
+    ],
+    [
+     0.43,
+     "Lát cắt"
+    ],
+    [
+     0.62,
+     "Tế bào"
+    ],
+    [
+     0.73,
+     "Lục lạp"
+    ],
+    [
+     0.85,
+     "Chồng đĩa"
+    ],
+    [
+     0.95,
+     "Chất diệp lục"
+    ]
+   ]
+  }
+ ],
+ "tin": {
+  "la": {
+   "be": "Một chiếc lá trên cành. Đi vào thôi!",
+   "lon": "Cỡ này mắt em nhìn thấy được. Chiếc lá trong hình dài khoảng 10 xăng-ti-mét."
+  },
+  "gan": {
+   "be": "Gân lá đan nhau như tấm lưới.",
+   "lon": "Lại gần, em thấy gân lớn, gân nhỏ rồi những ô lưới bé dần."
+  },
+  "suong": {
+   "be": "Mặt lá sần sùi chứ không phẳng đâu.",
+   "lon": "Ở cỡ này phải dùng kính lúp. Em có thấy vài sợi lông tơ không?"
+  },
+  "da": {
+   "be": "Tới da của lá rồi! Ta phải dùng kính hiển vi.",
+   "lon": "Đây là cỡ của kính hiển vi trong phòng thí nghiệm. Mỗi mảnh ghép là một tế bào sống."
+  },
+  "cat": {
+   "be": "Ta cắt lá ra để nhìn bên trong. Lá mỏng mà có nhiều tầng!",
+   "lon": "Chiếc lá này chỉ dày khoảng 0,2 mi-li-mét, chừng hai tờ giấy vở, mà bên trong có đủ các tầng."
+  },
+  "te-bao": {
+   "be": "Từng căn phòng nhỏ hiện ra. Em đếm thử hạt xanh xem!",
+   "lon": "Ta đang đứng trước các tế bào mô giậu đã cắt đôi. Mỗi hạt xanh là một lục lạp."
+  },
+  "luc-lap": {
+   "be": "Ta chui vào một hạt xanh rồi.",
+   "lon": "Từ đây kính hiển vi thường không còn thấy rõ nữa. Các nhà khoa học phải dùng kính hiển vi điện tử."
+  },
+  "dia": {
+   "be": "Các chồng đĩa đón nắng ở khắp nơi.",
+   "lon": "Tấm mỏng nối các chồng đĩa với nhau, nên cả lục lạp thông thành một mạng."
+  },
+  "diep-luc": {
+   "be": "Tới đích! Màu xanh của lá nằm ở đây.",
+   "lon": "Ta đã phóng to hàng trăm nghìn lần. Cả chiếc lá xanh là nhờ vô số cụm bé xíu như thế này."
+  }
+ },
+ "daoSau": [
+  "Vạch thước đổi đơn vị khi em vào sâu: 1 mi-li-mét chia làm 1.000 phần thì mỗi phần là 1 micrômét; 1 micrômét chia làm 1.000 phần nữa thì mỗi phần là 1 nanômét.",
+  "Đây là mô hình dựng bằng máy tính, không phải ảnh chụp. Hình dạng và kích thước dựa trên lá điển hình của cây hai lá mầm; mỗi loài mỗi khác. Màu của nhân, của các ống dẫn là tô thêm. Nhiều thứ nhỏ được bỏ bớt cho dễ nhìn.",
+  "Lục lạp trong tế bào không đứng yên. Trong hình, chúng trôi nhẹ quanh túi nước. Ở cây thật, lục lạp còn đổi chỗ khi nắng quá yếu hoặc quá mạnh."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 30.4 Leaves",
+   "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 8.1 Overview of Photosynthesis",
+   "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 8.2 The Light-Dependent Reactions of Photosynthesis",
+   "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"
+  },
+  {
+   "ten": "BioNumbers 107013, số chồng đĩa trong lục lạp",
+   "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107013"
+  },
+  {
+   "ten": "BioNumbers 107014, đường kính chồng đĩa",
+   "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107014"
+  },
+  {
+   "ten": "eLife 2018, Why plants make puzzle cells, and how their shape emerges",
+   "url": "https://elifesciences.org/articles/32794"
+  }
+ ],
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Chiếc lá mỏng này có mấy lớp tế bào chồng lên nhau?",
+   "chon": [
+    "Chỉ một lớp",
+    "Nhiều lớp"
+   ],
+   "dung": 1,
+   "giai": "Mỏng chừng hai tờ giấy mà có da trên, mô giậu, mô xốp rồi da dưới.",
+   "dat": {
+    "phong": 0.5
+   }
+  },
+  {
+   "hoi": "Màu xanh của lá nằm ở đâu?",
+   "chon": [
+    "Trong các hạt lục lạp",
+    "Phủ đều bên ngoài như sơn",
+    "Trong giọt sương"
+   ],
+   "dung": 0,
+   "giai": "Lớp da của lá gần như trong suốt. Màu xanh đến từ lục lạp ở bên trong.",
+   "dat": {
+    "phong": 0.69
+   }
+  },
+  {
+   "hoi": "Vì sao các tế bào mô xốp lại nằm thưa?",
+   "chon": [
+    "Vì chúng ghét nhau",
+    "Để khí có lối đi"
+   ],
+   "dung": 1,
+   "giai": "Khí đi qua các khoang trống để tới từng tế bào.",
+   "dat": {
+    "phong": 0.5
+   },
+   "xem": "mo-xop"
+  }
+ ]
+}

@@ -345,6 +345,23 @@ ve('7-5-0', 'troi', lambda k: thung(k, lambda k: day(k, 'm/r-rau', (110, 180, 25
 ve('7-5-1', 'troi', lambda k: thung(k, lambda k: (k.mon('m/r-larung', 105, 138, 74, bong=False), k.mon('m/r-rau', 185, 138, 66, bong=False), k.mon('m/y-nuoc', 252, 92, 60, bong=False), k.mon('m/y-khi', 316, 84, 48, bong=False))))
 ve('7-5-2', 'troi', lambda k: (thung(k, lambda k: None), k.hop(44, 92, 272, 30, (120, 78, 46, 255), 8), k.hop(160, 78, 40, 16, (120, 78, 46, 255), 6)))
 
+# Đợt 8
+ve('1-10-0', 'troi', lambda k: (k.mon('c/mai', 200, 246, 210), k.mon('m/la-rung', 88, 250, 84, bong=False), k.ten(120, 110, 82, 172)))
+ve('1-10-1', 'troi', lambda k: (k.mon('c/xa-cu', 200, 246, 200), day(k, 'm/h-dao', (120, 200, 276), 150, 74, bong=False), k.mon('m/r-giay', 76, 250, 80)))
+ve('1-10-2', 'troi', lambda k: (k.mon('c/xa-cu', 245, 246, 190), k.mon('mam', 100, 250, 140), k.chu('♪', 150, 70, 56), k.chu('♫', 186, 110, 44)))
+ve('2-10-0', 'troi', lambda k: (k.mon('c/lua', 170, 246, 200, 330), k.ten(330, 40, 262, 96)))
+ve('2-10-1', 'dat', lambda k: (k.mon('r/lua', 180, 262, 250), k.ten(330, 246, 238, 204)))
+ve('2-10-2', 'troi', lambda k: (k.mon('c/lua', 170, 246, 200, 330), k.ten(326, 214, 200, 206)))
+ve('3-10-0', 'trang', lambda k: (k.mon('m/q-suplo', 180, 240, 200), k.ten(330, 246, 262, 188)))
+ve('3-10-1', 'trang', lambda k: (k.mon('m/q-suplo', 180, 250, 200), k.ten(320, 22, 246, 74)))
+ve('3-10-2', 'dat', lambda k: (k.mon('m/q-suplo', 180, 142, 124), [k.net([(180, 138), (180 + d * .4, 170), (180 + d, 226)], 9, RE) for d in (-70, -30, 0, 32, 72)], k.ten(330, 246, 258, 204)))
+ve('4-8-0', 'troi', lambda k: (k.mon('m/y-nang', 82, 110, 100, bong=False), k.mon('m/la-vang', 220, 246, 190), k.ten(128, 92, 170, 122)))
+ve('4-8-1', 'trang', lambda k: (k.mon('m/la-xanh', 190, 256, 220), k.kinh(180, 130, 58), [k.bau(180 + math.cos(i * 2.4) * (i ** .5) * 13, 130 + math.sin(i * 2.4) * (i ** .5) * 13, 6, 6, (244, 190, 20, 255) if i % 2 else (52, 130, 60, 255)) for i in range(13)]))
+ve('4-8-2', 'troi', lambda k: (k.mon('m/la-vang', 200, 250, 190), [k.bau(60 + (i * 67) % 250, 24 + (i * 41) % 96, 5, 5, (240, 190, 40, 255)) for i in range(20)]))
+ve('6-8-0', 'trang', lambda k: (k.mon('m/t-sau', 110, 180, 130), [k.bau(236 + (i * 37) % 80, 120 + (i * 23) % 76, 13, 17, (206, 196, 120, 255)) for i in range(7)]))
+ve('6-8-1', 'trang', lambda k: (k.mon('m/dx-motla', 130, 258, 240, bong=False), [k.bau(230 + (i * 47) % 116, 50 + (i * 31) % 160, 4 + i % 3, 4 + i % 3, (150, 86, 32, 255)) for i in range(18)]))
+ve('6-8-2', 'trang', lambda k: (k.mon('m/la-xanh', 180, 256, 220), k.bau(170, 150, 34, 22, (110, 82, 60, 220), 4), k.bau(205, 104, 18, 13, (110, 82, 60, 220), 3)))
+
 if __name__ == '__main__':
     os.makedirs(f'{GOC}/tranh/doan', exist_ok=True)
     chon = sys.argv[1:]

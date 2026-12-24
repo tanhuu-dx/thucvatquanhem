@@ -31,14 +31,14 @@ export function thanhKeo(nhan, { min = 0, max, buoc = 1, value = min, chu, khi }
   } });
   return Object.assign(tao('label', { class: 'thanh-keo' }, so, o), { o });
 }
-// Hỏi một câu: h = { cau, chon: [{ chu, kq, tot }] }. Trả lời lệch thì nghe gợi ý rồi chọn tiếp.
+// Hỏi một câu: h = { cau, chon: [{ chu, kq, tot, anh? }] }. Trả lời lệch thì nghe gợi ý rồi chọn tiếp.
 export function hoi(k, h, roi) {
   k.noi(h.cau); k.viec(h.viec ?? 'Em nghĩ sao?'); k.keo();
-  k.bay(h.chon.map(x => nut(x.chu, e => {
+  k.bay(h.chon.map(x => nut(x.anh ? [tao('img', { src: `tranh/${x.anh}`, alt: '' }), x.chu] : x.chu, e => {
     k.noi(x.kq);
     if (!x.tot) { ngo(); e.currentTarget.classList.add('da-thu'); return; }
     keng(740, 0.25); k.bay(); roi();
-  })));
+  }, x.anh ? 'to co-anh' : 'to')));
 }
 // Chạy một đoạn chuyển động n nhịp; người chọn giảm chuyển động thì tới thẳng kết quả
 export function chay(k, n, nhip, buoc, roi) {
@@ -54,3 +54,4 @@ export const nguoi = (id, x, y, cao) => `<image href="tranh/${id}.webp" x="${x -
 export const nen = (troi = '#bfe6f7', dat = '#8cc06a', y = 280) => `<rect width="640" height="340" fill="${troi}"/><rect y="${y}" width="640" height="${340 - y}" fill="${dat}"/>`;
 export const nhan = (x, y, chu, c = 22, mau = '#fffdf7') => { const w = chu.length * c * 0.56 + 24, X = Math.min(636 - w, Math.max(4, x - w / 2)); return `<rect x="${X}" y="${y - c * 0.95}" width="${w}" height="${c * 1.45}" rx="${c * 0.72}" fill="${mau}" data-phang=""/><text x="${X + w / 2}" y="${y + c * 0.1}" text-anchor="middle" font-size="${c}" font-weight="700" fill="#2f2a20">${chu}</text>`; };
 export const mua = (n = 26, x0 = 0, x1 = 640, y1 = 250) => Array.from({ length: n }, (_, i) => `<path class="hat-mua" style="animation-delay:${(i * 0.17) % 0.9}s" d="M${x0 + (i * 97) % (x1 - x0)} ${10 + (i * 53) % (y1 - 30)}l-5 18" stroke="#4f86a8" stroke-width="3.5" stroke-linecap="round"/>`).join('');
+export const hinh = (id, x, y, rong, them = '') => `<image href="tranh/mon/${id}.webp" x="${x - rong / 2}" y="${y - rong / 2}" width="${rong}" height="${rong}" ${them}/>`;

@@ -1,0 +1,299 @@
+{
+ "vung": 6,
+ "lop": 5,
+ "id": "6-8",
+ "ten": "Cây không hoa sinh con thế nào?",
+ "yeuCauCanDat": [
+  "KH5-SS-04"
+ ],
+ "toMo": {
+  "canh": "6-8",
+  "moTa": "Ông và Đốm bên bụi dương xỉ trong góc vườn ẩm",
+  "loi": [
+   {
+    "ai": "dom",
+    "cau": "Dương xỉ chẳng có hoa, sao mọc đầy vườn?"
+   },
+   {
+    "ai": "ong",
+    "cau": "Bí mật nằm dưới mặt lá. Cháu lật lên xem!"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Chấm nâu dưới lá dương xỉ là gì?",
+  "luaChon": [
+   "Trứng sâu",
+   "Ổ túi bào tử",
+   "Vết bẩn"
+  ],
+  "dung": 1,
+  "dap": [
+   "Trứng sâu à? Sao xếp đều tăm tắp thế nhỉ?",
+   "Ổ bào tử à? Chạm vào xem có gì bay ra!",
+   "Vết bẩn à? Ông lau mãi mà không sạch!"
+  ],
+  "nhinLai": [
+   "Trứng sâu không xếp đều hai hàng như vậy.",
+   "Đúng rồi! Mỗi chấm là một ổ túi đựng bào tử.",
+   "Đó là một phần của lá, không phải vết bẩn."
+  ]
+ },
+ "khamPha": {
+  "module": "6-8-bao-tu",
+  "thamSo": {
+   "moDau": "Mặt trên lá xanh trơn. Bí mật ở mặt dưới!",
+   "nutLat": "Lật chiếc lá",
+   "lat": "Hai hàng chấm nâu! Mỗi chấm là một ổ túi.",
+   "nutBung": "Chạm vào chấm nâu",
+   "bung": "Phụt! Bào tử nhỏ như bụi bay ra.",
+   "viecRoi": "Bào tử nên rơi xuống đâu?",
+   "cho": [
+    {
+     "id": "da",
+     "ten": "Tảng đá nắng",
+     "kq": "Khô và nóng quá, bào tử không mọc được."
+    },
+    {
+     "id": "nuoc",
+     "ten": "Giữa đường",
+     "kq": "Chỗ này khô cứng, lại bị giẫm mất rồi."
+    },
+    {
+     "id": "am",
+     "ten": "Đất ẩm, râm mát",
+     "kq": "Mọc rồi! Nhưng sao lại là hình trái tim?",
+     "tot": true
+    }
+   ],
+   "tim": "Đây là nguyên tản, bé hơn móng tay. Nó chờ một thứ.",
+   "hoiMua": {
+    "cau": "Tế bào con phải bơi mới gặp được trứng. Cần gì đây?",
+    "chon": [
+     {
+      "chu": "Một lớp nước mỏng",
+      "kq": "Đúng! Mưa phùn tới rồi.",
+      "tot": true
+     },
+     {
+      "chu": "Thật nhiều nắng",
+      "kq": "Nắng làm khô mất đường bơi!"
+     },
+     {
+      "chu": "Một chú ong",
+      "kq": "Ở đây đâu có hoa cho ong tới."
+     }
+    ]
+   },
+   "mua": "Gặp nhau rồi! Cây dương xỉ con mọc lên từ trái tim.",
+   "nutLon": "Chờ cây lớn",
+   "lon": "Lá non cuộn tròn như cái vòi voi rồi mở ra!",
+   "hoi": {
+    "cau": "Bào tử khác hạt ở chỗ nào?",
+    "chon": [
+     {
+      "chu": "Bào tử không có đồ ăn dự trữ",
+      "kq": "Đúng! Hạt mang theo phôi và đồ ăn, bào tử thì không.",
+      "tot": true
+     },
+     {
+      "chu": "Bào tử to hơn hạt",
+      "kq": "Bào tử nhỏ như bụi cơ mà!"
+     },
+     {
+      "chu": "Bào tử nằm trong quả",
+      "kq": "Dương xỉ không có hoa, cũng chẳng có quả."
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Dương xỉ không có hoa, không có hạt.",
+   "Dương xỉ sinh con bằng bào tử.",
+   "Bào tử cần chỗ ẩm."
+  ],
+  "lon": [
+   "Dương xỉ sinh sản bằng bào tử nằm trong các ổ túi dưới mặt lá.",
+   "Bào tử mọc thành nguyên tản hình tim, rồi mới có cây con.",
+   "Dương xỉ cần nước ở giai đoạn này nên hay mọc nơi ẩm."
+  ]
+ },
+ "choi": {
+  "loai": "phan-loai",
+  "ten": "Nhờ hạt hay nhờ bào tử?",
+  "loiMo": "Bạn này sinh con bằng gì?",
+  "deBe": {
+   "gio": [
+    {
+     "id": "hat",
+     "ten": "Nhờ hạt"
+    },
+    {
+     "id": "bao",
+     "ten": "Nhờ bào tử"
+    }
+   ],
+   "mon": [
+    {
+     "id": "m-duongxi",
+     "ten": "Dương xỉ",
+     "gio": [
+      "bao"
+     ],
+     "dung": "Bào tử nằm dưới mặt lá!",
+     "goiY": "Nhớ hai hàng chấm nâu không?"
+    },
+    {
+     "id": "xoai",
+     "ten": "Xoài",
+     "gio": [
+      "hat"
+     ],
+     "dung": "Hạt xoài to và dẹt!",
+     "goiY": "Ăn xoài xong còn lại gì?"
+    },
+    {
+     "id": "m-reu",
+     "ten": "Rêu",
+     "gio": [
+      "bao"
+     ],
+     "dung": "Rêu cũng không có hoa!",
+     "goiY": "Bạn này bé tí, chẳng có hoa."
+    },
+    {
+     "id": "g-lua",
+     "ten": "Lúa",
+     "gio": [
+      "hat"
+     ],
+     "dung": "Hạt thóc gieo lên thành lúa!",
+     "goiY": "Bông lúa mang đầy gì nhỉ?"
+    }
+   ]
+  },
+  "deLon": {
+   "gio": [
+    {
+     "id": "hat",
+     "ten": "Nhờ hạt"
+    },
+    {
+     "id": "bao",
+     "ten": "Nhờ bào tử"
+    }
+   ],
+   "mon": [
+    {
+     "id": "m-duongxi",
+     "ten": "Dương xỉ",
+     "gio": [
+      "bao"
+     ],
+     "dung": "Ổ túi bào tử ở mặt dưới lá.",
+     "goiY": "Cây này không bao giờ có hoa."
+    },
+    {
+     "id": "thong-mo",
+     "ten": "Thông",
+     "gio": [
+      "hat"
+     ],
+     "dung": "Thông không có hoa nhưng có hạt trong nón!",
+     "goiY": "Trong nón có gì rơi ra nhỉ?"
+    },
+    {
+     "id": "m-reu",
+     "ten": "Rêu",
+     "gio": [
+      "bao"
+     ],
+     "dung": "Rêu có túi bào tử trên cuống nhỏ.",
+     "goiY": "Rêu không có hoa, không có nón."
+    },
+    {
+     "id": "m-namrom",
+     "ten": "Nấm rơm",
+     "gio": [
+      "bao"
+     ],
+     "dung": "Nấm cũng có bào tử, dù không phải thực vật.",
+     "goiY": "Dưới mũ nấm có bụi mịn bay ra."
+    },
+    {
+     "id": "g-ngo",
+     "ten": "Ngô",
+     "gio": [
+      "hat"
+     ],
+     "dung": "Mỗi hạt ngô có thể thành một cây.",
+     "goiY": "Bắp ngô toàn là gì?"
+    },
+    {
+     "id": "q-bo-cong-anh",
+     "ten": "Bồ công anh",
+     "gio": [
+      "hat"
+     ],
+     "dung": "Chiếc dù mang theo một hạt nhỏ.",
+     "goiY": "Bay theo gió, nhưng dưới dù treo gì?"
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu cùng người lớn tìm bụi dương xỉ, nhìn mặt dưới lá có chấm không.",
+   "lon": "Cháu nhờ người lớn đặt một lá dương xỉ có chấm nâu lên giấy trắng, để yên một đêm. Sáng ra nhìn lớp bụi trên giấy."
+  },
+  "anToan": "Đi cùng người lớn, tránh bụi rậm và bờ nước. Không thổi hay hít lớp bụi. Rửa tay sau khi chạm lá."
+ },
+ "camOn": {
+  "be": "Cháu tìm ra bí mật dưới lá! Ông cảm ơn cháu.",
+  "lon": "Cháu theo được cả vòng đời dương xỉ. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "duong-xi",
+   "thong"
+  ],
+  "cayVuon": "duong-xi"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Lá dương xỉ nào cũng có chấm nâu à?",
+   "dap": "Không. Có lá chỉ làm đồ ăn. Chấm xuất hiện khi lá đủ lớn, và mỗi loài có hình ổ túi riêng."
+  },
+  {
+   "hoi": "Cây nào khác sinh bằng bào tử?",
+   "dap": "Rêu cũng sinh bằng bào tử. Nấm cũng có bào tử, nhưng nấm không phải thực vật."
+  },
+  {
+   "hoi": "Dương xỉ có từ bao giờ?",
+   "dap": "Dương xỉ có trên Trái Đất trước cả khủng long, và rất lâu trước khi có hoa."
+  }
+ ],
+ "daoSau": [
+  "Dương xỉ là thực vật có mạch dẫn nhưng không có hoa và hạt. Mặt dưới lá có các ổ túi, trong đó chứa bào tử. Khi khô, túi bật mở và bắn bào tử ra ngoài.",
+  "Bào tử rơi chỗ ẩm sẽ mọc thành nguyên tản: một bản xanh mỏng, thường hình tim, rộng vài mi-li-mét. Nguyên tản mang tế bào trứng và tinh trùng. Tinh trùng có roi, bơi qua lớp nước mỏng tới gặp trứng. Từ đó mới mọc ra cây dương xỉ mà ta thấy.",
+  "Như vậy vòng đời dương xỉ có hai dạng cây sống riêng: cây lớn làm ra bào tử và nguyên tản nhỏ làm ra trứng. Ở cây có hoa, giai đoạn thứ hai thu nhỏ lại, nằm gọn trong hạt phấn và noãn.",
+  "Bào tử chỉ là một tế bào, không có phôi và gần như không mang đồ ăn dự trữ. Hạt thì có sẵn phôi và chất dự trữ, nên mọc được ở nhiều nơi khô hơn."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Fern (dương xỉ) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Fern"
+  },
+  {
+   "ten": "Vườn quốc gia Hoa Kỳ, Catoctin: Ferns (tiếng Anh)",
+   "url": "https://www.nps.gov/cato/learn/nature/ferns.htm"
+  },
+  {
+   "ten": "Đại học British Columbia: Fern gametophyte (tiếng Anh)",
+   "url": "https://blogs.ubc.ca/biology210/?p=665"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

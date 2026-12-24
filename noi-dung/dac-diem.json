@@ -196,6 +196,13 @@
    "hoa": "Hoa vàng nhạt, nhỏ, mọc thành buồng",
    "qua": "Quả to, vỏ xơ, nổi trên nước"
   },
+  "dua-hau": {
+   "dang": "leo",
+   "re": "Rễ cọc",
+   "la": "Lá xẻ thùy sâu, có lông",
+   "hoa": "Hoa vàng, hoa đực và hoa cái riêng",
+   "qua": "Quả to mọng nước, nhiều hạt"
+  },
   "duoc": {
    "dang": "go",
    "re": "Rễ chống như cái nơm",
@@ -300,19 +307,19 @@
    "qua": "Quả khô nhỏ, ít gặp",
    "anToan": "Cây có độc, không cho vào miệng."
   },
+  "la-dong": {
+   "dang": "co",
+   "re": "Rễ chùm, mọc từ thân ngầm",
+   "la": "Lá to, mỏng, dai, cuống dài",
+   "hoa": "Hoa nhỏ, mọc thành cụm sát gốc",
+   "qua": "Quả nhỏ"
+  },
   "lac": {
    "dang": "co",
    "re": "Rễ cọc, có nốt sần",
    "la": "Lá gồm bốn lá nhỏ",
    "hoa": "Hoa vàng, nở trên mặt đất",
    "qua": "Quả chui xuống đất rồi mới lớn"
-  },
-  "lua-mi": {
-   "dang": "co",
-   "re": "Rễ chùm",
-   "la": "Lá dài hẹp, gân song song",
-   "hoa": "Hoa nhỏ, xếp thành bông",
-   "qua": "Quả khô, gọi là hạt lúa mì"
   },
   "lua": {
    "dang": "co",
@@ -321,6 +328,13 @@
    "hoa": "Hoa nhỏ, xếp thành bông",
    "qua": "Quả khô, bọc trong vỏ trấu"
   },
+  "lua-mi": {
+   "dang": "co",
+   "re": "Rễ chùm",
+   "la": "Lá dài hẹp, gân song song",
+   "hoa": "Hoa nhỏ, xếp thành bông",
+   "qua": "Quả khô, gọi là hạt lúa mì"
+  },
   "luoi-ho": {
    "dang": "co",
    "re": "Rễ chùm, mọc từ thân ngầm",
@@ -328,6 +342,13 @@
    "hoa": "Hoa trắng xanh, thơm về đêm, ít gặp",
    "qua": "Quả mọng nhỏ màu cam, ít gặp",
    "anToan": "Cây có độc nhẹ, không cho vào miệng."
+  },
+  "mai": {
+   "dang": "go",
+   "re": "Rễ cọc",
+   "la": "Lá đơn, mép có răng cưa nhỏ",
+   "hoa": "Hoa vàng, thường 5 cánh",
+   "qua": "Quả nhỏ, chín màu đen trên đế đỏ"
   },
   "me": {
    "dang": "go",
@@ -432,12 +453,12 @@
    "hoa": "Hoa đỏ to, một cánh có đốm",
    "qua": "Quả đậu dài, cứng như gỗ"
   },
-  "rau-muong-bien": {
-   "dang": "leo",
-   "re": "Rễ cọc, thêm rễ ở các đốt",
-   "la": "Lá dày, xẻ đôi ở đầu",
-   "hoa": "Hoa tím hồng, hình loa",
-   "qua": "Quả khô, hạt có lông, nổi trên nước"
+  "quat": {
+   "dang": "bui",
+   "re": "Rễ cọc",
+   "la": "Lá nhỏ, xanh đậm, bóng",
+   "hoa": "Hoa trắng, thơm",
+   "qua": "Quả nhỏ, chín màu vàng cam"
   },
   "rau-muong": {
    "dang": "leo",
@@ -445,6 +466,13 @@
    "la": "Lá hình mũi tên",
    "hoa": "Hoa trắng hoặc tím nhạt, hình loa",
    "qua": "Quả khô, ít hạt"
+  },
+  "rau-muong-bien": {
+   "dang": "leo",
+   "re": "Rễ cọc, thêm rễ ở các đốt",
+   "la": "Lá dày, xẻ đôi ở đầu",
+   "hoa": "Hoa tím hồng, hình loa",
+   "qua": "Quả khô, hạt có lông, nổi trên nước"
   },
   "sen": {
    "dang": "nuoc",

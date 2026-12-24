@@ -165,3 +165,32 @@ Object.assign(KHUNG, {
   'hoa-quynh': [[10, 80, 380, 420], [10, 80, 380, 320]], 'muoi-gio': [[0, 220, 400, 280], [0, 220, 400, 200]], 'hoa-phan': [[20, 80, 360, 420], [20, 80, 360, 320]], 'khoai-mon': [[0, 90, 400, 420], [0, 90, 400, 310]],
   ot: [[40, 90, 320, 420], [40, 90, 320, 310]], 'nam-so': [[10, 180, 380, 250], [10, 180, 380, 250]], 'thanh-long': [[20, 40, 360, 460], [20, 40, 360, 360]], 'ca-tim': [[40, 90, 320, 420], [40, 90, 320, 310]],
 });
+
+// 4 cây thêm ở đợt 8 (Tết và mùa hè)
+const quaDuaHau = (r = 0.5) => { const k = khoi(new T.SphereGeometry(r, 40, 28), bong('#fff', { roughness: 0.4, map: nho('vodua', () => vanVe(512, 128, c => { c.fillStyle = '#7dbb4d'; c.fillRect(0, 0, 512, 128); const r = ngau(6); c.strokeStyle = '#1f5a2c'; for (let i = 0; i < 11; i++) { c.lineWidth = 13 + r() * 9; c.beginPath(); for (let y = 0; y <= 128; y += 8) c.lineTo(i * 46.5 + 22 + (r() - 0.5) * 15, y); c.stroke(); } })) })); k.scale.set(1, 1.18, 1); k.rotation.set(0.25, 0, 1.35); return k; };
+Object.assign(CAY, {
+  mai() {
+    const m = go('#75604c', '#4b3a2c', '#9b836a'), g = G(than([[0, -0.03, 0], [-0.08, 0.7, 0], [0.06, 1.35, 0], [0, 1.8, 0]], 0.16, 0.09, m)), r = ngau(12), dinh = [];
+    for (let i = 0; i < 10; i++) { const a = i * 2.4, y = 1.75 + (i % 4) * 0.45, R = 1.5 - (i % 4) * 0.25, p = [Math.sin(a) * R, y, Math.cos(a) * R * 0.75], goc = 0.9 + (i % 4) * 0.25; g.add(than([[0, goc, 0], [p[0] * 0.5, tron(goc, y, 0.55), p[2] * 0.5], p], 0.055, 0.018, m, 14));
+      for (let k = 0; k < 6; k++) { const u = 0.45 + k * 0.1, q = [p[0] * u, tron(goc, y, Math.pow(u, 0.85)), p[2] * u], e = [q[0] + (r() - 0.5) * 0.6, q[1] + 0.1 + r() * 0.4, q[2] + (r() - 0.5) * 0.6]; g.add(than([q, e], 0.016, 0.011, m, 4)); dinh.push(e); } dinh.push(p); }
+    dinh.forEach(([x, y, z], i) => { if (i % 5 === 4) g.add(bi(0.055, '#a8c84a', x, y, z, 1.4)); else g.add(dat(hoa(['#ffd21f', '#ffdc3d', '#ffc814'][i % 3], { dai: 0.27, rong: 0.25, nhi: i % 2 ? 7 : 0, mauNhi: '#e8a010', nhuy: '#d98a1a', rNhuy: 0.2, ngua: 0.7 + r() * 0.6, q: Math.atan2(x, Math.max(0.2, z + 0.6)) }), x, y, z)); });
+    g.add(dan(la(0.26, 0.1, D.dai), mLa('#8a7a3a', '#b9b04a', '#eee3a0'), dinh.filter((_, i) => i % 4 === 0).map(([x, y, z], i) => [x, y, z, i * 2, 0.7]))); g.add(reCoc(1)); return g;
+  },
+  quat() {
+    const m = go('#7a654e', '#4f3e2e', '#9c866c'), cum = [[0, 1.35, 0, 1.05, 0.75, 0.9], [0, 2.1, 0, 0.8, 0.7, 0.7], [0, 2.8, 0, 0.42, 0.5, 0.4]], g = G(than([[0, -0.03, 0], [0.03, 0.6, 0], [0, 1.3, 0]], 0.13, 0.09, m), tan(cum, 200, la(0.3, 0.14, D.bau, { nu: 6, nv: 4 }), DAM())), r = ngau(3);
+    for (let i = 0; i < 62; i++) { const [x, y, z, a, b, c] = cum[i % 7 < 4 ? 0 : i % 7 < 6 ? 1 : 2], t = i * 2.4, u = -0.85 + (i * 0.7549 % 1) * 1.6, s = Math.sqrt(1 - u * u); g.add(bi(0.095, i % 9 ? '#ff9a1f' : '#ffb52e', x + Math.sin(t) * s * a * 1.04, y + u * b, z + Math.cos(t) * s * c * 1.04, 1.12)); }
+    for (let i = 0; i < 12; i++) { const t = i * 1.9 + r(); g.add(dat(hoa('#ffffff', { dai: 0.09, rong: 0.06, ngua: 1.1 }), Math.sin(t) * 0.75, 2.2 + (i % 4) * 0.2, Math.abs(Math.cos(t)) * 0.7)); }
+    g.add(reCoc(0.95)); return g;
+  },
+  'la-dong'() {
+    const l = la(1.35, 0.72, D.bau, { cong: 0.55, gap: 0.12, nu: 16, nv: 8 }), g = G(), ds = rai(17, (i, u) => { const q = i * 2.4 + 0.4, a = 0.1 + u * 0.55, h = 1.75 - u * 0.85, x = Math.sin(q) * a * h * 0.75, z = Math.cos(q) * a * h * 0.6; g.add(than([[Math.sin(q) * 0.12, 0, Math.cos(q) * 0.12], [x * 0.45, h * 0.6, z * 0.45], [x, h, z]], 0.035, 0.022, '#7fb552', 14)); return [x, h - 0.03, z, q, 0.45 + u * 0.75, 1.05 - u * 0.15]; });
+    g.add(dan(l, mLa('#2f8140', '#63b356', '#d4f0b4', 11), ds)); for (let i = 0; i < 3; i++) g.add(dat(hoa('#fff6f0', { dai: 0.13, rong: 0.1, nhuy: '#e58aa0' }), -0.25 + i * 0.25, 0.22, 0.45)); g.add(reChum(16, 0.6, 0.6)); return g;
+  },
+  'dua-hau'() {
+    const g = G(than([[-1.8, 0.06, 0.1], [-0.9, 0.12, -0.25], [0, 0.08, 0], [0.9, 0.12, -0.25], [1.8, 0.07, 0]], 0.04, 0.03, '#7fae52', 50)), geo = la(0.6, 0.58, D.rang(3, 0.55), { cong: 0.3, gap: 0.12, nu: 22, nv: 6 });
+    g.add(dan(geo, mLa('#3f8a4a', '#79b85c', '#d6eeb0'), rai(24, i => { const x = -1.8 + i / 23 * 3.6, y = 0.22 + ((i * 7) % 5) * 0.12, z = -0.6 + ((i * 3) % 7) * 0.12; g.add(than([[x, 0.08, -0.1], [x + 0.03, y, z]], 0.02, 0.016, '#8fbf5c', 6)); return [x + 0.03, y, z, i * 2.1, 1.1, 0.8 + (i % 3) * 0.13]; })));
+    g.add(dat(quaDuaHau(0.5), -0.75, 0.48, 0.5), dat(quaDuaHau(0.36), 0.95, 0.35, 0.55, 1, 0.6));
+    for (const [x, y, z] of [[0.15, 0.6, 0.3], [-1.6, 0.5, 0.25], [1.7, 0.45, 0.2]]) g.add(dat(hoa('#ffdf3a', { dai: 0.16, rong: 0.14, ngua: 0.9, nhuy: '#e8b020' }), x, y, z)); g.add(reCoc(0.8, 0.8)); return g;
+  },
+});
+Object.assign(KHUNG, { mai: [[30, 30, 340, 480], [30, 30, 340, 380]], quat: [[60, 40, 280, 470], [60, 40, 280, 365]], 'la-dong': [[20, 80, 360, 420], [20, 80, 360, 325]], 'dua-hau': [[0, 230, 400, 280], [0, 230, 400, 190]] });

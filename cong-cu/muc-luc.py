@@ -18,6 +18,8 @@ for c in doc('kham-pha/tham-hiem.json')['chuyen']:
     muc.append({'loai': 'Thám hiểm', 'ten': c['ten'], 'phu': 'Chuyến thám hiểm 3D', 'tu': '', 'den': f"kham-pha/chuyen-{c['id']}", 'anh': f"tranh/kham-pha/{c['anh']}.webp"})
 for d in doc('hue.json')['diem']:
     muc.append({'loai': 'Huế', 'ten': d['ten'], 'phu': d['phu'], 'tu': ' '.join(ten_cay[c] for c in d['cay']), 'den': f"hue/{d['id']}", 'anh': d['tranh']})
+for b in doc('thi-nghiem.json')['bai']:
+    muc.append({'loai': 'Thí nghiệm', 'ten': b['ten'], 'phu': f"Làm ở nhà, {b['lau'][0].lower() + b['lau'][1:]}", 'tu': ' '.join(b['can']), 'den': f"thi-nghiem/{b['id']}", 'anh': b['moc'][-1]['anh']})
 for p in doc('phieu.json'):
     muc.append({'loai': 'Phiếu in', 'ten': p['ten'], 'phu': p['lop'], 'tu': '', 'den': f"phieu/{p['id']}", 'anh': 'tranh/mon/h-giay.webp' if os.path.exists(os.path.join(goc, 'tranh/mon/h-giay.webp')) else 'tranh/dom.webp'})
 json.dump({'muc': muc, 'cayTram': cay_tram}, open(os.path.join(goc, 'noi-dung/muc-luc.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

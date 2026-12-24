@@ -1,0 +1,275 @@
+{
+ "vung": 1,
+ "lop": 1,
+ "id": "1-10",
+ "ten": "Tết này nhà mình có cây gì?",
+ "yeuCauCanDat": [
+  "TNXH1-TV-04",
+  "TNXH1-TV-02"
+ ],
+ "toMo": {
+  "canh": "1-10",
+  "moTa": "Ông và Mầm đứng bên cây mai vàng, cây quất và chiếc bánh chưng",
+  "loi": [
+   {
+    "ai": "mam",
+    "cau": "Tết sắp tới rồi! Cây mai còn đầy lá kìa."
+   },
+   {
+    "ai": "ong",
+    "cau": "Ông muốn mai nở đúng Tết. Làm sao nhỉ?"
+   }
+  ]
+ },
+ "doan": {
+  "cauHoi": "Muốn mai nở đúng Tết, ông làm gì?",
+  "luaChon": [
+   "Tuốt hết lá",
+   "Dán hoa giấy",
+   "Hát cho cây nghe"
+  ],
+  "dung": 0,
+  "dap": [
+   "Tuốt hết lá à? Cháu thử xem sao nhé!",
+   "Hoa giấy à? Đẹp, nhưng đâu phải hoa thật!",
+   "Hát à? Vui đấy! Để xem cây có nghe không."
+  ],
+  "nhinLai": [
+   "Đúng rồi! Tuốt lá, nụ mai sẽ mau lớn.",
+   "Hoa giấy không giúp nụ thật nở ra.",
+   "Hát thì vui, nhưng nụ cần rụng lá và trời ấm."
+  ]
+ },
+ "khamPha": {
+  "module": "1-10-canh-mai",
+  "thamSo": {
+   "moDau": "Tuốt lá hôm nào thì mai nở đúng Tết?",
+   "viec": "Kéo để chọn ngày tuốt lá",
+   "nut": "Tuốt lá, chờ Tết",
+   "vong": [
+    {
+     "ten": "Năm trời ấm",
+     "cho": 11,
+     "ke": "Năm nay trời ấm. Nụ mai lớn nhanh lắm!"
+    },
+    {
+     "ten": "Năm trời rét",
+     "cho": 15,
+     "ke": "Năm nay trời rét. Nụ mai lớn chậm rì!"
+    }
+   ],
+   "som": "Ôi, hoa nở trước Tết rồi rụng mất! Thử tuốt muộn hơn nhé.",
+   "muon": "Tết tới rồi mà nụ còn ngủ! Thử tuốt sớm hơn nhé.",
+   "dungNgay": "Mai nở vàng rực đúng Tết! Ông cười tít mắt.",
+   "nutRet": "Sang năm sau",
+   "nutBanh": "Gói bánh chưng thôi!",
+   "hoiSao": {
+    "cau": "Trời rét thì phải tuốt lá thế nào?",
+    "chon": [
+     {
+      "chu": "Sớm hơn",
+      "kq": "Đúng! Trời rét nụ lớn chậm, phải tuốt sớm.",
+      "tot": true
+     },
+     {
+      "chu": "Muộn hơn",
+      "kq": "Rét thì nụ lớn chậm. Tuốt muộn sao kịp Tết?"
+     }
+    ]
+   },
+   "hoiLa": {
+    "cau": "Bánh chưng cần chiếc lá to, dai, xanh. Lấy lá nào?",
+    "chon": [
+     {
+      "anh": "cay/la-dong-vuon.webp",
+      "chu": "Lá dong",
+      "kq": "Đúng! Lá dong to và dai, luộc xong bánh xanh mướt.",
+      "tot": true
+     },
+     {
+      "anh": "mon/l-phuong.webp",
+      "chu": "Lá phượng",
+      "kq": "Lá này vụn bé tí, gạo lọt hết ra ngoài!"
+     },
+     {
+      "anh": "cay/thong-vuon.webp",
+      "chu": "Lá thông",
+      "kq": "Lá như cây kim, sao gói được bánh!"
+     }
+    ]
+   }
+  }
+ },
+ "voLe": {
+  "be": [
+   "Mai tuốt lá thì hoa mau nở.",
+   "Trời ấm nở nhanh, trời rét nở chậm.",
+   "Lá dong gói bánh chưng."
+  ],
+  "lon": [
+   "Tuốt lá đúng ngày giúp nụ mai lớn và nở vào dịp Tết.",
+   "Trời ấm nụ lớn nhanh, trời rét nụ lớn chậm.",
+   "Mỗi cây ngày Tết góp một phần: hoa, quả hoặc lá gói bánh."
+  ]
+ },
+ "choi": {
+  "loai": "noi-cap",
+  "ten": "Ai mang Tết về?",
+  "loiMo": "Nối mỗi bạn với món quà ngày Tết.",
+  "deBe": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/mai-vuon.webp",
+      "ten": "Cây mai"
+     },
+     "b": "Hoa màu vàng",
+     "dung": "Hoa mai vàng rực!",
+     "goiY": "Nhớ lại cây ông vừa tuốt lá nhé."
+    },
+    {
+     "a": {
+      "anh": "cay/hoa-dao-vuon.webp",
+      "ten": "Cây đào"
+     },
+     "b": "Hoa màu hồng",
+     "dung": "Hoa đào hồng tươi!",
+     "goiY": "Nhìn cánh hoa của bạn ấy xem."
+    },
+    {
+     "a": {
+      "anh": "cay/quat-vuon.webp",
+      "ten": "Cây quất"
+     },
+     "b": "Quả nhỏ màu cam",
+     "dung": "Quất sai trĩu quả!",
+     "goiY": "Bạn này treo đầy quả bé xíu."
+    },
+    {
+     "a": {
+      "anh": "cay/la-dong-vuon.webp",
+      "ten": "Cây lá dong"
+     },
+     "b": "Lá gói bánh",
+     "dung": "Lá dong gói bánh chưng!",
+     "goiY": "Bạn này có lá to nhất."
+    }
+   ]
+  },
+  "deLon": {
+   "cap": [
+    {
+     "a": {
+      "anh": "cay/mai-vuon.webp",
+      "ten": "Cây mai"
+     },
+     "b": "Hoa vàng, hay chưng ở miền Nam",
+     "dung": "Mai vàng ưa nơi ấm và nhiều nắng.",
+     "goiY": "Cây này hợp với xứ ấm."
+    },
+    {
+     "a": {
+      "anh": "cay/hoa-dao-vuon.webp",
+      "ten": "Cây đào"
+     },
+     "b": "Hoa hồng, hay chưng ở miền Bắc",
+     "dung": "Đào hợp với nơi có mùa đông lạnh.",
+     "goiY": "Cây này cần mùa đông lạnh."
+    },
+    {
+     "a": {
+      "anh": "cay/quat-vuon.webp",
+      "ten": "Cây quất"
+     },
+     "b": "Họ hàng bé xíu của cam, bưởi",
+     "dung": "Quất, cam, bưởi cùng một họ.",
+     "goiY": "Nhìn quả xem giống ai nào."
+    },
+    {
+     "a": {
+      "anh": "cay/lua-vuon.webp",
+      "ten": "Cây lúa nếp"
+     },
+     "b": "Hạt dẻo làm ruột bánh chưng",
+     "dung": "Gạo nếp nấu chín thì dẻo và dính.",
+     "goiY": "Bánh chưng làm từ hạt gì nhỉ?"
+    },
+    {
+     "a": {
+      "anh": "cay/la-dong-vuon.webp",
+      "ten": "Cây lá dong"
+     },
+     "b": "Lá to, dai, gói bánh",
+     "dung": "Lá dong mọc nơi ẩm và râm mát.",
+     "goiY": "Ai có lá to, dai?"
+    }
+   ]
+  }
+ },
+ "ngoaiDoi": {
+  "viec": {
+   "be": "Cháu cùng người nhà đếm xem Tết này nhà mình dùng mấy loại cây.",
+   "lon": "Cháu ghi mỗi ngày một dòng về một cành hoa Tết: bao nhiêu nụ, bao nhiêu hoa nở, bao nhiêu hoa rụng."
+  },
+  "anToan": "Chỉ nhìn và đếm, không bẻ cành. Không lại gần nồi bánh đang sôi."
+ },
+ "camOn": {
+  "be": "Mai nở đúng Tết rồi! Ông cảm ơn cháu.",
+  "lon": "Cháu biết canh ngày cho mai nở. Ông cảm ơn cháu."
+ },
+ "qua": {
+  "theCay": [
+   "mai",
+   "quat",
+   "la-dong"
+  ],
+  "cayVuon": "mai"
+ },
+ "viSaoNua": [
+  {
+   "hoi": "Tuốt lá có làm cây mai đau không?",
+   "dap": "Cây không biết đau như người. Mai khỏe sẽ ra lá mới sau Tết, nhưng người trồng phải chăm cho cây lại sức."
+  },
+  {
+   "hoi": "Vì sao bánh chưng có màu xanh?",
+   "dap": "Màu xanh của lá dong ngấm vào lớp gạo nếp ngoài cùng khi bánh được luộc nhiều giờ."
+  },
+  {
+   "hoi": "Không có lá dong thì gói bánh bằng gì?",
+   "dap": "Nhiều nơi dùng lá chuối. Lá chuối cũng to, mềm và gói được."
+  },
+  {
+   "hoi": "Vì sao miền Bắc hay chưng đào, miền Nam hay chưng mai?",
+   "dap": "Đào cần mùa đông lạnh mới ra hoa đẹp. Mai vàng lại ưa nơi ấm và nhiều nắng."
+  }
+ ],
+ "daoSau": [
+  "Mai vàng là cây gỗ nhỏ, cao khoảng hai tới bảy mét. Hoa mai vàng thường có năm cánh, còn mai mọc trên núi có thể có từ năm tới chín cánh. Ở miền Nam, cành mai là hình ảnh quen thuộc của ngày Tết.",
+  "Người trồng mai tuốt lá vào tháng Chạp. Nụ đã to và trời ấm thì tuốt muộn, khoảng 18 tới 20. Nụ còn nhỏ hoặc trời rét thì tuốt sớm, khoảng 13 tới 16. Đây là kinh nghiệm, mỗi năm mỗi khác, nên người trồng phải nhìn nụ và nghe dự báo thời tiết.",
+  "Hoạt động trong trạm lấy tròn 11 ngày cho năm ấm và 15 ngày cho năm rét để trẻ dễ thấy quy luật. Ngoài vườn, số ngày thay đổi theo từng cây.",
+  "Bánh chưng gói bằng lá dong hoặc lá chuối, ruột có gạo nếp, đậu xanh và thịt, luộc khoảng mười tới mười hai giờ. Như vậy một chiếc bánh nhỏ có mặt lá, hạt lúa và hạt đậu của ba cây khác nhau."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia: Ochna integerrima (cây mai vàng) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Ochna_integerrima"
+  },
+  {
+   "ten": "Báo Sài Gòn Giải Phóng: Trông mai ngóng Tết",
+   "url": "https://www.sggp.org.vn/trong-mai-ngong-tet-post583170.html"
+  },
+  {
+   "ten": "VOH: Cách lặt lá mai",
+   "url": "https://voh.com.vn/meo-vat/cach-lat-la-mai-570620.html"
+  },
+  {
+   "ten": "Wikipedia: Bánh chưng (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/B%C3%A1nh_ch%C6%B0ng"
+  },
+  {
+   "ten": "Wikipedia: Kumquat (cây quất) (tiếng Anh)",
+   "url": "https://en.wikipedia.org/wiki/Kumquat"
+  }
+ ],
+ "duyet": "chua-duyet"
+}

@@ -55,3 +55,6 @@ export async function taiTranh(duong) {
   const svg = new DOMParser().parseFromString(await khoTranh[duong], 'image/svg+xml').documentElement;
   return document.importNode(svg, true);
 }
+// Đổi ảnh khi ảnh mới đã tải xong, để hình không lệch với lời; taiTruoc tải sẵn các ảnh sắp dùng
+export const taiTruoc = ds => ds.forEach(src => { new Image().src = src; });
+export function doiAnh(anh, src) { const i = new Image(); i.src = src; anh.dataset.cho = src; i.decode().catch(() => {}).finally(() => { if (anh.dataset.cho === src) anh.src = src; }); }

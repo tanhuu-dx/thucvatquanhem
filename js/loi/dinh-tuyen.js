@@ -13,12 +13,14 @@ import { manHue } from '../man-hinh/hue.js';
 import { manCay, manSoSanh, manTim } from '../man-hinh/thu-vien.js';
 import { manChieu, manBai10 } from '../man-hinh/tren-lop.js';
 import { manChuyenMay, manNhap } from '../man-hinh/chuyen-may.js';
+import { manThiNghiem } from '../man-hinh/thi-nghiem.js';
+import { manThatDua } from '../man-hinh/that-dua.js';
 import { manGocThayCo, manTacGia, manCaiDat } from '../man-hinh/trang-phu.js';
 import { batTieng, doiTieng, keng, dung } from './am-thanh.js';
 import { hienDan } from './hoat-canh.js';
 import { lay } from './luu-tru.js';
 
-const MAN = { '': banDo, vung: manVung, truyen: manTruyen, hue: manHue, cay: manCay, 'so-sanh': manSoSanh, tim: manTim, chieu: manChieu, 'bai-10': manBai10, 'chuyen-may': manChuyenMay, nhap: manNhap, tram: manTram, 'kham-pha': manKhamPha, mung: manMung, ket: manKet, phieu: manPhieu, vuon: manVuon, 'nhat-ky': manNhatKy, 'so-tay': manSoTay, 'goc-thay-co': manGocThayCo, 'tac-gia': manTacGia, 'cai-dat': manCaiDat };
+const MAN = { '': banDo, vung: manVung, truyen: manTruyen, hue: manHue, cay: manCay, 'so-sanh': manSoSanh, tim: manTim, chieu: manChieu, 'bai-10': manBai10, 'chuyen-may': manChuyenMay, nhap: manNhap, tram: manTram, 'kham-pha': manKhamPha, mung: manMung, ket: manKet, phieu: manPhieu, vuon: manVuon, 'nhat-ky': manNhatKy, 'so-tay': manSoTay, 'thi-nghiem': manThiNghiem, 'that-dua': manThatDua, 'goc-thay-co': manGocThayCo, 'tac-gia': manTacGia, 'cai-dat': manCaiDat };
 const khung = document.getElementById('man-hinh');
 const nutTieng = document.getElementById('nut-tieng');
 let lanVe = 0;

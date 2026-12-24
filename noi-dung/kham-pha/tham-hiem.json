@@ -2,6 +2,112 @@
  "ghiChu": "Sai thì thử lại, không tính giờ, không chấm điểm.",
  "chuyen": [
   {
+   "id": "vao-la",
+   "ten": "Thu nhỏ chui vào lá",
+   "anh": "phong-la",
+   "hoi": "Nếu bé bằng hạt bụi, bạn sẽ thấy gì trong lá?",
+   "mo": "Hôm nay mình có phép thu nhỏ! Hai đứa mình sẽ đi từ mặt lá vào tới nơi giữ màu xanh. Bám chắc nhé!",
+   "buoc": [
+    {
+     "canh": "phong-la",
+     "ai": "dom",
+     "noi": "Mình đang bay trên chiếc lá. Thấy bọ rùa chưa? Lại gần chút nữa đi.",
+     "viec": "Kéo Độ phóng tới Giọt sương.",
+     "can": {
+      "dat": "phong",
+      "tu": 0.16,
+      "den": 0.26
+     },
+     "goiY": "Kéo thanh Độ phóng sang phải một chút, tới khi hiện chữ Giọt sương.",
+     "xong": "Giọt nước to như quả bóng! Nhìn qua nó, mặt lá cũng to lên.",
+     "s": {
+      "phong": 0
+     }
+    },
+    {
+     "canh": "phong-la",
+     "ai": "mam",
+     "noi": "Da lá ghép từ nhiều mảnh. Có một chỗ khác hẳn, trông như cái miệng.",
+     "viec": "Tìm cái miệng bé xíu trên da lá.",
+     "can": {
+      "cham": "khi-khong"
+     },
+     "goiY": "Nó có hai môi hình hạt đậu và một khe tối ở giữa.",
+     "xong": "Khí khổng đây! Khí ra vào lá qua khe này.",
+     "s": {
+      "phong": 0.38
+     }
+    },
+    {
+     "canh": "phong-la",
+     "ai": "dom",
+     "noi": "Giờ mình nhờ lưỡi dao cắt lá ra xem bên trong.",
+     "viec": "Kéo Độ phóng tới khi thấy cả lát cắt.",
+     "can": {
+      "dat": "phong",
+      "tu": 0.49,
+      "den": 0.56
+     },
+     "goiY": "Kéo thêm về bên phải, qua chữ Lát cắt một chút.",
+     "xong": "Ồ! Mỏng thế mà có bao nhiêu tầng.",
+     "s": {
+      "phong": 0.4
+     }
+    },
+    {
+     "canh": "phong-la",
+     "ai": "ong",
+     "noi": "Ông đố cháu: tầng nào nhận nắng nhiều nhất?",
+     "viec": "Chọn tầng nhận nắng nhiều nhất.",
+     "can": {
+      "doan": [
+       "Mô giậu, ngay dưới lớp da trên",
+       "Mô xốp, ở phía dưới",
+       "Lớp da dưới cùng"
+      ],
+      "dung": 0
+     },
+     "goiY": "Nắng rọi từ trên xuống. Lớp da trên thì trong suốt.",
+     "xong": "Đúng rồi. Mô giậu đứng ngay dưới lớp da trong suốt nên hứng nắng trước.",
+     "s": {
+      "phong": 0.5
+     }
+    },
+    {
+     "canh": "phong-la",
+     "ai": "mam",
+     "noi": "Chui vào một hạt xanh thôi. Bên trong có nhiều chồng đĩa lắm!",
+     "viec": "Tìm một chồng đĩa xanh.",
+     "can": {
+      "cham": "chong-dia"
+     },
+     "goiY": "Nhìn những chiếc đĩa dẹt xếp chồng lên nhau.",
+     "xong": "Đĩa xếp chồng để có thêm chỗ đón nắng.",
+     "s": {
+      "phong": 0.86
+     }
+    },
+    {
+     "canh": "phong-la",
+     "ai": "dom",
+     "noi": "Sắp tới đích rồi. Phóng hết cỡ đi!",
+     "viec": "Kéo Độ phóng tới Chất diệp lục.",
+     "can": {
+      "dat": "phong",
+      "tu": 0.95,
+      "den": 1
+     },
+     "goiY": "Kéo thanh Độ phóng hết sang bên phải.",
+     "xong": "Mỗi hạt nắng bay tới là một tia sáng lóe lên. Màu xanh của lá ở ngay đây!",
+     "s": {
+      "phong": 0.88
+     }
+    }
+   ],
+   "ket": "Bạn đã đi từ chiếc lá dài 10 xăng-ti-mét vào tới nơi giữ chất diệp lục. Mọi chiếc lá xanh quanh bạn đều có cả thế giới ấy bên trong.",
+   "nha": "Nhặt một chiếc lá rụng, giơ lên trước cửa sổ sáng rồi vẽ lại lưới gân. Nhà có kính lúp thì soi thử, nhưng đừng soi vào mặt trời."
+  },
+  {
    "id": "giot-nuoc",
    "ten": "Theo chân giọt nước",
    "anh": "re",

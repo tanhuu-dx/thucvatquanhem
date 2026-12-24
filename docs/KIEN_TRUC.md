@@ -43,6 +43,7 @@ Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi 
 - Chuyến thám hiểm `#/kham-pha/chuyen-<mã>`: `js/man-hinh/tham-hiem.js` bọc `canh3d` và nghe việc bé làm qua `kenh`. Lời ở `noi-dung/kham-pha/tham-hiem.json`, mỗi chặng có `canh`, `s` (trạng thái đặt sẵn), `viec`, `goiY`, `xong` và `can`: `{cham}`, `{dat,tu,den}`, `{lam}` (hai kiểu sau thêm được `khi`), hoặc `{doan,dung}`. Kiểm bằng `node kiem-tra/tham-hiem.js [mã]`.
 - Máy không có WebGL2 thì hiện ảnh bìa, lời vẫn đọc được. Bật "giảm chuyển động" thì cảnh đứng yên cho tới khi bấm nút chạy.
 - `tranh/vung-<số>.webp` chụp từ `cong-cu/vung-3d.js`.
+- Cảnh phóng sâu (`phong-la`): mọi tầng nằm trong một hệ tọa độ thật tính bằng micrômét, khai báo bằng `nhom(gốc, đơn vị, từ, đến)`; đổi hành trình ở bảng `DI`. Mặt lá vẽ bằng một hàm shader ra năm ảnh nét dần. Cảnh trả thêm `phongTheo` (thanh điều khiển mà lăn chuột, chụm ngón và nút +/- cùng đẩy), `huongTheo()` (hướng nhìn), `thuoc()` (thước đo). `thu-vien/three.js` đóng gói lại từ `cong-cu/goi-three.js`, thêm `WebGLRenderTarget`. Kiểm: `LUONG=1 node kiem-tra/kham-pha.js phong-la`.
 
 ## Phần thêm ở đợt 51 trạm
 - `js/kham-pha/chung-kp.js`: khung dùng chung cho hoạt động mới (`lam` trả về `noi`, `viec`, `ve`, `keo`, `bay`), cùng `nhomChon`, `thanhKeo`, `hoi`, `chay`. `ngau-nhien.js` cho số ngẫu nhiên lặp lại được.

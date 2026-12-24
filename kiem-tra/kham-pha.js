@@ -1,4 +1,4 @@
-// Chạy: node kiem-tra/kham-pha.js [cảnh...]  Mở từng cảnh 3D ở 4 cỡ màn, chạm hết các phần, thử hết nút và thanh kéo, báo lỗi.
+// Chạy: node kiem-tra/kham-pha.js [cảnh...]  Mở từng cảnh 3D ở 4 cỡ màn, chạm hết các phần, thử hết nút và thanh kéo, báo lỗi. Cảnh nặng trên máy không có GPU: LUONG=1 để mở từng trang một.
 const { chromium } = require('playwright'), path = require('path'), fs = require('fs'), may = require('./may-chu.js');
 const DS = require('../noi-dung/kham-pha/danh-sach.json').canh.map(c => c.id);
 (async () => {
@@ -28,6 +28,6 @@ const DS = require('../noi-dung/kham-pha/danh-sach.json').canh.map(c => c.id);
     });
     kq.forEach(x => bao(o, x)); await t.close();
   };
-  await Promise.all([0, 1, 2, 3].map(async () => { while (viec.length) { const v = viec.shift(); await lam(v).catch(e => bao(v.join(' '), e.message.split('\n')[0])); } }));
+  await Promise.all(Array.from({ length: +process.env.LUONG || 4 }, async () => { while (viec.length) { const v = viec.shift(); await lam(v).catch(e => bao(v.join(' '), e.message.split('\n')[0])); } }));
   await b.close(); m.dong(); console.log('Số lỗi:', loi); process.exit(loi ? 1 : 0);
 })();

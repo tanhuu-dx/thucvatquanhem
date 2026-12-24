@@ -5,6 +5,7 @@
   {
    "ten": "Chui vào trong cây",
    "canh": [
+    "phong-la",
     "cay",
     "la",
     "te-bao",
@@ -32,6 +33,25 @@
   }
  ],
  "canh": [
+  {
+   "id": "phong-la",
+   "ten": "Phóng vào chiếc lá",
+   "hoi": "Nhìn gần thật gần, chiếc lá có gì bên trong?",
+   "diem": [
+    "mat-la",
+    "gan-la",
+    "giot-suong",
+    "manh-ghep",
+    "khi-khong",
+    "mo-giau",
+    "mo-xop",
+    "gan-nho",
+    "te-bao",
+    "luc-lap",
+    "chong-dia",
+    "diep-luc"
+   ]
+  },
   {
    "id": "cay",
    "ten": "Cả cây",
@@ -214,8 +234,8 @@
   "3-4": "chuyen-cuoc-dua-hat",
   "3-5": "chuyen-tham-tu-go",
   "4-1": "chuyen-co-may-thoi-gian",
-  "4-2": "chuyen-bi-mat-xanh",
-  "4-3": "la",
+  "4-2": "phong-la",
+  "4-3": "chuyen-vao-la",
   "4-4": "chuyen-chiec-bay",
   "4-5": "cay-doc",
   "6-1": "hoa",
@@ -225,6 +245,7 @@
   "6-5": "chuyen-co-may-thoi-gian",
   "6-6": "vong-doi",
   "7-2": "re",
-  "7-4": "cay"
+  "7-4": "cay",
+  "4-8": "chuyen-bi-mat-xanh"
  }
 }

@@ -7,6 +7,7 @@
    "canh": [
     "phong-la",
     "phong-hoa",
+    "phong-qua",
     "phong-than",
     "phong-re",
     "cay",
@@ -78,6 +79,26 @@
     "tui-phoi",
     "trung",
     "cuc-nhan"
+   ]
+  },
+  {
+   "id": "phong-qua",
+   "ten": "Phóng vào quả và hạt",
+   "hoi": "Ai đang ngủ trong hạt?",
+   "diem": [
+    "qua",
+    "cuong-dai",
+    "thit-qua",
+    "khoang",
+    "loi",
+    "lop-nhay",
+    "vo-hat",
+    "noi-nhu",
+    "re-mam",
+    "choi-mam",
+    "la-mam",
+    "du-tru",
+    "nhan"
    ]
   },
   {

@@ -1,0 +1,303 @@
+{
+ "id": "phong-qua",
+ "ten": "Phóng vào quả và hạt",
+ "nen": [
+  "#c98a5a",
+  "#4a3a20"
+ ],
+ "mo": {
+  "be": "Quả cà chua chín đỏ rồi! Em kéo thanh Độ phóng để xem ai đang ngủ trong hạt nhé.",
+  "lon": "Kéo thanh Độ phóng, lăn chuột hoặc chụm mở hai ngón tay để đi từ quả trên cành vào tới một tế bào của cây con trong hạt. Nhìn cây thước ở góc hình để biết mình đang ở cỡ nào."
+ },
+ "diem": [
+  {
+   "id": "qua",
+   "ten": "Quả cà chua",
+   "be": "Trước kia nó là một phần của bông hoa đấy!",
+   "lon": "Sau khi hoa thụ phấn và thụ tinh, bầu nhụy lớn lên thành quả. Quả che chở hạt và giúp hạt đi xa.",
+   "vi": "Giống chiếc hộp quà đựng hạt.",
+   "luc": {
+    "phong": 0.09
+   },
+   "toi": "phong-hoa",
+   "chuToi": "Xem hoa trước khi thành quả"
+  },
+  {
+   "id": "cuong-dai",
+   "ten": "Cuống và đài",
+   "be": "Chiếc mũ xanh này còn lại từ bông hoa.",
+   "lon": "Đài hoa vẫn ở lại trên quả cà chua. Nước và đường từ cây đi qua cuống để nuôi quả lớn.",
+   "vi": "Giống ống dẫn nối quả với cây.",
+   "luc": {
+    "phong": 0.06
+   }
+  },
+  {
+   "id": "thit-qua",
+   "ten": "Thịt quả",
+   "be": "Phần dày, mọng nước, bao quanh hạt.",
+   "lon": "Đây là vách của bầu nhụy đã dày lên. Khi chín, thịt quả đổi từ xanh sang đỏ, báo cho con vật biết quả đã ngon.",
+   "vi": "Giống bức tường mềm che cho hạt.",
+   "luc": {
+    "phong": 0.23
+   }
+  },
+  {
+   "id": "khoang",
+   "ten": "Khoang chứa hạt",
+   "be": "Ngăn nhỏ đầy chất nhầy, có nhiều hạt.",
+   "lon": "Mỗi hạt lớn lên từ một noãn trong bầu nhụy. Một quả có nhiều noãn thì có nhiều hạt.",
+   "vi": "Giống căn phòng có nhiều bạn cùng ngủ.",
+   "luc": {
+    "phong": 0.23
+   }
+  },
+  {
+   "id": "loi",
+   "ten": "Lõi quả",
+   "be": "Hạt được nối với phần giữa này để nhận đồ ăn.",
+   "lon": "Khi còn non, hạt dính vào phần giữa của quả và nhận nước, chất nuôi từ cây mẹ.",
+   "vi": "Giống dây nối bình sữa với em bé.",
+   "luc": {
+    "phong": 0.23
+   }
+  },
+  {
+   "id": "lop-nhay",
+   "ten": "Lớp nhầy",
+   "be": "Chiếc áo trơn trượt bọc quanh hạt.",
+   "lon": "Lớp nhầy bọc từng hạt cà chua. Người trồng thường rửa sạch lớp này trước khi phơi hạt làm giống.",
+   "vi": "Giống thạch bọc quanh viên kẹo.",
+   "luc": {
+    "phong": 0.45
+   }
+  },
+  {
+   "id": "vo-hat",
+   "ten": "Vỏ hạt",
+   "be": "Áo khoác có lông tơ, che cho em bé cây bên trong.",
+   "lon": "Vỏ hạt giữ cho phần bên trong khỏi khô và khỏi bị thương. Vỏ này lớn lên từ lớp áo của noãn.",
+   "vi": "Giống chiếc áo khoác mùa đông.",
+   "luc": {
+    "phong": 0.45
+   }
+  },
+  {
+   "id": "noi-nhu",
+   "ten": "Kho thức ăn",
+   "be": "Phần trắng là đồ ăn để dành cho cây con.",
+   "lon": "Phần này gọi là nội nhũ. Cây con chưa có lá xanh nên phải dùng thức ăn để dành khi bắt đầu nảy mầm.",
+   "vi": "Giống hộp cơm mẹ chuẩn bị sẵn.",
+   "luc": {
+    "phong": 0.57
+   }
+  },
+  {
+   "id": "re-mam",
+   "ten": "Rễ mầm",
+   "be": "Đầu này sẽ mọc thành rễ, chui ra trước tiên.",
+   "lon": "Khi hạt nảy mầm, rễ mầm thường ló ra trước, cắm xuống đất để lấy nước.",
+   "vi": "Giống người mở đường.",
+   "luc": {
+    "phong": 0.57
+   },
+   "toi": "phong-re",
+   "chuToi": "Xem rễ khi đã lớn"
+  },
+  {
+   "id": "choi-mam",
+   "ten": "Chồi mầm",
+   "be": "Chấm xanh bé xíu này sẽ thành thân và lá!",
+   "lon": "Chồi mầm nằm giữa hai lá mầm. Mọi lá, cành và hoa sau này đều bắt đầu từ đây. Màu xanh đậm là tô thêm cho dễ thấy.",
+   "vi": "Giống nụ nhỏ chờ mùa xuân.",
+   "luc": {
+    "phong": 0.57
+   }
+  },
+  {
+   "id": "la-mam",
+   "ten": "Hai lá mầm",
+   "be": "Hai chiếc lá đầu tiên, đang cuộn lại để vừa trong hạt.",
+   "lon": "Cà chua có hai lá mầm. Hạt lúa, hạt ngô thì chỉ có một. Khi hạt nảy mầm, hai lá này thường nhô lên khỏi mặt đất.",
+   "vi": "Giống tờ giấy cuộn tròn trong ống.",
+   "luc": {
+    "phong": 0.62
+   }
+  },
+  {
+   "id": "du-tru",
+   "ten": "Chất dự trữ",
+   "be": "Các viên tròn là đồ ăn để dành trong tế bào.",
+   "lon": "Tế bào của hạt chứa đầy chất dự trữ. Viên to và viên vàng nhỏ là hình vẽ đơn giản cho hai loại chất để dành. Gặp nước và hơi ấm, cây con dùng chúng để lớn.",
+   "vi": "Giống tủ bếp đầy ắp.",
+   "luc": {
+    "phong": 1
+   }
+  },
+  {
+   "id": "nhan",
+   "ten": "Nhân tế bào",
+   "be": "Trong này có lời chỉ dẫn để lớn thành cây cà chua.",
+   "lon": "Nhân chứa vật chất di truyền nhận từ cả hạt phấn lẫn tế bào trứng. Vì vậy cây con giống cả cây bố lẫn cây mẹ.",
+   "vi": "Giống cuốn sách công thức nấu ăn.",
+   "luc": {
+    "phong": 1
+   },
+   "toi": "vong-doi",
+   "chuToi": "Xem hạt lớn thành cây"
+  }
+ ],
+ "s": {
+  "phong": 0
+ },
+ "veDau": {
+  "phong": 0
+ },
+ "loiThu": {
+  "be": "Kéo thật chậm để không bỏ lỡ gì nhé.",
+  "lon": "Bấm Tự chạy để ngồi xem cả chuyến đi, hoặc tự kéo và dừng ở chỗ em thích."
+ },
+ "dieuKhien": [
+  {
+   "id": "phong",
+   "loai": "thanh",
+   "ten": "Độ phóng",
+   "tuChay": 50,
+   "moc": [
+    [
+     0,
+     "Quả trên cành"
+    ],
+    [
+     0.05,
+     "Quả chín"
+    ],
+    [
+     0.14,
+     "Bổ đôi quả"
+    ],
+    [
+     0.285,
+     "Khoang hạt"
+    ],
+    [
+     0.39,
+     "Một hạt"
+    ],
+    [
+     0.495,
+     "Mở hạt ra"
+    ],
+    [
+     0.63,
+     "Lá mầm"
+    ],
+    [
+     0.745,
+     "Các tế bào"
+    ],
+    [
+     0.88,
+     "Một tế bào"
+    ]
+   ]
+  }
+ ],
+ "tin": {
+  "canh": {
+   "be": "Quả xanh, quả cam, quả đỏ. Quả nào chín rồi nhỉ?",
+   "lon": "Quả cà chua lúc non có màu xanh, khi chín đổi dần sang đỏ."
+  },
+  "qua": {
+   "be": "Quả đỏ bóng, căng tròn.",
+   "lon": "Ta hay xếp cà chua vào nhóm rau củ. Nhưng nó chứa hạt và lớn lên từ bầu nhụy, nên với nhà khoa học nó là quả."
+  },
+  "bo": {
+   "be": "Ta bổ đôi quả trong máy. Nhiều hạt quá!",
+   "lon": "Từ ngoài vào: vỏ mỏng, thịt quả, khoang chứa hạt, rồi tới lõi."
+  },
+  "khoang": {
+   "be": "Hạt nằm trong chất nhầy trơn trơn.",
+   "lon": "Mỗi khoang chứa nhiều hạt."
+  },
+  "hat": {
+   "be": "Một hạt bé xíu, có lông tơ.",
+   "lon": "Hạt cà chua dẹt, dài vài mi-li-mét."
+  },
+  "mo": {
+   "be": "Có một cây con cuộn tròn đang ngủ!",
+   "lon": "Cây con trong hạt gọi là phôi. Nó đã có rễ mầm, chồi mầm và hai lá mầm."
+  },
+  "phoi": {
+   "be": "Hai lá mầm cuộn sát vào nhau.",
+   "lon": "Hạt khô có thể nằm chờ khá lâu. Đủ nước, đủ ấm và có không khí thì phôi thức dậy."
+  },
+  "gan": {
+   "be": "Lá mầm được xếp từ rất nhiều tế bào.",
+   "lon": "Ta mở mặt trên của lá mầm để nhìn vào từng ô."
+  },
+  "te-bao": {
+   "be": "Mỗi ô đều đầy ắp đồ ăn để dành.",
+   "lon": "Nhờ thức ăn này, cây con sống được tới khi lá xanh tự làm ra thức ăn."
+  }
+ },
+ "daoSau": [
+  "Hạt vẫn sống dù trông như ngủ. Nó hô hấp rất chậm và chờ lúc thuận lợi.",
+  "Quả ngọt, nhiều màu mời con vật tới ăn. Hạt theo con vật đi xa rồi rơi xuống đất ở chỗ mới.",
+  "Chỉ ăn quả mà người lớn đã cho phép. Nhiều quả dại đẹp mắt nhưng có độc.",
+  "Đây là mô hình dựng bằng máy tính, không phải ảnh chụp. Kích thước lấy theo cỡ thường gặp ở cà chua. Cách phôi cuộn và các viên trong tế bào được vẽ đơn giản đi, màu của phôi, nhân và chất dự trữ là tô thêm."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 32.2 Pollination and Fertilization",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Tomato",
+   "url": "https://en.wikipedia.org/wiki/Tomato"
+  }
+ ],
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Quả lớn lên từ phần nào của hoa?",
+   "chon": [
+    "Cánh hoa",
+    "Bầu nhụy",
+    "Lá đài"
+   ],
+   "dung": 1,
+   "giai": "Sau khi thụ phấn và thụ tinh, bầu nhụy lớn thành quả, noãn bên trong thành hạt.",
+   "dat": {
+    "phong": 0.09
+   }
+  },
+  {
+   "hoi": "Bên trong hạt có gì?",
+   "chon": [
+    "Một cây con và thức ăn để dành",
+    "Chỉ có nước",
+    "Một bông hoa nhỏ"
+   ],
+   "dung": 0,
+   "giai": "Hạt có phôi, tức là cây con rất nhỏ, cùng thức ăn để dành.",
+   "dat": {
+    "phong": 0.57
+   }
+  },
+  {
+   "hoi": "Khi nảy mầm, phần nào thường chui ra trước?",
+   "chon": [
+    "Lá mầm",
+    "Chồi mầm",
+    "Rễ mầm"
+   ],
+   "dung": 2,
+   "giai": "Rễ mầm ra trước để cắm xuống đất lấy nước.",
+   "dat": {
+    "phong": 0.57
+   },
+   "xem": "re-mam"
+  }
+ ]
+}

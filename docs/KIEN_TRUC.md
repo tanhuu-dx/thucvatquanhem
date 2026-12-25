@@ -48,6 +48,7 @@ Phiếu in: `#/phieu/<mã>`, nội dung ở `noi-dung/phieu.json`, dựng bởi 
 - `phong-than`: các lớp thân vẽ bằng một hàm shader `lopThan(s, q, ngang)` dùng chung cho mặt khoét xa và phần dựng kỹ; `VI` là vùng dựng kỹ, mặt xa tự khuyết chỗ đó. Quãng từ lỗ vách tới phân tử nước đi qua màn nước `manNuoc`.
 - `phong-moc`: sợi và cuống là ống bề dày gần bằng 0, shader `soi` nới ra theo khung nhìn (`uDay`) nên nhìn xa vẫn thấy lông. Từ u 0,77 khung nhìn bám theo bào tử. Sợi nấm non mọc theo `mocU`.
 - `phong-re`: `uXe` mở mặt bổ dọc đầu rễ, `uCat` hạ dao cắt ngang xuống y = 0. Tế bào mặt cắt ngang là các cốc đặt theo danh sách `te` (vòng và nhồi `trong`).
+- `phong-qua`: đường viền quả là hàm `canhQ(góc)`, dùng chung cho hình khối và shader mặt bổ. `uZ` bổ quả, `uMo` mở hạt, `uKh` khoét lá mầm lộ mảng tế bào.
 
 ## Phần thêm ở đợt 51 trạm
 - `js/kham-pha/chung-kp.js`: khung dùng chung cho hoạt động mới (`lam` trả về `noi`, `viec`, `ve`, `keo`, `bay`), cùng `nhomChon`, `thanhKeo`, `hoi`, `chay`. `ngau-nhien.js` cho số ngẫu nhiên lặp lại được.

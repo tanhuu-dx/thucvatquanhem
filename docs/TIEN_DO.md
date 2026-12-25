@@ -90,6 +90,10 @@
 - Cảnh `phong-la`: một thanh Độ phóng đưa bé đi liền mạch từ chiếc lá 10 cm trên cành, qua gân, giọt sương, da lá, lát cắt, tế bào, lục lạp tới chất diệp lục. 12 phần chạm, có thước đo theo cỡ thật. Chuyến thám hiểm `vao-la`. Trạm 4.2 và 4.3 nối sang.
 - Tổng: 14 cảnh, 12 chuyến. Lời chưa có giáo viên duyệt, chưa thử trên điện thoại thật.
 
+## Phóng vào quả và hạt (25/12/2026)
+- Cảnh `phong-qua`: từ quả cà chua trên cành, bổ đôi, tới một hạt có lớp nhầy và lông tơ, mở hạt thấy phôi cuộn tròn, vào một tế bào của lá mầm. 13 phần chạm. Trạm 6.4 nối sang; cảnh `hoa` cũ vẫn mở được và vẫn dùng cho 6.2.
+- Đã đủ rễ, thân, lá, hoa, quả. Việc kế tiếp: một cây chung nối năm cảnh này. Tổng: 19 cảnh, 12 chuyến.
+
 ## Phóng vào bộ rễ (25/12/2026)
 - Cảnh `phong-re`: từ cây con trên khối đất cắt đứng, theo một rễ con tới đầu rễ bổ dọc, cắt ngang rễ, theo giọt nước qua lông hút, lớp vỏ, đai chắn vào mạch gỗ rồi lên thân. 13 phần chạm. Trạm 3.1 nối sang; cảnh `re` cũ vẫn mở được. Phần cuối dẫn sang `phong-than`, rồi `phong-la`.
 - Tổng: 18 cảnh, 12 chuyến. Lời chưa có giáo viên duyệt, chưa có giọng đọc, chưa thử trên điện thoại thật.

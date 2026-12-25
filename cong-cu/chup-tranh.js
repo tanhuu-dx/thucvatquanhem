@@ -2,7 +2,7 @@
 // Chạy: node cong-cu/chup-tranh.js [mã cảnh hoặc vung-<số> ...]   Bỏ trống là chụp hết. Cần Playwright.
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const may = require('../kiem-tra/may-chu.js'), goc = path.resolve(__dirname, '..');
-const BIA = { 'phong-la': { phong: 0.105 }, 'phong-hoa': { phong: 0.03 }, 'phong-than': { phong: 0.31 }, 'phong-moc': { phong: 0.36 }, 'phong-re': { phong: 0.09 }, cay: { dong: 0 }, la: { nang: 0.95, nuoc: 1 }, 'te-bao': { nuoc: 1 }, 'luc-lap': { mau: 0 }, 'than-go': { tuoi: 0.65 }, re: { nuoc: 1, long: 1 }, hoa: { tg: 0.36 }, 'vong-doi': { cay: 1, tg: 0.8 }, 'xuong-rong': { nuoc: 1, dem: 0 }, 'cay-doc': {}, 'nap-am': { mua: 0 }, 'trinh-nu': { toi: 0 }, 'hat-di': { cach: 0, gio: 0.7 } };
+const BIA = { 'phong-la': { phong: 0.105 }, 'phong-hoa': { phong: 0.03 }, 'phong-than': { phong: 0.31 }, 'phong-qua': { phong: 0.23 }, 'phong-moc': { phong: 0.36 }, 'phong-re': { phong: 0.09 }, cay: { dong: 0 }, la: { nang: 0.95, nuoc: 1 }, 'te-bao': { nuoc: 1 }, 'luc-lap': { mau: 0 }, 'than-go': { tuoi: 0.65 }, re: { nuoc: 1, long: 1 }, hoa: { tg: 0.36 }, 'vong-doi': { cay: 1, tg: 0.8 }, 'xuong-rong': { nuoc: 1, dem: 0 }, 'cay-doc': {}, 'nap-am': { mua: 0 }, 'trinh-nu': { toi: 0 }, 'hat-di': { cach: 0, gio: 0.7 } };
 (async () => {
   const chon = process.argv.slice(2), muon = x => !chon.length || chon.includes(x), m = await may();
   const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });

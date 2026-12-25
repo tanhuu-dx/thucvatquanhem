@@ -1,0 +1,312 @@
+{
+ "id": "phong-hoa",
+ "ten": "Phóng vào bông hoa",
+ "nen": [
+  "#b5545c",
+  "#3a1a26"
+ ],
+ "mo": {
+  "be": "Đây là bông dâm bụt. Em kéo thanh Chuyến đi để theo một hạt phấn bé xíu đi tìm bạn nhé!",
+  "lon": "Kéo thanh Chuyến đi, lăn chuột hoặc chụm mở hai ngón tay để theo một hạt phấn: từ đầu nhụy, xuống bầu nhụy, tới tế bào trứng. Nhìn cây thước ở góc hình để biết mình đang ở cỡ nào."
+ },
+ "diem": [
+  {
+   "id": "canh-hoa",
+   "ten": "Cánh hoa",
+   "be": "Năm cánh đỏ thật to. Ong bướm ở xa cũng thấy!",
+   "lon": "Màu sắc của cánh hoa gọi con vật tới. Những đường sẫm chạy về giữa hoa, nơi có mật và phấn.",
+   "vi": "Giống tấm biển hiệu sáng đèn của quán ăn.",
+   "luc": {
+    "phong": 0.03
+   },
+   "toi": "hoa",
+   "chuToi": "Xem hoa nở rồi thành quả"
+  },
+  {
+   "id": "nhi",
+   "ten": "Nhị",
+   "be": "Nhiều chùm vàng bé tí. Mỗi chùm mang đầy hạt phấn.",
+   "lon": "Nhị là bộ phận đực của hoa. Ở hoa dâm bụt, các chỉ nhị dính nhau thành một cái ống bọc quanh vòi nhụy, đầu mỗi chỉ là một bao phấn.",
+   "vi": "Giống cây chổi lông dính bột vàng.",
+   "luc": {
+    "phong": 0.15
+   }
+  },
+  {
+   "id": "dau-nhuy",
+   "ten": "Đầu nhụy",
+   "be": "Năm chiếc gối nhung đỏ. Hạt phấn đậu ở đây.",
+   "lon": "Đầu nhụy là chỗ đón hạt phấn. Bề mặt đầy lông nhỏ nên phấn dễ mắc lại. Hoa dâm bụt có năm đầu nhụy.",
+   "vi": "Giống miếng dán gai trên quai dép.",
+   "luc": {
+    "phong": 0.26
+   }
+  },
+  {
+   "id": "hat-phan",
+   "ten": "Hạt phấn",
+   "be": "Một quả cầu vàng đầy gai! Ong mang nó tới đây.",
+   "lon": "Hạt phấn dâm bụt to hơn phấn của nhiều loài hoa khác, rộng chừng một phần mười mi-li-mét. Gai giúp nó bám vào mình con vật.",
+   "vi": "Giống quả chôm chôm tí hon màu vàng.",
+   "luc": {
+    "phong": 0.42
+   }
+  },
+  {
+   "id": "trong-phan",
+   "ten": "Bên trong hạt phấn",
+   "be": "Ta bổ đôi hạt phấn. Viên xanh dương là phần sẽ đi gặp trứng.",
+   "lon": "Hạt phấn có một tế bào lớn để mọc ống và một tế bào nhỏ hơn nằm bên trong (tô xanh dương). Tế bào nhỏ sẽ chia đôi thành hai tế bào đực.",
+   "vi": "Giống con tàu nhỏ chở theo hành khách.",
+   "luc": {
+    "phong": 0.51
+   }
+  },
+  {
+   "id": "ong-phan",
+   "ten": "Ống phấn",
+   "be": "Hạt phấn mọc ra một cái ống dài. Hai viên xanh đi trong đó.",
+   "lon": "Khi đậu đúng chỗ, hạt phấn nảy mầm thành ống phấn. Ống cứ dài ra ở đầu, đưa hai tế bào đực xuống dưới. Khi nhìn từ xa, ống được vẽ to hơn thật để em thấy.",
+   "vi": "Giống đường hầm vừa đi vừa đào.",
+   "luc": {
+    "phong": 0.6
+   }
+  },
+  {
+   "id": "voi-nhuy",
+   "ten": "Vòi nhụy",
+   "be": "Con đường dài từ đầu nhụy xuống bầu.",
+   "lon": "Vòi nhụy nối đầu nhụy với bầu. Ở giữa có lớp mô mềm dẫn đường cho ống phấn. Với một hạt phấn bé như thế, vài xăng-ti-mét là rất xa.",
+   "vi": "Giống chiếc cầu trượt cao mấy tầng nhà.",
+   "luc": {
+    "phong": 0.68
+   }
+  },
+  {
+   "id": "bau-nhuy",
+   "ten": "Bầu nhụy",
+   "be": "Căn nhà nhỏ có nhiều phòng. Trong phòng là các noãn.",
+   "lon": "Bầu nhụy chứa noãn. Bầu dâm bụt có năm ngăn, bổ dọc thì ta thấy hai. Sau khi thụ tinh, bầu có thể lớn lên thành quả.",
+   "vi": "Giống cái nôi có nhiều ngăn.",
+   "luc": {
+    "phong": 0.77
+   },
+   "toi": "hoa",
+   "chuToi": "Xem bầu lớn thành quả"
+  },
+  {
+   "id": "noan",
+   "ten": "Noãn",
+   "be": "Viên tròn màu kem. Sau này nó có thể thành hạt.",
+   "lon": "Mỗi noãn có lớp vỏ bọc, chỉ chừa một lỗ nhỏ gọi là lỗ noãn. Ống phấn chui vào qua lỗ ấy. Noãn được thụ tinh sẽ lớn lên thành hạt.",
+   "vi": "Giống căn phòng chỉ có một cửa nhỏ.",
+   "luc": {
+    "phong": 0.86
+   }
+  },
+  {
+   "id": "tui-phoi",
+   "ten": "Túi phôi",
+   "be": "Căn phòng trong cùng. Trứng đang chờ ở đây.",
+   "lon": "Ở nhiều loài hoa, túi phôi có bảy tế bào. Tế bào trứng nằm gần lỗ noãn, cạnh nó có hai tế bào giúp dẫn đường cho ống phấn.",
+   "vi": "Giống phòng chờ ở nhà ga.",
+   "luc": {
+    "phong": 0.92
+   }
+  },
+  {
+   "id": "trung",
+   "ten": "Tế bào trứng",
+   "be": "Viên xanh gặp trứng rồi! Một cây con sắp bắt đầu.",
+   "lon": "Một tế bào đực nhập với tế bào trứng. Đó là thụ tinh. Tế bào mới sẽ chia nhiều lần để thành cây con nằm trong hạt.",
+   "vi": "Giống hai nửa bức tranh ghép lại thành một.",
+   "luc": {
+    "phong": 1
+   }
+  },
+  {
+   "id": "cuc-nhan",
+   "ten": "Hai nhân ở giữa",
+   "be": "Viên xanh thứ hai tới đây để làm đồ ăn cho cây con.",
+   "lon": "Tế bào đực thứ hai nhập với tế bào lớn ở giữa, nơi có hai nhân (tô tím). Từ đó hình thành phần dự trữ thức ăn cho cây con. Vì có hai lần nhập nên gọi là thụ tinh kép.",
+   "vi": "Giống gói cơm mang theo đi đường.",
+   "luc": {
+    "phong": 1
+   }
+  }
+ ],
+ "s": {
+  "phong": 0
+ },
+ "veDau": {
+  "phong": 0
+ },
+ "loiThu": {
+  "be": "Kéo thật chậm để không lạc mất hạt phấn nhé.",
+  "lon": "Bấm Tự chạy để ngồi xem cả chuyến đi, hoặc tự kéo và dừng ở chỗ em thích."
+ },
+ "dieuKhien": [
+  {
+   "id": "phong",
+   "loai": "thanh",
+   "ten": "Chuyến đi",
+   "tuChay": 55,
+   "moc": [
+    [
+     0,
+     "Cả bông hoa"
+    ],
+    [
+     0.09,
+     "Nhị và nhụy"
+    ],
+    [
+     0.2,
+     "Đầu nhụy"
+    ],
+    [
+     0.33,
+     "Hạt phấn"
+    ],
+    [
+     0.47,
+     "Trong hạt phấn"
+    ],
+    [
+     0.54,
+     "Ống phấn mọc"
+    ],
+    [
+     0.63,
+     "Vòi nhụy"
+    ],
+    [
+     0.73,
+     "Bầu nhụy"
+    ],
+    [
+     0.81,
+     "Noãn"
+    ],
+    [
+     0.9,
+     "Túi phôi"
+    ],
+    [
+     0.965,
+     "Gặp trứng"
+    ]
+   ]
+  }
+ ],
+ "tin": {
+  "hoa": {
+   "be": "Bông hoa to bằng bàn tay em. Có chú ong đang tới!",
+   "lon": "Bông hoa trong hình rộng hơn 10 xăng-ti-mét. Ong tìm mật và phấn, vô tình mang phấn từ hoa này sang hoa khác."
+  },
+  "nhuy": {
+   "be": "Cây cột ở giữa có nhiều chùm vàng.",
+   "lon": "Các chùm vàng là bao phấn. Năm chấm đỏ trên cùng là đầu nhụy."
+  },
+  "dau": {
+   "be": "Đầu nhụy mềm như nhung, có phấn vàng dính vào.",
+   "lon": "Ở cỡ này phải dùng kính lúp. Mỗi chấm vàng là một hạt phấn."
+  },
+  "phan": {
+   "be": "Ta chọn hạt phấn này. Đi theo nó nhé!",
+   "lon": "Hạt phấn đã tới đầu nhụy, vậy là hoa đã được thụ phấn. Nhưng chuyến đi mới bắt đầu."
+  },
+  "trong": {
+   "be": "Trong hạt phấn có gì nhỉ? Ta cắt ra xem.",
+   "lon": "Từ đây hình được cắt đôi để nhìn bên trong. Hạt phấn thật thì vẫn nguyên."
+  },
+  "moc": {
+   "be": "Hạt phấn mọc ống, chui vào đầu nhụy!",
+   "lon": "Hạt phấn hút nước, phồng lên rồi mọc ống phấn chui vào trong đầu nhụy."
+  },
+  "voi": {
+   "be": "Ống dài mãi, dài mãi, đi xuống dưới.",
+   "lon": "Ống phấn đang đi trong vòi nhụy. Lớp màu hồng đỏ hai bên là ống do các chỉ nhị dính nhau tạo thành."
+  },
+  "bau": {
+   "be": "Tới bầu nhụy rồi. Nhiều noãn quá!",
+   "lon": "Thường mỗi noãn cần một hạt phấn riêng. Muốn có nhiều hạt thì phải có nhiều hạt phấn tới nơi."
+  },
+  "noan": {
+   "be": "Ống tìm được một cái cửa nhỏ xíu.",
+   "lon": "Noãn tiết ra chất dẫn đường để ống phấn tìm tới lỗ noãn."
+  },
+  "gap": {
+   "be": "Hai viên xanh đã tới nơi!",
+   "lon": "Đầu ống phấn vỡ ra, thả hai tế bào đực vào túi phôi."
+  },
+  "xong": {
+   "be": "Gặp nhau rồi! Noãn này sẽ thành hạt.",
+   "lon": "Thụ tinh xong. Noãn lớn thành hạt, bầu lớn thành quả, còn cánh hoa thì héo và rụng."
+  }
+ },
+ "daoSau": [
+  "Thụ phấn và thụ tinh là hai việc khác nhau. Thụ phấn là hạt phấn tới được đầu nhụy. Thụ tinh xảy ra sau đó, khi tế bào đực gặp tế bào trứng trong noãn.",
+  "Đây là mô hình dựng bằng máy tính, không phải ảnh chụp. Kích thước bông hoa và hạt phấn gần với hoa dâm bụt thật; noãn và túi phôi dựng theo sơ đồ chung của cây có hoa. Màu của các tế bào là tô thêm. Nhiều thứ nhỏ được bỏ bớt cho dễ nhìn.",
+  "Khi ống phấn đã vào noãn và thụ tinh xong, noãn không nhận thêm tế bào đực nào nữa. Vì thế mỗi hạt thường chỉ có một hạt phấn làm cha."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 32.1 Reproductive Development and Structure",
+   "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 32.2 Pollination and Fertilization",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Hibiscus rosa-sinensis",
+   "url": "https://en.wikipedia.org/wiki/Hibiscus_rosa-sinensis"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Pollen tube",
+   "url": "https://en.wikipedia.org/wiki/Pollen_tube"
+  }
+ ],
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Hạt phấn tới noãn bằng cách nào?",
+   "chon": [
+    "Lăn xuống như viên bi",
+    "Mọc một cái ống dài",
+    "Nhờ ong mang vào tận nơi"
+   ],
+   "dung": 1,
+   "giai": "Ong chỉ đưa hạt phấn tới đầu nhụy. Từ đó hạt phấn mọc ống xuyên qua vòi nhụy.",
+   "dat": {
+    "phong": 0.6
+   }
+  },
+  {
+   "hoi": "Sau này, phần nào của hoa thành hạt?",
+   "chon": [
+    "Noãn",
+    "Cánh hoa",
+    "Nhị"
+   ],
+   "dung": 0,
+   "giai": "Noãn đã thụ tinh lớn lên thành hạt. Bầu bọc bên ngoài thì thành quả.",
+   "dat": {
+    "phong": 0.86
+   }
+  },
+  {
+   "hoi": "Một bầu nhụy muốn có nhiều hạt thì cần gì?",
+   "chon": [
+    "Chỉ một hạt phấn là đủ",
+    "Nhiều hạt phấn"
+   ],
+   "dung": 1,
+   "giai": "Mỗi ống phấn thường chỉ tới một noãn, nên cần nhiều hạt phấn.",
+   "dat": {
+    "phong": 0.77
+   }
+  }
+ ]
+}

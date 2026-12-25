@@ -90,6 +90,10 @@
 - Cảnh `phong-la`: một thanh Độ phóng đưa bé đi liền mạch từ chiếc lá 10 cm trên cành, qua gân, giọt sương, da lá, lát cắt, tế bào, lục lạp tới chất diệp lục. 12 phần chạm, có thước đo theo cỡ thật. Chuyến thám hiểm `vao-la`. Trạm 4.2 và 4.3 nối sang.
 - Tổng: 14 cảnh, 12 chuyến. Lời chưa có giáo viên duyệt, chưa thử trên điện thoại thật.
 
+## Phóng vào bông hoa (25/12/2026)
+- Cảnh `phong-hoa`: thanh Chuyến đi đưa bé theo một hạt phấn dâm bụt, từ cả bông hoa, đầu nhụy, vào trong hạt phấn, theo ống phấn xuống bầu, vào noãn gặp tế bào trứng. 12 phần chạm, thước đo cỡ thật. Trạm 6.1 nối sang; 6.2 và 6.4 vẫn dùng cảnh `hoa` (từ hoa đến quả).
+- Noãn, túi phôi theo sơ đồ chung của cây có hoa. Lời chưa có giáo viên duyệt, chưa có giọng đọc, chưa thử trên điện thoại thật. Tổng: 15 cảnh, 12 chuyến.
+
 ## Chặng 6, vòng mài giũa 11
 - 0 nặng, 0 vừa. Sửa nốt lỗi nhẹ: câu chữ 1.4, 2.1, 2.4; hai nút gió ở 1.2 nằm cạnh nhau trên điện thoại; liên kết ở Góc thầy cô cao 48px.
 

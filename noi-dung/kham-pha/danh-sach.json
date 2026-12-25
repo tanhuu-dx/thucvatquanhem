@@ -6,6 +6,7 @@
    "ten": "Chui vào trong cây",
    "canh": [
     "phong-la",
+    "phong-hoa",
     "cay",
     "la",
     "te-bao",
@@ -50,6 +51,25 @@
     "luc-lap",
     "chong-dia",
     "diep-luc"
+   ]
+  },
+  {
+   "id": "phong-hoa",
+   "ten": "Phóng vào bông hoa",
+   "hoi": "Hạt phấn bé xíu đi đâu sau khi đậu lên hoa?",
+   "diem": [
+    "canh-hoa",
+    "nhi",
+    "dau-nhuy",
+    "hat-phan",
+    "trong-phan",
+    "ong-phan",
+    "voi-nhuy",
+    "bau-nhuy",
+    "noan",
+    "tui-phoi",
+    "trung",
+    "cuc-nhan"
    ]
   },
   {
@@ -238,7 +258,7 @@
   "4-3": "chuyen-vao-la",
   "4-4": "chuyen-chiec-bay",
   "4-5": "cay-doc",
-  "6-1": "hoa",
+  "6-1": "phong-hoa",
   "6-2": "hoa",
   "6-3": "chuyen-mot-ngay-lam-ong",
   "6-4": "hoa",

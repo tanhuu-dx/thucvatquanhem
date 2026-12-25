@@ -1,0 +1,309 @@
+{
+ "id": "phong-than",
+ "ten": "Phóng vào thân cây",
+ "nen": [
+  "#a98b62",
+  "#3f2d1c"
+ ],
+ "mo": {
+  "be": "Đây là một cái cây to. Em kéo thanh Độ phóng để chui vào thân, tìm con đường nước đi nhé!",
+  "lon": "Kéo thanh Độ phóng, lăn chuột hoặc chụm mở hai ngón tay để đi từ cả cái cây vào tới từng phân tử nước. Nhìn cây thước ở góc hình để biết mình đang ở cỡ nào."
+ },
+ "diem": [
+  {
+   "id": "than",
+   "ten": "Thân cây",
+   "be": "Chiếc cột to đỡ cả tán lá. Nước đi bên trong đó!",
+   "lon": "Thân đỡ cành lá lên cao để đón nắng, và nối rễ với lá. Mỗi ngày nước đi từ rễ, qua thân, lên tận ngọn.",
+   "vi": "Giống tòa nhà vừa có cột chống, vừa có đường ống nước.",
+   "luc": {
+    "phong": 0.08
+   }
+  },
+  {
+   "id": "vo",
+   "ten": "Vỏ cây",
+   "be": "Áo khoác xù xì của cây. Đàn kiến đang leo lên!",
+   "lon": "Lớp ngoài của vỏ là những tế bào bần, có chất không thấm nước. Vỏ giúp cây bớt mất nước và che chở phần sống ở bên trong.",
+   "vi": "Giống chiếc áo mưa dày.",
+   "luc": {
+    "phong": 0.19
+   }
+  },
+  {
+   "id": "vong-go",
+   "ten": "Vòng gỗ",
+   "be": "Các vòng tròn lồng vào nhau. Cây to thêm thì có vòng mới.",
+   "lon": "Đầu mùa lớn nhanh, cây tạo tế bào to, vách mỏng. Cuối mùa tế bào có vách dày nên gỗ sẫm hơn. Ở nơi nóng ẩm quanh năm, vòng gỗ có thể mờ hoặc không rõ.",
+   "vi": "Giống vòng sóng lan ra khi em thả viên sỏi xuống nước.",
+   "luc": {
+    "phong": 0.32
+   },
+   "toi": "than-go",
+   "chuToi": "Đếm vòng gỗ theo tuổi cây"
+  },
+  {
+   "id": "go-loi",
+   "ten": "Gỗ lõi",
+   "be": "Phần gỗ già, sẫm màu ở giữa. Nó không chở nước nữa.",
+   "lon": "Gỗ già ở trong cùng thôi dẫn nước nhưng vẫn góp phần chống đỡ. Phần gỗ sáng màu bao quanh gọi là gỗ giác, đang dẫn nước.",
+   "vi": "Giống cây cột giữa nhà.",
+   "luc": {
+    "phong": 0.32
+   }
+  },
+  {
+   "id": "mach-ray",
+   "ten": "Mạch rây",
+   "be": "Những ống nhỏ màu vàng, chở đường đi nuôi cây.",
+   "lon": "Mạch rây nằm ngay trong vỏ. Nó chở đường lá làm ra tới rễ, quả và những chỗ đang lớn. Giữa hai đốt ống có tấm rây đầy lỗ nhỏ.",
+   "vi": "Giống xe đẩy đi phát đồ ăn khắp nhà.",
+   "luc": {
+    "phong": 0.61
+   }
+  },
+  {
+   "id": "tang-sinh",
+   "ten": "Tầng sinh gỗ",
+   "be": "Lớp xanh mỏng tang này làm cho thân to ra.",
+   "lon": "Các tế bào ở đây luôn phân chia: phía trong thành gỗ, phía ngoài thành mạch rây. Lớp này chỉ dày vài tế bào. Màu xanh là tô thêm cho dễ thấy.",
+   "vi": "Giống đội thợ xây làm việc ở cả hai bên bức tường.",
+   "luc": {
+    "phong": 0.55
+   }
+  },
+  {
+   "id": "tia-go",
+   "ten": "Tia gỗ",
+   "be": "Những dải nằm ngang như hàng gạch.",
+   "lon": "Tia gỗ là những dãy tế bào chạy từ trong ra ngoài. Chúng đưa nước và chất dinh dưỡng đi ngang thân, và cất giữ thức ăn.",
+   "vi": "Giống lối đi ngang nối các dãy nhà.",
+   "luc": {
+    "phong": 0.52
+   }
+  },
+  {
+   "id": "mach-go",
+   "ten": "Mạch gỗ",
+   "be": "Ống nước của cây! Các giọt xanh đang đi lên.",
+   "lon": "Mạch gỗ gồm nhiều tế bào nối đầu vào nhau thành ống dài. Khi làm việc, các tế bào này đã chết và rỗng, chỉ còn lại vách cứng.",
+   "vi": "Giống nhiều ống hút nối vào nhau.",
+   "luc": {
+    "phong": 0.65
+   },
+   "toi": "than-go",
+   "chuToi": "Xem nước chạy khắp thân"
+  },
+  {
+   "id": "cho-noi",
+   "ten": "Chỗ nối ống",
+   "be": "Cái gờ tròn này là chỗ hai đốt ống nối nhau.",
+   "lon": "Trước kia ở đây có vách ngăn. Khi tế bào hoàn thành, vách ngăn mở ra để nước đi suốt, chỉ còn lại gờ tròn. Có loài cây còn giữ vài thanh ngang như bậc thang.",
+   "vi": "Giống khớp nối giữa hai đoạn ống nước.",
+   "luc": {
+    "phong": 0.7
+   }
+  },
+  {
+   "id": "lo-nho",
+   "ten": "Lỗ nhỏ trên vách",
+   "be": "Vách ống có rất nhiều lỗ bé xíu.",
+   "lon": "Đây là những chỗ vách mỏng, để nước đi ngang sang ống bên cạnh. Nếu một ống bị bọt khí làm tắc, nước vẫn có thể vòng qua ống khác.",
+   "vi": "Giống cửa thông giữa hai phòng cạnh nhau.",
+   "luc": {
+    "phong": 0.85
+   }
+  },
+  {
+   "id": "nuoc",
+   "ten": "Phân tử nước",
+   "be": "Nước được làm từ những hạt bé như thế này!",
+   "lon": "Mỗi phân tử nước có một nguyên tử ô-xi (tô xanh dương) và hai nguyên tử hi-đrô (tô trắng). Một giọt nước có nhiều phân tử tới mức không thể đếm hết.",
+   "vi": "Giống viên gạch nhỏ nhất để xây nên giọt nước.",
+   "luc": {
+    "phong": 1
+   }
+  },
+  {
+   "id": "nam-tay",
+   "ten": "Nước nắm tay nhau",
+   "be": "Các hạt nước kéo nhau. Hạt trên đi lên thì hạt dưới đi theo.",
+   "lon": "Chấm vàng là lực hút giữa các phân tử nước. Khi nước bay hơi ở lá, cột nước bị kéo lên. Nhờ các phân tử hút nhau nên cả cột cùng đi mà không đứt.",
+   "vi": "Giống đoàn bạn nắm tay nhau leo dốc.",
+   "luc": {
+    "phong": 1
+   },
+   "toi": "phong-la",
+   "chuToi": "Lên lá xem nước bay ra từ đâu"
+  }
+ ],
+ "s": {
+  "phong": 0
+ },
+ "veDau": {
+  "phong": 0
+ },
+ "loiThu": {
+  "be": "Kéo thật chậm để không bỏ lỡ gì nhé.",
+  "lon": "Bấm Tự chạy để ngồi xem cả chuyến đi, hoặc tự kéo và dừng ở chỗ em thích."
+ },
+ "dieuKhien": [
+  {
+   "id": "phong",
+   "loai": "thanh",
+   "ten": "Độ phóng",
+   "tuChay": 55,
+   "moc": [
+    [
+     0,
+     "Cả cái cây"
+    ],
+    [
+     0.09,
+     "Vỏ cây"
+    ],
+    [
+     0.22,
+     "Khoét thân"
+    ],
+    [
+     0.37,
+     "Các lớp"
+    ],
+    [
+     0.47,
+     "Những chiếc ống"
+    ],
+    [
+     0.57,
+     "Mạch rây, mạch gỗ"
+    ],
+    [
+     0.66,
+     "Trong ống"
+    ],
+    [
+     0.77,
+     "Lỗ nhỏ"
+    ],
+    [
+     0.875,
+     "Lặn vào nước"
+    ],
+    [
+     0.965,
+     "Phân tử nước"
+    ]
+   ]
+  }
+ ],
+ "tin": {
+  "cay": {
+   "be": "Cây cao hơn cả ngôi nhà. Nước lên ngọn bằng cách nào nhỉ?",
+   "lon": "Cây trong hình cao khoảng 9 mét. Cây cao nhất thế giới cao gần 116 mét, và nước vẫn lên tới ngọn."
+  },
+  "vo": {
+   "be": "Vỏ cây nứt thành từng mảng. Kiến bò trên đó kìa!",
+   "lon": "Thân to dần lên nên lớp vỏ già bên ngoài bị nứt ra thành rãnh."
+  },
+  "khoet": {
+   "be": "Ta khoét thử một góc để nhìn vào trong. Cây thật thì đừng làm thế nhé!",
+   "lon": "Mặt nằm ngang cho thấy các vòng gỗ, mặt đứng cho thấy thớ gỗ chạy dọc. Đây chỉ là hình trong máy; cắt vào thân sẽ làm cây bị thương."
+  },
+  "lop": {
+   "be": "Từ ngoài vào: vỏ nâu, lớp cam, rồi tới gỗ.",
+   "lon": "Vệt xanh dương là nước đi lên trong gỗ. Vệt vàng là đường đi trong mạch rây, sát vỏ."
+  },
+  "ong": {
+   "be": "Gỗ không đặc đâu! Có rất nhiều lỗ ống.",
+   "lon": "Mỗi lỗ tròn là miệng một ống mạch gỗ. Nhìn mặt đứng, em thấy ống chạy dọc."
+  },
+  "mach": {
+   "be": "Bên vàng chở đường, bên xanh chở nước.",
+   "lon": "Hai hệ ống nằm hai bên tầng sinh gỗ. Mạch rây là tế bào sống, còn mạch gỗ đã chết và rỗng."
+  },
+  "trong": {
+   "be": "Ta vào trong ống nước rồi! Nước đang đi lên.",
+   "lon": "Ống này rộng khoảng một phần tám mi-li-mét. Cây không có máy bơm: nước chủ yếu được kéo từ trên lá xuống."
+  },
+  "lo": {
+   "be": "Vách ống có nhiều cửa sổ bé tí.",
+   "lon": "Mỗi lỗ chỉ rộng vài micrômét, nhỏ hơn sợi tóc rất nhiều."
+  },
+  "lan": {
+   "be": "Lặn xuống nước nào! Bé hơn, bé hơn nữa...",
+   "lon": "Ta đang đi qua quãng không còn thấy được bằng kính hiển vi thường."
+  },
+  "nuoc": {
+   "be": "Tới nơi! Các hạt nước đang nắm tay nhau.",
+   "lon": "Ta đã phóng to hàng tỉ lần. Nhờ các phân tử nước hút nhau, cả cột nước dài được kéo lên tới ngọn cây."
+  }
+ },
+ "daoSau": [
+  "Lá thoát hơi nước thì kéo nước từ dưới lên, giống khi em hút nước bằng ống hút. Việc kéo này nhờ nắng và không khí khô, cây hầu như không phải tốn sức.",
+  "Nếu có bọt khí lọt vào, cột nước trong ống có thể bị đứt và ống ấy thôi dẫn nước. Cây có rất nhiều ống nên vẫn sống được.",
+  "Đây là mô hình dựng bằng máy tính, không phải ảnh chụp. Kích thước ống lấy theo cỡ thường gặp ở cây gỗ lá rộng; mỗi loài mỗi khác. Màu của các lớp mỏng, của nước, của đường và của phân tử là tô thêm. Phân tử nước thật chuyển động nhanh hơn nhiều, lúc nắm lúc buông liên tục."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 30.2 Stems",
+   "url": "https://openstax.org/books/biology-2e/pages/30-2-stems"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+   "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Vessel element",
+   "url": "https://en.wikipedia.org/wiki/Vessel_element"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 2.2 Water",
+   "url": "https://openstax.org/books/biology-2e/pages/2-2-water"
+  }
+ ],
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Nước đi lên cây bằng đường nào?",
+   "chon": [
+    "Theo mạch gỗ trong thân",
+    "Bò ngoài vỏ cây",
+    "Theo mạch rây"
+   ],
+   "dung": 0,
+   "giai": "Mạch gỗ là những ống rỗng nối nhau từ rễ lên tới lá. Mạch rây thì chở đường.",
+   "dat": {
+    "phong": 0.65
+   }
+  },
+  {
+   "hoi": "Cái gì kéo nước lên tận ngọn cây?",
+   "chon": [
+    "Một cái máy bơm trong rễ",
+    "Lá thoát hơi nước nên kéo nước lên",
+    "Đàn kiến"
+   ],
+   "dung": 1,
+   "giai": "Nước bay hơi ở lá, kéo theo cả cột nước vì các phân tử nước hút nhau.",
+   "dat": {
+    "phong": 1
+   },
+   "xem": "nam-tay"
+  },
+  {
+   "hoi": "Lớp nào làm cho thân cây to ra?",
+   "chon": [
+    "Gỗ lõi",
+    "Tầng sinh gỗ",
+    "Lớp vỏ nứt bên ngoài"
+   ],
+   "dung": 1,
+   "giai": "Tầng sinh gỗ là lớp mỏng nằm giữa gỗ và mạch rây, luôn tạo tế bào mới.",
+   "dat": {
+    "phong": 0.55
+   },
+   "xem": "tang-sinh"
+  }
+ ]
+}

@@ -99,8 +99,8 @@ export function dungMay(cho, moDul, { tt, khiChon, khiDung, khiLam, khiDat }) {
   function datThuoc() {
     if (!thuoc) return; const { that, lan } = c.thuoc(), px = h0 / (2 * Math.tan(T.MathUtils.degToRad(mat.fov / 2)) * mat.position.distanceTo(dk.target)) / that; // số điểm ảnh cho một micrômét
     const tho = 105 / px, m = 10 ** Math.floor(Math.log10(tho)), dai = [5, 2, 1].map(x => x * m).find(x => x <= tho), chu = (x, n = 7) => x.toLocaleString('vi-VN', { maximumFractionDigits: n });
-    thuoc.children[1].style.width = `${(dai * px).toFixed(1)}px`; thuoc.children[0].textContent = dai >= 1e4 ? `${chu(dai / 1e4)} cm` : dai >= 100 ? `${chu(dai / 1e3)} mm` : dai >= 1 ? `${chu(dai)} micrômét` : `${chu(dai * 1000)} nanômét`;
-    const tron2 = 10 ** Math.max(0, Math.floor(Math.log10(lan)) - 1); thuoc.children[2].textContent = lan < 1.15 ? c.tenDau ?? 'Cả chiếc lá' : `Phóng ${chu(lan < 10 ? Math.round(lan * 10) / 10 : Math.round(lan / tron2) * tron2)} lần`;
+    thuoc.children[1].style.width = `${(dai * px).toFixed(1)}px`; thuoc.children[0].textContent = dai >= 1e6 ? `${chu(dai / 1e6)} m` : dai >= 1e4 ? `${chu(dai / 1e4)} cm` : dai >= 100 ? `${chu(dai / 1e3)} mm` : dai >= 1 ? `${chu(dai)} micrômét` : `${chu(dai * 1000)} nanômét`;
+    const tron2 = 10 ** Math.max(0, Math.floor(Math.log10(lan)) - 1); thuoc.children[2].textContent = lan < 1.15 ? c.tenDau ?? 'Cả chiếc lá' : lan >= 1e6 ? `Phóng ${lan >= 1e9 ? `${chu(lan / 1e9, 1)} tỉ` : `${chu(lan / 1e6, lan < 1e7 ? 1 : 0)} triệu`} lần` : `Phóng ${chu(lan < 10 ? Math.round(lan * 10) / 10 : Math.round(lan / tron2) * tron2)} lần`;
   }
 
   // Chạm thẳng lên hình: cảnh có phản ứng riêng thì theo cảnh, không thì chọn chốt gần ngón tay nhất

@@ -7,6 +7,7 @@
    "canh": [
     "phong-la",
     "phong-hoa",
+    "phong-than",
     "cay",
     "la",
     "te-bao",
@@ -70,6 +71,25 @@
     "tui-phoi",
     "trung",
     "cuc-nhan"
+   ]
+  },
+  {
+   "id": "phong-than",
+   "ten": "Phóng vào thân cây",
+   "hoi": "Nước leo lên tận ngọn cây bằng cách nào?",
+   "diem": [
+    "than",
+    "vo",
+    "vong-go",
+    "go-loi",
+    "mach-ray",
+    "tang-sinh",
+    "tia-go",
+    "mach-go",
+    "cho-noi",
+    "lo-nho",
+    "nuoc",
+    "nam-tay"
    ]
   },
   {
@@ -249,7 +269,7 @@
   "2-3": "chuyen-dem-xuong-rong",
   "2-5": "cay",
   "3-1": "re",
-  "3-2": "chuyen-giot-nuoc",
+  "3-2": "phong-than",
   "3-3": "chuyen-la-biet-so",
   "3-4": "chuyen-cuoc-dua-hat",
   "3-5": "chuyen-tham-tu-go",

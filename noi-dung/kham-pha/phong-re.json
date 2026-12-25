@@ -1,0 +1,330 @@
+{
+ "id": "phong-re",
+ "ten": "Phóng vào bộ rễ",
+ "nen": [
+  "#a07a50",
+  "#2e1f15"
+ ],
+ "mo": {
+  "be": "Dưới đất có cả một thế giới! Em kéo thanh Độ phóng để theo giọt nước chui vào rễ nhé.",
+  "lon": "Kéo thanh Độ phóng, lăn chuột hoặc chụm mở hai ngón tay để đi từ cây con vào tới ống dẫn nước giữa rễ. Nhìn cây thước ở góc hình để biết mình đang ở cỡ nào."
+ },
+ "diem": [
+  {
+   "id": "cay-con",
+   "ten": "Cây con",
+   "be": "Trên mặt đất là thân và lá. Phần dưới đất cũng to lắm!",
+   "lon": "Lá thoát hơi nước suốt ngày, nên cây cần rễ lấy nước bù vào liên tục.",
+   "vi": "Giống ngôi nhà có cả tầng hầm.",
+   "luc": {
+    "phong": 0
+   }
+  },
+  {
+   "id": "re-cai",
+   "ten": "Rễ cái",
+   "be": "Chiếc rễ to nhất, đâm thẳng xuống đất.",
+   "lon": "Cây này có rễ cọc: một rễ cái to và nhiều rễ con. Rễ giữ cây đứng vững khi gió thổi.",
+   "vi": "Giống chiếc cọc giữ lều.",
+   "luc": {
+    "phong": 0.05
+   }
+  },
+  {
+   "id": "re-con",
+   "ten": "Rễ con",
+   "be": "Từ rễ to mọc ra nhiều rễ nhỏ, tỏa đi khắp nơi.",
+   "lon": "Rễ con rẽ nhánh nhiều lần để tìm nước và chất khoáng ở nhiều chỗ trong đất.",
+   "vi": "Giống các con hẻm tỏa ra từ đường lớn.",
+   "luc": {
+    "phong": 0.1
+   }
+  },
+  {
+   "id": "long-hut",
+   "ten": "Lông hút",
+   "be": "Những sợi tơ trắng mọc quanh rễ. Chúng uống nước cho cây!",
+   "lon": "Mỗi sợi là một phần kéo dài của một tế bào ở lớp ngoài cùng. Hàng nghìn sợi làm chỗ rễ chạm vào đất rộng ra rất nhiều.",
+   "vi": "Giống bàn chải có nhiều sợi mềm.",
+   "luc": {
+    "phong": 0.28
+   },
+   "toi": "re",
+   "chuToi": "Thử giấu lông hút xem sao"
+  },
+  {
+   "id": "chop",
+   "ten": "Chóp rễ",
+   "be": "Chiếc mũ bảo hiểm khi rễ chui vào đất.",
+   "lon": "Chóp rễ che phần non bên trong. Lớp ngoài bị đất cọ bong ra, và rễ luôn làm ra lớp mới.",
+   "vi": "Giống mũ của chú thợ mỏ.",
+   "luc": {
+    "phong": 0.36
+   }
+  },
+  {
+   "id": "vung-chia",
+   "ten": "Vùng phân chia",
+   "be": "Nơi các tế bào mới ra đời, còn bé tí.",
+   "lon": "Tế bào ở đây nhỏ và chia đôi liên tục. Chấm sẫm trong mỗi ô là nhân. Màu hồng là tô thêm cho dễ thấy.",
+   "vi": "Giống lò nướng bánh ra mẻ mới không ngừng.",
+   "luc": {
+    "phong": 0.36
+   }
+  },
+  {
+   "id": "vung-dai",
+   "ten": "Vùng dài ra",
+   "be": "Các tế bào dài dần ra, đẩy đầu rễ đi xuống.",
+   "lon": "Tế bào không cần chia thêm, chỉ dài ra thôi cũng đủ đẩy chóp rễ xuyên qua đất.",
+   "vi": "Giống chiếc lò xo đang giãn.",
+   "luc": {
+    "phong": 0.35
+   }
+  },
+  {
+   "id": "giot-dat",
+   "ten": "Nước trong đất",
+   "be": "Lớp xanh mỏng bọc quanh hạt đất là nước đấy!",
+   "lon": "Trong đất ẩm, nước bám thành màng mỏng quanh từng hạt đất. Lông hút len vào khe giữa các hạt để chạm tới màng nước. Chấm vàng là chất khoáng tan trong nước.",
+   "vi": "Giống giọt sương bám quanh viên sỏi.",
+   "luc": {
+    "phong": 0.54
+   }
+  },
+  {
+   "id": "trong-long",
+   "ten": "Bên trong lông hút",
+   "be": "Ta ở trong một sợi lông hút. Phần xanh là túi nước!",
+   "lon": "Cả sợi lông này chỉ là một tế bào: có nhân màu hồng tím, và một túi lớn chứa nước gọi là không bào. Sợi rộng khoảng 16 micrômét.",
+   "vi": "Giống chiếc bong bóng dài đựng nước.",
+   "luc": {
+    "phong": 0.62
+   }
+  },
+  {
+   "id": "nhu-mo",
+   "ten": "Lớp vỏ rễ",
+   "be": "Nhiều ô tròn xếp cạnh nhau. Nước đi qua từng ô.",
+   "lon": "Lớp này dày, gồm nhiều tế bào to, là nơi cất thức ăn dự trữ. Nước đi xuyên qua hoặc len giữa các tế bào để vào trong.",
+   "vi": "Giống nhiều căn phòng thông nhau.",
+   "luc": {
+    "phong": 0.71
+   }
+  },
+  {
+   "id": "dai-chan",
+   "ten": "Đai chắn",
+   "be": "Vạch đỏ là hàng rào! Nước phải đi qua cửa kiểm tra.",
+   "lon": "Giữa các tế bào của lớp này có đai sáp không cho nước len qua khe. Nước buộc phải đi xuyên qua tế bào, nhờ đó rễ giữ lại được nhiều chất không cần. Màu đỏ là tô thêm.",
+   "vi": "Giống cổng soát vé.",
+   "luc": {
+    "phong": 0.8
+   }
+  },
+  {
+   "id": "mach-go",
+   "ten": "Ống dẫn nước",
+   "be": "Các ống xanh ở giữa rễ. Nước vào tới đích rồi!",
+   "lon": "Đây là mạch gỗ. Ở nhiều loài cây như cây đậu, các ống xếp thành hình chữ X. Những ô cam nằm giữa các cánh là mạch rây, chở đường từ lá xuống nuôi rễ.",
+   "vi": "Giống ống nước chính của tòa nhà.",
+   "luc": {
+    "phong": 0.89
+   }
+  },
+  {
+   "id": "len-than",
+   "ten": "Đi lên thân",
+   "be": "Nước chảy lên trên, tới thân rồi tới lá!",
+   "lon": "Lá thoát hơi nước nên kéo cả cột nước đi lên. Ống trong rễ nối liền với ống trong thân.",
+   "vi": "Giống thang máy chỉ đi lên.",
+   "luc": {
+    "phong": 1
+   },
+   "toi": "phong-than",
+   "chuToi": "Theo nước vào thân cây"
+  }
+ ],
+ "s": {
+  "phong": 0
+ },
+ "veDau": {
+  "phong": 0
+ },
+ "loiThu": {
+  "be": "Kéo thật chậm để không bỏ lỡ gì nhé.",
+  "lon": "Bấm Tự chạy để ngồi xem cả chuyến đi, hoặc tự kéo và dừng ở chỗ em thích."
+ },
+ "dieuKhien": [
+  {
+   "id": "phong",
+   "loai": "thanh",
+   "ten": "Độ phóng",
+   "tuChay": 55,
+   "moc": [
+    [
+     0,
+     "Cả cây con"
+    ],
+    [
+     0.045,
+     "Bộ rễ"
+    ],
+    [
+     0.14,
+     "Một rễ con"
+    ],
+    [
+     0.235,
+     "Lông hút"
+    ],
+    [
+     0.31,
+     "Đầu rễ"
+    ],
+    [
+     0.4,
+     "Cắt ngang rễ"
+    ],
+    [
+     0.49,
+     "Hạt đất và nước"
+    ],
+    [
+     0.585,
+     "Trong lông hút"
+    ],
+    [
+     0.655,
+     "Các lớp của rễ"
+    ],
+    [
+     0.75,
+     "Đai chắn"
+    ],
+    [
+     0.84,
+     "Ống dẫn nước"
+    ],
+    [
+     0.94,
+     "Đi lên thân"
+    ]
+   ]
+  }
+ ],
+ "tin": {
+  "cay": {
+   "be": "Cây đứng vững nhờ phần mình không thấy.",
+   "lon": "Ta cắt đứng khối đất trong máy để nhìn thấy bộ rễ."
+  },
+  "bo-re": {
+   "be": "Rễ tỏa khắp nơi để tìm nước.",
+   "lon": "Một rễ cái to, nhiều rễ con nhỏ dần. Đầu mỗi rễ con vẫn đang dài thêm."
+  },
+  "soi": {
+   "be": "Đi theo một chiếc rễ con nào!",
+   "lon": "Càng gần đầu, rễ càng non và càng nhỏ."
+  },
+  "long": {
+   "be": "Quanh rễ có lớp lông trắng mịn.",
+   "lon": "Lông hút mọc ở đoạn phía trên đầu rễ một chút. Chỗ đầu rễ đang dài ra thì chưa có."
+  },
+  "dau": {
+   "be": "Đầu rễ được bổ dọc. Tế bào bé ở dưới, dài ở trên.",
+   "lon": "Từ dưới lên: chóp rễ, vùng phân chia, vùng dài ra. Cả ba nằm trong khoảng một xăng-ti-mét cuối cùng."
+  },
+  "cat": {
+   "be": "Giờ ta cắt ngang rễ. Có sợi lông hút thò ra bên phải kìa!",
+   "lon": "Bên phải là một sợi lông hút còn nguyên, nối với một ô ở lớp ngoài cùng."
+  },
+  "dat": {
+   "be": "Lông hút len giữa các hạt đất để tìm nước.",
+   "lon": "Các giọt xanh là nước, giọt vàng là chất khoáng. Chúng đi qua vách mỏng để vào trong sợi lông."
+  },
+  "trong": {
+   "be": "Ta đang ở trong một tế bào dài ngoằng.",
+   "lon": "Lông hút không có màu xanh lá, vì ở dưới đất tối, nó không làm việc quang hợp."
+  },
+  "lop": {
+   "be": "Nhìn từ trên xuống: ngoài là lớp vỏ, giữa là các ống.",
+   "lon": "Từ ngoài vào: lớp ngoài cùng, lớp vỏ dày, lớp nội bì có đai chắn, rồi tới trụ giữa."
+  },
+  "gac": {
+   "be": "Nước không len qua khe được nữa, phải đi xuyên qua ô.",
+   "lon": "Lớp tế bào này giống trạm kiểm soát, quyết định chất nào được vào sâu."
+  },
+  "giua": {
+   "be": "Tới nơi rồi! Nước vào ống.",
+   "lon": "Mạch gỗ là ống rỗng. Mạch rây nằm xen giữa các cánh của hình chữ X."
+  },
+  "len": {
+   "be": "Nước lên thân, lên lá. Cảm ơn rễ nhé!",
+   "lon": "Theo tiếp chuyến đi ở cảnh Phóng vào thân cây."
+  }
+ },
+ "daoSau": [
+  "Khi nhổ cây con để trồng lại, nhiều lông hút bị đứt dù rễ trông còn nguyên. Vì vậy cây mới trồng hay héo mấy ngày. Bứng cả bầu đất thì giữ được nhiều lông hút hơn.",
+  "Rễ cũng cần thở. Ô-xi nằm trong khe giữa các hạt đất. Đất ngập lâu, khe đầy nước, rễ thiếu ô-xi và cây có thể chết.",
+  "Chất khoáng tan trong nước là thứ cây cần với lượng nhỏ, như muối trong bữa ăn. Phần lớn thức ăn của cây do lá tự làm ra nhờ nắng, không phải lấy từ đất.",
+  "Đây là mô hình dựng bằng máy tính, không phải ảnh chụp. Kích thước lấy theo cỡ thường gặp; mỗi loài mỗi khác. Màu của tế bào, đai chắn, nước và chất khoáng là tô thêm. Rễ các cây họ hàng của lúa, ngô xếp ống thành vòng tròn chứ không thành chữ X."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 30.3 Roots",
+   "url": "https://openstax.org/books/biology-2e/pages/30-3-roots"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+   "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+  },
+  {
+   "ten": "Wikipedia tiếng Anh, Root hair",
+   "url": "https://en.wikipedia.org/wiki/Root_hair"
+  }
+ ],
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Phần nào của rễ uống nhiều nước nhất?",
+   "chon": [
+    "Chóp rễ",
+    "Lông hút",
+    "Rễ cái to"
+   ],
+   "dung": 1,
+   "giai": "Lông hút rất nhiều và rất mảnh, chạm vào nước ở khắp các khe đất.",
+   "dat": {
+    "phong": 0.54
+   }
+  },
+  {
+   "hoi": "Đai chắn màu đỏ dùng để làm gì?",
+   "chon": [
+    "Giữ cho rễ ấm",
+    "Bắt nước đi xuyên qua tế bào để kiểm soát",
+    "Làm rễ dài ra"
+   ],
+   "dung": 1,
+   "giai": "Đai chắn bịt khe giữa các tế bào, nên nước và chất tan phải qua tế bào mới vào được ống.",
+   "dat": {
+    "phong": 0.8
+   },
+   "xem": "dai-chan"
+  },
+  {
+   "hoi": "Đầu rễ chui sâu xuống đất nhờ đâu?",
+   "chon": [
+    "Tế bào dài ra và đẩy xuống",
+    "Lông hút bò đi",
+    "Nước kéo xuống"
+   ],
+   "dung": 0,
+   "giai": "Tế bào ở vùng dài ra kéo dài, đẩy chóp rễ xuyên qua đất.",
+   "dat": {
+    "phong": 0.35
+   },
+   "xem": "vung-dai"
+  }
+ ]
+}

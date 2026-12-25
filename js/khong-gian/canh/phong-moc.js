@@ -81,10 +81,10 @@ float mo=dom(vec2(vP.x,0.))*(1.-smoothstep(1.,6.5,-vP.y+(fb(vP.xy*.8)-.5)*4.)); 
   const HSOI = `float an=atan(vP.z,vP.x), so_=sin(an*13.+sin(vP.y*2.2)*.5), dau_=smoothstep(1.,.55,abs(vP.y)); float hv=so_*dau_; vec3 mb=mix(vec3(.30,.31,.22),vec3(.72,.70,.50),.5+.5*so_*dau_); diffuseColor.rgb*=pow(mb,vec3(1.3))*1.7;`;
   const mBt = () => chen(bong('#ffffff', { roughness: 0.42, emissive: '#5a5a3c', emissiveIntensity: 0.16 }), 'mocBt', '', HSOI, { amp: 0.00025 });
   const NBT = mayTinh ? 1500 : 900, bt = []; while (bt.length < NBT) { const v = V(r() * 2 - 1, r() * 2 - 1, r() * 2 - 1), l = v.length(); if (l > 1 || l < 0.1) continue; v.multiplyScalar(RB - 7); if (v.length() < RB - 34 || v.distanceTo(loi.position) < 63 || v.y < -72) { if (v.length() > RB - 7 || v.distanceTo(loi.position) < 63 || v.y < -72 || r() < 0.75) continue; } bt.push({ p: v, e: new T.Euler(r() * 6, r() * 6, r() * 6), n: r(), t: r(), s: 0.85 + r() * 0.3 }); }
-  const hBt = new T.IcosahedronGeometry(1, 2).scale(4.3, 5.4, 4.3), kBt = ban(new T.SphereGeometry(1, 16, 12), mBt(), NBT, () => {}); boc.add(kBt); void hBt; const mauBt = bt.map(b => new T.Color().setHSL(0.14 + b.t * 0.06, 0.12, 0.62 + b.n * 0.3)); kBt.datLai(i => mauBt[i]);
+  const kBt = ban(new T.SphereGeometry(1, 16, 12), mBt(), NBT, () => {}); boc.add(kBt); const mauBt = bt.map(b => new T.Color().setHSL(0.14 + b.t * 0.06, 0.12, 0.62 + b.n * 0.3)); kBt.datLai(i => mauBt[i]);
 
   // ---- Bào tử được chọn: bay, rơi, nở ra, mọc ống mầm ----
-  const mot = nhom([0, 0, 0], 1, 0, 9000), btC = khoi(new T.SphereGeometry(1, 72, 52), chen(bong('#ffffff', { roughness: 0.4, emissive: '#6a6844', emissiveIntensity: 0.2 }), 'mocBtC', '', `${HSOI} hv+=fb(vec2(an*6.,vP.y*7.))*.5;`, { amp: 0.0006 })); mot.add(btC); const DAU = V(155, 2070, 62).toArray().map((x, i) => [62, 2050, 60][i]);
+  const mot = nhom([0, 0, 0], 1, 0, 9000), btC = khoi(new T.SphereGeometry(1, 72, 52), chen(bong('#ffffff', { roughness: 0.4, emissive: '#6a6844', emissiveIntensity: 0.2 }), 'mocBtC', '', `${HSOI} hv+=fb(vec2(an*6.,vP.y*7.))*.5;`, { amp: 0.0006 })); mot.add(btC); const DAU = [62, 2050, 60];
   const vet = ban(new T.SphereGeometry(1, 8, 6), new T.MeshBasicMaterial({ color: '#fff6d8', transparent: true, opacity: 0.65, depthWrite: false }), 26, () => {}, false); g.add(vet);
   // Bụi bào tử bay cùng
   const NB = 60, bay = Array.from({ length: NB }, () => [r() * 2 - 1, r() * 2 - 1, r() * 2 - 1, r(), 0.6 + r() * 0.7]), kBay = ban(new T.SphereGeometry(1, 14, 10), mBt(), NB, () => {}, false); canh.add(kBay);

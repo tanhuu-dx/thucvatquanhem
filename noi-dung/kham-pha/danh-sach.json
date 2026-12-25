@@ -8,6 +8,7 @@
     "phong-la",
     "phong-hoa",
     "phong-than",
+    "phong-re",
     "cay",
     "la",
     "te-bao",
@@ -96,6 +97,26 @@
     "lo-nho",
     "nuoc",
     "nam-tay"
+   ]
+  },
+  {
+   "id": "phong-re",
+   "ten": "Phóng vào bộ rễ",
+   "hoi": "Rễ uống nước bằng cách nào?",
+   "diem": [
+    "cay-con",
+    "re-cai",
+    "re-con",
+    "long-hut",
+    "chop",
+    "vung-chia",
+    "vung-dai",
+    "giot-dat",
+    "trong-long",
+    "nhu-mo",
+    "dai-chan",
+    "mach-go",
+    "len-than"
    ]
   },
   {
@@ -293,7 +314,7 @@
   "2-1": "xuong-rong",
   "2-3": "chuyen-dem-xuong-rong",
   "2-5": "cay",
-  "3-1": "re",
+  "3-1": "phong-re",
   "3-2": "phong-than",
   "3-3": "chuyen-la-biet-so",
   "3-4": "chuyen-cuoc-dua-hat",

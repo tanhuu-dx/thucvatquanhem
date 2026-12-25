@@ -165,3 +165,18 @@
  .con-dau{width:130px;height:130px}
 }
 .viec3d:focus{outline:none}
+/* Bảng nối các phần của một cây */
+.ghep-cay{margin:18px 0;padding:14px 16px 16px;border-radius:var(--bo);background:#e6f4da}
+.ghep-cay h2{margin:0 0 8px}
+.ghep-cay ul{list-style:none;margin:0 0 10px;padding:0}
+.nam-phan{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.nam-phan a{display:grid;justify-items:center;gap:2px;min-height:48px;padding:4px;border-radius:14px;border:3px solid transparent;color:var(--chu);text-decoration:none;font-weight:700}
+.nam-phan img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:10px;filter:grayscale(.85) opacity(.65)}
+.nam-phan .xem img{filter:none}
+.nam-phan [aria-current]{border-color:var(--la-dam);background:#fff}
+.loi-noi{display:grid;gap:8px}
+.loi-noi a{display:block;min-height:48px;padding:8px 12px;border-radius:14px;border-left:7px solid var(--la-dam);background:#fff;color:var(--chu);text-decoration:none}
+.loi-noi .nuoc{border-color:#2f7fc4}.loi-noi .ngot{border-color:#c98200}.loi-noi .doi{border-color:#b23a6b}
+.loi-noi b,.loi-noi span{display:block}
+.loi-noi a:hover,.nam-phan a:hover{background:#fdf8e6}
+.du-cay{padding:10px 14px;border-radius:14px;background:#fff;font-weight:600}

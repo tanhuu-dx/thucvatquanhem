@@ -3,13 +3,19 @@
  "ghiChu": "Phần này có nhiều điều vượt ra ngoài chương trình tiểu học. Nội dung đang chờ thầy cô góp ý.",
  "nhom": [
   {
-   "ten": "Chui vào trong cây",
+   "ten": "Ghép cả cái cây",
    "canh": [
+    "mot-cay",
+    "phong-re",
+    "phong-than",
     "phong-la",
     "phong-hoa",
-    "phong-qua",
-    "phong-than",
-    "phong-re",
+    "phong-qua"
+   ]
+  },
+  {
+   "ten": "Chui vào trong cây",
+   "canh": [
     "cay",
     "la",
     "te-bao",
@@ -43,6 +49,20 @@
   }
  ],
  "canh": [
+  {
+   "id": "mot-cay",
+   "ten": "Một cây, nhiều lối vào",
+   "hoi": "Các phần của cây giúp nhau thế nào?",
+   "diem": [
+    "re",
+    "than",
+    "la",
+    "hoa",
+    "qua",
+    "hat",
+    "con"
+   ]
+  },
   {
    "id": "phong-la",
    "ten": "Phóng vào chiếc lá",

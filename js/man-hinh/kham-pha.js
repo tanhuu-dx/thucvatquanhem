@@ -37,13 +37,29 @@ function chonCanh(ds, th) {
     tao('p', { class: 'phu' }, ds.ghiChu));
 }
 
+// Bảng nối các phần của một cây: năm phần đã ghé hay chưa, và từ phần đang xem đi được sang đâu
+function ghepCay(id, ds, noi) {
+  const phan = noi.phan.map(p => p.id); if (id !== noi.goc && !phan.includes(id)) return null;
+  const nut_ = tao('section', { class: 'ghep-cay' }), ghe = p => ds.canh.find(c => c.id === p).diem.some(d => daXem(p, d));
+  const ve = () => {
+    const du = phan.every(ghe);
+    nut_.replaceChildren(...[tao('h2', {}, noi.ten),
+      tao('ul', { class: 'nam-phan' }, noi.phan.map(p => tao('li', {}, tao('a', { href: `#/kham-pha/${p.id}`, class: ghe(p.id) ? 'xem' : '', 'aria-current': p.id === id && 'page' }, tao('img', { src: `tranh/kham-pha/${p.id}.webp`, alt: '', width: 640, height: 440 }), tao('span', {}, p.ten), ghe(p.id) && tao('span', { class: 'an-di' }, ' (đã ghé)'))))),
+      du && tao('p', { class: 'du-cay' }, theoMuc(noi.du)),
+      noi.noi[id] && tao('p', {}, theoMuc(noi.loi)),
+      noi.noi[id] && tao('ul', { class: 'loi-noi' }, noi.noi[id].map(n => tao('li', {}, tao('a', { href: `#/kham-pha/${n.den}`, class: n.duong }, tao('b', {}, `${noi.duong[n.duong]}: sang ${noi.phan.find(p => p.id === n.den).ten.toLowerCase()}`), tao('span', {}, theoMuc(n)))))),
+      id !== noi.goc && tao('p', {}, tao('a', { class: 'nut', href: `#/kham-pha/${noi.goc}` }, 'Về cây chung'))].filter(Boolean));
+  };
+  ve(); return { nut: nut_, ve };
+}
+
 // kenh: khi cảnh nằm trong một chuyến thám hiểm, mọi việc bé làm được báo về cho chuyến đi
 async function canh3d(muc, ds, kenh) {
-  const id = muc.id, tt = await taiJson(`noi-dung/kham-pha/${id}.json`);
+  const id = muc.id, [tt, noi] = await Promise.all([taiJson(`noi-dung/kham-pha/${id}.json`), taiJson('noi-dung/kham-pha/noi.json')]);
   const san = tao('div', { class: 'san3d' }), cho = tao('p', { class: 'cho3d', role: 'status' }, 'Đang dựng mô hình…');
   const doc = tao('div', { class: 'doc3d', 'aria-live': 'polite' }), chuTin = tao('p', { class: 'tin3d', 'aria-live': 'polite', hidden: true });
   const dem = tao('span', { class: 'phu' });
-  const s = { ...tt.s, ...kenh?.s };
+  const s = { ...tt.s, ...kenh?.s }, ghep = kenh ? null : ghepCay(id, ds, noi);
   let may = null, dangChon = null, tinCu = '', dungTuChay = () => {};
 
   const chip = tt.diem.map(d => nut(d.ten, () => chon(dangChon === d.id ? null : d.id), { class: `nut chip ${daXem(id, d.id) ? 'xem' : ''}`, 'aria-pressed': 'false' }));
@@ -52,7 +68,7 @@ async function canh3d(muc, ds, kenh) {
     dangChon = m; const i = tt.diem.findIndex(d => d.id === m), d = tt.diem[i];
     chip.forEach((c, k) => c.setAttribute('aria-pressed', String(k === i)));
     if (d) {
-      const truoc = tt.diem.every(x => daXem(id, x.id)); ghiViec('khamPha', `${id}:${m}`); chip[i].classList.add('xem');
+      const truoc = tt.diem.every(x => daXem(id, x.id)); ghiViec('khamPha', `${id}:${m}`); chip[i].classList.add('xem'); ghep?.ve();
       const cau = theoMuc(d.tung?.[s[tt.tungTheo]] ?? d), het = tt.diem.every(x => daXem(id, x.id));
       doc.replaceChildren(...[tao('h2', {}, d.ten), tao('p', {}, cau), d.vi && tao('p', { class: 'vi3d' }, d.vi), d.toi && !kenh && tao('p', {}, tao('a', { class: 'nut chinh', href: `#/kham-pha/${d.toi}`, onclick: e => lanToi(e, m, d.toi) }, d.chuToi)), nutLoa(`${d.ten}. ${cau} ${d.vi ?? ''}`)].filter(Boolean));
       if (keu) het && !truoc ? vui() : keng(520 + i * 40);
@@ -106,6 +122,7 @@ async function canh3d(muc, ds, kenh) {
     kenh ? kenh.the : tao('div', { class: 'dau3d' }, tao('h1', {}, tt.ten), dem), doc,
     tao('div', { class: 'cac-chip', role: 'group', 'aria-label': 'Các phần để xem' }, chip),
     dieuKhien.length > 0 && tao('section', { class: 'thu3d' }, tao('h2', {}, 'Thử xem'), tt.loiThu && tao('p', {}, theoMuc(tt.loiThu)), dieuKhien, chuTin),
+    ghep?.nut,
     !kenh && tt.do?.length > 0 && tao('section', { class: 'cac-do' }, tao('h2', {}, 'Đố em'), tt.do.map(doEm)),
     tt.anToan && tao('p', { class: 'the an-toan' }, tao('strong', {}, 'Nhớ nhé: '), tt.anToan),
     !kenh && tt.ds && tao('section', {}, tao('h2', {}, tt.ds.ten), tao('ul', { class: 'ds-doc' }, tt.ds.cay.map(c => tao('li', {}, tao('img', { src: `tranh/${c.tranh}`, alt: '', loading: 'lazy' }), tao('div', {}, tao('h3', {}, c.ten), tao('p', {}, theoMuc(c))))))),

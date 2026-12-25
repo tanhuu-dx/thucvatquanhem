@@ -1,0 +1,171 @@
+{
+ "id": "mot-cay",
+ "ten": "Một cây, nhiều lối vào",
+ "nen": [
+  "#bfe3ee",
+  "#5f9f8a"
+ ],
+ "mo": {
+  "be": "Cây cà chua này có đủ rễ, thân, lá, hoa, quả. Em chạm phần nào thì chui vào phần đó!",
+  "lon": "Mỗi phần của cây có một thế giới bên trong. Em chọn lối vào bất kỳ, rồi từ đó đi sang phần kế bên. Đi đủ năm phần, em sẽ hiểu cả cái cây."
+ },
+ "diem": [
+  {
+   "id": "re",
+   "ten": "Rễ",
+   "be": "Rễ uống nước cho cả cây.",
+   "lon": "Rễ lấy nước và chất khoáng, rồi gửi lên thân. Đổi lại, lá gửi đường xuống nuôi rễ.",
+   "vi": "Giống người gánh nước cho cả nhà.",
+   "toi": "phong-re",
+   "chuToi": "Chui vào rễ"
+  },
+  {
+   "id": "than",
+   "ten": "Thân",
+   "be": "Thân là con đường nối mọi phần với nhau.",
+   "lon": "Trong thân có hai hệ ống: một hệ đưa nước lên, một hệ chở đường tới nơi đang cần. Cảnh bên trong dùng thân một cây gỗ to; thân cà chua mềm hơn, nhưng cũng có hai hệ ống như vậy.",
+   "vi": "Giống con đường lớn giữa thành phố.",
+   "toi": "phong-than",
+   "chuToi": "Chui vào thân"
+  },
+  {
+   "id": "la",
+   "ten": "Lá",
+   "be": "Lá nấu đồ ăn cho cả cây bằng nắng.",
+   "lon": "Lá dùng nước từ rễ, khí các-bô-níc từ không khí và ánh nắng để làm ra đường.",
+   "vi": "Giống căn bếp của cả nhà.",
+   "toi": "phong-la",
+   "chuToi": "Chui vào lá"
+  },
+  {
+   "id": "hoa",
+   "ten": "Hoa",
+   "be": "Hoa chờ hạt phấn tới để làm ra hạt.",
+   "lon": "Hoa sống nhờ nước từ rễ và đường từ lá. Sau khi thụ phấn và thụ tinh, hoa bắt đầu thành quả. Cảnh bên trong dùng hoa dâm bụt vì hoa to, dễ nhìn.",
+   "vi": "Giống chiếc cổng đón khách.",
+   "toi": "phong-hoa",
+   "chuToi": "Chui vào hoa"
+  },
+  {
+   "id": "qua",
+   "ten": "Quả",
+   "be": "Trước kia quả là hoa đấy! Bên trong có hạt.",
+   "lon": "Quả lớn lên từ bầu nhụy của hoa, nhờ nước và đường mà rễ và lá gửi tới.",
+   "vi": "Giống chiếc hộp quà của cây.",
+   "toi": "phong-qua",
+   "chuToi": "Chui vào quả"
+  },
+  {
+   "id": "hat",
+   "ten": "Hạt",
+   "be": "Trong mỗi hạt có một cây con đang ngủ.",
+   "lon": "Quả chín rơi xuống hoặc được con vật mang đi. Gặp đất ẩm và ấm, hạt nảy mầm.",
+   "vi": "Giống lá thư gửi tới mùa sau.",
+   "toi": "hat-di",
+   "chuToi": "Xem hạt đi xa bằng cách nào"
+  },
+  {
+   "id": "con",
+   "ten": "Cây con",
+   "be": "Hạt đã nảy mầm! Rồi nó sẽ to như cây bên cạnh.",
+   "lon": "Cây con có rễ, thân và lá nhỏ. Lớn lên, nó lại ra hoa, kết quả. Vòng đời bắt đầu lại.",
+   "vi": "Giống em bé tập đi.",
+   "toi": "vong-doi",
+   "chuToi": "Xem cả vòng đời"
+  }
+ ],
+ "s": {
+  "noi": 0
+ },
+ "mem": {
+  "noi": 1000
+ },
+ "loiThu": {
+  "be": "Bấm để thấy các phần của cây giúp nhau!",
+  "lon": "Bật từng đường nối để xem các phần của cây cần nhau thế nào."
+ },
+ "dieuKhien": [
+  {
+   "id": "noi",
+   "loai": "bat",
+   "ten": "Các phần nối với nhau",
+   "chon": [
+    "Cả cây",
+    "Đường nước",
+    "Đường ngọt",
+    "Vòng đời"
+   ]
+  }
+ ],
+ "tin": {
+  "nuoc": {
+   "be": "Nước đi từ rễ, qua thân, lên lá.",
+   "lon": "Rễ hút nước, thân đưa lên, lá thoát hơi nước và kéo thêm nước lên. Thiếu một phần là cả đường nước dừng lại."
+  },
+  "duong": {
+   "be": "Lá gửi đường ngọt cho hoa, quả và cả rễ.",
+   "lon": "Đường đi theo mạch rây tới nơi đang cần. Nó có thể đi lên hoa, sang quả, hoặc xuống rễ."
+  },
+  "doi": {
+   "be": "Hoa thành quả, quả có hạt, hạt thành cây con.",
+   "lon": "Đi theo chuỗi hạt sáng: hoa, quả, hạt, cây con, rồi lại tới hoa."
+  }
+ },
+ "daoSau": [
+  "Không phần nào của cây sống được một mình lâu dài. Rễ ở trong bóng tối nên cần đường từ lá. Lá cần nước từ rễ. Hoa và quả cần cả hai.",
+  "Cây này được vẽ có hoa, quả xanh, quả chín cùng lúc. Cây cà chua thật cũng thường như vậy vì các chùm hoa nở lần lượt.",
+  "Các hạt nước, hạt đường và chuỗi sáng là hình tô thêm để thấy đường đi. Mắt thường không nhìn thấy chúng."
+ ],
+ "nguon": [
+  {
+   "ten": "OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants",
+   "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 32.2 Pollination and Fertilization",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+  }
+ ],
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Nếu hái hết lá, rễ sẽ thế nào?",
+   "chon": [
+    "Rễ khỏe hơn vì đỡ việc",
+    "Rễ dần thiếu đồ ăn",
+    "Rễ không bị sao"
+   ],
+   "dung": 1,
+   "giai": "Rễ không tự làm ra đường. Nó sống nhờ đường lá gửi xuống.",
+   "dat": {
+    "noi": 2
+   }
+  },
+  {
+   "hoi": "Đường ngọt từ lá đi tới đâu?",
+   "chon": [
+    "Chỉ xuống rễ",
+    "Chỉ lên ngọn",
+    "Tới mọi nơi đang cần"
+   ],
+   "dung": 2,
+   "giai": "Đường đi tới rễ, hoa, quả và chồi non, nơi nào cần thì tới.",
+   "dat": {
+    "noi": 2
+   }
+  },
+  {
+   "hoi": "Thứ tự nào đúng?",
+   "chon": [
+    "Hoa, quả, hạt, cây con",
+    "Quả, hoa, cây con, hạt",
+    "Hạt, quả, hoa, cây con"
+   ],
+   "dung": 0,
+   "giai": "Hoa thành quả, trong quả có hạt, hạt nảy mầm thành cây con.",
+   "dat": {
+    "noi": 3
+   }
+  }
+ ]
+}

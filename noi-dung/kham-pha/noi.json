@@ -1,0 +1,135 @@
+{
+ "goc": "mot-cay",
+ "ten": "Ghép cả cái cây",
+ "phan": [
+  {
+   "id": "phong-re",
+   "ten": "Rễ"
+  },
+  {
+   "id": "phong-than",
+   "ten": "Thân"
+  },
+  {
+   "id": "phong-la",
+   "ten": "Lá"
+  },
+  {
+   "id": "phong-hoa",
+   "ten": "Hoa"
+  },
+  {
+   "id": "phong-qua",
+   "ten": "Quả"
+  }
+ ],
+ "duong": {
+  "nuoc": "Đường nước",
+  "ngot": "Đường ngọt",
+  "doi": "Vòng đời"
+ },
+ "loi": {
+  "be": "Các phần của cây giúp nhau. Em muốn đi đâu tiếp?",
+  "lon": "Phần em vừa xem nối với những phần này. Chọn một lối để đi tiếp."
+ },
+ "du": {
+  "be": "Em đã ghé đủ năm phần! Rễ uống nước, thân chở, lá nấu ăn, hoa thành quả, quả giữ hạt. Hạt lại thành cây mới.",
+  "lon": "Em đã ghé đủ năm phần. Rễ hút nước, thân đưa lên, lá dùng nước và nắng làm ra đường. Đường nuôi rễ, hoa, quả. Hoa thành quả, hạt trong quả lại mọc thành cây mới."
+ },
+ "noi": {
+  "phong-re": [
+   {
+    "den": "phong-than",
+    "duong": "nuoc",
+    "be": "Nước từ rễ đi lên thân.",
+    "lon": "Ống dẫn trong rễ nối liền với ống trong thân, đưa nước đi lên."
+   },
+   {
+    "den": "phong-la",
+    "duong": "ngot",
+    "be": "Lá gửi đường ngọt xuống nuôi rễ.",
+    "lon": "Rễ ở trong tối, không tự làm ra đường. Nó sống nhờ đường từ lá."
+   },
+   {
+    "den": "phong-qua",
+    "duong": "doi",
+    "be": "Rễ đầu tiên chui ra từ hạt.",
+    "lon": "Rễ mầm trong hạt là chiếc rễ đầu tiên của cây."
+   }
+  ],
+  "phong-than": [
+   {
+    "den": "phong-la",
+    "duong": "nuoc",
+    "be": "Nước từ thân lên tới lá.",
+    "lon": "Lá thoát hơi nước, kéo cả cột nước trong thân đi lên."
+   },
+   {
+    "den": "phong-re",
+    "duong": "nuoc",
+    "be": "Nước trong thân tới từ rễ.",
+    "lon": "Nước trong ống đều do rễ hút lên từ đất."
+   },
+   {
+    "den": "phong-qua",
+    "duong": "ngot",
+    "be": "Thân chở đường tới nuôi quả.",
+    "lon": "Mạch rây trong thân chở đường tới quả đang lớn."
+   }
+  ],
+  "phong-la": [
+   {
+    "den": "phong-than",
+    "duong": "ngot",
+    "be": "Lá gửi đường ngọt vào thân.",
+    "lon": "Đường làm ra ở lá đi vào mạch rây của thân."
+   },
+   {
+    "den": "phong-re",
+    "duong": "nuoc",
+    "be": "Nước của lá tới từ rễ.",
+    "lon": "Lá cần nước để làm ra đường. Nước ấy do rễ hút lên."
+   },
+   {
+    "den": "phong-hoa",
+    "duong": "ngot",
+    "be": "Đường từ lá giúp hoa nở.",
+    "lon": "Hoa cần nhiều đường để lớn và làm mật."
+   }
+  ],
+  "phong-hoa": [
+   {
+    "den": "phong-qua",
+    "duong": "doi",
+    "be": "Hoa sẽ thành quả!",
+    "lon": "Sau khi thụ phấn và thụ tinh, bầu nhụy lớn thành quả, noãn thành hạt."
+   },
+   {
+    "den": "phong-la",
+    "duong": "ngot",
+    "be": "Lá nấu đồ ăn cho hoa.",
+    "lon": "Cánh hoa hầu như không tự làm ra đường, nên cần đường từ lá."
+   }
+  ],
+  "phong-qua": [
+   {
+    "den": "phong-hoa",
+    "duong": "doi",
+    "be": "Trước kia quả là hoa.",
+    "lon": "Quả lớn lên từ bầu nhụy của hoa."
+   },
+   {
+    "den": "phong-re",
+    "duong": "doi",
+    "be": "Hạt nảy mầm thì mọc rễ trước.",
+    "lon": "Rễ mầm chui ra trước tiên, rồi lớn thành bộ rễ."
+   },
+   {
+    "den": "phong-la",
+    "duong": "ngot",
+    "be": "Quả ngọt nhờ đường từ lá.",
+    "lon": "Phần lớn đường trong quả do lá làm ra rồi gửi tới."
+   }
+  ]
+ }
+}

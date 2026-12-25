@@ -1,0 +1,314 @@
+{
+ "id": "phong-moc",
+ "ten": "Phóng vào mốc bánh mì",
+ "nen": [
+  "#d9b98a",
+  "#5a3d26"
+ ],
+ "mo": {
+  "be": "Lát bánh này để quên mấy hôm rồi. Em kéo thanh Độ phóng để xem đốm mốc là gì nhé!",
+  "lon": "Kéo thanh Độ phóng, lăn chuột hoặc chụm mở hai ngón tay để đi từ lát bánh vào tới một bào tử. Nhìn cây thước ở góc hình để biết mình đang ở cỡ nào."
+ },
+ "diem": [
+  {
+   "id": "lat-banh",
+   "ten": "Lát bánh mì",
+   "be": "Bánh mềm, có nhiều lỗ. Mốc rất thích chỗ này!",
+   "lon": "Ruột bánh có tinh bột, đường và giữ hơi ẩm. Đó là thức ăn và nước uống cho nấm mốc.",
+   "vi": "Giống miếng bọt biển ăn được.",
+   "luc": {
+    "phong": 0.05
+   }
+  },
+  {
+   "id": "dom-moc",
+   "ten": "Đốm mốc",
+   "be": "Trông như bông. Mình chỉ nhìn thôi, không chạm, không ngửi nhé!",
+   "lon": "Mỗi đốm là một đám nấm mốc đang lớn. Chỗ mới mọc màu trắng, chỗ già sẫm lại vì có nhiều bọc bào tử.",
+   "vi": "Giống một khu rừng nhìn từ máy bay.",
+   "luc": {
+    "phong": 0.18
+   }
+  },
+  {
+   "id": "cuong",
+   "ten": "Cuống bọc bào tử",
+   "be": "Chiếc cột mảnh nâng quả cầu lên cao.",
+   "lon": "Cuống cao khoảng 2 mi-li-mét nhưng chỉ dày chừng 20 micrômét, mảnh hơn nhiều sợi tóc. Đứng cao thì bào tử dễ bay theo gió hơn.",
+   "vi": "Giống cột cờ.",
+   "luc": {
+    "phong": 0.37
+   }
+  },
+  {
+   "id": "soi-bo",
+   "ten": "Sợi bò",
+   "be": "Sợi này bò ngang trên mặt bánh để sang chỗ mới.",
+   "lon": "Sợi vươn ngang rồi bám xuống, từ đó mọc lên cụm cuống mới. Nhờ vậy đám mốc lan ra rất nhanh.",
+   "vi": "Giống dây dâu tây bò ra cây con.",
+   "luc": {
+    "phong": 0.37
+   }
+  },
+  {
+   "id": "chan-bam",
+   "ten": "Chân bám",
+   "be": "Nhìn như rễ, nhưng nấm không có rễ thật đâu.",
+   "lon": "Những sợi này giữ nấm bám vào bánh và giúp lấy thức ăn. Rễ cây có nhiều loại tế bào và mạch dẫn, còn đây chỉ là sợi nấm.",
+   "vi": "Giống chiếc mỏ neo của con thuyền.",
+   "luc": {
+    "phong": 0.44
+   }
+  },
+  {
+   "id": "soi-sau",
+   "ten": "Sợi ăn sâu",
+   "be": "Mốc chui cả vào trong bánh, chỗ mắt mình không thấy!",
+   "lon": "Sợi nấm len qua các lỗ của ruột bánh, đi sâu hơn chỗ có đốm màu. Vì vậy cạo đốm mốc đi thì bánh vẫn còn mốc.",
+   "vi": "Giống phần chìm của tảng băng.",
+   "luc": {
+    "phong": 0.46
+   }
+  },
+  {
+   "id": "boc-bt",
+   "ten": "Bọc bào tử",
+   "be": "Quả cầu sẫm màu này chứa rất nhiều bào tử.",
+   "lon": "Đây là chiếc túi tròn ở đầu cuống. Khi chín, vỏ túi mỏng đi và vỡ ra, thả bào tử vào không khí.",
+   "vi": "Giống quả bóng đựng đầy hạt cườm.",
+   "luc": {
+    "phong": 0.6
+   }
+  },
+  {
+   "id": "bao-tu",
+   "ten": "Đám bào tử",
+   "be": "Vỏ vỡ rồi! Bao nhiêu là bào tử bay ra.",
+   "lon": "Mỗi bọc có rất nhiều bào tử. Chỉ một luồng gió nhẹ cũng đủ đưa chúng đi khắp căn bếp.",
+   "vi": "Giống bông bồ công anh bị thổi tung.",
+   "luc": {
+    "phong": 0.71
+   }
+  },
+  {
+   "id": "vo-bt",
+   "ten": "Một bào tử",
+   "be": "Bé tí tẹo! Trên vỏ có những đường gân.",
+   "lon": "Bào tử của loại mốc này chỉ rộng khoảng 4 đến 11 micrômét. Bào tử không phải là hạt: bên trong không có cây con như trong hạt đậu.",
+   "vi": "Giống chiếc hộp nhỏ chờ ngày mở.",
+   "luc": {
+    "phong": 0.77
+   }
+  },
+  {
+   "id": "bay",
+   "ten": "Bào tử bay",
+   "be": "Nó đang bay trong không khí, tìm chỗ đáp.",
+   "lon": "Bào tử nhỏ và nhẹ nên trôi theo gió. Trong không khí quanh ta lúc nào cũng có bào tử, chỉ là mắt không thấy.",
+   "vi": "Giống hạt bụi bay trong vệt nắng.",
+   "luc": {
+    "phong": 0.82
+   }
+  },
+  {
+   "id": "ong-mam",
+   "ten": "Sợi nấm non",
+   "be": "Bào tử gặp chỗ ẩm liền mọc ra một sợi dài.",
+   "lon": "Bào tử hút nước, phồng lên rồi mọc thành ống. Ống dài ra ở đầu, rẽ nhánh nhiều lần thành cả một mạng sợi.",
+   "vi": "Giống con đường mọc thêm nhiều ngã rẽ.",
+   "luc": {
+    "phong": 0.97
+   }
+  },
+  {
+   "id": "enzim",
+   "ten": "Nấm ăn thế nào?",
+   "be": "Nấm không có miệng. Nó làm bánh tan ra rồi hút vào.",
+   "lon": "Sợi nấm tiết ra chất làm tan thức ăn (hạt cam), biến tinh bột thành đường (hạt vàng) rồi hút vào trong. Nấm không có chất diệp lục nên không tự làm ra thức ăn như cây.",
+   "vi": "Giống như ăn ở bên ngoài cơ thể!",
+   "luc": {
+    "phong": 1
+   },
+   "toi": "phong-la",
+   "chuToi": "Xem lá cây tự làm đồ ăn"
+  }
+ ],
+ "s": {
+  "phong": 0
+ },
+ "veDau": {
+  "phong": 0
+ },
+ "loiThu": {
+  "be": "Kéo thật chậm để không bỏ lỡ gì nhé.",
+  "lon": "Bấm Tự chạy để ngồi xem cả chuyến đi, hoặc tự kéo và dừng ở chỗ em thích."
+ },
+ "dieuKhien": [
+  {
+   "id": "phong",
+   "loai": "thanh",
+   "ten": "Độ phóng",
+   "tuChay": 55,
+   "moc": [
+    [
+     0,
+     "Lát bánh mì"
+    ],
+    [
+     0.06,
+     "Đốm mốc"
+    ],
+    [
+     0.15,
+     "Cắt đôi bánh"
+    ],
+    [
+     0.25,
+     "Rừng nấm mốc"
+    ],
+    [
+     0.405,
+     "Dưới mặt bánh"
+    ],
+    [
+     0.5,
+     "Bọc bào tử"
+    ],
+    [
+     0.655,
+     "Bọc vỡ ra"
+    ],
+    [
+     0.74,
+     "Một bào tử"
+    ],
+    [
+     0.79,
+     "Bay đi"
+    ],
+    [
+     0.85,
+     "Đáp xuống"
+    ],
+    [
+     0.9,
+     "Nảy mầm"
+    ]
+   ]
+  }
+ ],
+ "tin": {
+  "banh": {
+   "be": "Lát bánh có mấy đốm lạ. Ai làm thế nhỉ?",
+   "lon": "Bánh để nơi ấm và ẩm vài ngày thì dễ mọc mốc."
+  },
+  "dom": {
+   "be": "Đốm mốc xù như bông. Nhìn thôi, đừng chạm nhé!",
+   "lon": "Phần trắng là sợi nấm non, phần sẫm là nơi có nhiều bọc bào tử."
+  },
+  "cat": {
+   "be": "Ta cắt đôi lát bánh trong máy để xem bên trong.",
+   "lon": "Mặt cắt cho thấy ruột bánh nhiều lỗ khí. Mốc theo các lỗ đó mà lan xuống."
+  },
+  "rung": {
+   "be": "Cả một khu rừng tí hon! Mỗi cột đội một quả cầu.",
+   "lon": "Đây là mốc đen bánh mì, loài hay gặp trên bánh để lâu. Cuống của nó cao khoảng 2 mi-li-mét."
+  },
+  "sau": {
+   "be": "Ở dưới cũng có mốc! Nên bánh mốc một góc cũng bỏ cả lát, cả gói.",
+   "lon": "Bánh mềm nên sợi nấm đi sâu mà ta không thấy. Vì thế không cạo mốc để ăn phần còn lại."
+  },
+  "boc": {
+   "be": "Quả cầu này bé hơn dấu chấm trong sách.",
+   "lon": "Bọc rộng khoảng một phần năm mi-li-mét, bên trong chứa đầy bào tử."
+  },
+  "vo": {
+   "be": "Vỏ vỡ ra, bào tử tung bay!",
+   "lon": "Ngửi sát đồ mốc có thể hít phải bào tử, vì vậy ta không ngửi."
+  },
+  "mot": {
+   "be": "Đây là một bào tử. Mắt thường không thấy được đâu!",
+   "lon": "Khoảng một trăm bào tử xếp hàng mới dài bằng một mi-li-mét."
+  },
+  "bay": {
+   "be": "Bay thôi! Gió đưa bào tử sang chỗ mới.",
+   "lon": "Hình phóng to bào tử lên cho em dễ thấy. Bào tử thật ở cỡ này chỉ là một chấm rất nhỏ."
+  },
+  "dap": {
+   "be": "Rơi trúng chỗ bánh còn sạch rồi!",
+   "lon": "Nếu chỗ này khô hoặc rất lạnh, bào tử sẽ nằm im và chưa mọc."
+  },
+  "moc": {
+   "be": "Nó mọc thành sợi, rẽ nhánh khắp nơi. Sắp có đốm mốc mới!",
+   "lon": "Vòng đời lại bắt đầu. Giữ bánh khô, kín và mát thì bào tử khó mọc hơn."
+  }
+ },
+ "daoSau": [
+  "Vì sao để tủ lạnh thì bánh lâu mốc hơn? Loài mốc này lớn nhanh nhất ở khoảng 25 đến 30 độ C. Lạnh làm nó chậm lại, nhưng không giết nó.",
+  "Thấy đồ ăn bị mốc, em báo người lớn. Người lớn gói kín rồi bỏ cả gói bánh. Không nuôi mốc, không ngửi, không nếm.",
+  "Nấm mốc không chỉ gây hại. Trong tự nhiên, nấm giúp lá rụng, gỗ mục tan ra thành chất nuôi đất.",
+  "Đây là mô hình dựng bằng máy tính, không phải ảnh chụp. Kích thước lấy theo mốc đen bánh mì (Rhizopus stolonifer). Màu của hạt cam, hạt vàng và hạt bên trong sợi là tô thêm cho dễ thấy. Sợi nấm thật mọc trong nhiều giờ, ở đây được tua nhanh."
+ ],
+ "nguon": [
+  {
+   "ten": "Wikipedia tiếng Anh, Rhizopus stolonifer",
+   "url": "https://en.wikipedia.org/wiki/Rhizopus_stolonifer"
+  },
+  {
+   "ten": "INRAE Ephytia, Rhizopus stolonifer",
+   "url": "https://ephytia.inra.fr/en/C/7151/Grapevine-Description-of-the-fungus"
+  },
+  {
+   "ten": "OpenStax Biology 2e, 24.1 Characteristics of Fungi",
+   "url": "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"
+  },
+  {
+   "ten": "Healthline, Is It Safe to Eat Moldy Bread?",
+   "url": "https://www.healthline.com/nutrition/can-you-eat-bread-mold"
+  }
+ ],
+ "duyet": "chua-duyet",
+ "do": [
+  {
+   "hoi": "Bánh mốc một góc nhỏ thì làm thế nào?",
+   "chon": [
+    "Cạo chỗ mốc rồi ăn",
+    "Báo người lớn, bỏ cả gói",
+    "Ngửi thử xem còn thơm không"
+   ],
+   "dung": 1,
+   "giai": "Sợi mốc đã ăn sâu vào chỗ mình không thấy, nên phải bỏ cả gói.",
+   "dat": {
+    "phong": 0.46
+   },
+   "xem": "soi-sau"
+  },
+  {
+   "hoi": "Nấm mốc đi sang chỗ mới bằng cách nào?",
+   "chon": [
+    "Bằng hạt có cây con bên trong",
+    "Bằng chân",
+    "Bằng bào tử bay theo gió"
+   ],
+   "dung": 2,
+   "giai": "Bọc vỡ ra, bào tử nhẹ như bụi bay đi. Gặp chỗ ẩm thì mọc thành sợi.",
+   "dat": {
+    "phong": 0.82
+   }
+  },
+  {
+   "hoi": "Nấm mốc lấy đồ ăn từ đâu?",
+   "chon": [
+    "Từ nắng, giống lá cây",
+    "Từ bánh, làm tan ra rồi hút vào",
+    "Nấm không cần ăn"
+   ],
+   "dung": 1,
+   "giai": "Nấm không có chất diệp lục. Nó tiết chất làm tan thức ăn ở bên ngoài, rồi hút vào sợi.",
+   "dat": {
+    "phong": 1
+   },
+   "xem": "enzim"
+  }
+ ]
+}

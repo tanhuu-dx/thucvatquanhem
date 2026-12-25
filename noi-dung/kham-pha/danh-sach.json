@@ -17,6 +17,12 @@
    ]
   },
   {
+   "ten": "Thế giới của nấm",
+   "canh": [
+    "phong-moc"
+   ]
+  },
+  {
    "ten": "Cây sống thế nào",
    "canh": [
     "hoa",
@@ -90,6 +96,25 @@
     "lo-nho",
     "nuoc",
     "nam-tay"
+   ]
+  },
+  {
+   "id": "phong-moc",
+   "ten": "Phóng vào mốc bánh mì",
+   "hoi": "Đốm xù trên bánh mì là gì vậy?",
+   "diem": [
+    "lat-banh",
+    "dom-moc",
+    "cuong",
+    "soi-bo",
+    "chan-bam",
+    "soi-sau",
+    "boc-bt",
+    "bao-tu",
+    "vo-bt",
+    "bay",
+    "ong-mam",
+    "enzim"
    ]
   },
   {
@@ -286,6 +311,7 @@
   "6-6": "vong-doi",
   "7-2": "re",
   "7-4": "cay",
-  "4-8": "chuyen-bi-mat-xanh"
+  "4-8": "chuyen-bi-mat-xanh",
+  "5-4": "phong-moc"
  }
 }

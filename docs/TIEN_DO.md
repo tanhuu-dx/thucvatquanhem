@@ -90,6 +90,10 @@
 - Cảnh `phong-la`: một thanh Độ phóng đưa bé đi liền mạch từ chiếc lá 10 cm trên cành, qua gân, giọt sương, da lá, lát cắt, tế bào, lục lạp tới chất diệp lục. 12 phần chạm, có thước đo theo cỡ thật. Chuyến thám hiểm `vao-la`. Trạm 4.2 và 4.3 nối sang.
 - Tổng: 14 cảnh, 12 chuyến. Lời chưa có giáo viên duyệt, chưa thử trên điện thoại thật.
 
+## Phóng vào mốc bánh mì (25/12/2026)
+- Cảnh `phong-moc`: từ lát bánh mốc trên đĩa, cắt đôi thấy sợi ăn sâu, rừng cuống và bọc bào tử, bọc vỡ, theo một bào tử bay sang chỗ sạch rồi nảy mầm, tiết chất tiêu hóa. 12 phần chạm, nhóm mới "Thế giới của nấm". Trạm 5.4 nối sang. Lời luôn dặn không chạm, không ngửi, bỏ cả gói.
+- Lời chưa có giáo viên duyệt, chưa có giọng đọc, chưa thử trên điện thoại thật.
+
 ## Phóng vào thân cây (25/12/2026)
 - Cảnh `phong-than`: từ cả cái cây 9 m, qua vỏ, khoét một góc thân thấy vòng gỗ, tầng sinh gỗ, mạch rây, chui vào một ống mạch gỗ, qua lỗ nhỏ trên vách rồi tới các phân tử nước nối nhau (hơn 6 tỉ lần). 12 phần chạm. Trạm 3.2 nối sang; chuyến `giot-nuoc` vẫn mở được từ màn Khám phá.
 - Thước đo có thêm đơn vị mét và chữ triệu, tỉ. Lời chưa có giáo viên duyệt, chưa có giọng đọc, chưa thử trên điện thoại thật. Tổng: 16 cảnh, 12 chuyến.

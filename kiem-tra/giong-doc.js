@@ -6,7 +6,7 @@ const goc = path.resolve(__dirname, '..');
   const m = await may(), b = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
   // Mã câu tính bằng Python và bằng JS phải giống nhau trên mọi câu
   const cau = JSON.parse(execFileSync('python3', ['-c', 'import json,sys;sys.path.insert(0,"cong-cu");from loi_chung import *;print(json.dumps([(ai,c,ma_doc(ai,c)) for _,_,ai,c in cau_doc()]))'], { cwd: goc, maxBuffer: 1e8 }));
-  const t = await b.newPage(); t.on('pageerror', e => bao(e.message));
+  const t = await b.newPage({ serviceWorkers: 'block' }); t.on('pageerror', e => bao(e.message));
   const am = execFileSync('ffmpeg', ['-v', 'error', '-f', 'lavfi', '-i', 'sine=440:d=0.4', '-b:a', '32k', '-f', 'mp3', '-']);
   const t1 = JSON.parse(fs.readFileSync(`${goc}/noi-dung/tram/1-4.json`)), xin = []; const co = cau.filter(c => c[1] === t1.toMo.loi[0].cau || c[1] === 'Bạn đưa vào giỏ nào?').map(c => `${c[0]}-${c[2]}`); let hong = false;
   await t.route('**/am-thanh/**', r => { const u = r.request().url(); if (u.endsWith('danh-sach.json')) return r.fulfill({ json: co }); xin.push(u.split('am-thanh/')[1]); return hong ? r.fulfill({ status: 404 }) : r.fulfill({ body: am, contentType: 'audio/mpeg' }); });

@@ -15,7 +15,7 @@ export default function latThe(khung, { loiMo, cap, xong }) {
     if (mo.length < 2) { mam.noi(`${t.ten}. Bạn nào đi cùng nhỉ?`); return; }
     const [x, y] = mo; mo = [];
     if (x[1].i === y[1].i) { keng(740, 0.25); x[0].classList.add('khop'); y[0].classList.add('khop'); mam.noi(cap[t.i].dung); if (!--con) xong(); return; }
-    khoa = true; ngo(); mam.noi(`${x[1].ten} và ${y[1].ten} chưa đi cùng nhau. Nhớ chỗ nhé!`);
+    khoa = true; ngo(); mam.noi('Hai bạn này chưa đi cùng nhau. Nhớ chỗ nhé!');
     setTimeout(() => { up(x[0], x[2]); up(y[0], y[2]); khoa = false; }, 1300);
   } }, tao('span', { class: 'mat-sau', 'aria-hidden': 'true' }), tao('span', { class: 'mat-truoc', 'aria-hidden': 'true' }, tao('img', { src: `tranh/${t.anh}`, alt: '' }), t.ten)))));
 }

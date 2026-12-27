@@ -1,4 +1,10 @@
 ﻿tep,dot,nguoi_noi,noi,cau_doc
+mam-13d65e96,2,Mầm,Cuốn sổ của Ông,Mình tìm được 1/7 trang rồi.
+mam-ca63aab9,2,Mầm,Cuốn sổ của Ông,Mình tìm được 2/7 trang rồi.
+mam-e6771214,2,Mầm,Cuốn sổ của Ông,Mình tìm được 3/7 trang rồi.
+mam-24d0581f,2,Mầm,Cuốn sổ của Ông,Mình tìm được 4/7 trang rồi.
+mam-dce87ada,2,Mầm,Cuốn sổ của Ông,Mình tìm được 5/7 trang rồi.
+mam-3e117b0d,2,Mầm,Cuốn sổ của Ông,Mình tìm được 6/7 trang rồi.
 dan-03dfff90,1,Lời dẫn,Cuốn sổ của Ông,Ông có một khu vườn rộng ơi là rộng.
 dan-48519d2f,1,Lời dẫn,Cuốn sổ của Ông,Cây nào ông cũng vẽ vào cuốn sổ này.
 dan-1018af54,1,Lời dẫn,Cuốn sổ của Ông,"Một sáng nọ, Sương Quên kéo về. Cây cối nhạt màu dần."
@@ -43,53 +49,86 @@ ong-612215cc,1,Ông,Đất Mẹ,Đất nuôi cả khu vườn. Mình chăm đấ
 ong-3f792889,1,Ông,Đất Mẹ,"Đất Mẹ ấm lại rồi! Cháu biết giữ đất, chăm đất và rủ mọi người cùng làm."
 ong-93c33b31,1,Ông,Thí nghiệm ở nhà,"Đoán trước, tự tay làm, rồi mới xem kết quả. Làm sai cũng vui, sai mới lòi ra điều hay!"
 dom-469f934d,3,Đốm,Thí nghiệm ở nhà,"Hai khay đậu, một để ngoài sáng, một úp hộp kín. Khay nào cao hơn?"
+dom-197dba63,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: khay ngoài sáng. Giờ mình làm thật để kiểm tra nhé!
+dom-bd2fa963,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: khay trong tối. Giờ mình làm thật để kiểm tra nhé!
+dom-79c3689d,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: cao bằng nhau. Giờ mình làm thật để kiểm tra nhé!
+dom-7f6cdbb3,3,Đốm,Thí nghiệm ở nhà,Kết quả là: khay trong tối. Bất ngờ chưa! Nghe ông kể nhé.
 dom-9b4dc053,3,Đốm,Thí nghiệm ở nhà,Hai khay giống hệt nhau.
 dom-24cd6979,3,Đốm,Thí nghiệm ở nhà,"Thân thấp, chắc, lá xanh."
 dom-8cd9b165,3,Đốm,Thí nghiệm ở nhà,"Thân cao lêu nghêu, lá vàng nhạt!"
 ong-f0c6edd7,3,Ông,Thí nghiệm ở nhà,"Trong tối, cây vươn thật nhanh để đi tìm ánh sáng."
 ong-6ed1453f,3,Ông,Thí nghiệm ở nhà,"Thiếu ánh sáng, cây dồn sức làm thân dài ra để tìm chỗ sáng. Cây đậu cũng cần ánh sáng mới làm được diệp lục, nên lá vàng nhạt. Đưa ra chỗ sáng, lá sẽ xanh dần."
 dom-c1c14ab7,3,Đốm,Thí nghiệm ở nhà,Cắm lá cải trắng vào nước pha màu đỏ. Ngày mai lá thế nào?
+dom-d1e8a1cc,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: vẫn trắng tinh. Giờ mình làm thật để kiểm tra nhé!
+dom-b79fa05e,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: lá đỏ dần lên. Giờ mình làm thật để kiểm tra nhé!
+dom-8908872b,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: nước hết đỏ. Giờ mình làm thật để kiểm tra nhé!
+dom-de54b87c,3,Đốm,Thí nghiệm ở nhà,Kết quả là: lá đỏ dần lên. Bất ngờ chưa! Nghe ông kể nhé.
 dom-b88ee253,3,Đốm,Thí nghiệm ở nhà,"Lá còn trắng, nước đỏ nằm yên trong cốc."
 dom-9eaeee91,3,Đốm,Thí nghiệm ở nhà,Mép lá và gân lá hồng lên rồi!
 dom-7d1c53d5,3,Đốm,Thí nghiệm ở nhà,"Màu đi theo các đường gân, khắp chiếc lá."
 ong-b90cc569,3,Ông,Thí nghiệm ở nhà,Trong lá có nhiều ống nhỏ xíu. Nước leo theo ống lên lá.
 ong-2e058082,3,Ông,Thí nghiệm ở nhà,Nước đi từ cuống lên lá trong những ống rất nhỏ gọi là mạch gỗ. Lá thoát hơi nước ra ngoài nên nước phía dưới được kéo lên. Màu đi theo nước nên ta nhìn thấy đường đi.
 dom-e022d5c7,3,Đốm,Thí nghiệm ở nhà,"Thả một lá tươi vào cốc nước, để ngoài nắng. Trên lá có gì?"
+dom-b88428c8,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: bọt nhỏ li ti. Giờ mình làm thật để kiểm tra nhé!
+dom-0d38132a,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: lá tan mất. Giờ mình làm thật để kiểm tra nhé!
+dom-df115095,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: không có gì. Giờ mình làm thật để kiểm tra nhé!
+dom-1fb92696,3,Đốm,Thí nghiệm ở nhà,Kết quả là: bọt nhỏ li ti. Bất ngờ chưa! Nghe ông kể nhé.
 dom-eccfd4ea,3,Đốm,Thí nghiệm ở nhà,"Lá nằm im trong nước, mặt lá trơn láng."
 dom-d803d9b0,3,Đốm,Thí nghiệm ở nhà,Nhiều bọt nhỏ bám trên lá!
 dom-87240aa4,3,Đốm,Thí nghiệm ở nhà,"Lá có rất ít bọt, có khi chẳng có."
 ong-0906e3b7,3,Ông,Thí nghiệm ở nhà,"Có nắng, lá làm đồ ăn và nhả ra khí. Khí thành bọt."
 ong-da04724c,3,Ông,Thí nghiệm ở nhà,"Khi có ánh sáng, lá quang hợp và nhả khí oxy, khí đọng thành bọt trên mặt lá. Nhưng cẩn thận: nước ấm lên cũng tự nhả ra chút không khí. Vì thế phải có cốc trong tối để so sánh."
 dom-71304f6d,3,Đốm,Thí nghiệm ở nhà,Ngâm nửa củ khoai lang vào nước. Cái gì mọc ra trước?
+dom-6b81ad25,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: rễ trắng. Giờ mình làm thật để kiểm tra nhé!
+dom-9bf6a73a,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: hoa. Giờ mình làm thật để kiểm tra nhé!
+dom-1236b968,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: củ khoai con. Giờ mình làm thật để kiểm tra nhé!
+dom-ed3921d5,3,Đốm,Thí nghiệm ở nhà,Kết quả là: rễ trắng. Bất ngờ chưa! Nghe ông kể nhé.
 dom-02d27d66,3,Đốm,Thí nghiệm ở nhà,Củ khoai nằm im như đang ngủ.
 dom-5a11086d,3,Đốm,Thí nghiệm ở nhà,Rễ trắng tua tủa dưới nước!
 dom-b4d7367e,3,Đốm,Thí nghiệm ở nhà,"Dây khoai tím vươn lên, lá hình tim."
 ong-0aacbda5,3,Ông,Thí nghiệm ở nhà,"Củ khoai cất sẵn đồ ăn, nên mọc cây được ngay."
 ong-a0c5d66d,3,Ông,Thí nghiệm ở nhà,"Khoai lang là rễ phình to, chứa đầy chất dự trữ. Có nước và hơi ấm, củ dùng đồ dự trữ ấy để mọc rễ và chồi mới. Trồng dây xuống đất, cây lại làm ra củ."
 dom-ed901ecc,3,Đốm,Thí nghiệm ở nhà,"Rễ đang mọc xuống mà ta lật ngược túi, rễ sẽ làm gì?"
+dom-0692ac27,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: mọc lên trên. Giờ mình làm thật để kiểm tra nhé!
+dom-58b1dd37,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: quay xuống lại. Giờ mình làm thật để kiểm tra nhé!
+dom-f1838632,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: ngừng mọc. Giờ mình làm thật để kiểm tra nhé!
+dom-0fba2dab,3,Đốm,Thí nghiệm ở nhà,Kết quả là: quay xuống lại. Bất ngờ chưa! Nghe ông kể nhé.
 dom-f563d841,3,Đốm,Thí nghiệm ở nhà,Ba hạt đậu nằm trong túi.
 dom-2361553b,3,Đốm,Thí nghiệm ở nhà,Rễ đâm thẳng xuống dưới.
 dom-aaf2f176,3,Đốm,Thí nghiệm ở nhà,"Rễ uốn cong, lại chui xuống!"
 ong-3b8579a1,3,Ông,Thí nghiệm ở nhà,"Rễ biết đâu là phía dưới, dù trong tối."
 ong-c3ccbcdd,3,Ông,Thí nghiệm ở nhà,Ở đầu rễ có những hạt nặng nhỏ xíu luôn rơi về phía dưới. Nhờ đó rễ biết hướng của mặt đất và uốn mình theo. Người ta gọi đó là tính hướng đất.
 dom-53d663cb,3,Đốm,Thí nghiệm ở nhà,Nhỏ chanh vào nước bắp cải tím. Nước thành màu gì?
+dom-b7ca0737,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: vẫn màu tím. Giờ mình làm thật để kiểm tra nhé!
+dom-5add4148,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: màu hồng đỏ. Giờ mình làm thật để kiểm tra nhé!
+dom-e2e06da2,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: màu xanh lá. Giờ mình làm thật để kiểm tra nhé!
+dom-705fe096,3,Đốm,Thí nghiệm ở nhà,Kết quả là: màu hồng đỏ. Bất ngờ chưa! Nghe ông kể nhé.
 dom-fbadc523,3,Đốm,Thí nghiệm ở nhà,Nước bắp cải màu tím.
 dom-4b74ac6e,3,Đốm,Thí nghiệm ở nhà,Bùm! Nước hóa hồng.
 dom-8b6a6f0e,3,Đốm,Thí nghiệm ở nhà,Nước chuyển sang xanh!
 ong-d495ea9d,3,Ông,Thí nghiệm ở nhà,Màu tím trong lá biết đổi áo khi gặp thứ chua.
 ong-bc200439,3,Ông,Thí nghiệm ở nhà,"Bắp cải tím có sắc tố anthocyanin. Gặp chất chua như chanh, nó ngả hồng đỏ. Gặp chất kiềm như muối nở, nó ngả xanh. Cũng sắc tố này làm nhiều chiếc lá, cánh hoa có màu đỏ, tím."
 dom-c58a865a,3,Đốm,Thí nghiệm ở nhà,Dán giấy che một phần chiếc lá. Tuần sau chỗ đó ra sao?
+dom-14c7849d,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: nhạt màu đi. Giờ mình làm thật để kiểm tra nhé!
+dom-84010a5f,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: xanh đậm hơn. Giờ mình làm thật để kiểm tra nhé!
+dom-0fb57b21,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: thủng một lỗ. Giờ mình làm thật để kiểm tra nhé!
+dom-7f55e4cf,3,Đốm,Thí nghiệm ở nhà,Kết quả là: nhạt màu đi. Bất ngờ chưa! Nghe ông kể nhé.
 dom-d9a76baf,3,Đốm,Thí nghiệm ở nhà,Chiếc lá đeo băng giấy.
 dom-f3330fb3,3,Đốm,Thí nghiệm ở nhà,Chỗ bị che nhạt hẳn đi!
 ong-b74a383f,3,Ông,Thí nghiệm ở nhà,"Không có nắng, màu xanh của lá phai dần."
 ong-bbe9aa3f,3,Ông,Thí nghiệm ở nhà,"Chất diệp lục luôn cũ đi và được làm mới, mà làm mới thì cần ánh sáng. Chỗ bị che không làm thêm được nên nhạt dần. Lá dày, già thì đổi chậm hơn."
 dom-3d75d5d3,3,Đốm,Thí nghiệm ở nhà,Thả quả thông khô đang xòe vào nước. Quả thông sẽ thế nào?
+dom-2d4a719d,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: xòe to hơn. Giờ mình làm thật để kiểm tra nhé!
+dom-13c43020,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: khép lại. Giờ mình làm thật để kiểm tra nhé!
+dom-fbe64b50,3,Đốm,Thí nghiệm ở nhà,Bạn đoán: vỡ ra. Giờ mình làm thật để kiểm tra nhé!
+dom-73c9970c,3,Đốm,Thí nghiệm ở nhà,Kết quả là: khép lại. Bất ngờ chưa! Nghe ông kể nhé.
 dom-cd4e16e5,3,Đốm,Thí nghiệm ở nhà,Các vảy xòe rộng.
 dom-bd277fa4,3,Đốm,Thí nghiệm ở nhà,Vảy khép chặt lại!
 dom-0bdd3b91,3,Đốm,Thí nghiệm ở nhà,Lại xòe ra như cũ.
 ong-bff582f4,3,Ông,Thí nghiệm ở nhà,"Trời khô, quả thông mở cửa cho hạt bay đi."
 ong-51090975,3,Ông,Thí nghiệm ở nhà,"Mỗi vảy có hai lớp hút nước khác nhau nên ướt thì cong vào, khô thì cong ra. Nhờ vậy hạt thông chỉ bay ra vào ngày khô ráo, dễ theo gió đi xa. Quả thông đã rụng, đã chết mà vẫn làm được."
 dom-d4b97203,1,Đốm,Thật hay đùa?,Đốm nghe được nhiều chuyện lạ. Bạn gỡ xem chuyện nào thật nhé!
+dom-2a5493df,2,Đốm,Thật hay đùa?,Còn chuyện này thì sao?
 dom-f39067b5,2,Đốm,Thật hay đùa?,Tre là họ hàng của cỏ.
 dom-17951f0c,2,Đốm,Thật hay đùa?,"Chuyện này thật đấy! Tre, lúa, ngô và mía đều thuộc họ cỏ."
 dom-d762f415,2,Đốm,Thật hay đùa?,Củ khoai tây là rễ cây.
@@ -197,6 +236,18 @@ ong-7219ba19,2,Ông,Trạm 1.1,Dâm bụt! Cột dài ấy mang cả nhị và n
 ong-ecb04d69,2,Ông,Trạm 1.1,Thân cây này rỗng nên nổi được trên nước.
 ong-7eba513d,2,Ông,Trạm 1.1,"Nó mọc thấp, hay có trong bữa cơm."
 ong-624239d3,2,Ông,Trạm 1.1,Rau muống! Thân rỗng giúp nó nổi như chiếc phao.
+dom-21a8e2a9,2,Đốm,Trạm 1.1,Tre!
+dom-4be6d8ae,2,Đốm,Trạm 1.1,Phượng!
+dom-f20d864e,2,Đốm,Trạm 1.1,Chuối!
+dom-391a21dc,2,Đốm,Trạm 1.1,Dâm bụt!
+dom-fde80d3a,2,Đốm,Trạm 1.1,Hoa hồng!
+dom-b58993a4,2,Đốm,Trạm 1.1,Rau muống!
+ong-5d0cbb09,2,Ông,Trạm 1.1,Tre có thân chia đốt.
+ong-565e516e,2,Ông,Trạm 1.1,Chuối có lá rất to và buồng quả.
+ong-962559d1,2,Ông,Trạm 1.1,Phượng có tán xòe rộng và hoa đỏ.
+ong-c7dbf6d2,2,Ông,Trạm 1.1,Dâm bụt có hoa đỏ năm cánh to.
+ong-3321b526,2,Ông,Trạm 1.1,Hoa hồng có gai trên thân.
+ong-dd18a5d1,2,Ông,Trạm 1.1,"Rau muống mọc thấp, lá như mũi tên."
 dan-21c4e627,3,Lời dẫn,Trạm 1.1,"Trong vườn ông, bạn cây nào cao nhất? Dâm bụt hoa đỏ. Khóm tre. Rau muống."
 dan-50625cbe,3,Lời dẫn,Trạm 1.1,Cây chuối có phải cây gỗ không? Không. Phần trông như thân là các bẹ lá cuộn chặt vào nhau. Bên trong không có gỗ.
 dan-596efb85,3,Lời dẫn,Trạm 1.1,Cây tre lớn nhanh không? Rất nhanh! Có loài tre mỗi ngày cao thêm gần một mét khi còn là măng.
@@ -245,6 +296,11 @@ mam-e3ed38e7,2,Mầm,Trạm 1.10,Gạo nếp nấu chín thì dẻo và dính.
 mam-7bd42d4f,2,Mầm,Trạm 1.10,Bánh chưng làm từ hạt gì nhỉ?
 mam-d31974ab,2,Mầm,Trạm 1.10,Lá dong mọc nơi ẩm và râm mát.
 mam-ba63542d,2,Mầm,Trạm 1.10,"Ai có lá to, dai?"
+mam-5ec0c03b,2,Mầm,Trạm 1.10,Cây mai.
+mam-05ac0816,2,Mầm,Trạm 1.10,Cây đào.
+mam-5de9eb91,2,Mầm,Trạm 1.10,Cây quất.
+mam-a1b7f891,2,Mầm,Trạm 1.10,Cây lá dong.
+mam-fa1a9f5c,2,Mầm,Trạm 1.10,Cây lúa nếp.
 dan-b9f27bb0,3,Lời dẫn,Trạm 1.10,"Muốn mai nở đúng Tết, ông làm gì? Tuốt hết lá. Dán hoa giấy. Hát cho cây nghe."
 dan-68d62ca0,3,Lời dẫn,Trạm 1.10,"Tuốt lá có làm cây mai đau không? Cây không biết đau như người. Mai khỏe sẽ ra lá mới sau Tết, nhưng người trồng phải chăm cho cây lại sức."
 dan-2d559575,3,Lời dẫn,Trạm 1.10,Vì sao bánh chưng có màu xanh? Màu xanh của lá dong ngấm vào lớp gạo nếp ngoài cùng khi bánh được luộc nhiều giờ.
@@ -328,6 +384,14 @@ mam-1134aba5,2,Mầm,Trạm 1.2,"Đúng, đây là hoa. Hoa tàn thì gương se
 mam-5bf6517d,2,Mầm,Trạm 1.2,Món này có cánh hoa màu hồng.
 mam-731128f2,2,Mầm,Trạm 1.2,"Xoài là quả, ôm một hạt lớn bên trong."
 mam-37a1b919,2,Mầm,Trạm 1.2,Món này lớn lên từ hoa và ôm hạt.
+mam-d043ee72,2,Mầm,Trạm 1.2,Xoài.
+mam-af9e8a08,2,Mầm,Trạm 1.2,Cà rốt.
+mam-13687e25,2,Mầm,Trạm 1.2,Lá chuối.
+mam-c75b1256,2,Mầm,Trạm 1.2,Hoa sen.
+mam-ef0646ff,2,Mầm,Trạm 1.2,Mía.
+mam-f99e9abd,2,Mầm,Trạm 1.2,Khoai tây.
+mam-3caccbb8,2,Mầm,Trạm 1.2,Dưa chuột.
+mam-9396bc6e,2,Mầm,Trạm 1.2,Khoai lang.
 dan-b40b920f,3,Lời dẫn,Trạm 1.2,"Theo em, cái gì giữ cho cây đứng vững? Lá. Rễ ở dưới đất. Quả."
 dan-fb3001a5,3,Lời dẫn,Trạm 1.2,"Ngắt lá thì cây có đau không? Cây không có não và dây thần kinh, nên không đau như mình. Nhưng cây bị thương và phải tốn sức để lành. Vì thế ta đừng bẻ cành chơi."
 dan-3cb0ee64,3,Lời dẫn,Trạm 1.2,"Cây nào cũng có đủ hoa và quả à? Nhiều cây chưa tới mùa nên em chưa thấy hoa. Cũng có cây không bao giờ ra hoa, như dương xỉ."
@@ -345,21 +409,21 @@ ong-a7ac4ac0,1,Ông,Trạm 1.3,"Trong bữa cơm hôm nay, cháu tìm xem món n
 ong-d5df1898,1,Ông,Trạm 1.3,Cháu chọn một cây gần nhà và hỏi người lớn: cây này được trồng để làm gì? Nó có món quà thứ hai không?
 ong-ec0c8b0d,1,Ông,Trạm 1.3,"Cháu xếp cây về đúng khu, còn tìm bóng mát cho ông. Ông cảm ơn cháu."
 ong-a32ed9ed,1,Ông,Trạm 1.3,"Cháu xếp lại bốn khu vườn, còn giúp ông nấu canh và mời khách. Ông cảm ơn cháu."
-ong-af958e7b,2,Ông,Trạm 1.3,Đưa mỗi cây về khu của nó. Có cây ở được hai khu!
-ong-34516d32,2,Ông,Trạm 1.3,"Tán phượng xòe rộng, mát cả góc vườn!"
-ong-686138ef,2,Ông,Trạm 1.3,Hoa phượng đỏ rực cả mùa hè!
-ong-f896bd84,2,Ông,Trạm 1.3,"Phượng cao, tán rộng, hoa đỏ rực. Quả của nó cứng như gỗ, không ăn đâu."
-ong-5b8989cf,2,Ông,Trạm 1.3,Ông nấu canh rau muống ngon lắm!
-ong-14666852,2,Ông,Trạm 1.3,"Bạn này mọc thấp, không có quả ngọt. Ông hay hái phần lá non."
-ong-5cf83c8d,2,Ông,Trạm 1.3,"Xoài chín thơm lừng, ông thích lắm!"
-ong-48dca10d,2,Ông,Trạm 1.3,"Tán xoài dày, đứng dưới mát rượi!"
-ong-9ba3327d,2,Ông,Trạm 1.3,Nhìn quả vàng và tán lá dày của xoài kìa.
-ong-c271c817,2,Ông,Trạm 1.3,"Hoa dâm bụt đỏ tươi, đẹp cả hàng rào."
-ong-27bdebde,2,Ông,Trạm 1.3,"Bạn này chỉ cao hơn ông một chút, hoa đỏ rất đẹp."
-ong-20b1369a,2,Ông,Trạm 1.3,Một buồng chuối có rất nhiều quả!
-ong-6a4f3dbc,2,Ông,Trạm 1.3,Nhìn buồng quả vàng treo lủng lẳng kìa.
-ong-032b6244,2,Ông,Trạm 1.3,"Thanh trà là một giống bưởi, thơm và ngọt thanh!"
-ong-2b326a28,2,Ông,Trạm 1.3,"Nhìn quả vàng xanh, thon như quả lê kìa."
+mam-fa253d1c,2,Mầm,Trạm 1.3,Đưa mỗi cây về khu của nó. Có cây ở được hai khu!
+mam-2be3e705,2,Mầm,Trạm 1.3,"Tán phượng xòe rộng, mát cả góc vườn!"
+mam-deab93fa,2,Mầm,Trạm 1.3,Hoa phượng đỏ rực cả mùa hè!
+mam-9eff496b,2,Mầm,Trạm 1.3,"Phượng cao, tán rộng, hoa đỏ rực. Quả của nó cứng như gỗ, không ăn đâu."
+mam-1c57fb52,2,Mầm,Trạm 1.3,Ông nấu canh rau muống ngon lắm!
+mam-7d13b985,2,Mầm,Trạm 1.3,"Bạn này mọc thấp, không có quả ngọt. Ông hay hái phần lá non."
+mam-893c737a,2,Mầm,Trạm 1.3,"Xoài chín thơm lừng, ông thích lắm!"
+mam-3148d2f2,2,Mầm,Trạm 1.3,"Tán xoài dày, đứng dưới mát rượi!"
+mam-a0a1b836,2,Mầm,Trạm 1.3,Nhìn quả vàng và tán lá dày của xoài kìa.
+mam-ceea3890,2,Mầm,Trạm 1.3,"Hoa dâm bụt đỏ tươi, đẹp cả hàng rào."
+mam-86cc9ead,2,Mầm,Trạm 1.3,"Bạn này chỉ cao hơn ông một chút, hoa đỏ rất đẹp."
+mam-f4d64189,2,Mầm,Trạm 1.3,Một buồng chuối có rất nhiều quả!
+mam-a8177ca7,2,Mầm,Trạm 1.3,Nhìn buồng quả vàng treo lủng lẳng kìa.
+mam-d83e8d6d,2,Mầm,Trạm 1.3,"Thanh trà là một giống bưởi, thơm và ngọt thanh!"
+mam-3f55623d,2,Mầm,Trạm 1.3,"Nhìn quả vàng xanh, thon như quả lê kìa."
 ong-8f55e7bf,2,Ông,Trạm 1.3,Khu nào ra khu nấy rồi! Giờ ông nhờ cháu vài việc nhé.
 ong-006d64d5,2,Ông,Trạm 1.3,Nắng quá! Ông ngồi nghỉ dưới cây nào thì mát?
 ong-c7c69bd8,2,Ông,Trạm 1.3,Mát quá! Tán phượng rộng che được cả ông lẫn cháu.
@@ -390,6 +454,25 @@ mam-0f775040,2,Mầm,Trạm 1.3,"Ngoài quả, chuối còn cho lá gói bánh."
 mam-fe7b0702,2,Mầm,Trạm 1.3,"Sen cho hoa đẹp, hạt và củ còn làm món ăn."
 mam-95d76750,2,Mầm,Trạm 1.3,Tán phượng rộng cho chỗ ngồi mát.
 mam-a6339db3,2,Mầm,Trạm 1.3,Thân và lá non của rau muống nấu ăn rất ngon.
+mam-ddda84f4,2,Mầm,Trạm 1.3,Hai bạn này chưa đi cùng nhau. Nhớ chỗ nhé!
+mam-d8f36676,2,Mầm,Trạm 1.3,Phượng.
+mam-2a4776a6,2,Mầm,Trạm 1.3,Rau muống.
+mam-afe96b6e,2,Mầm,Trạm 1.3,Dâm bụt.
+mam-f25f5624,2,Mầm,Trạm 1.3,Chuối.
+mam-e8aa4731,2,Mầm,Trạm 1.3,Thanh trà.
+mam-ceeec0cc,2,Mầm,Trạm 1.3,Cây cà chua.
+mam-fba4cea9,2,Mầm,Trạm 1.3,Quả cà chua.
+mam-c84c00a7,2,Mầm,Trạm 1.3,Cây lúa.
+mam-66abdbf0,2,Mầm,Trạm 1.3,Bát cơm.
+mam-1318b70e,2,Mầm,Trạm 1.3,Cây hoa hồng.
+mam-3108a88d,2,Mầm,Trạm 1.3,Bó hoa.
+mam-0d0b23ec,2,Mầm,Trạm 1.3,Cây chuối.
+mam-26f4824e,2,Mầm,Trạm 1.3,Nải chuối.
+mam-492e11c3,2,Mầm,Trạm 1.3,Lá gói bánh.
+mam-abd5049e,2,Mầm,Trạm 1.3,Cây sen.
+mam-4369658e,2,Mầm,Trạm 1.3,Cây phượng.
+mam-7791870e,2,Mầm,Trạm 1.3,Chỗ nghỉ mát.
+mam-ac8d1845,2,Mầm,Trạm 1.3,Đĩa rau xanh.
 dan-584ece04,3,Lời dẫn,Trạm 1.3,Cây xoài tặng ta món quà gì? Quả để ăn. Bóng mát. Cả quả và bóng mát.
 dan-1610fa0a,3,Lời dẫn,Trạm 1.3,"Cà chua là rau hay là quả? Cả hai cách gọi đều có lý. Cà chua lớn lên từ hoa và chứa hạt, nên là quả. Trong bếp, mình nấu nó như rau."
 dan-3e3a2884,3,Lời dẫn,Trạm 1.3,"Sao đứng dưới cây lại mát? Tán lá chắn bớt nắng. Lá còn thả hơi nước ra không khí, nên quanh cây dịu hơn."
@@ -585,6 +668,14 @@ mam-02ece6cb,2,Mầm,Trạm 1.6,Cây rau này mọc thành bụi đứng.
 mam-30183484,2,Mầm,Trạm 1.6,"Mười giờ mọc bò, thấp lè tè."
 mam-fa842343,2,Mầm,Trạm 1.6,Cây này phủ kín mặt bồn hoa.
 mam-27c69d15,2,Mầm,Trạm 1.6,"Nhìn dáng cây: cao, vừa hay thấp?"
+mam-019dc2dd,2,Mầm,Trạm 1.6,Cau.
+mam-666b3254,2,Mầm,Trạm 1.6,Hoa mười giờ.
+mam-1bde0646,2,Mầm,Trạm 1.6,Xà cừ.
+mam-12e909da,2,Mầm,Trạm 1.6,Cải xanh.
+mam-ec679eb8,2,Mầm,Trạm 1.6,Dừa.
+mam-c53c57f0,2,Mầm,Trạm 1.6,Dâu tây.
+mam-a524e193,2,Mầm,Trạm 1.6,Ngô.
+mam-07cc3893,2,Mầm,Trạm 1.6,Cà tím.
 dan-dc8a02cb,3,Lời dẫn,Trạm 1.6,Thân cây nào khó ôm nhất? Cây cau. Cây chuối. Cây xà cừ.
 dan-084c65b1,3,Lời dẫn,Trạm 1.6,"Người ta đo độ to của cây ở chỗ nào? Thường đo quanh thân, ở quãng ngang ngực người lớn. Đo cùng một chỗ thì mới so được cây này với cây kia."
 dan-35c22b51,3,Lời dẫn,Trạm 1.6,"Cây nào cao nhất thế giới? Đó là một cây cù tùng ở Mỹ, cao hơn 115 mét. Nếu mỗi que cao 1 mét 2 thì phải chồng hơn 95 que."
@@ -633,6 +724,15 @@ mam-74a7ebf9,2,Mầm,Trạm 1.7,Lá dâm bụt có mấy gân tỏa ra từ cu�
 mam-79df107c,2,Mầm,Trạm 1.7,Cây này hay trồng làm hàng rào.
 mam-adaf0dd2,2,Mầm,Trạm 1.7,Lá hồng thường có năm đến bảy lá con.
 mam-7dbc046c,2,Mầm,Trạm 1.7,Cây này có gai trên thân.
+mam-6c80f047,2,Mầm,Trạm 1.7,Lá dài nhọn.
+mam-61f57755,2,Mầm,Trạm 1.7,Lá nhiều mảnh bé.
+mam-914812c7,2,Mầm,Trạm 1.7,Lá rất to.
+mam-5661c303,2,Mầm,Trạm 1.7,Lá mép răng cưa.
+mam-6d188d9f,2,Mầm,Trạm 1.7,"Lá dải dài, gân dọc."
+mam-65cae43f,2,Mầm,Trạm 1.7,"Lá kép, lá con bé."
+mam-46c8653f,2,Mầm,Trạm 1.7,"Lá thuôn, gân lưới."
+mam-2a920a7f,2,Mầm,Trạm 1.7,"Lá rộng, mép răng."
+mam-b59d8d3b,2,Mầm,Trạm 1.7,Lá con mép răng cưa.
 dan-fc68e84b,3,Lời dẫn,Trạm 1.7,"Chà màu lên giấy, em sẽ thấy gì của lá? Màu xanh của lá. Những đường gân. Không thấy gì cả."
 dan-1799c1b0,3,Lời dẫn,Trạm 1.7,Gân lá để làm gì? Gân đưa nước từ thân tới mọi chỗ trên lá và chở đường lá làm ra đi nuôi cây. Gân còn đỡ lá như khung diều.
 dan-60d5e247,3,Lời dẫn,Trạm 1.7,"Sao gân nổi rõ ở mặt dưới lá? Ở nhiều cây, gân to gồ hẳn ra ở mặt dưới. Vì thế khi chà màu, ta úp mặt dưới của lá lên trên."
@@ -686,6 +786,14 @@ mam-b6d68e98,2,Mầm,Trạm 1.8,Nấm làm mục lá và gỗ rụng dưới g�
 mam-28858282,2,Mầm,Trạm 1.8,Bạn này không phải là cây.
 mam-ee157554,2,Mầm,Trạm 1.8,Chim sâu giúp cây bớt bị sâu ăn.
 mam-c2195068,2,Mầm,Trạm 1.8,Tên bạn ấy nói bạn ấy ăn gì.
+mam-dbd565b5,2,Mầm,Trạm 1.8,Cú mèo.
+mam-21a2848d,2,Mầm,Trạm 1.8,Sóc.
+mam-813b8b93,2,Mầm,Trạm 1.8,Ếch.
+mam-436fca18,2,Mầm,Trạm 1.8,Tổ chim.
+mam-77839222,2,Mầm,Trạm 1.8,Dơi.
+mam-3d01d9c2,2,Mầm,Trạm 1.8,Sâu róm.
+mam-23f54c04,2,Mầm,Trạm 1.8,Nấm.
+mam-79ffb9a3,2,Mầm,Trạm 1.8,Chim sâu.
 dan-16c83f8c,3,Lời dẫn,Trạm 1.8,Cây sung to này có ai ở? Chẳng có ai. Chỉ có chim. Nhiều bạn khác nhau.
 dan-156cfca6,3,Lời dẫn,Trạm 1.8,"Hốc cây có từ đâu? Cành gãy để lại vết thương, rồi nấm làm gỗ mục dần thành hốc. Việc ấy mất nhiều năm."
 dan-cba8b506,3,Lời dẫn,Trạm 1.8,"Hoa sung ở đâu? Hoa sung bé xíu, nằm kín bên trong quả. Có loài ong rất nhỏ chui vào giúp hoa thụ phấn."
@@ -742,6 +850,11 @@ mam-39aacb38,2,Mầm,Trạm 1.9,Tán cây này như chiếc ô.
 mam-875f34fb,2,Mầm,Trạm 1.9,"Hoa giấy hợp leo giàn, làm đẹp cổng."
 mam-ee6c6737,2,Mầm,Trạm 1.9,"Cây này có gai, hay leo cổng nhà."
 mam-710b0577,2,Mầm,Trạm 1.9,Cây nào hợp trồng ở sân trường để lấy bóng?
+mam-cdbafb7a,2,Mầm,Trạm 1.9,Me.
+mam-7859ad2a,2,Mầm,Trạm 1.9,Hoa cúc.
+mam-79cf5159,2,Mầm,Trạm 1.9,Đa.
+mam-85880328,2,Mầm,Trạm 1.9,Xương rồng.
+mam-8b1b8696,2,Mầm,Trạm 1.9,Hoa giấy.
 dan-651df22b,3,Lời dẫn,Trạm 1.9,Bóng của cây có đứng yên cả ngày không? Đứng yên một chỗ. Bóng dời đi. Chỉ trưa mới có bóng.
 dan-9d79947a,3,Lời dẫn,Trạm 1.9,Vì sao dưới tán cây mát hơn dưới mái tôn? Lá che nắng và còn thả hơi nước ra không khí. Mái tôn thì nóng lên rồi hắt nóng xuống.
 dan-42e4e20a,3,Lời dẫn,Trạm 1.9,"Buổi trưa có bóng không? Có, nhưng rất ngắn. Mặt Trời lên cao nên bóng thu lại gần gốc cây."
@@ -830,6 +943,32 @@ mam-4492d22e,2,Mầm,Trạm 2.1,Loài cây có hoa sống chìm dưới biển!
 mam-7f528a2f,2,Mầm,Trạm 2.1,Tên bạn ấy đã mách nơi ở rồi đó.
 mam-9bb9f00a,2,Mầm,Trạm 2.1,"Sen thích ao hồ nước ngọt, có bùn."
 mam-5fc4057e,2,Mầm,Trạm 2.1,Ông hay chèo thuyền hái bạn này ở hồ.
+mam-5b7a2205,2,Mầm,Trạm 2.1,Thông:
+mam-9d48ff41,2,Mầm,Trạm 2.1,Gửi thông đi đâu thử nhỉ?
+mam-f641e03d,2,Mầm,Trạm 2.1,Lúa nước:
+mam-163ddf0f,2,Mầm,Trạm 2.1,Gửi lúa nước đi đâu thử nhỉ?
+mam-ddf255a2,2,Mầm,Trạm 2.1,Sen:
+mam-a05f6e9c,2,Mầm,Trạm 2.1,Gửi sen đi đâu thử nhỉ?
+mam-18d93d86,2,Mầm,Trạm 2.1,Rau muống biển:
+mam-2423c922,2,Mầm,Trạm 2.1,Gửi rau muống biển đi đâu thử nhỉ?
+mam-6acf6eae,2,Mầm,Trạm 2.1,Đước:
+mam-b14cd9b7,2,Mầm,Trạm 2.1,Gửi đước đi đâu thử nhỉ?
+mam-7bb68736,2,Mầm,Trạm 2.1,Cỏ biển:
+mam-cd2078e8,2,Mầm,Trạm 2.1,Gửi cỏ biển đi đâu thử nhỉ?
+mam-959a9299,2,Mầm,Trạm 2.1,Đồi là nhà của bạn ấy rồi. Thử chỗ khác xem!
+mam-e9f1813c,2,Mầm,Trạm 2.1,Ruộng là nhà của bạn ấy rồi. Thử chỗ khác xem!
+mam-79cb51c9,2,Mầm,Trạm 2.1,Ao là nhà của bạn ấy rồi. Thử chỗ khác xem!
+mam-0ef267df,2,Mầm,Trạm 2.1,Bãi cát là nhà của bạn ấy rồi. Thử chỗ khác xem!
+mam-54a6bc17,2,Mầm,Trạm 2.1,Bờ phá là nhà của bạn ấy rồi. Thử chỗ khác xem!
+mam-b906546d,2,Mầm,Trạm 2.1,Dưới biển là nhà của bạn ấy rồi. Thử chỗ khác xem!
+mam-307c7482,2,Mầm,Trạm 2.1,Bèo tây.
+mam-c9f23626,2,Mầm,Trạm 2.1,Sen.
+mam-eabbd1f0,2,Mầm,Trạm 2.1,Nha đam.
+mam-6fb67452,2,Mầm,Trạm 2.1,Cỏ biển.
+mam-677a34e9,2,Mầm,Trạm 2.1,Thông.
+mam-5ecf5bca,2,Mầm,Trạm 2.1,Đước.
+mam-509f016d,2,Mầm,Trạm 2.1,Sim.
+mam-2cd95d02,2,Mầm,Trạm 2.1,Rau muống biển.
 dan-cdb79acf,3,Lời dẫn,Trạm 2.1,Đem lúa nước lên đồi khô thì sao? Lúa vẫn tươi tốt. Lúa khát rồi héo. Lúa hóa cây khác.
 dan-eac5caab,3,Lời dẫn,Trạm 2.1,"Cây có tự đi tìm nhà được không? Cây lớn thì đứng yên. Nhưng hạt có thể theo gió, nước hay con vật đi tới nơi mới."
 dan-c148f6aa,3,Lời dẫn,Trạm 2.1,"Cỏ biển có phải là rong biển không? Không. Cỏ biển có rễ, có hoa và hạt. Rong biển là tảo, không có những thứ ấy."
@@ -1004,6 +1143,20 @@ ong-1b9caaaf,2,Ông,Trạm 2.3,Hạt theo sóng tới bờ cát mới để mọ
 ong-471774c7,2,Ông,Trạm 2.3,Bạn này cất nước ngay trong lá.
 ong-2071fc18,2,Ông,Trạm 2.3,Quê gốc ở vùng núi khô Ả Rập.
 ong-d8899e9c,2,Ông,Trạm 2.3,Nha đam gốc từ bán đảo Ả Rập khô hạn.
+mam-61216954,2,Mầm,Trạm 2.3,Được 3 ngày thì khô.
+mam-19535ef9,2,Mầm,Trạm 2.3,Được 4 ngày thì khô.
+mam-a8ad5bba,2,Mầm,Trạm 2.3,Được 5 ngày thì khô.
+mam-c77a321f,2,Mầm,Trạm 2.3,Được 6 ngày thì khô.
+mam-cbfe1660,2,Mầm,Trạm 2.3,Được 7 ngày thì khô.
+mam-c66733e5,2,Mầm,Trạm 2.3,Được 8 ngày thì khô.
+mam-8aafa196,2,Mầm,Trạm 2.3,Được 9 ngày thì khô.
+mam-1c955664,2,Mầm,Trạm 2.3,Được 10 ngày thì khô.
+mam-d0a8ab43,2,Mầm,Trạm 2.3,Được 11 ngày thì khô.
+ong-67a61fde,2,Ông,Trạm 2.3,Xương rồng có gai và thân mập.
+ong-19b8464c,2,Ông,Trạm 2.3,"Nha đam có lá mập, mép răng cưa."
+ong-c8dddd8f,2,Ông,Trạm 2.3,"Rau muống biển bò trên cát, hoa tím hồng."
+ong-46af411d,2,Ông,Trạm 2.3,"Phi lao cao, cành nhỏ rủ như kim."
+ong-f8f6ef99,2,Ông,Trạm 2.3,"Bèo tây nổi trên nước, cuống phồng."
 dan-286c5975,3,Lời dẫn,Trạm 2.3,"Mười bốn ngày không mưa, cây nào còn tươi? Húng quế lá mỏng. Nha đam lá mập. Cả hai cùng héo."
 dan-26254346,3,Lời dẫn,Trạm 2.3,"Gai xương rồng để làm gì? Gai làm con vật ngại ăn cây. Gai còn che bớt nắng và cản gió, nhờ thế cây ít mất nước."
 dan-6e5d1eee,3,Lời dẫn,Trạm 2.3,Xương rồng quê ở đâu? Hầu hết xương rồng có quê ở châu Mỹ. Con người mang chúng đi trồng khắp nơi.
@@ -1195,6 +1348,11 @@ ong-7b47671a,2,Ông,Trạm 2.6,Đước! Cây con rơi xuống là cắm vào b�
 ong-ebafac34,2,Ông,Trạm 2.6,Rễ bạn này nông và lan rộng.
 ong-a427ea7d,2,Ông,Trạm 2.6,Mưa nhỏ cũng hút kịp.
 ong-86689eb7,2,Ông,Trạm 2.6,"Xương rồng, sống nơi khô ráo."
+ong-852479f6,2,Ông,Trạm 2.6,Bần có rễ thở nhọn mọc lên khỏi bùn.
+ong-c68195a4,2,Ông,Trạm 2.6,Đước có rễ như chân chống.
+ong-5850d49b,2,Ông,Trạm 2.6,Bèo tây có rễ thả trong nước.
+ong-7d0d1890,2,Ông,Trạm 2.6,Xương rồng sống ở nơi khô.
+ong-763e90b1,2,Ông,Trạm 2.6,Đa có rễ thả từ cành xuống.
 dan-0fa550c7,3,Lời dẫn,Trạm 2.6,Rễ nào giúp cây đứng vững trên bùn mềm? Một rễ thẳng ngắn. Rễ tỏa như chân chống. Không cần rễ.
 dan-fb060a9f,3,Lời dẫn,Trạm 2.6,"Sao bùn lại thiếu khí? Các hạt bùn rất nhỏ, nằm sát nhau và ngậm đầy nước. Khí khó lọt vào, phần khí ít ỏi lại bị vi khuẩn dùng hết."
 dan-20539bd0,3,Lời dẫn,Trạm 2.6,"Rừng ngập mặn giúp gì cho làng? Rễ và thân cây làm sóng yếu đi, giữ đất bờ. Cá, tôm, cua con cũng lớn lên giữa các bộ rễ."
@@ -1250,6 +1408,8 @@ mam-2dfe9f77,2,Mầm,Trạm 2.7,Cây này trôi thành mảng trên sông.
 mam-fa435208,2,Mầm,Trạm 2.7,"Lúa đứng trong ruộng nước, rễ ở dưới bùn."
 mam-1e5002b3,2,Mầm,Trạm 2.7,"Cây này mọc thành ruộng, lá đứng lên."
 mam-811b217f,2,Mầm,Trạm 2.7,Lá và rễ mỗi cây nằm ở đâu?
+mam-2e1ed27c,2,Mầm,Trạm 2.7,Bèo cái.
+mam-63460b7f,2,Mầm,Trạm 2.7,Lúa.
 dan-eb67b0c6,3,Lời dẫn,Trạm 2.7,Vì sao bèo nổi được trên nước? Bèo có khí bên trong. Rễ bèo chống xuống đáy. Có cá đỡ bên dưới.
 dan-58341964,3,Lời dẫn,Trạm 2.7,Bèo ăn gì để lớn? Lá bèo tự làm thức ăn nhờ nắng. Rễ hút nước và chất khoáng tan ngay trong nước ao.
 dan-335bbe39,3,Lời dẫn,Trạm 2.7,"Bèo nhiều quá có sao không? Có. Bèo phủ kín mặt nước thì nắng không xuống được, cá thiếu khí thở. Người ta phải vớt bớt."
@@ -1310,6 +1470,22 @@ mam-4498a3fb,2,Mầm,Trạm 2.8,Xương rồng ngập nước là thối rễ.
 mam-370b4235,2,Mầm,Trạm 2.8,Lớp muốn trồng cây to gần dây điện.
 mam-daf00a9e,2,Mầm,Trạm 2.8,"Vài năm nữa cành vướng dây điện, nguy hiểm."
 mam-8cdb796f,2,Mầm,Trạm 2.8,Phải rồi. Cây to cần khoảng trời riêng.
+mam-fa4c8065,2,Mầm,Trạm 2.8,Phượng đứng ở giữa sân.
+mam-361fd72e,2,Mầm,Trạm 2.8,Phượng đứng ở bóng râm cạnh lớp.
+mam-b0c7c5af,2,Mầm,Trạm 2.8,Phượng đứng ở ao nhỏ.
+mam-e1db06e2,2,Mầm,Trạm 2.8,Phượng đứng ở hàng rào nắng.
+mam-0f20c63a,2,Mầm,Trạm 2.8,Dương xỉ đứng ở giữa sân.
+mam-e9e53a13,2,Mầm,Trạm 2.8,Dương xỉ đứng ở bóng râm cạnh lớp.
+mam-9946585c,2,Mầm,Trạm 2.8,Dương xỉ đứng ở ao nhỏ.
+mam-41151117,2,Mầm,Trạm 2.8,Dương xỉ đứng ở hàng rào nắng.
+mam-02adb7b5,2,Mầm,Trạm 2.8,Sen đứng ở giữa sân.
+mam-b691b97e,2,Mầm,Trạm 2.8,Sen đứng ở bóng râm cạnh lớp.
+mam-a16038df,2,Mầm,Trạm 2.8,Sen đứng ở ao nhỏ.
+mam-554f55d2,2,Mầm,Trạm 2.8,Sen đứng ở hàng rào nắng.
+mam-94c01a85,2,Mầm,Trạm 2.8,Hoa giấy đứng ở giữa sân.
+mam-4c8d448e,2,Mầm,Trạm 2.8,Hoa giấy đứng ở bóng râm cạnh lớp.
+mam-8eb71c0f,2,Mầm,Trạm 2.8,Hoa giấy đứng ở ao nhỏ.
+mam-c0b76702,2,Mầm,Trạm 2.8,Hoa giấy đứng ở hàng rào nắng.
 dan-63b5a79c,3,Lời dẫn,Trạm 2.8,Dương xỉ thích góc nào trong trường? Giữa sân nắng gắt. Bóng râm cạnh lớp. Dưới ao nhỏ.
 dan-6a136e7f,3,Lời dẫn,Trạm 2.8,"Phần màu hồng của hoa giấy là gì? Đó là lá đổi màu, mỏng như giấy, gọi là lá bắc. Hoa thật bé xíu, màu trắng, nằm ở giữa."
 dan-b49dbd88,3,Lời dẫn,Trạm 2.8,"Làm sao biết chỗ nào nhiều nắng? Ra xem ba lần: sáng, trưa và chiều. Lần nào cũng có nắng là chỗ nhiều nắng."
@@ -1357,6 +1533,9 @@ mam-2e7f2378,2,Mầm,Trạm 2.9,"Thân bò bén rễ, giữ cát ở lại."
 mam-1ad5b8f8,2,Mầm,Trạm 2.9,Cây này sống gần biển.
 mam-7d81a661,2,Mầm,Trạm 2.9,Lá sen vươn lên khỏi mặt nước.
 mam-01357fca,2,Mầm,Trạm 2.9,Rễ chống giữ cây trước sóng.
+mam-0bf3847b,2,Mầm,Trạm 2.9,Phong lan.
+mam-fe629705,2,Mầm,Trạm 2.9,Bần.
+mam-ce39abed,2,Mầm,Trạm 2.9,Dương xỉ.
 dan-00aebb3a,3,Lời dẫn,Trạm 2.9,Phong lan bám trên cây to để làm gì? Để hút nhựa cây. Để đứng gần nắng. Để đẩy cây đổ.
 dan-c970a542,3,Lời dẫn,Trạm 2.9,"Lan lấy chất khoáng ở đâu? Từ bụi, lá mục và phân chim đọng quanh rễ. Nước mưa hòa tan những thứ ấy cho rễ hút."
 dan-17297f81,3,Lời dẫn,Trạm 2.9,Hạt lan to cỡ nào? Bé như bụi. Gió thổi là hạt bay lên cành cây khác. Hạt lan cần một loại nấm giúp mới nảy mầm.
@@ -1413,6 +1592,7 @@ mam-028e22b8,2,Mầm,Trạm 3.1,Dừa cao thế mà không có rễ cọc đâu!
 mam-66fac831,2,Mầm,Trạm 3.1,Cây to chưa chắc đã có rễ cọc. Nhìn gốc xem.
 mam-7765094c,2,Mầm,Trạm 3.1,Rễ cọc của xoài đâm sâu xuống đất.
 mam-592b937f,2,Mầm,Trạm 3.1,Có một rễ chính to đi thẳng xuống kìa.
+mam-f5e2b39b,2,Mầm,Trạm 3.1,Tre.
 dan-a7bb13f9,3,Lời dẫn,Trạm 3.1,"Gió to, cây nào dễ đổ nhất? Cây cao nhất. Cây bị cụt rễ. Cây rễ nhỏ như râu."
 dan-98f8c31b,3,Lời dẫn,Trạm 3.1,Rễ uống nước bằng gì? Gần đầu rễ có rất nhiều lông hút bé xíu. Chúng luồn vào đất và hút nước.
 dan-f74db894,3,Lời dẫn,Trạm 3.1,"Khoai tây có phải là rễ không? Không. Khoai tây là thân phình to dưới đất, vì trên củ có mắt mọc ra chồi. Khoai lang mới là rễ."
@@ -1473,6 +1653,17 @@ mam-fd416d1a,2,Mầm,Trạm 3.10,"Có hạt bên trong, là quả."
 mam-72148dc2,2,Mầm,Trạm 3.10,Bổ ra thấy đầy hạt.
 mam-320898d3,2,Mầm,Trạm 3.10,"Mắt khoai mọc ra chồi, nên là thân."
 mam-57c3e0bf,2,Mầm,Trạm 3.10,Tìm mắt trên củ xem.
+mam-a395ff51,2,Mầm,Trạm 3.10,Súp lơ đây! Bạn thử xem.
+mam-39046e70,2,Mầm,Trạm 3.10,Khoai tây đây! Bạn thử xem.
+mam-922e9c8b,2,Mầm,Trạm 3.10,Dưa chuột đây! Bạn thử xem.
+mam-a4bf51a5,2,Mầm,Trạm 3.10,Hạt cơm đây! Bạn thử xem.
+mam-f91de112,2,Mầm,Trạm 3.10,Mía đây! Bạn thử xem.
+mam-502e0de9,2,Mầm,Trạm 3.10,Khoai lang đây! Bạn thử xem.
+mam-288f40f6,2,Mầm,Trạm 3.10,Rau cải đây! Bạn thử xem.
+mam-de969946,2,Mầm,Trạm 3.10,Súp lơ.
+mam-edacc13d,2,Mầm,Trạm 3.10,Quả xoài.
+mam-3ad26a61,2,Mầm,Trạm 3.10,Củ gừng.
+mam-02a49a94,2,Mầm,Trạm 3.10,Cà chua.
 dan-a4186276,3,Lời dẫn,Trạm 3.10,"Khi ăn súp lơ, em ăn phần nào? Lá. Nụ hoa. Rễ."
 dan-2d88bed5,3,Lời dẫn,Trạm 3.10,"Vì sao rễ và thân lại phình thành củ? Cây cất chất dinh dưỡng vào đó để dành. Mùa sau, củ có sẵn đồ ăn để mọc chồi mới."
 dan-d2cd670f,3,Lời dẫn,Trạm 3.10,"Cà chua là rau hay là quả? Cả hai cách gọi đều được. Trong bếp người ta gọi là rau, còn với cây thì đó là quả vì có hạt."
@@ -1577,6 +1768,13 @@ mam-d5574a42,2,Mầm,Trạm 3.3,Vài phút sau lá lại mở ra.
 mam-89831d1e,2,Mầm,Trạm 3.3,Lá kép với nhiều lá con bé xíu kìa.
 mam-96fe6ef8,2,Mầm,Trạm 3.3,"Nước lăn đi, cuốn theo cả bụi."
 mam-ea2e545e,2,Mầm,Trạm 3.3,Bạn này vươn lá trên mặt ao.
+mam-ce33a8f2,2,Mầm,Trạm 3.3,Lá tre.
+mam-b1aceaeb,2,Mầm,Trạm 3.3,Lá dâm bụt.
+mam-db0ed881,2,Mầm,Trạm 3.3,Lá hoa hồng.
+mam-a6b8575e,2,Mầm,Trạm 3.3,Lá ngô.
+mam-0f08c609,2,Mầm,Trạm 3.3,Lá phượng.
+mam-56ef0a29,2,Mầm,Trạm 3.3,Lá xoài.
+mam-51f79006,2,Mầm,Trạm 3.3,Trinh nữ.
 dan-3e430e72,3,Lời dẫn,Trạm 3.3,Sáu chiếc lá này có mấy cách chia nhóm? Chỉ một cách. Nhiều cách. Không chia được.
 dan-00a5819b,3,Lời dẫn,Trạm 3.3,"Lá kép khác một cành nhiều lá thế nào? Nhìn nách cuống: chồi mọc ở gốc cả chiếc lá kép, không mọc ở gốc từng lá con."
 dan-efe91cf3,3,Lời dẫn,Trạm 3.3,"Sao trinh nữ khép lá? Khi bị chạm, nước ở gốc lá con chạy đi chỗ khác nên lá cụp xuống. Có lẽ để con vật bớt muốn ăn."
@@ -1640,6 +1838,18 @@ mam-4fdbbebe,2,Mầm,Trạm 3.4,"Vỏ căng như lò xo, chạm là bung."
 mam-f5911130,2,Mầm,Trạm 3.4,Cánh làm quả xoay và rơi chậm lại.
 mam-766c49d9,2,Mầm,Trạm 3.4,Có hạt bay xa hàng trăm mét.
 mam-1e02cd95,2,Mầm,Trạm 3.4,"Xoài chỉ có một hạt to, dẹt."
+mam-6fa781c1,2,Mầm,Trạm 3.4,Quả dừa.
+mam-8d76ff7e,2,Mầm,Trạm 3.4,Bên trong.
+mam-ad75e7d8,2,Mầm,Trạm 3.4,Quả sim.
+mam-3a690531,2,Mầm,Trạm 3.4,Quả bóng nước.
+mam-e9282475,2,Mầm,Trạm 3.4,Quả dầu rái.
+mam-af43ef18,2,Mầm,Trạm 3.4,Vỏ xơ như phao.
+mam-d839758f,2,Mầm,Trạm 3.4,Nhiều hạt nhỏ.
+mam-b26f2526,2,Mầm,Trạm 3.4,Vỏ tự xoắn.
+mam-f7205851,2,Mầm,Trạm 3.4,Hạt dưới cánh.
+mam-dbc69050,2,Mầm,Trạm 3.4,Bồ công anh.
+mam-d27a80da,2,Mầm,Trạm 3.4,Quả có dù.
+mam-c2f097ef,2,Mầm,Trạm 3.4,Một hạt to dẹt.
 dan-4001d7ad,3,Lời dẫn,Trạm 3.4,Hạt cây đi xa bằng cách nào? Chỉ nhờ gió thổi. Mỗi loài một cách. Hạt nằm yên một chỗ.
 dan-401ada5b,3,Lời dẫn,Trạm 3.4,"Sao hạt phải đi xa cây mẹ? Ở sát gốc mẹ, cây con phải giành nắng và nước. Đi xa thì dễ có chỗ riêng hơn."
 dan-b274aaba,3,Lời dẫn,Trạm 3.4,Quả chuối sao không thấy hạt? Chuối mình ăn là giống không có hạt cứng. Người ta trồng nó bằng cây con mọc từ gốc.
@@ -1703,6 +1913,13 @@ mam-e293adf7,2,Mầm,Trạm 3.5,"Thân tre vừa cứng vừa dẻo, dễ đan."
 mam-456b2109,2,Mầm,Trạm 3.5,Xơ từ vỏ quả dừa bện thành thảm.
 mam-8ec0ba8b,2,Mầm,Trạm 3.5,Gỗ thông nghiền ra làm bột giấy.
 mam-fed93e22,2,Mầm,Trạm 3.5,Thân và lá non thành món rau.
+mam-a05372c1,2,Mầm,Trạm 3.5,Áo vải bông.
+mam-0a2ff6bd,2,Mầm,Trạm 3.5,Bông vải.
+mam-e896c2dc,2,Mầm,Trạm 3.5,Dép cao su.
+mam-b835ff3d,2,Mầm,Trạm 3.5,Cao su.
+mam-b4ae76ef,2,Mầm,Trạm 3.5,Rổ đan.
+mam-bbb166e1,2,Mầm,Trạm 3.5,Thảm xơ dừa.
+mam-07f7adf7,2,Mầm,Trạm 3.5,Vở từ gỗ thông.
 dan-eec8d81d,3,Lời dẫn,Trạm 3.5,Đôi dép cao su làm từ đâu? Nhựa trắng của cây. Da con vật. Đá mềm.
 dan-fbbb5b4a,3,Lời dẫn,Trạm 3.5,Đồ nhựa có làm từ cây không? Phần lớn nhựa làm từ dầu mỏ. Dép nhựa và dép cao su trông giống nhau nhưng khác nguồn gốc.
 dan-4d8a7677,3,Lời dẫn,Trạm 3.5,"Một tờ giấy dùng xong thì sao? Giấy sạch có thể ngâm, nghiền ra rồi làm thành giấy mới. Vì thế mình gom giấy vụn lại."
@@ -1763,6 +1980,11 @@ mam-e8ee5fd0,2,Mầm,Trạm 3.6,Cây này phủ kín bãi cát.
 mam-b77e3ca7,2,Mầm,Trạm 3.6,Cà tím mọc thành bụi đứng.
 mam-748eb491,2,Mầm,Trạm 3.6,Cây này không cần giàn.
 mam-c76f4c9e,2,Mầm,Trạm 3.6,"Thân đứng, thân leo hay thân bò?"
+mam-09d0ea2e,2,Mầm,Trạm 3.6,Mướp.
+mam-2faf4170,2,Mầm,Trạm 3.6,Bìm bìm.
+mam-0ecb27f4,2,Mầm,Trạm 3.6,Trầu không.
+mam-40ab6803,2,Mầm,Trạm 3.6,Keo lá to.
+mam-e638d0f3,2,Mầm,Trạm 3.6,Thanh long.
 dan-f12a04db,3,Lời dẫn,Trạm 3.6,Cây leo bám lên cao bằng gì? Bằng keo dính. Mỗi loài một cách. Có người buộc lên.
 dan-1d40e34e,3,Lời dẫn,Trạm 3.6,"Tua cuốn biết tìm chỗ bám à? Tua xoay chầm chậm trong không khí. Chạm vào vật gì, phía chạm lớn chậm lại nên tua cong và cuốn lấy vật đó."
 dan-768e6327,3,Lời dẫn,Trạm 3.6,Dây leo có hại cây to không? Phần lớn chỉ mượn chỗ dựa. Nhưng dây quá dày có thể che hết nắng của cây to.
@@ -1871,6 +2093,12 @@ mam-8d26a3fe,2,Mầm,Trạm 3.8,Món này xé ra ngâm được.
 mam-4d2282ad,2,Mầm,Trạm 3.8,Lá khô là phần nâu của đống ủ.
 mam-94cf7c27,2,Mầm,Trạm 3.8,Món này từ cây rơi xuống.
 mam-f10df699,2,Mầm,Trạm 3.8,Mỗi món nên đi về đâu?
+mam-e4c1d2d4,2,Mầm,Trạm 3.8,Vở viết hết.
+mam-8cad6171,2,Mầm,Trạm 3.8,Giấy vụn.
+mam-3faf2cff,2,Mầm,Trạm 3.8,Túi ni lông.
+mam-7525fe3d,2,Mầm,Trạm 3.8,Vỏ chuối.
+mam-b12a21d5,2,Mầm,Trạm 3.8,Chai nhựa.
+mam-4266e0cd,2,Mầm,Trạm 3.8,Lá rụng.
 dan-8707cb70,3,Lời dẫn,Trạm 3.8,Giấy viết thường được làm từ phần nào của cây? Lá cây. Gỗ thân cây. Hoa.
 dan-37e2e042,3,Lời dẫn,Trạm 3.8,"Một cây làm được bao nhiêu giấy? Tùy cây to nhỏ và loại giấy. Người ta thường trồng rừng keo riêng để làm giấy, chặt xong lại trồng."
 dan-f9d7cc41,3,Lời dẫn,Trạm 3.8,"Ngày xưa ông bà viết trên gì? Người Việt làm giấy dó từ vỏ cây dó, dai và bền. Có nơi viết trên lá buông, trên tre."
@@ -1925,6 +2153,11 @@ ong-bfef865c,2,Ông,Trạm 3.9,Hoa mười giờ canh nắng rất giỏi.
 ong-4947c49c,2,Ông,Trạm 3.9,Thân quấn quanh cọc.
 ong-fe7aad16,2,Ông,Trạm 3.9,Mỗi bông chỉ nở một buổi sáng.
 ong-63e6b67f,2,Ông,Trạm 3.9,Bìm bìm! Mai lại có bông khác.
+ong-d48de923,2,Ông,Trạm 3.9,"Bìm bìm hình loa tím, leo hàng rào."
+ong-b4180243,2,Ông,Trạm 3.9,"Hoa mười giờ thấp, lá mọng, nhiều màu."
+ong-44127848,2,Ông,Trạm 3.9,"Hoa phấn loa nhỏ hồng, vàng."
+ong-8be95ecd,2,Ông,Trạm 3.9,Hoa quỳnh hoa trắng to.
+ong-49d85ed5,2,Ông,Trạm 3.9,Hướng dương hoa vàng to như cái đĩa.
 dan-e08ddafd,3,Lời dẫn,Trạm 3.9,Các loài hoa có nở cùng một giờ không? Sáng ra cùng nở. Mỗi loài một giờ. Lúc nào cũng nở.
 dan-6ec4beb3,3,Lời dẫn,Trạm 3.9,Hoa biết giờ bằng cách nào? Trong cây có nhịp ngày đêm riêng. Ánh sáng và cái nóng mỗi ngày giúp nhịp ấy chạy đúng.
 dan-3c572dfa,3,Lời dẫn,Trạm 3.9,"Vì sao có hoa chỉ nở ban đêm? Vì khách của hoa bay ban đêm, như bướm đêm. Hoa trắng và thơm giúp khách tìm ra trong tối."
@@ -1977,6 +2210,33 @@ mam-17e865d7,2,Mầm,Trạm 4.1,"Đều được tưới, chỉ khác nắng. C�
 mam-9928b506,2,Mầm,Trạm 4.1,Cả hai chậu đều có nước. Còn gì khác?
 mam-4d010aa7,2,Mầm,Trạm 4.1,"Mỗi chậu thiếu một thứ khác nhau, khó so."
 mam-c0089327,2,Mầm,Trạm 4.1,Chậu nào cũng thiếu một thứ. Thế thì so với ai?
+mam-2a03c3ce,2,Mầm,Trạm 4.1,Chậu B yếu quá!
+mam-c6d67617,2,Mầm,Trạm 4.1,"Khác nhiều thứ quá, không biết được."
+mam-2cb7c33b,2,Mầm,Trạm 4.1,Chậu B lại có ánh sáng rồi.
+mam-9e132407,2,Mầm,Trạm 4.1,Nhưng vì thiếu ánh sáng hay thiếu nước nhỉ?
+mam-711c8a25,2,Mầm,Trạm 4.1,Nhưng vì thiếu ánh sáng hay thiếu không khí nhỉ?
+mam-26d5b5bf,2,Mầm,Trạm 4.1,Nhưng vì thiếu ánh sáng hay thiếu chất khoáng nhỉ?
+mam-7258256f,2,Mầm,Trạm 4.1,Nhưng vì thiếu ánh sáng hay thiếu hơi ấm nhỉ?
+mam-20fae5f3,2,Mầm,Trạm 4.1,Chậu B lại có nước rồi.
+mam-c6a58a35,2,Mầm,Trạm 4.1,Nhưng vì thiếu nước hay thiếu không khí nhỉ?
+mam-37b33f8f,2,Mầm,Trạm 4.1,Nhưng vì thiếu nước hay thiếu chất khoáng nhỉ?
+mam-8b9581bf,2,Mầm,Trạm 4.1,Nhưng vì thiếu nước hay thiếu hơi ấm nhỉ?
+mam-08bc9b95,2,Mầm,Trạm 4.1,Chậu B lại có không khí rồi.
+mam-e827b73b,2,Mầm,Trạm 4.1,Nhưng vì thiếu không khí hay thiếu chất khoáng nhỉ?
+mam-d897653b,2,Mầm,Trạm 4.1,Nhưng vì thiếu không khí hay thiếu hơi ấm nhỉ?
+mam-84093bc7,2,Mầm,Trạm 4.1,Chậu B lại có chất khoáng rồi.
+mam-93d1b3d9,2,Mầm,Trạm 4.1,Nhưng vì thiếu chất khoáng hay thiếu hơi ấm nhỉ?
+mam-66224867,2,Mầm,Trạm 4.1,Chậu B lại có hơi ấm rồi.
+mam-ec135a50,2,Mầm,Trạm 4.1,Ánh sáng.
+mam-ca2b9827,2,Mầm,Trạm 4.1,Kẹo.
+mam-2acde7ac,2,Mầm,Trạm 4.1,Nước.
+mam-3f105f9e,2,Mầm,Trạm 4.1,Áo ấm.
+mam-d7799378,2,Mầm,Trạm 4.1,Không khí.
+mam-61d13b50,2,Mầm,Trạm 4.1,Nước ngọt có ga.
+mam-67db7aad,2,Mầm,Trạm 4.1,Chỉ khác nước.
+mam-1c601281,2,Mầm,Trạm 4.1,Khác nắng và nước.
+mam-f5df8e0d,2,Mầm,Trạm 4.1,Chỉ khác nắng.
+mam-aa2e024d,2,Mầm,Trạm 4.1,Đổi cả hai chậu.
 dan-7a9bce30,3,Lời dẫn,Trạm 4.1,"Muốn biết cây có cần nắng không, em trồng thế nào? Một chậu trong tối. Hai chậu, chỉ khác nắng. Hai chậu, khác đủ thứ."
 dan-075c55d0,3,Lời dẫn,Trạm 4.1,"Sao cây trong tối lại cao hơn? Cây dồn sức vươn dài để tìm ánh sáng. Cao đấy, nhưng thân mảnh và lá nhạt."
 dan-2e83c2ba,3,Lời dẫn,Trạm 4.1,"Sao hạt đậu trong tối vẫn nảy mầm? Trong hạt có sẵn đồ ăn để dành. Hết phần ấy, cây con phải có nắng."
@@ -2018,6 +2278,21 @@ mam-9d40f823,2,Mầm,Trạm 4.2,Bạn này nằm trong các hạt lục lạp.
 mam-df4f3cc0,2,Mầm,Trạm 4.2,"Có cây cất dưới dạng tinh bột, như khoai."
 mam-c23f6d3a,2,Mầm,Trạm 4.2,Món quà bếp lá tặng chúng ta!
 mam-d729c2dd,2,Mầm,Trạm 4.2,Mũi tên đang đi ra khỏi lá.
+mam-14d94eb0,2,Mầm,Trạm 4.2,Bếp chưa chạy.
+mam-794eef83,2,Mầm,Trạm 4.2,Được 1 phần đường.
+mam-6582aed6,2,Mầm,Trạm 4.2,Được 2 phần đường.
+mam-e2abfcae,2,Mầm,Trạm 4.2,Còn thiếu nắng.
+mam-72921e96,2,Mầm,Trạm 4.2,Còn thiếu nước.
+mam-f97f6501,2,Mầm,Trạm 4.2,Còn thiếu các-bô-níc.
+mam-eb8ecc08,2,Mầm,Trạm 4.2,Còn thiếu nắng và nước.
+mam-636e5c43,2,Mầm,Trạm 4.2,Còn thiếu nắng và các-bô-níc.
+mam-4d03b6ab,2,Mầm,Trạm 4.2,Còn thiếu nước và các-bô-níc.
+mam-57d21a4d,2,Mầm,Trạm 4.2,Còn thiếu nắng và nước và các-bô-níc.
+mam-79fca9eb,2,Mầm,Trạm 4.2,Rễ.
+mam-f93e8de5,2,Mầm,Trạm 4.2,Lỗ khí.
+mam-031b19e2,2,Mầm,Trạm 4.2,Chất diệp lục.
+mam-af2a0e34,2,Mầm,Trạm 4.2,Đường.
+mam-c87661bc,2,Mầm,Trạm 4.2,Ô-xy.
 dan-c1bbd598,3,Lời dẫn,Trạm 4.2,Cây lấy đồ ăn ở đâu ra? Rễ hút từ đất. Lá tự làm ra. Người bón cho.
 dan-511ce9a8,3,Lời dẫn,Trạm 4.2,"Lá đỏ, lá tím có làm ra đường không? Có. Trong lá ấy vẫn có chất diệp lục, chỉ bị màu đỏ, tím che mất thôi."
 dan-bc91215c,3,Lời dẫn,Trạm 4.2,Xương rồng không có lá xanh thì nấu ở đâu? Nấu ở thân. Thân xương rồng xanh vì có chất diệp lục.
@@ -2062,6 +2337,15 @@ mam-77d40180,2,Mầm,Trạm 4.3,"Chữ ""quang"" nghĩa là ánh sáng đấy."
 mam-79fc60e6,2,Mầm,Trạm 4.3,Đúng! Hô hấp có dùng lối này không nhỉ?
 mam-1e4ab882,2,Mầm,Trạm 4.3,Đúng! Quang hợp có dùng lối này không nhỉ?
 mam-21c59165,2,Mầm,Trạm 4.3,Cả hai việc đều có khí ra vào lá.
+mam-bdfcead5,2,Mầm,Trạm 4.3,Cần ánh nắng.
+mam-7e6bd08b,2,Mầm,Trạm 4.3,Cả ngày lẫn đêm.
+mam-0d15c763,2,Mầm,Trạm 4.3,Lấy ô-xy vào.
+mam-33592fb4,2,Mầm,Trạm 4.3,Thả ô-xy ra.
+mam-bdf87c6d,2,Mầm,Trạm 4.3,Lấy các-bô-níc.
+mam-a3aed89b,2,Mầm,Trạm 4.3,Thải các-bô-níc.
+mam-fcc54c66,2,Mầm,Trạm 4.3,Chạy cả ban đêm.
+mam-5fb88220,2,Mầm,Trạm 4.3,Cần ánh sáng.
+mam-018e3df4,2,Mầm,Trạm 4.3,Khí đi qua lỗ khí.
 dan-ed039efc,3,Lời dẫn,Trạm 4.3,Cây hô hấp vào lúc nào? Chỉ ban ngày. Chỉ ban đêm. Cả ngày lẫn đêm.
 dan-98cdddd4,3,Lời dẫn,Trạm 4.3,"Lá ngâm trong nước để ngoài nắng, sao có bọt? Đó là khí thoát ra từ lá, có cả ô-xy. Nước ấm lên cũng thả ra một ít bọt khí nữa."
 dan-b7cc435d,3,Lời dẫn,Trạm 4.3,"Để cây trong phòng ngủ có hết ô-xy không? Vài chậu cây dùng rất ít ô-xy, ít hơn nhiều so với một người. Không cần lo đâu."
@@ -2195,6 +2479,11 @@ mam-5d0efbbc,2,Mầm,Trạm 4.5,Trâu to thế mà chỉ ăn thực vật.
 mam-5dd3437d,2,Mầm,Trạm 4.5,"Bạn này có răng nghiền, không có vuốt."
 mam-04eab805,2,Mầm,Trạm 4.5,"Nấm làm lá mục, trả chất khoáng cho đất!"
 mam-7de97194,2,Mầm,Trạm 4.5,Bạn này không nhai. Bạn ấy làm mọi thứ mục ra.
+mam-3c69bb7c,2,Mầm,Trạm 4.5,Sâu.
+mam-ababff02,2,Mầm,Trạm 4.5,Mèo.
+mam-0f3dd5ad,2,Mầm,Trạm 4.5,Trâu.
+mam-24c7e19d,2,Mầm,Trạm 4.5,Rắn.
+mam-313a6f1a,2,Mầm,Trạm 4.5,Nấm trong đất.
 dan-46ef3a82,3,Lời dẫn,Trạm 4.5,"Nếu cỏ biến mất, diều hâu có sao không? Không sao, nó ăn thịt mà. Rồi nó cũng đói. Nó săn mồi dễ hơn."
 dan-ebf85fc6,3,Lời dẫn,Trạm 4.5,"Sao không bắt hết rắn cho an toàn? Rắn ăn chuột. Hết rắn, chuột sinh sôi, phá lúa. Mình chỉ cần tránh xa và báo người lớn."
 dan-b83471bc,3,Lời dẫn,Trạm 4.5,"Diều hâu chết thì ai ăn? Nấm, vi khuẩn và côn trùng làm xác tan ra. Chất khoáng về đất, nuôi cỏ mới."
@@ -2302,6 +2591,9 @@ mam-5a8e6f7c,2,Mầm,Trạm 4.7,"Thiếu nắng, cây này chỉ ra lá."
 mam-da912cd4,2,Mầm,Trạm 4.7,"Nhiều loài lan thích nắng nhẹ, lọc qua tán lá."
 mam-1f59f283,2,Mầm,Trạm 4.7,Cây này bám dưới tán cây to.
 mam-83919a37,2,Mầm,Trạm 4.7,Xếp cây vào góc ban công cho hợp.
+mam-70731dce,2,Mầm,Trạm 4.7,Hướng dương.
+mam-8a621b3f,2,Mầm,Trạm 4.7,Lưỡi hổ.
+mam-c09c0cb6,2,Mầm,Trạm 4.7,Ớt.
 dan-d4d0934c,3,Lời dẫn,Trạm 4.7,"Đặt cây cạnh cửa sổ, cây sẽ thế nào? Đứng thẳng như cũ. Cong về phía sáng. Cong vào chỗ tối."
 dan-ea14600a,3,Lời dẫn,Trạm 4.7,"Ai làm thí nghiệm đội mũ cho cây đầu tiên? Ông Đác-uyn cùng con trai Phran-xít, gần 150 năm trước. Hai người che từng phần của mầm cỏ rồi đặt cạnh ánh sáng."
 dan-e2dc119a,3,Lời dẫn,Trạm 4.7,"Sao cây trong tối lại dài và vàng? Cây dồn sức vươn thật nhanh để tìm sáng. Chưa có sáng, cây chưa làm chất xanh nên lá vàng."
@@ -2402,6 +2694,11 @@ mam-f895831b,2,Mầm,Trạm 5.1,"Dương xỉ sinh sôi bằng bào tử, mà v�
 mam-17cd85c3,2,Mầm,Trạm 5.1,"Bạn này có lá xanh, rễ và thân."
 mam-605037e2,2,Mầm,Trạm 5.1,"Có mũ, có phiến, có cuống."
 mam-69cfebce,2,Mầm,Trạm 5.1,Bạn vừa soi xong đấy!
+mam-31723610,2,Mầm,Trạm 5.1,Nấm rơm.
+mam-22487a49,2,Mầm,Trạm 5.1,Cây non.
+mam-6d41b572,2,Mầm,Trạm 5.1,Mộc nhĩ.
+mam-233e11b5,2,Mầm,Trạm 5.1,Rêu.
+mam-da3cd1a8,2,Mầm,Trạm 5.1,Nấm men.
 dan-9b704bea,3,Lời dẫn,Trạm 5.1,Vì sao nấm không phải là cây? Nấm bé quá. Nấm không tự làm ra đồ ăn. Nấm không có hoa.
 dan-e05fc701,3,Lời dẫn,Trạm 5.1,"Nấm gần với cây hay gần với con vật hơn? Lạ lắm: khi so kỹ bên trong tế bào, nấm lại gần với động vật hơn là với cây."
 dan-84001465,3,Lời dẫn,Trạm 5.1,"Sao nấm hay mọc sau mưa? Sợi nấm nằm sẵn trong đất. Có nước, chúng hút no rồi đẩy mũ nấm lên rất nhanh."
@@ -2552,6 +2849,15 @@ mam-1c191e25,2,Mầm,Trạm 5.4,Nấm mà cũng sợ nấm mốc đấy!
 mam-bfcd1ff9,2,Mầm,Trạm 5.4,"Sờ vào món này thì giòn, nhẹ tênh."
 mam-dd40f440,2,Mầm,Trạm 5.4,Muối và vị chua cùng giữ dưa lâu hỏng.
 mam-b30f48dc,2,Mầm,Trạm 5.4,Tên món này nói lên rồi!
+mam-8e0dd809,2,Mầm,Trạm 5.4,Cá phơi khô.
+mam-3cf9c1c6,2,Mầm,Trạm 5.4,Cơm để ngoài nóng.
+mam-6eac7975,2,Mầm,Trạm 5.4,Sữa trong tủ lạnh.
+mam-6bbf7658,2,Mầm,Trạm 5.4,Bánh trong túi ẩm.
+mam-d27501e6,2,Mầm,Trạm 5.4,Cá phơi nắng.
+mam-962cc5ca,2,Mầm,Trạm 5.4,Mứt.
+mam-ad126655,2,Mầm,Trạm 5.4,Thịt ngăn đá.
+mam-3663416f,2,Mầm,Trạm 5.4,Nấm khô.
+mam-a88c574f,2,Mầm,Trạm 5.4,Dưa muối.
 dan-dc0d7ef3,3,Lời dẫn,Trạm 5.4,"Để bánh ở đâu thì mau mốc nhất? Túi kín, để ngoài bàn. Trong tủ lạnh. Sấy khô giòn."
 dan-658f6369,3,Lời dẫn,Trạm 5.4,"Nấm mốc từ đâu tới? Từ bào tử bé xíu bay trong không khí. Chúng có ở khắp nơi, chỉ chờ chỗ ẩm để mọc."
 dan-94bbf1d8,3,Lời dẫn,Trạm 5.4,"Nấm mốc có lúc nào giúp mình không? Có. Có loại giúp làm tương, có loại cho ta thuốc kháng sinh. Nhưng mốc lạ trên thức ăn thì không ăn."
@@ -2645,6 +2951,14 @@ mam-8bd99266,2,Mầm,Trạm 6.1,Phần rực rỡ nhất của hoa.
 mam-c6882cad,2,Mầm,Trạm 6.1,Bao phấn ở đầu nhị chứa hạt phấn.
 mam-7e612e8c,2,Mầm,Trạm 6.1,"Đầu nhụy đón phấn, bầu nhụy giữ noãn."
 mam-354033e7,2,Mầm,Trạm 6.1,Phần này đứng ở chính giữa bông hoa.
+mam-d24b462d,2,Mầm,Trạm 6.1,"Chưa tới lượt đài hoa đâu, còn lớp khác bọc bên ngoài."
+mam-66f9ad39,2,Mầm,Trạm 6.1,"Chưa tới lượt cánh hoa đâu, còn lớp khác bọc bên ngoài."
+mam-9ae83370,2,Mầm,Trạm 6.1,"Chưa tới lượt nhị đâu, còn lớp khác bọc bên ngoài."
+mam-cb892b7b,2,Mầm,Trạm 6.1,"Chưa tới lượt nhụy đâu, còn lớp khác bọc bên ngoài."
+mam-bb3bdb75,2,Mầm,Trạm 6.1,Đài hoa.
+mam-9f5b814e,2,Mầm,Trạm 6.1,Cánh hoa.
+mam-da64e7e1,2,Mầm,Trạm 6.1,Nhị.
+mam-55e4ccf8,2,Mầm,Trạm 6.1,Nhụy.
 dan-290cd643,3,Lời dẫn,Trạm 6.1,Cây nở hoa để làm gì? Để cho đẹp. Để tạo quả và hạt. Để hứng nắng.
 dan-bdc4d4c0,3,Lời dẫn,Trạm 6.1,"Cây nào cũng có hoa à? Không. Rêu, dương xỉ, cây thông đều không có hoa. Thông có nón, còn rêu và dương xỉ có bào tử."
 dan-82728997,3,Lời dẫn,Trạm 6.1,"Sao hoa có nhiều màu thế? Mỗi màu mời một loài khách. Ong thích màu xanh dương và vàng, nhưng không nhìn thấy màu đỏ như mình."
@@ -2697,6 +3011,12 @@ mam-24e384a8,2,Mầm,Trạm 6.2,Có nhụy và quả non.
 mam-5ec169b5,2,Mầm,Trạm 6.2,Phần phình dưới hoa là bầu nhụy.
 mam-e1400707,2,Mầm,Trạm 6.2,Nhị và nhụy chung một ống dài.
 mam-514af3c8,2,Mầm,Trạm 6.2,Nhìn dọc cái ống rồi nhìn lên đầu ống.
+mam-04e6f8c3,2,Mầm,Trạm 6.2,Bông bí A.
+mam-888ba529,2,Mầm,Trạm 6.2,Bông mướp B.
+mam-6689310c,2,Mầm,Trạm 6.2,Bông mướp C.
+mam-62dac0ca,2,Mầm,Trạm 6.2,Bông bí D.
+mam-b1fb3c0e,2,Mầm,Trạm 6.2,Hoa đào.
+mam-a6b43e5e,2,Mầm,Trạm 6.2,Hoa bưởi.
 dan-5f1fa491,3,Lời dẫn,Trạm 6.2,Vì sao có hoa mướp không ra quả? Hoa bị ốm. Hoa không có nhụy. Hoa nở muộn.
 dan-aa71b999,3,Lời dẫn,Trạm 6.2,Sao mướp nở hoa đực trước? Hoa đực thường nở trước hoa cái. Nhờ vậy khi hoa cái nở thì đã có sẵn phấn.
 dan-c29c6e27,3,Lời dẫn,Trạm 6.2,"Ngắt hết hoa đực cho cây đỡ mệt được không? Đừng nên. Hết hoa đực thì không còn phấn, hoa cái cũng khó thành quả."
@@ -2746,6 +3066,12 @@ mam-12ff7a56,2,Mầm,Trạm 6.3,"Cờ ngô trên ngọn thả phấn, râu ngô 
 mam-849210d4,2,Mầm,Trạm 6.3,Bông cờ đung đưa trên ngọn cây kìa.
 mam-ea06bdde,2,Mầm,Trạm 6.3,"Hoa to, đỏ rực, có mật mời bướm. Ở nhiều nơi chim hút mật cũng ghé!"
 mam-dac9e508,2,Mầm,Trạm 6.3,Hoa to và rực rỡ thế này để mời ai?
+mam-d0aece43,2,Mầm,Trạm 6.3,Hoa ngô.
+mam-c60a1f33,2,Mầm,Trạm 6.3,Hoa bí.
+mam-aa19dfef,2,Mầm,Trạm 6.3,Hoa lúa.
+mam-1ceede12,2,Mầm,Trạm 6.3,Có mật ngọt.
+mam-34621866,2,Mầm,Trạm 6.3,Rất nhiều phấn nhẹ.
+mam-3da166e0,2,Mầm,Trạm 6.3,Có hương thơm.
 dan-86ab6426,3,Lời dẫn,Trạm 6.3,Ong giúp hoa việc gì? Mang phấn đi. Tưới nước. Đuổi sâu.
 dan-f49f6d75,3,Lời dẫn,Trạm 6.3,"Ngoài ong ra còn ai mang phấn? Nhiều lắm: bướm, ruồi, bọ cánh cứng, chim hút mật, cả dơi nữa."
 dan-9f543ebd,3,Lời dẫn,Trạm 6.3,"Ong có biết mình đang giúp hoa không? Có lẽ không. Ong chỉ lo tìm đồ ăn, còn phấn thì tự dính vào lông."
@@ -2795,6 +3121,9 @@ mam-df601bed,2,Mầm,Trạm 6.4,Ống phấn đưa phần đực xuống gặp p
 mam-4fb76591,2,Mầm,Trạm 6.4,Hạt vàng trên đầu nhụy làm gì tiếp nhỉ?
 mam-29e16b06,2,Mầm,Trạm 6.4,"Ong đã tới, cánh hoa hết việc."
 mam-27c275f3,2,Mầm,Trạm 6.4,Khi quả lớn thì phần này không còn nữa.
+mam-a125d8fa,2,Mầm,Trạm 6.4,Noãn.
+mam-00edfee2,2,Mầm,Trạm 6.4,Bầu nhụy.
+mam-40943f90,2,Mầm,Trạm 6.4,Hạt phấn.
 dan-a5c7fd97,3,Lời dẫn,Trạm 6.4,Phần nào của hoa lớn lên thành quả? Cánh hoa. Bầu nhụy. Nhị.
 dan-c678cae7,3,Lời dẫn,Trạm 6.4,"Mỗi quả có mấy hạt? Tùy số noãn. Đào thường chỉ có một hạt, đu đủ và dưa hấu có rất nhiều hạt."
 dan-3c11dd7f,3,Lời dẫn,Trạm 6.4,"Sao chuối ăn không thấy hạt? Chuối ta ăn lớn thành quả mà không cần thụ tinh, nên hạt không phát triển. Người ta trồng bằng cây con."
@@ -2849,6 +3178,11 @@ mam-0fee6c0f,2,Mầm,Trạm 6.5,Cây lớn rồi mới có quả.
 mam-7effd502,2,Mầm,Trạm 6.5,Mầm phải trồi khỏi đất đã.
 mam-cd07a639,2,Mầm,Trạm 6.5,Hạt mới trong quả lại mở ra một vòng đời nữa!
 mam-652517c6,2,Mầm,Trạm 6.5,Cây phải lớn và ra hoa đã.
+mam-fdfe5558,2,Mầm,Trạm 6.5,Bạn đoán lá. Kéo từng ngày xem nhé!
+mam-795d268a,2,Mầm,Trạm 6.5,Bạn đoán rễ. Kéo từng ngày xem nhé!
+mam-ec9554db,2,Mầm,Trạm 6.5,Bạn đoán hoa. Kéo từng ngày xem nhé!
+mam-d80f2d1b,2,Mầm,Trạm 6.5,Rễ ra trước!
+mam-2f5e97ed,2,Mầm,Trạm 6.5,Có rễ thì mới hút được nước.
 dan-79a0b844,3,Lời dẫn,Trạm 6.5,Trong hạt đậu có gì? Chỉ có bột. Một cây con bé xíu. Nhiều hạt nhỏ hơn.
 dan-60f51899,3,Lời dẫn,Trạm 6.5,"Gieo hạt ngược đầu thì rễ có mọc lên trời không? Không. Rễ biết hướng xuống dưới, nên nó tự quay cong lại."
 dan-f8d2394e,3,Lời dẫn,Trạm 6.5,"Hạt để lâu có còn sống không? Còn, nếu được giữ khô và mát. Nhưng để càng lâu thì càng ít hạt nảy mầm."
@@ -2901,6 +3235,10 @@ mam-68e12898,2,Mầm,Trạm 6.6,Mỗi mắt là một mầm.
 mam-c7b96432,2,Mầm,Trạm 6.6,Mấy cái mắt trên củ nói lên điều gì?
 mam-1ba63b7d,2,Mầm,Trạm 6.6,Mép lá mọc ra cây con.
 mam-37aaaec4,2,Mầm,Trạm 6.6,"Lá dày, xanh, mép có khía tròn."
+mam-659ed661,2,Mầm,Trạm 6.6,Đoạn mía.
+mam-7b34e4d7,2,Mầm,Trạm 6.6,Lá bỏng.
+mam-8cf3e9af,2,Mầm,Trạm 6.6,Gừng.
+mam-91701025,2,Mầm,Trạm 6.6,Đậu xanh.
 dan-16c353e8,3,Lời dẫn,Trạm 6.6,"Không có hạt, cây có con được không? Không, phải có hạt. Được, từ thân, rễ, lá. Chỉ lá bỏng mới được."
 dan-e1f5ed26,3,Lời dẫn,Trạm 6.6,Sao người ta trồng mía bằng thân mà không gieo hạt? Trồng bằng thân thì cây mọc nhanh hơn và giống hệt cây mẹ. Cây mẹ ngọt thì cây con cũng ngọt.
 dan-e9e19a16,3,Lời dẫn,Trạm 6.6,"Cây nào cũng trồng bằng cành được à? Không. Có cây ra rễ rất dễ như rau muống, có cây cắm mãi chẳng ra rễ."
@@ -2954,6 +3292,8 @@ mam-9c838954,2,Mầm,Trạm 6.7,Hoa đực và hoa cái ở riêng nên rất c�
 mam-74a82c9b,2,Mầm,Trạm 6.7,"Hoa này có hoa đực, hoa cái."
 mam-e610e643,2,Mầm,Trạm 6.7,Ong phải tới sớm mới kịp!
 mam-fb92a565,2,Mầm,Trạm 6.7,Hoa này leo hàng rào.
+mam-e2dbf39d,2,Mầm,Trạm 6.7,Hoa phấn.
+mam-2480a6fd,2,Mầm,Trạm 6.7,Bí đỏ.
 dan-dad99622,3,Lời dẫn,Trạm 6.7,"Hoa nhờ gió thụ phấn trông thế nào? To và sặc sỡ. Nhỏ, nhạt, không thơm. Đỏ rực, nhiều mật."
 dan-9e0a3aee,3,Lời dẫn,Trạm 6.7,"Chim cũng thụ phấn cho hoa à? Có. Những loài chim hút mật hay tìm hoa đỏ, cam, nhiều mật. Khi chúi mỏ vào, phấn dính lên đầu chim."
 dan-373d9874,3,Lời dẫn,Trạm 6.7,Vì sao có hoa bốc mùi thịt thối? Hoa ấy mời ruồi. Ruồi tưởng có thịt nên bay tới và vô tình mang phấn đi.
@@ -3054,6 +3394,11 @@ mam-077a0638,2,Mầm,Trạm 7.1,Hạt mịn xếp sát nhau nên giữ nước t
 mam-9a44f917,2,Mầm,Trạm 7.1,"Nặn được thành hình, dẻo khi ướt."
 mam-2e13ba60,2,Mầm,Trạm 7.1,"Khe giữa các hạt cát rộng, nước chảy vèo."
 mam-c3ef52ed,2,Mầm,Trạm 7.1,Lúc nãy bạn này chìm đầu tiên.
+mam-60a12613,2,Mầm,Trạm 7.1,Giun đất.
+mam-f1a337f0,2,Mầm,Trạm 7.1,Mùn.
+mam-72f526a0,2,Mầm,Trạm 7.1,Cát.
+mam-9062292b,2,Mầm,Trạm 7.1,Sợi nấm.
+mam-c209ece8,2,Mầm,Trạm 7.1,Sét.
 dan-11c90e6b,3,Lời dẫn,Trạm 7.1,"Trong một nắm đất có gì? Chỉ có hạt đất. Có cả nước, khí, bạn nhỏ. Chỉ có đất và nước."
 dan-db30b44a,3,Lời dẫn,Trạm 7.1,"Đất từ đâu mà có? Từ đá vỡ vụn rất chậm do nắng, mưa, gió và rễ cây, trộn với lá và sinh vật mục."
 dan-89e4ff0c,3,Lời dẫn,Trạm 7.1,"Sao đất chỗ đỏ, chỗ đen? Đất đen thường nhiều mùn. Đất đỏ thường có nhiều chất sắt, giống màu gỉ sắt."
@@ -3100,6 +3445,14 @@ mam-9c8342ba,2,Mầm,Trạm 7.2,"Che đất, rồi còn mục thành mùn."
 mam-5241d900,2,Mầm,Trạm 7.2,Có lớp che thì hạt mưa có đập vào đất không?
 mam-4f5640ea,2,Mầm,Trạm 7.2,"Mất lớp phủ, lại mất cả mùn."
 mam-39b3cc11,2,Mầm,Trạm 7.2,"Sau khi cháy, trên mặt đất còn gì?"
+mam-aebdf12f,2,Mầm,Trạm 7.2,Trồng cây trên đồi.
+mam-04b12028,2,Mầm,Trạm 7.2,Chặt trụi cây.
+mam-c44658ff,2,Mầm,Trạm 7.2,Phủ rơm.
+mam-8a4088ea,2,Mầm,Trạm 7.2,Đốt đồi.
+mam-ff0a8407,2,Mầm,Trạm 7.2,Ruộng bậc thang.
+mam-7217dc85,2,Mầm,Trạm 7.2,Trồng cỏ kín đồi.
+mam-21f31a8c,2,Mầm,Trạm 7.2,Để đồi trọc qua mùa mưa.
+mam-1d68b7c1,2,Mầm,Trạm 7.2,"Phủ rơm, lá khô."
 dan-c4bdcdc9,3,Lời dẫn,Trạm 7.2,"Mưa rơi xuống đồi trọc thì sao? Đất uống hết nước. Nước cuốn đất đi. Đất cứng lại, không sao."
 dan-f03477d4,3,Lời dẫn,Trạm 7.2,"Đất trôi rồi đi đâu? Đất theo nước xuống suối, xuống sông, lắng lại ở chỗ nước chảy chậm hoặc trôi ra biển."
 dan-1bc989cd,3,Lời dẫn,Trạm 7.2,"Đất phù sa có phải đất bị trôi không? Đúng rồi. Sông mang đất từ trên cao xuống, bồi thành đồng bằng màu mỡ. Nhưng nơi bị mất đất thì nghèo đi."
@@ -3154,6 +3507,11 @@ mam-fb63e418,2,Mầm,Trạm 7.3,Vỏ trứng thêm can-xi cho đống ủ.
 mam-8866b31e,2,Mầm,Trạm 7.3,Đập nhỏ ra là mục dần được.
 mam-d6eb13d8,2,Mầm,Trạm 7.3,Giấy cũ làm thành giấy mới.
 mam-9d9a4235,2,Mầm,Trạm 7.3,"Giấy cũng mục được, nhưng còn sạch thì làm giấy mới hay hơn."
+mam-449b217d,2,Mầm,Trạm 7.3,Pin.
+mam-61c815eb,2,Mầm,Trạm 7.3,"Vỏ rau, cuống rau."
+mam-6b689a6f,2,Mầm,Trạm 7.3,Pin cũ.
+mam-68c92eaf,2,Mầm,Trạm 7.3,Vỏ trứng.
+mam-b2129223,2,Mầm,Trạm 7.3,Giấy sạch.
 dan-22089ed2,3,Lời dẫn,Trạm 7.3,"Muốn đất khỏe lại, nên làm gì? Trả lá mục, phân ủ. Đốt sạch cỏ rác. Đổ thật nhiều phân hóa học."
 dan-fcbfceec,3,Lời dẫn,Trạm 7.3,Phân hóa học có xấu không? Dùng đúng lượng thì giúp cây có thêm chất khoáng. Dùng quá nhiều thì hại đất và nước.
 dan-8dad9986,3,Lời dẫn,Trạm 7.3,"Ủ phân mất bao lâu? Từ vài tuần tới khoảng một năm, tùy nóng, ẩm và cách ủ."
@@ -3197,6 +3555,7 @@ mam-dbd4911f,2,Mầm,Trạm 7.4,Đốt sinh khói độc và dễ gây cháy r�
 mam-e9964c03,2,Mầm,Trạm 7.4,"Nghỉ hè một tháng, ai lo vườn trường?"
 mam-9be1c3c3,2,Mầm,Trạm 7.4,Cây trong chậu nhỏ sẽ khô mất.
 mam-1feb6103,2,Mầm,Trạm 7.4,"Tuyệt! Mỗi nhóm một tuần, việc nào cũng nhẹ."
+mam-f0f39743,2,Mầm,Trạm 7.4,Đủ 3 rồi! Bỏ bớt một cái thì mới chọn thêm được.
 dan-3b8e80d1,3,Lời dẫn,Trạm 7.4,"Việc nào giúp cây nhiều nhất? Việc to, làm một lần. Việc nhỏ, làm mỗi ngày. Để người lớn lo."
 dan-bc1fb71c,3,Lời dẫn,Trạm 7.4,"Một đứa trẻ có làm thay đổi được gì không? Có chứ. Một người chăm một cây, rủ thêm hai người bạn, là đã có ba cây được chăm."
 dan-c7211b65,3,Lời dẫn,Trạm 7.4,"Bẻ một cành thì cây có chết không? Thường là không, nhưng vết thương làm cây tốn sức và dễ bị nấm, sâu tấn công."
@@ -3254,6 +3613,10 @@ mam-503b7d50,2,Mầm,Trạm 7.5,Giấy sạch xé nhỏ cũng là phần nâu.
 mam-ea335004,2,Mầm,Trạm 7.5,"Món này khô, làm từ gỗ."
 mam-8eeec2cc,2,Mầm,Trạm 7.5,Nhựa để riêng cho thùng tái chế.
 mam-e6f32cc3,2,Mầm,Trạm 7.5,Món này không mục được.
+mam-02032f1c,2,Mầm,Trạm 7.5,Cuống rau.
+mam-4ca0b20e,2,Mầm,Trạm 7.5,Lá khô.
+mam-a68d0b1b,2,Mầm,Trạm 7.5,Thịt thừa.
+mam-061dc58e,2,Mầm,Trạm 7.5,Giấy vụn sạch.
 dan-99ff132a,3,Lời dẫn,Trạm 7.5,"Thùng ủ cần gì để rác thành đất? Thật nhiều rau tươi. Nâu, xanh, nước, không khí. Đậy thật kín."
 dan-99810e60,3,Lời dẫn,Trạm 7.5,"Vì sao thùng ủ nóng lên? Vi khuẩn làm việc thì tỏa nhiệt, giống như ta chạy thì người nóng. Đống ủ lớn có thể nóng hơn cả nước tắm."
 dan-8eba686a,3,Lời dẫn,Trạm 7.5,"Bao lâu thì xong? Chăm tốt thì vài tháng, để mặc thì có khi cả năm. Khi thấy nâu sẫm, tơi và thơm mùi đất là được."
@@ -3282,160 +3645,238 @@ mam-d66c7698,1,Mầm,Các màn chung,Bảy trang sổ còn nằm trong sương. 
 mam-31f669be,1,Mầm,Các màn chung,Vườn còn trống. Mỗi trạm làm xong sẽ mọc thêm một cây.
 mam-18c6f08d,1,Mầm,Các màn chung,Vườn của bạn đó! Kéo cây tới chỗ bạn thích nhé.
 dan-f1f14a8f,3,Lời dẫn,Thẻ cây,"Bần. Nơi sống: Bãi bùn ven sông, nơi nước lên xuống."
+dan-04bcf5bf,3,Lời dẫn,Thẻ cây,Bần.
 dan-b397ff15,3,Lời dẫn,Thẻ cây,"Rễ thở của bần mọc ngược lên trời. Ở Đông Nam Á, đom đóm hay tụ về cây này."
 dan-f6f62172,3,Lời dẫn,Thẻ cây,"Bàng. Nơi sống: Sân trường, ven biển."
+dan-def2aa31,3,Lời dẫn,Thẻ cây,Bàng.
 dan-23c3c802,3,Lời dẫn,Thẻ cây,"Quả bàng nổi được, theo nước đi xa."
 dan-a550b439,3,Lời dẫn,Thẻ cây,"Bèo cái. Nơi sống: Trôi trên mặt ao, hồ."
+dan-cee0935e,3,Lời dẫn,Thẻ cây,Bèo cái.
 dan-6c0a56f3,3,Lời dẫn,Thẻ cây,"Lá bèo cái phủ lông li ti giữ bọt khí, nên nước khó làm nó chìm."
 dan-6dc44a0f,3,Lời dẫn,Thẻ cây,"Bèo tây. Nơi sống: Nổi trên ao, sông nước ngọt."
+dan-143710cc,3,Lời dẫn,Thẻ cây,Bèo tây.
 dan-b0122b7f,3,Lời dẫn,Thẻ cây,"Đám bèo có thể rộng gấp đôi sau một, hai tuần."
 dan-59f3fc2d,3,Lời dẫn,Thẻ cây,"Bí đỏ. Nơi sống: Bò trên đất, chỗ nhiều nắng."
+dan-8ae28773,3,Lời dẫn,Thẻ cây,Bí đỏ.
 dan-78f7a727,3,Lời dẫn,Thẻ cây,"Hoa đực, hoa cái riêng trên cùng một cây."
 dan-1038cf03,3,Lời dẫn,Thẻ cây,"Bìm bìm. Nơi sống: Hàng rào, bờ bụi, nơi nhiều nắng."
+dan-64a08c66,3,Lời dẫn,Thẻ cây,Bìm bìm.
 dan-31cb97ed,3,Lời dẫn,Thẻ cây,"Hoa bìm bìm nở buổi sáng sớm, gần trưa đã cụp lại."
 dan-34543307,3,Lời dẫn,Thẻ cây,"Bồ công anh. Nơi sống: Bãi cỏ, nơi mát."
+dan-8e13737e,3,Lời dẫn,Thẻ cây,Bồ công anh.
 dan-afdbe9c6,3,Lời dẫn,Thẻ cây,"Hạt có dù, gió đưa đi hàng trăm mét."
 dan-b3887c75,3,Lời dẫn,Thẻ cây,"Bóng nước. Nơi sống: Vườn ẩm, nhiều nắng."
+dan-392d12d6,3,Lời dẫn,Thẻ cây,Bóng nước.
 dan-88842f84,3,Lời dẫn,Thẻ cây,"Quả chín chạm nhẹ là bung, hạt bắn ra."
 dan-6490cb11,3,Lời dẫn,Thẻ cây,"Bông vải. Nơi sống: Vùng ấm, nhiều nắng."
+dan-b055ecdb,3,Lời dẫn,Thẻ cây,Bông vải.
 dan-31a04975,3,Lời dẫn,Thẻ cây,Bông trắng là áo khoác của hạt.
 dan-939063da,3,Lời dẫn,Thẻ cây,"Cây cà chua. Nơi sống: Trên cạn, trong vườn và ruộng rau nhiều nắng."
+dan-b4babfc2,3,Lời dẫn,Thẻ cây,Cây cà chua.
 dan-e91a5854,3,Lời dẫn,Thẻ cây,Quê xưa của cà chua ở tận Nam Mỹ.
 dan-c79c2470,3,Lời dẫn,Thẻ cây,Cà rốt. Nơi sống: Đất vườn tơi xốp.
+dan-522315c2,3,Lời dẫn,Thẻ cây,Cà rốt.
 dan-cd71203a,3,Lời dẫn,Thẻ cây,"Củ cà rốt là rễ. Có giống màu tím, vàng, trắng."
 dan-2504262c,3,Lời dẫn,Thẻ cây,"Cà tím. Nơi sống: Vườn rau, đất tơi và nhiều nắng."
+dan-3d914be1,3,Lời dẫn,Thẻ cây,Cà tím.
 dan-b8d2d3a7,3,Lời dẫn,Thẻ cây,Cà tím chứa rất nhiều hạt nhỏ mềm bên trong.
 dan-0ec4d8d6,3,Lời dẫn,Thẻ cây,Cải xanh. Nơi sống: Vườn rau.
+dan-4919f920,3,Lời dẫn,Thẻ cây,Cải xanh.
 dan-99bc1b80,3,Lời dẫn,Thẻ cây,Hạt cải nghiền ra làm mù tạt.
 dan-b4ecaede,3,Lời dẫn,Thẻ cây,Cao su. Nơi sống: Vùng nóng ẩm.
+dan-2484bc23,3,Lời dẫn,Thẻ cây,Cao su.
 dan-4256a0d2,3,Lời dẫn,Thẻ cây,"Quả chín nổ tách, bắn hạt ra xa."
 dan-70fbf059,3,Lời dẫn,Thẻ cây,"Cau. Nơi sống: Vườn nhà, nơi đất ẩm và thoát nước."
+dan-35e24017,3,Lời dẫn,Thẻ cây,Cau.
 dan-78cc079a,3,Lời dẫn,Thẻ cây,"Thân cau cao tới 20 mét mà rất mảnh, một bạn nhỏ ôm là hết."
 dan-8bb17046,3,Lời dẫn,Thẻ cây,"Cây chá (cây giá). Nơi sống: Đất bùn, đất cát ven phá và cửa sông."
+dan-b7470fba,3,Lời dẫn,Thẻ cây,Cây chá (cây giá).
 dan-4a361a1f,3,Lời dẫn,Thẻ cây,"Lá già đổi màu đỏ rực trước khi rụng. Nhựa trắng của cây rất độc, chỉ ngắm, không bẻ."
 dan-1555b4b0,3,Lời dẫn,Thẻ cây,"Cây chuối. Nơi sống: Trên cạn, trong vườn, nơi đất ẩm."
+dan-7dcf4cce,3,Lời dẫn,Thẻ cây,Cây chuối.
 dan-86bbc092,3,Lời dẫn,Thẻ cây,Thân chuối trên mặt đất là các bẹ lá ôm nhau.
 dan-fce82f04,3,Lời dẫn,Thẻ cây,"Cỏ biển. Nơi sống: Biển nông, nước trong."
+dan-f4e83b14,3,Lời dẫn,Thẻ cây,Cỏ biển.
 dan-bca2d146,3,Lời dẫn,Thẻ cây,Nở hoa ngay dưới nước biển.
 dan-0d8fcb9e,3,Lời dẫn,Thẻ cây,"Cỏ gà. Nơi sống: Bãi cỏ, bờ ruộng."
+dan-fabf6149,3,Lời dẫn,Thẻ cây,Cỏ gà.
 dan-886c1827,3,Lời dẫn,Thẻ cây,"Thân chạm đất ở đâu, mọc rễ ở đó."
 dan-da57a305,3,Lời dẫn,Thẻ cây,"Cỏ vetiver. Nơi sống: Đất dốc, bờ kênh. Gốc Ấn Độ."
+dan-99178f55,3,Lời dẫn,Thẻ cây,Cỏ vetiver.
 dan-682131d4,3,Lời dẫn,Thẻ cây,"Rễ đâm sâu tới 4 mét, hơn cả chiều cao căn phòng."
 dan-9416c7e3,3,Lời dẫn,Thẻ cây,"Đa. Nơi sống: Chỗ đất rộng, thoáng."
+dan-fd91dcc3,3,Lời dẫn,Thẻ cây,Đa.
 dan-0bec991a,3,Lời dẫn,Thẻ cây,"Rễ thả từ cành, chạm đất thì to như thân."
 dan-8ee577cc,3,Lời dẫn,Thẻ cây,"Cây dâm bụt. Nơi sống: Trên cạn, hay trồng làm hàng rào."
+dan-972a7b64,3,Lời dẫn,Thẻ cây,Cây dâm bụt.
 dan-62e37fcb,3,Lời dẫn,Thẻ cây,Giữa hoa có một cột dài mang cả nhị và nhụy.
 dan-efc76a26,3,Lời dẫn,Thẻ cây,"Dầu rái. Nơi sống: Rừng, ven sông."
+dan-d7490c56,3,Lời dẫn,Thẻ cây,Dầu rái.
 dan-7637aa29,3,Lời dẫn,Thẻ cây,"Quả có hai cánh, xoay tít khi rơi."
 dan-4687b29f,3,Lời dẫn,Thẻ cây,"Dâu tây. Nơi sống: Xứ mát, như vùng cao."
+dan-2bf58fbe,3,Lời dẫn,Thẻ cây,Dâu tây.
 dan-86c43ea9,3,Lời dẫn,Thẻ cây,"Bò ra nhánh dài, chạm đất thì mọc cây con."
 dan-16319f5a,3,Lời dẫn,Thẻ cây,"Đậu xanh. Nơi sống: Đồng ruộng, vườn."
+dan-93a7b0cb,3,Lời dẫn,Thẻ cây,Đậu xanh.
 dan-ceb57f01,3,Lời dẫn,Thẻ cây,Rễ có vi khuẩn giúp lấy đạm từ không khí.
 dan-38c50214,3,Lời dẫn,Thẻ cây,"Cây dưa hấu. Nơi sống: Trên cạn, đất cát tơi xốp, nhiều nắng."
+dan-24004211,3,Lời dẫn,Thẻ cây,Cây dưa hấu.
 dan-5ffcb5ca,3,Lời dẫn,Thẻ cây,Quả dưa hấu có tới chín phần mười là nước.
 dan-82d387c0,3,Lời dẫn,Thẻ cây,Dừa. Nơi sống: Vùng ven biển nóng ấm.
+dan-3e373dd2,3,Lời dẫn,Thẻ cây,Dừa.
 dan-999754ff,3,Lời dẫn,Thẻ cây,Dừa cao tới 30 mét mà không có rễ cọc.
 dan-92873856,3,Lời dẫn,Thẻ cây,"Đước. Nơi sống: Bãi bùn mặn, triều lên xuống."
+dan-de3c89b4,3,Lời dẫn,Thẻ cây,Đước.
 dan-2f225d04,3,Lời dẫn,Thẻ cây,Hạt nảy mầm ngay khi còn trên cây mẹ.
 dan-f4152407,3,Lời dẫn,Thẻ cây,"Dương xỉ. Nơi sống: Nơi ẩm, râm mát."
+dan-0ae913df,3,Lời dẫn,Thẻ cây,Dương xỉ.
 dan-fae1068e,3,Lời dẫn,Thẻ cây,"Không có hoa, sinh sôi bằng bào tử."
 dan-a7edc320,3,Lời dẫn,Thẻ cây,"Gừng. Nơi sống: Đất tơi xốp, ấm và ẩm."
+dan-448400c1,3,Lời dẫn,Thẻ cây,Gừng.
 dan-80a485a0,3,Lời dẫn,Thẻ cây,"Củ gừng là thân, không phải rễ."
 dan-4d366097,3,Lời dẫn,Thẻ cây,"Hoa cúc. Nơi sống: Vườn, chậu có nắng."
+dan-220c3e08,3,Lời dẫn,Thẻ cây,Hoa cúc.
 dan-cce07456,3,Lời dẫn,Thẻ cây,Một bông cúc là rất nhiều hoa nhỏ ghép lại.
 dan-9c762980,3,Lời dẫn,Thẻ cây,Đào. Nơi sống: Nơi có mùa đông lạnh.
+dan-40bc41f5,3,Lời dẫn,Thẻ cây,Đào.
 dan-022ccb72,3,Lời dẫn,Thẻ cây,"Hoa nở trước, lá mọc sau."
 dan-909001c4,3,Lời dẫn,Thẻ cây,"Hoa giấy. Nơi sống: Nơi nhiều nắng, đất thoát nước."
+dan-8be36538,3,Lời dẫn,Thẻ cây,Hoa giấy.
 dan-9481cbb5,3,Lời dẫn,Thẻ cây,"Phần hồng rực mỏng như giấy là lá đổi màu. Hoa thật nhỏ xíu, màu trắng, nằm ở giữa."
 dan-0ec3552d,3,Lời dẫn,Thẻ cây,"Hoa hồng. Nơi sống: Trên cạn, trong vườn, trong chậu."
+dan-5d4ebf98,3,Lời dẫn,Thẻ cây,Hoa hồng.
 dan-82284051,3,Lời dẫn,Thẻ cây,"Gai hoa hồng mọc ra từ vỏ thân, không phải từ lá."
 dan-950c5a57,3,Lời dẫn,Thẻ cây,"Hoa phấn. Nơi sống: Vườn nhà, hàng rào."
+dan-b2675017,3,Lời dẫn,Thẻ cây,Hoa phấn.
 dan-40740442,3,Lời dẫn,Thẻ cây,"Hoa phấn mở lúc chiều muộn, thơm suốt đêm rồi khép lại buổi sáng."
 dan-d21ad6b8,3,Lời dẫn,Thẻ cây,"Hoa quỳnh. Nơi sống: Chậu cảnh, chỗ râm mát."
+dan-6fca0411,3,Lời dẫn,Thẻ cây,Hoa quỳnh.
 dan-e20b5ffa,3,Lời dẫn,Thẻ cây,"Quỳnh nở lúc đêm khuya, trước khi trời sáng đã tàn."
 dan-b5ad52c3,3,Lời dẫn,Thẻ cây,"Húng quế. Nơi sống: Trên cạn, trong vườn rau hoặc chậu nhỏ."
+dan-bf72d19c,3,Lời dẫn,Thẻ cây,Húng quế.
 dan-3d83d14b,3,Lời dẫn,Thẻ cây,"Húng quế là rau thơm, hay có trong đĩa rau ăn phở."
 dan-66bc6ac2,3,Lời dẫn,Thẻ cây,Hướng dương. Nơi sống: Nơi nhiều nắng.
+dan-5a2daa70,3,Lời dẫn,Thẻ cây,Hướng dương.
 dan-31edbd88,3,Lời dẫn,Thẻ cây,Một bông gồm hàng trăm hoa nhỏ ghép lại.
 dan-daba0253,3,Lời dẫn,Thẻ cây,Keo lá to. Nơi sống: Rừng trồng trên đồi.
+dan-0fe2cda5,3,Lời dẫn,Thẻ cây,Keo lá to.
 dan-ebf44fd6,3,Lời dẫn,Thẻ cây,Cái trông như lá keo thật ra là cuống lá dẹt ra. Gỗ keo được dùng để làm giấy.
 dan-5d5097e4,3,Lời dẫn,Thẻ cây,"Khoai môn. Nơi sống: Ruộng ẩm, bờ mương, vườn nhà."
+dan-66ef7d43,3,Lời dẫn,Thẻ cây,Khoai môn.
 dan-1828ba50,3,Lời dẫn,Thẻ cây,"Một chiếc lá khoai môn có thể dài 40 xăng-ti-mét, che được cả khuôn mặt em."
 dan-0813380c,3,Lời dẫn,Thẻ cây,"Lá bỏng. Nơi sống: Nơi ấm, đất thoát nước."
+dan-3583976d,3,Lời dẫn,Thẻ cây,Lá bỏng.
 dan-a1ca4930,3,Lời dẫn,Thẻ cây,Mép lá mọc ra cả đàn cây con.
 dan-7352b58f,3,Lời dẫn,Thẻ cây,"Cây lá dong. Nơi sống: Trên cạn, nơi đất ẩm và có bóng râm."
+dan-2be5802b,3,Lời dẫn,Thẻ cây,Cây lá dong.
 dan-2fc90f60,3,Lời dẫn,Thẻ cây,"Lá dong gói bánh chưng, luộc xong bánh ngả màu xanh."
 dan-559cc717,3,Lời dẫn,Thẻ cây,Lạc. Nơi sống: Đất cát tơi xốp.
+dan-f3d7616a,3,Lời dẫn,Thẻ cây,Lạc.
 dan-8b6fdc83,3,Lời dẫn,Thẻ cây,"Hoa nở trên mặt đất, quả lại lớn dưới đất."
 dan-3980eee9,3,Lời dẫn,Thẻ cây,Lúa mì. Nơi sống: Đồng ruộng xứ mát.
+dan-57e175d8,3,Lời dẫn,Thẻ cây,Lúa mì.
 dan-58266ab9,3,Lời dẫn,Thẻ cây,"Cùng họ với lúa, ngô và tre."
 dan-278f9a72,3,Lời dẫn,Thẻ cây,Lúa. Nơi sống: Ruộng có nước nông.
+dan-db8d1379,3,Lời dẫn,Thẻ cây,Lúa.
 dan-6f7cfa0f,3,Lời dẫn,Thẻ cây,Mỗi bông lúa có thể mang tới hàng trăm hạt.
 dan-4afbdf1b,3,Lời dẫn,Thẻ cây,Lưỡi hổ. Nơi sống: Tây Phi nhiệt đới; trồng làm cảnh.
+dan-15b19425,3,Lời dẫn,Thẻ cây,Lưỡi hổ.
 dan-1054759a,3,Lời dẫn,Thẻ cây,Mở lỗ khí ban đêm để đỡ mất nước.
 dan-e2453f67,3,Lời dẫn,Thẻ cây,"Cây mai vàng. Nơi sống: Trên cạn, nơi nhiều nắng, ấm áp."
+dan-45fd7cc0,3,Lời dẫn,Thẻ cây,Cây mai vàng.
 dan-f0f13bde,3,Lời dẫn,Thẻ cây,"Trước Tết, người trồng tuốt hết lá để hoa nở đúng dịp."
 dan-476397d5,3,Lời dẫn,Thẻ cây,"Me. Nơi sống: Ven đường, công viên, vườn nhà."
+dan-ee736554,3,Lời dẫn,Thẻ cây,Me.
 dan-0228f8b1,3,Lời dẫn,Thẻ cây,Lá me nhỏ xíu nhưng nhiều đến nỗi tán cây cho cả một khoảng bóng mát.
 dan-dce00eaa,3,Lời dẫn,Thẻ cây,"Mít. Nơi sống: Vườn nhà, đồi thấp, nơi ấm."
+dan-ceda9d9c,3,Lời dẫn,Thẻ cây,Mít.
 dan-7916c863,3,Lời dẫn,Thẻ cây,Quả mít mọc thẳng từ thân cây và là một trong những quả to nhất mọc trên cây.
 dan-e501e471,3,Lời dẫn,Thẻ cây,"Mộc nhĩ. Nơi sống: Gỗ mục. Nấm mọc hoang thì chỉ nhìn, không chạm, không hái."
+dan-3322a898,3,Lời dẫn,Thẻ cây,Mộc nhĩ.
 dan-9a38a67b,3,Lời dẫn,Thẻ cây,"Cũng là nấm, không phải cây."
 dan-cd93c296,3,Lời dẫn,Thẻ cây,"Hoa mười giờ. Nơi sống: Bồn hoa, chậu, nơi nắng to."
+dan-2e5dd1fe,3,Lời dẫn,Thẻ cây,Hoa mười giờ.
 dan-22df155e,3,Lời dẫn,Thẻ cây,Hoa mười giờ chỉ mở khi có nắng. Trời mưa hay nhiều mây thì hoa ngủ luôn.
 dan-70b198bc,3,Lời dẫn,Thẻ cây,"Mướp. Nơi sống: Leo giàn, chỗ nhiều nắng."
+dan-4eff6ed4,3,Lời dẫn,Thẻ cây,Mướp.
 dan-faaf05f7,3,Lời dẫn,Thẻ cây,Quả già khô thành xơ mướp để cọ rửa.
 dan-7396f103,3,Lời dẫn,Thẻ cây,"Nấm rơm. Nơi sống: Trồng trên rơm rạ. Nấm mọc hoang thì chỉ nhìn, không chạm, không hái."
+dan-908b0db6,3,Lời dẫn,Thẻ cây,Nấm rơm.
 dan-ab031e62,3,Lời dẫn,Thẻ cây,Không phải cây! Nấm không có chất xanh.
 dan-550514dd,3,Lời dẫn,Thẻ cây,"Nấm sò. Nơi sống: Gỗ mục trong rừng, trại nấm."
+dan-88283c51,3,Lời dẫn,Thẻ cây,Nấm sò.
 dan-3e559e7c,3,Lời dẫn,Thẻ cây,"Nấm sò không phải là cây. Nó sống bằng cách làm mục gỗ. Gặp nấm ngoài trời thì không chạm, không hái."
 dan-c9f64936,3,Lời dẫn,Thẻ cây,"Ngô. Nơi sống: Ruộng, bãi đất nhiều nắng."
+dan-ad7af761,3,Lời dẫn,Thẻ cây,Ngô.
 dan-2074086e,3,Lời dẫn,Thẻ cây,Mỗi sợi râu ngô nối với một hạt ngô.
 dan-da013aad,3,Lời dẫn,Thẻ cây,"Nha đam. Nơi sống: Nơi khô, nhiều nắng."
+dan-c9cb83c2,3,Lời dẫn,Thẻ cây,Nha đam.
 dan-65aec654,3,Lời dẫn,Thẻ cây,Lá là bình nước để dành cho ngày hạn.
 dan-51308995,3,Lời dẫn,Thẻ cây,"Nhãn. Nơi sống: Trên cạn, đất thoát nước, nơi ấm và nhiều mưa."
+dan-8dc69f13,3,Lời dẫn,Thẻ cây,Nhãn.
 dan-19a9581f,3,Lời dẫn,Thẻ cây,"Hạt nhãn tròn, bóng, có một đốm trắng. Trông như con mắt!"
 dan-da387c31,3,Lời dẫn,Thẻ cây,"Ớt. Nơi sống: Vườn rau, chậu ngoài hiên."
+dan-32996ff4,3,Lời dẫn,Thẻ cây,Ớt.
 dan-754dd2c8,3,Lời dẫn,Thẻ cây,"Chim ăn ớt mà không thấy cay. Nhờ chim, hạt ớt đi được rất xa."
 dan-5378833a,3,Lời dẫn,Thẻ cây,Phi lao. Nơi sống: Đất cát ven biển.
+dan-a1f60007,3,Lời dẫn,Thẻ cây,Phi lao.
 dan-34f522d2,3,Lời dẫn,Thẻ cây,Thứ trông như lá kim thật ra là cành nhỏ.
 dan-0cf03309,3,Lời dẫn,Thẻ cây,Phong lan. Nơi sống: Trên thân và cành cây trong rừng ẩm.
+dan-52042a21,3,Lời dẫn,Thẻ cây,Phong lan.
 dan-382c90b9,3,Lời dẫn,Thẻ cây,Phong lan ở nhờ trên cây khác mà không lấy thức ăn của cây chủ.
 dan-0800ebb7,3,Lời dẫn,Thẻ cây,"Cây phượng. Nơi sống: Trên cạn, sân trường, ven đường, nhiều nắng."
+dan-6990efe4,3,Lời dẫn,Thẻ cây,Cây phượng.
 dan-450673c3,3,Lời dẫn,Thẻ cây,"Quê xưa của phượng là đảo Madagascar, tận châu Phi."
 dan-afa84b2d,3,Lời dẫn,Thẻ cây,"Cây quất. Nơi sống: Trên cạn, trong vườn hoặc trong chậu."
+dan-7530e863,3,Lời dẫn,Thẻ cây,Cây quất.
 dan-9269eecc,3,Lời dẫn,Thẻ cây,Quả quất bé hơn quả bóng bàn mà cùng họ với bưởi to đùng.
 dan-2f83f216,3,Lời dẫn,Thẻ cây,Rau muống biển. Nơi sống: Bãi cát ven biển.
+dan-9bc42cfc,3,Lời dẫn,Thẻ cây,Rau muống biển.
 dan-e60243ef,3,Lời dẫn,Thẻ cây,"Lá có hai thùy, giống dấu móng chân dê."
 dan-0ff47b76,3,Lời dẫn,Thẻ cây,Rau muống. Nơi sống: Dưới nước hoặc trên đất ẩm.
+dan-f1ce3290,3,Lời dẫn,Thẻ cây,Rau muống.
 dan-ff1b54d9,3,Lời dẫn,Thẻ cây,Thân rỗng nên rau muống nổi được trên nước.
 dan-ca8fe7cf,3,Lời dẫn,Thẻ cây,"Sen. Nơi sống: Ao hồ nước ngọt, có bùn."
+dan-f293c9f4,3,Lời dẫn,Thẻ cây,Sen.
 dan-7306a620,3,Lời dẫn,Thẻ cây,Hoa sen tự giữ ấm được khi nở.
 dan-be072b10,3,Lời dẫn,Thẻ cây,"Sim. Nơi sống: Đồi thoáng, nhiều nắng."
+dan-204414d7,3,Lời dẫn,Thẻ cây,Sim.
 dan-5e268a61,3,Lời dẫn,Thẻ cây,Một quả sim nhỏ mà có rất nhiều hạt.
 dan-baffcb58,3,Lời dẫn,Thẻ cây,"Sung. Nơi sống: Bờ sông, bờ ao, ven làng."
+dan-a5164d83,3,Lời dẫn,Thẻ cây,Sung.
 dan-80908ada,3,Lời dẫn,Thẻ cây,Quả sung mọc thành chùm ngay trên thân. Hoa của nó giấu bên trong quả.
 dan-2159db67,3,Lời dẫn,Thẻ cây,"Thanh long. Nơi sống: Nơi nắng ấm, trồng leo trên trụ."
+dan-06557f0d,3,Lời dẫn,Thẻ cây,Thanh long.
 dan-5057aca4,3,Lời dẫn,Thẻ cây,Hoa thanh long dài gần bằng cái thước 30 xăng-ti-mét và chỉ nở một đêm.
 dan-a5187a95,3,Lời dẫn,Thẻ cây,"Cây thanh trà. Nơi sống: Trên cạn, trong vườn. Huế trồng nhiều thanh trà."
+dan-61060d9f,3,Lời dẫn,Thẻ cây,Cây thanh trà.
 dan-d5d96ab2,3,Lời dẫn,Thẻ cây,Thanh trà là một giống bưởi. Bưởi có quả to nhất họ cam chanh.
 dan-4fd2a716,3,Lời dẫn,Thẻ cây,"Thông hai lá. Nơi sống: Đồi, núi cao thoáng."
+dan-8aba7f2a,3,Lời dẫn,Thẻ cây,Thông hai lá.
 dan-95301139,3,Lời dẫn,Thẻ cây,Lá kim mọc từng cặp hai chiếc một.
 dan-b5629ab6,3,Lời dẫn,Thẻ cây,Tràm. Nơi sống: Rừng ngập nước gần biển.
+dan-e7d2a5c1,3,Lời dẫn,Thẻ cây,Tràm.
 dan-30425363,3,Lời dẫn,Thẻ cây,Vỏ bong từng lớp mỏng như giấy.
 dan-4cdb1b78,3,Lời dẫn,Thẻ cây,"Trầu không. Nơi sống: Vườn nhà, leo trên cọc hoặc thân cây."
+dan-1fba6a9a,3,Lời dẫn,Thẻ cây,Trầu không.
 dan-86834ebc,3,Lời dẫn,Thẻ cây,Lá trầu hình trái tim. Dây trầu cần một cái cọc hay thân cây để leo.
 dan-962803b4,3,Lời dẫn,Thẻ cây,"Cây tre. Nơi sống: Trên cạn, quanh làng, bờ ao, triền đê."
+dan-342f6675,3,Lời dẫn,Thẻ cây,Cây tre.
 dan-4ccbcca2,3,Lời dẫn,Thẻ cây,Tre cùng họ với cỏ và lúa.
 dan-1384af21,3,Lời dẫn,Thẻ cây,"Trinh nữ. Nơi sống: Bãi cỏ, ven đường."
+dan-2de4c938,3,Lời dẫn,Thẻ cây,Trinh nữ.
 dan-2a4ddbff,3,Lời dẫn,Thẻ cây,"Chạm nhẹ, lá khép lại. Coi chừng gai!"
 dan-2ec6d047,3,Lời dẫn,Thẻ cây,"Trúc đào. Nơi sống: Trên cạn, ven đường, công viên."
+dan-2731b0ff,3,Lời dẫn,Thẻ cây,Trúc đào.
 dan-08acd565,3,Lời dẫn,Thẻ cây,Hoa đẹp nhưng cả cây đều độc. Chỉ ngắm từ xa!
 dan-0dfdc974,3,Lời dẫn,Thẻ cây,"Xà cừ. Nơi sống: Trồng ven đường, trong công viên."
+dan-71e32ca4,3,Lời dẫn,Thẻ cây,Xà cừ.
 dan-47641dd4,3,Lời dẫn,Thẻ cây,"Thân xà cừ có thể rộng chừng một mét, phải mấy bạn nhỏ nắm tay mới ôm hết."
 dan-2ab911ed,3,Lời dẫn,Thẻ cây,"Cây xoài. Nơi sống: Trên cạn, trong vườn nhiều nắng."
+dan-b02e5060,3,Lời dẫn,Thẻ cây,Cây xoài.
 dan-fd8e3d89,3,Lời dẫn,Thẻ cây,"Mỗi quả xoài chỉ có một hạt, dẹt và to."
 dan-217c290d,3,Lời dẫn,Thẻ cây,"Xương rồng. Nơi sống: Nơi khô, nhiều nắng, đất cát."
+dan-d5b8b76a,3,Lời dẫn,Thẻ cây,Xương rồng.
 dan-3e901d56,3,Lời dẫn,Thẻ cây,Gai xương rồng chính là lá biến thành.
 dan-b2993441,4,Lời dẫn,3D Vì sao cây có độc?,Cây không chạy trốn được. Vì thế có cây giấu kim tí hon trong lá! Ta soi thử nhé.
 dan-cd7adf49,4,Lời dẫn,3D Vì sao cây có độc?,"Đây là lá cây môn trường sinh (có nơi gọi là vạn niên thanh), loại cây cảnh hay đặt trong nhà. Trong lá có những tế bào chứa đầy kim."

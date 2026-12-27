@@ -137,5 +137,6 @@
 
 ## Đợt giọng đọc (23/12/2026)
 - Trang phát được giọng thu sẵn theo từng câu, câu chưa thu dùng giọng của máy. Cách làm ở `docs/GIONG_DOC.md`. Chưa có tệp giọng nào: đang chờ chủ dự án tạo.
+- 27/12/2026: chủ dự án tự chạy phần mềm giọng. Ta xuất `csv/` 5 cột (mỗi giọng mỗi đợt một tệp), nhận lại `<ma>.wav` bằng `cong-cu/nhan-giong.py`. Ba giọng: Ông; Mầm chung với Đốm; Lời dẫn.
 - Đã gom theo lời truyện mới (phim mở đầu, cuốn sổ, câu đáp ở đoạn đoán, tuyến Huế). `phim.js` chờ giọng thu qua `dangDoc()`.
 - `cong-cu/xuat-loi-doc.py` nay gom cả lời trong hoạt động, trò chơi và phần 3D; `nhan-giong.py` ghép tệp giọng; `goi-loi.py` chia lời thành gói để nhờ sửa câu chữ và nhận về có soát. Kiểm: `node kiem-tra/giong-doc.js`.

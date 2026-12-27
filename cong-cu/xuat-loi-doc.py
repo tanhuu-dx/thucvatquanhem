@@ -1,8 +1,9 @@
 # Xuất lời cần giọng đọc. Chạy: python3 cong-cu/xuat-loi-doc.py [thư mục ra]
-# Không ghi thư mục: chỉ cập nhật docs/LOI_DOC.csv. Có thư mục: thêm danh-sach-doc.csv (chỉ câu CHƯA có giọng) và lo/*.txt (file dài để dán một lần).
+# Không ghi thư mục: chỉ cập nhật docs/LOI_DOC.csv. Có thư mục: thêm danh-sach-doc.csv (chỉ câu CHƯA có giọng) lo/*.txt (file dài để dán một lần)
+# và csv/ theo quy chuẩn 5 cột của tts_cli.py: mỗi giọng mỗi đợt một tệp, tat-ca.csv là bản gộp.
 import csv, os, sys
 from collections import Counter
-from loi_chung import GOC, TEN, cau_doc, ma_doc
+from loi_chung import GIONG, GOC, TEN, VAI, cau_doc, loi_noi, ma_doc
 DAI_LO = 4000  # số chữ cái mỗi file dài, khoảng 5 phút đọc
 def ghi(p, dau, hang):
     with open(p, 'w', newline='', encoding='utf-8-sig') as f: w = csv.writer(f); w.writerow(dau); w.writerows(hang)
@@ -25,4 +26,12 @@ if len(sys.argv) > 1:
         nhom[-1].append(h[4])
     for (ai, dot), nhom in lo.items():
         for i, cac in enumerate(nhom, 1): open(os.path.join(ra, 'lo', f'{ai}-dot{dot}-{i:02}.txt'), 'w', encoding='utf-8').write('\n\n'.join(cac) + '\n')
+    os.makedirs(os.path.join(ra, 'csv'), exist_ok=True)
+    for t in os.listdir(os.path.join(ra, 'csv')): os.remove(os.path.join(ra, 'csv', t)) if t.endswith('.csv') else None
+    cot, tep, dem = ('ma', 'vai', 'noi_dung', 'hien_thi', 'ghi_chu'), {}, Counter()
+    for ten, dot, _, noi, c in con:
+        ai, m = ten.split('-'); dem[dot] += 1
+        d = (f'd{dot}_{dem[dot]:04}_{VAI[ai]}_{m}', VAI[ai], loi_noi(c), c, noi)
+        for k in ('tat-ca', f'dot{dot}-{GIONG[ai]}'): tep.setdefault(k, []).append(d)
+    for k, d in tep.items(): ghi(os.path.join(ra, 'csv', k + '.csv'), cot, d)
     print('Còn thiếu giọng:', len(con), 'câu,', sum(map(len, lo.values())), 'file dài')

@@ -88,3 +88,27 @@ def cau_doc():
         for b in c['buoc']:
             for k in ('noi', 'viec', 'xong'): them(4, n, b['ai'], b[k])
     return ds
+
+# Lời cho máy đọc: số viết bằng chữ, từ nước ngoài phiên âm, bỏ ngoặc. Bỏ ngoặc mà nghe sai ý thì thêm vào NGOAC. Chỉ dùng khi xuất CSV, không đụng tới chữ trên trang.
+PHIEN_AM = {'oxy': 'ô-xi', 'anthocyanin': 'an-tô-xi-a-nin', 'Rafflesia': 'Ráp-phlê-di-a', 'Wolffia': 'Vôn-phi-a', 'Methuselah': 'Mê-thu-sê-la', 'Phran-xít': 'Phờ-ran-xít', 'vetiver': 'vê-ti-ve', 'Madagascar': 'Ma-đa-ga-xca',
+    'thylakoid': 'ti-la-cô-ít', 'grana': 'gra-na', 'hi-đrô': 'hi-đờ-rô', 'ADN': 'a đê en', 'micrômét': 'mi-crô-mét', 'N': 'en', 'P': 'pê', 'K': 'ca', 'B': 'bê', 'X': 'ích', 'areole': 'a-rê-ôn'}
+NGOAC = {'cát, bột, sét': ', gồm cát, bột, sét;', 'cây giá': ', còn gọi là cây giá', 'xanh dương': ', màu xanh dương', 'cam': ', màu cam', 'hạt cam': ', là hạt màu cam', 'hạt vàng': ', là hạt màu vàng'}
+SO = 'không một hai ba bốn năm sáu bảy tám chín'.split()
+def so_chu(n):
+    """Số từ 0 tới 999.999 viết bằng chữ."""
+    if n >= 1000: d = n % 1000; return f'{so_chu(n // 1000)} nghìn' + (f" {'không trăm ' + ('linh ' if d < 10 else '') if d < 100 else ''}{so_chu(d)}" if d else '')
+    if n >= 100: d = n % 100; return f'{SO[n // 100]} trăm' + (f" {'linh ' if d < 10 else ''}{so_chu(d)}" if d else '')
+    if n < 10: return SO[n]
+    c, d = divmod(n, 10); return ('mười' if c == 1 else f'{SO[c]} mươi') + ('' if not d else ' lăm' if d == 5 else ' mốt' if d == 1 and c > 1 else f' {SO[d]}')
+def loi_noi(c):
+    c = re.sub(r'(?i)\b((?:gọi|cấp cứu) )(11\d)\b', lambda m: m[1] + ' '.join(SO[int(x)] for x in m[2]), c)  # số khẩn cấp đọc từng chữ số
+    c = re.sub(r'\d{1,3}(?:\.\d{3})+|\d+', lambda m: so_chu(int(m[0].replace('.', ''))), c)
+    c = re.sub(r'(?<![\w-])(' + '|'.join(map(re.escape, PHIEN_AM)) + r')(?![\w-])', lambda m: PHIEN_AM[m[0]], c)
+    c = re.sub(r'\s*\(([^)]*)\)([.,;:]?)', lambda m: NGOAC.get(m[1], f', {m[1]}') + (m[2] or ','), c)
+    return gon(re.sub(r'([?!…;])[.,]', r'\1', re.sub(r'["“”]', '', c)))
+VAI = {'ong': 'ong', 'mam': 'mam', 'dom': 'dom', 'dan': 'dan_chuyen'}  # tên vai trong CSV 5 cột
+GIONG = {'ong': 'ong', 'mam': 'mam-dom', 'dom': 'mam-dom', 'dan': 'dan-chuyen'}  # Mầm và Đốm chung một giọng
+def tu_ma_csv(ten):
+    """d1_0001_ong_006a0080 -> ong-006a0080. Đuôi mã là mã câu, nên số thứ tự đổi vẫn khớp đúng câu."""
+    m = re.fullmatch(r'd\d_\d+_(ong|mam|dom|dan_chuyen)_([0-9a-f]{8})', ten)
+    return m and f"{m[1].split('_')[0]}-{m[2]}"

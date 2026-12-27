@@ -1,12 +1,13 @@
 # Nhận tệp giọng rồi ghép vào trang. Chạy: python3 cong-cu/nhan-giong.py <thư mục tệp giọng> [--lo <thư mục chứa lo/*.txt>] [--cu]
-# Nhận hai kiểu tệp (wav, mp3, m4a, flac, ogg):
+# Nhận ba kiểu tệp (wav, mp3, m4a, flac, ogg):
+#   d1_0001_ong_1a2b3c4d.wav   một câu, tên lấy từ cột "ma" của csv/*.csv
 #   ong-1a2b3c4d.wav   một câu, tên lấy từ cột "tep" của danh-sach-doc.csv
 #   ong-dot1-01.wav    một file dài, tự cắt theo lo/ong-dot1-01.txt (câu cách nhau một dòng trống)
 # Mỗi câu được cắt lặng hai đầu, chỉnh to đều nhau, nén mp3 vào am-thanh/<người nói>/<mã>.mp3 rồi kê vào am-thanh/danh-sach.json.
 # --cu: xóa cả những tệp giọng của câu không còn trong trang.
 import argparse, json, os, re, subprocess, sys
 import numpy as np
-from loi_chung import GOC, cau_doc, gon, ma_doc
+from loi_chung import GOC, cau_doc, gon, ma_doc, tu_ma_csv
 HZ = 24000; KHUNG = HZ // 100  # khung 10 ms
 KHO = os.path.join(GOC, 'am-thanh')
 
@@ -64,7 +65,7 @@ def main():
         nen(a, os.path.join(KHO, ma.replace('-', '/', 1) + '.mp3')); xong += 1
     for g, _, cac in sorted(os.walk(o.vao)):
         for t in sorted(cac):
-            ten, duoi = os.path.splitext(t); d = os.path.join(g, t)
+            goc, duoi = os.path.splitext(t); ten = tu_ma_csv(goc) or goc; d = os.path.join(g, t)
             if duoi.lower() not in ('.wav', '.mp3', '.m4a', '.flac', '.ogg'): continue
             try:
                 if ten in can: ghep(ten, doc_am(d), can[ten]); continue

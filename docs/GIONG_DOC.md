@@ -7,8 +7,8 @@
 - Tệp giọng chỉ tải khi bé bấm Nghe, nghe rồi thì lưu lại cho lúc mất mạng. "Tải hết về máy" không gồm giọng.
 
 ## Tạo giọng
-1. `python3 cong-cu/xuat-loi-doc.py <thư mục>`: ra `danh-sach-doc.csv` (mỗi dòng một câu, cột `tep` là tên tệp cần xuất) và `lo/*.txt` (file dài). Chỉ gồm câu chưa có giọng.
-2. Tạo giọng theo một trong hai cách: từng câu theo tên ở cột `tep`, hoặc đọc trọn một `lo/*.txt` ra tệp cùng tên, nghỉ khoảng 1 giây giữa các câu cách nhau dòng trống.
+1. `python3 cong-cu/xuat-loi-doc.py <thư mục>`: ra `danh-sach-doc.csv` (mỗi dòng một câu, cột `tep` là tên tệp cần xuất) `lo/*.txt` (file dài) và `csv/` (quy chuẩn 5 cột `ma, vai, noi_dung, hien_thi, ghi_chu` của phần mềm giọng, mỗi giọng mỗi đợt một tệp). Chỉ gồm câu chưa có giọng. `noi_dung` đã đổi số ra chữ và phiên âm (hàm `loi_noi` trong `cong-cu/loi_chung.py`).
+2. Tạo giọng. Cách chính: người dùng chạy phần mềm giọng với `csv/dot1-ong.csv`..., mỗi câu ra `<ma>.wav`; đuôi của `ma` là mã câu nên đối chiếu được ngay. Hai cách khác: từng câu theo tên ở cột `tep`, hoặc đọc trọn một `lo/*.txt` ra tệp cùng tên, nghỉ khoảng 1 giây giữa các câu cách nhau dòng trống.
 3. `python3 cong-cu/nhan-giong.py <thư mục tệp giọng> --lo <thư mục lo>`: cắt, chỉnh to đều, nén 32 kbps, ghép vào trang. Dòng `CẦN NGHE LẠI` là câu bị bỏ ra ngoài. `--cu` xóa tệp của câu không còn dùng.
 4. `node kiem-tra/giong-doc.js`.
 
